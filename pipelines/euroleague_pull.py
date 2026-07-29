@@ -46,11 +46,27 @@ def pull_season(client: EuroleagueClient, conn, year: int) -> None:
 
     clubs = client.get_clubs(year)
     for club in clubs:
-        db.upsert(conn, "teams", ["team_id"], {
-            "team_id": club["code"],
-            "name": club.get("name") or club["code"],
-            "short_code": club.get("abbreviatedName") or club.get("tvCode"),
-        })
+        # Club names carry sponsors and change season to season; a team's
+        # canonical name is the one from its most recent season, so older
+        # pulls (backfill order is arbitrary) must not overwrite it.
+        newest_known = conn.execute(
+            """SELECT MAX(s.start_year) FROM team_seasons ts
+               JOIN seasons s ON s.season_id = ts.season_id
+               WHERE ts.team_id = ?""",
+            (club["code"],),
+        ).fetchone()[0]
+        if newest_known is None or year >= newest_known:
+            db.upsert(conn, "teams", ["team_id"], {
+                "team_id": club["code"],
+                "name": club.get("name") or club["code"],
+                "short_code": club.get("abbreviatedName") or club.get("tvCode"),
+            })
+        else:
+            conn.execute(
+                "INSERT OR IGNORE INTO teams (team_id, name, short_code) VALUES (?, ?, ?)",
+                (club["code"], club.get("name") or club["code"],
+                 club.get("abbreviatedName") or club.get("tvCode")),
+            )
         db.upsert(conn, "team_seasons", ["season_id", "team_id"], {
             "season_id": season_id,
             "team_id": club["code"],

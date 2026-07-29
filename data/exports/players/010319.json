@@ -1,0 +1,108 @@
+{
+ "birth_date": "2003-01-23",
+ "country": "France",
+ "height_cm": 203,
+ "id": "010319",
+ "movements": [],
+ "name": "TRAORE, ARMEL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 0.1,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.1,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 69.9,
+   "fg3_pct": 35.0,
+   "ft_pct": 66.7,
+   "games": 36,
+   "games_started": 8,
+   "label": "2025-26",
+   "minutes": 572.2,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.8,
+    "pir": 14.0,
+    "pts": 13.1,
+    "reb": 7.9,
+    "stl": 1.0,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.4,
+    "minutes": 15.9,
+    "pir": 6.2,
+    "pts": 5.8,
+    "reb": 3.5,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 18.0,
+    "blk": 13.0,
+    "pir": 223.0,
+    "pts": 209.0,
+    "reb": 126.0,
+    "stl": 16.0,
+    "tov": 37.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 708481,
+  "low": 492334,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 600408
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 708481,
+   "low": 492334,
+   "model_version": "1.0",
+   "value_eur": 600408
+  }
+ ]
+}

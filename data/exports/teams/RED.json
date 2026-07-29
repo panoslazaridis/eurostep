@@ -1,31 +1,22 @@
 {
  "id": "RED",
  "movements": [],
- "name": "Crvena Zvezda Meridianbet Belgrade",
+ "name": "Crvena Zvezda mts Belgrade",
  "roster": [
-  {
-   "birth_date": "1991-06-16",
-   "country": "Serbia",
-   "id": "000848",
-   "name": "NEDOVIC, NEMANJA",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1993-03-21",
-   "country": "Serbia",
-   "id": "002553",
-   "name": "MITROVIC, LUKA",
-   "position": "Forward",
-   "valuation": null
-  },
   {
    "birth_date": "1994-10-27",
    "country": "Serbia",
    "id": "004007",
    "name": "DOBRIC, OGNJEN",
-   "position": "Forward",
-   "valuation": null
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 300760,
+    "low": 209003,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 254882
+   }
   },
   {
    "birth_date": "1991-11-08",
@@ -33,15 +24,29 @@
    "id": "004866",
    "name": "KALINIC, NIKOLA",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 632345,
+    "low": 439426,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 535886
+   }
   },
   {
-   "birth_date": "1992-08-16",
-   "country": "Lithuania",
-   "id": "006436",
-   "name": "GIEDRAITIS, ROKAS",
-   "position": "Forward",
-   "valuation": null
+   "birth_date": "1997-01-14",
+   "country": "Germany",
+   "id": "006482",
+   "name": "KRAMER, DAVID",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 256077,
+    "low": 177952,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 217015
+   }
   },
   {
    "birth_date": "1995-01-17",
@@ -49,76 +54,188 @@
    "id": "007960",
    "name": "DAVIDOVAC, DEJAN",
    "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 361334,
+    "low": 251097,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 306216
+   }
+  },
+  {
+   "birth_date": "2004-02-23",
+   "country": "Serbia",
+   "id": "010262",
+   "name": "DJURISIC, NIKOLA",
+   "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1994-01-28",
+   "birth_date": "1993-04-10",
    "country": "United States of America",
-   "id": "009035",
-   "name": "BOLOMBOY, JOEL",
+   "id": "010568",
+   "name": "JONES, CHRIS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1222327,
+    "low": 849414,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1035871
+   }
+  },
+  {
+   "birth_date": "1995-05-04",
+   "country": "United States of America",
+   "id": "011157",
+   "name": "MOTLEY, JOHNATHAN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1661981,
+    "low": 1154936,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1408459
+   }
   },
   {
-   "birth_date": "1994-06-01",
+   "birth_date": "1998-01-14",
    "country": "United States of America",
-   "id": "009048",
-   "name": "MILLER-MCINTYRE, CODI",
+   "id": "011305",
+   "name": "CARTER, TYSON",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 379696,
+    "low": 263857,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 321777
+   }
   },
   {
-   "birth_date": "1992-01-28",
+   "birth_date": "1994-12-05",
    "country": "United States of America",
-   "id": "010588",
-   "name": "BROWN III, JOHN",
+   "id": "011982",
+   "name": "OJELEYE, SEMI",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1073414,
+    "low": 745931,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 909673
+   }
+  },
+  {
+   "birth_date": "1995-12-24",
+   "country": "Nigeria",
+   "id": "012201",
+   "name": "MONEKE, CHIMA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3979708,
+    "low": 2765559,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 3372634
+   }
+  },
+  {
+   "birth_date": "2008-05-05",
+   "country": "Serbia",
+   "id": "012948",
+   "name": "NEDELJKOVIC, ALEKSEJ",
    "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1991-05-21",
+   "birth_date": "1998-09-09",
    "country": "United States of America",
-   "id": "010612",
-   "name": "CANAAN, ISAIAH",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-03-09",
-   "country": "Brazil",
-   "id": "012044",
-   "name": "DOS SANTOS, YAGO",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-10-30",
-   "country": "United States of America",
-   "id": "012786",
-   "name": "DAUM, MIKE",
+   "id": "013363",
+   "name": "NWORA, JORDAN",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2309081,
+    "low": 1604616,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1956849
+   }
   },
   {
-   "birth_date": "1987-03-19",
+   "birth_date": "2008-01-15",
    "country": "Serbia",
-   "id": "JDR",
-   "name": "TEODOSIC, MILOS",
+   "id": "013701",
+   "name": "BIKIC, JOVAN",
    "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1989-01-12",
+   "birth_date": "1996-06-28",
+   "country": "Nigeria",
+   "id": "014029",
+   "name": "IZUNDU, EBUKA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1830373,
+    "low": 1271954,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1551164
+   }
+  },
+  {
+   "birth_date": "2001-08-21",
    "country": "Serbia",
-   "id": "LUO",
-   "name": "LAZIC, BRANKO",
+   "id": "014094",
+   "name": "MILJENOVIC, STEFAN",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 451003,
+    "low": 313408,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 382206
+   }
+  },
+  {
+   "birth_date": "2000-08-25",
+   "country": "United States of America",
+   "id": "014163",
+   "name": "BUTLER, JARED",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1858733,
+    "low": 1291662,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1575198
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026",
+  "U2018"
  ],
- "short_code": "Crvena Zvezda"
+ "short_code": "Crvena Zvezda mts Belgrade"
 }

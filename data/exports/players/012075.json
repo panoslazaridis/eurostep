@@ -10,6 +10,49 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 70.0,
+   "ft_pct": 39.1,
+   "games": 14,
+   "games_started": 10,
+   "label": "2022-23",
+   "minutes": 241.9,
+   "per36": {
+    "ast": 0.7,
+    "blk": 2.7,
+    "pir": 16.4,
+    "pts": 9.7,
+    "reb": 10.0,
+    "stl": 0.4,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 1.3,
+    "minutes": 17.3,
+    "pir": 7.9,
+    "pts": 4.6,
+    "reb": 4.8,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 5.0,
+    "blk": 18.0,
+    "pir": 110.0,
+    "pts": 65.0,
+    "reb": 67.0,
+    "stl": 3.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 68.2,
    "ft_pct": 69.2,
    "games": 10,

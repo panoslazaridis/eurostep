@@ -1,0 +1,103 @@
+{
+ "birth_date": "1980-08-06",
+ "country": "Spain",
+ "height_cm": 180,
+ "id": "001295",
+ "movements": [],
+ "name": "SALGADO, JAVI",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 9.1,
+   "games": 6,
+   "games_started": 1,
+   "label": "2016-17",
+   "minutes": 61.9,
+   "per36": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": -0.6,
+    "pts": 5.2,
+    "reb": 2.3,
+    "stl": 0.0,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 10.3,
+    "pir": -0.2,
+    "pts": 1.5,
+    "reb": 0.7,
+    "stl": 0.0,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "RETAbet Bilbao Basket",
+   "team_id": "BIL",
+   "totals": {
+    "ast": 12.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 9.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 46.7,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 89.7,
+   "per36": {
+    "ast": 9.2,
+    "blk": 0.0,
+    "pir": 15.2,
+    "pts": 10.8,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "minutes": 17.9,
+    "pir": 7.6,
+    "pts": 5.4,
+    "reb": 1.4,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "RETAbet Bilbao Basket",
+   "team_id": "BIL",
+   "totals": {
+    "ast": 23.0,
+    "blk": 0.0,
+    "pir": 38.0,
+    "pts": 27.0,
+    "reb": 7.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "RETAbet Bilbao Basket",
+ "team_id": "BIL",
+ "valuation": null,
+ "valuation_history": []
+}

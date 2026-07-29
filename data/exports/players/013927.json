@@ -1,0 +1,75 @@
+{
+ "birth_date": "1992-04-27",
+ "country": "Australia",
+ "height_cm": 196,
+ "id": "013927",
+ "movements": [],
+ "name": "CREEK, MITCHELL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 69.4,
+   "fg3_pct": 46.8,
+   "ft_pct": 76.9,
+   "games": 19,
+   "games_started": 19,
+   "label": "2025-26",
+   "minutes": 574.9,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.3,
+    "pir": 23.6,
+    "pts": 21.0,
+    "reb": 4.8,
+    "stl": 0.8,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.2,
+    "minutes": 30.3,
+    "pir": 19.8,
+    "pts": 17.7,
+    "reb": 4.1,
+    "stl": 0.6,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 39.0,
+    "blk": 4.0,
+    "pir": 377.0,
+    "pts": 336.0,
+    "reb": 77.0,
+    "stl": 12.0,
+    "tov": 41.0
+   }
+  }
+ ],
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1292910,
+  "low": 898463,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1095687
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1292910,
+   "low": 898463,
+   "model_version": "1.0",
+   "value_eur": 1095687
+  }
+ ]
+}

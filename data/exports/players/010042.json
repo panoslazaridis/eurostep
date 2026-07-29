@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 85.7,
+   "games": 4,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 16.7,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.0,
+    "pir": 4.3,
+    "pts": 17.2,
+    "reb": 2.2,
+    "stl": 0.0,
+    "tov": 8.6
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 4.2,
+    "pir": 0.5,
+    "pts": 2.0,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 8.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 4.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 48.8,
    "fg3_pct": 30.8,
    "ft_pct": 82.2,
@@ -51,10 +95,69 @@
     "stl": 29.0,
     "tov": 35.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.7,
+   "fg3_pct": 32.4,
+   "ft_pct": 88.2,
+   "games": 38,
+   "games_started": 20,
+   "label": "2025-26",
+   "minutes": 873.7,
+   "per36": {
+    "ast": 7.6,
+    "blk": 0.5,
+    "pir": 28.0,
+    "pts": 22.5,
+    "reb": 4.7,
+    "stl": 1.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 4.8,
+    "blk": 0.3,
+    "minutes": 23.0,
+    "pir": 17.9,
+    "pts": 14.4,
+    "reb": 3.0,
+    "stl": 1.1,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 184.0,
+    "blk": 13.0,
+    "pir": 679.0,
+    "pts": 546.0,
+    "reb": 114.0,
+    "stl": 40.0,
+    "tov": 53.0
+   }
   }
  ],
  "team": "Valencia Basket",
  "team_id": "PAM",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 3024942,
+  "low": 2102079,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2563511
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 3024942,
+   "low": 2102079,
+   "model_version": "1.0",
+   "value_eur": 2563511
+  }
+ ]
 }

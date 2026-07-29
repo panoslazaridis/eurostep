@@ -1,0 +1,74 @@
+{
+ "birth_date": "2008-11-16",
+ "country": "Slovenia",
+ "height_cm": 194,
+ "id": "014107",
+ "movements": [],
+ "name": "JOKSIMOVIC, STEFAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 33.3,
+   "fg3_pct": 12.5,
+   "games": 11,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 65.3,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": -2.8,
+    "pts": 3.9,
+    "reb": 3.3,
+    "stl": 1.7,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 5.9,
+    "pir": -0.5,
+    "pts": 0.6,
+    "reb": 0.5,
+    "stl": 0.3,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": -5.0,
+    "pts": 7.0,
+    "reb": 6.0,
+    "stl": 3.0,
+    "tov": 6.0
+   }
+  }
+ ],
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 209510,
+  "low": 145591,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 177551
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 209510,
+   "low": 145591,
+   "model_version": "1.0",
+   "value_eur": 177551
+  }
+ ]
+}

@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 55.9,
+   "fg3_pct": 37.2,
+   "ft_pct": 84.4,
+   "games": 22,
+   "games_started": 6,
+   "label": "2022-23",
+   "minutes": 588.4,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.4,
+    "pir": 12.1,
+    "pts": 14.0,
+    "reb": 6.2,
+    "stl": 0.7,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.3,
+    "minutes": 26.7,
+    "pir": 9.0,
+    "pts": 10.4,
+    "reb": 4.6,
+    "stl": 0.5,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 21.0,
+    "blk": 7.0,
+    "pir": 197.0,
+    "pts": 229.0,
+    "reb": 101.0,
+    "stl": 11.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.8,
+   "fg3_pct": 38.5,
+   "ft_pct": 58.8,
+   "games": 35,
+   "games_started": 4,
+   "label": "2023-24",
+   "minutes": 402.1,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.6,
+    "pir": 9.1,
+    "pts": 11.4,
+    "reb": 4.8,
+    "stl": 1.0,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.2,
+    "minutes": 11.5,
+    "pir": 2.9,
+    "pts": 3.6,
+    "reb": 1.5,
+    "stl": 0.3,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 14.0,
+    "blk": 7.0,
+    "pir": 102.0,
+    "pts": 127.0,
+    "reb": 54.0,
+    "stl": 11.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 62.1,
    "fg3_pct": 37.2,
    "ft_pct": 66.7,
@@ -51,10 +139,69 @@
     "stl": 3.0,
     "tov": 12.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 71.4,
+   "fg3_pct": 17.2,
+   "ft_pct": 100.0,
+   "games": 13,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 110.5,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 6.5,
+    "pts": 12.1,
+    "reb": 4.9,
+    "stl": 1.3,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 8.5,
+    "pir": 1.5,
+    "pts": 2.8,
+    "reb": 1.2,
+    "stl": 0.3,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": null,
+   "team_id": "PAM;MIL",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 37.0,
+    "reb": 15.0,
+    "stl": 4.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "Valencia Basket",
- "team_id": "PAM",
- "valuation": null,
- "valuation_history": []
+ "team": null,
+ "team_id": "PAM;MIL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 291524,
+  "low": 202585,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 247055
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 291524,
+   "low": 202585,
+   "model_version": "1.0",
+   "value_eur": 247055
+  }
+ ]
 }

@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 48.7,
+   "fg3_pct": 37.1,
+   "ft_pct": 78.7,
+   "games": 36,
+   "games_started": 23,
+   "label": "2021-22",
+   "minutes": 974.0,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.3,
+    "pir": 11.9,
+    "pts": 13.2,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.2,
+    "minutes": 27.1,
+    "pir": 9.0,
+    "pts": 9.9,
+    "reb": 2.1,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 78.0,
+    "blk": 8.0,
+    "pir": 323.0,
+    "pts": 358.0,
+    "reb": 75.0,
+    "stl": 21.0,
+    "tov": 39.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 43.0,
+   "fg3_pct": 32.1,
+   "ft_pct": 84.6,
+   "games": 25,
+   "games_started": 21,
+   "label": "2022-23",
+   "minutes": 750.4,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "pir": 8.8,
+    "pts": 9.4,
+    "reb": 3.1,
+    "stl": 1.1,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.1,
+    "minutes": 30.0,
+    "pir": 7.3,
+    "pts": 7.8,
+    "reb": 2.6,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 58.0,
+    "blk": 3.0,
+    "pir": 183.0,
+    "pts": 196.0,
+    "reb": 64.0,
+    "stl": 22.0,
+    "tov": 45.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.8,
+   "fg3_pct": 38.5,
+   "ft_pct": 83.8,
+   "games": 32,
+   "games_started": 13,
+   "label": "2023-24",
+   "minutes": 770.5,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.1,
+    "pir": 13.6,
+    "pts": 12.2,
+    "reb": 4.3,
+    "stl": 1.4,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.1,
+    "minutes": 24.1,
+    "pir": 9.1,
+    "pts": 8.2,
+    "reb": 2.9,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 62.0,
+    "blk": 3.0,
+    "pir": 291.0,
+    "pts": 262.0,
+    "reb": 92.0,
+    "stl": 31.0,
+    "tov": 32.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 53.6,
    "fg3_pct": 38.7,
    "ft_pct": 82.2,
@@ -40,7 +172,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Beko Istanbul",
+   "team": "Fenerbahce Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 108.0,
@@ -51,10 +183,69 @@
     "stl": 16.0,
     "tov": 41.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.1,
+   "fg3_pct": 29.1,
+   "ft_pct": 84.5,
+   "games": 35,
+   "games_started": 34,
+   "label": "2025-26",
+   "minutes": 883.8,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.2,
+    "pir": 12.0,
+    "pts": 11.9,
+    "reb": 4.1,
+    "stl": 0.7,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.1,
+    "minutes": 25.3,
+    "pir": 8.4,
+    "pts": 8.3,
+    "reb": 2.9,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 91.0,
+    "blk": 4.0,
+    "pir": 295.0,
+    "pts": 292.0,
+    "reb": 101.0,
+    "stl": 16.0,
+    "tov": 67.0
+   }
   }
  ],
- "team": "Fenerbahce Beko Istanbul",
+ "team": "Fenerbahce Istanbul",
  "team_id": "ULK",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1120289,
+  "low": 778506,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 949398
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1120289,
+   "low": 778506,
+   "model_version": "1.0",
+   "value_eur": 949398
+  }
+ ]
 }

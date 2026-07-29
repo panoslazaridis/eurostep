@@ -1,0 +1,75 @@
+{
+ "birth_date": "2005-08-18",
+ "country": "Italy",
+ "height_cm": 204,
+ "id": "014219",
+ "movements": [],
+ "name": "FERRARI, FRANCESCO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 18.2,
+   "ft_pct": 84.6,
+   "games": 12,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 115.1,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.6,
+    "pir": 12.8,
+    "pts": 8.4,
+    "reb": 8.1,
+    "stl": 0.0,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 9.6,
+    "pir": 3.4,
+    "pts": 2.2,
+    "reb": 2.2,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 6.0,
+    "blk": 2.0,
+    "pir": 41.0,
+    "pts": 27.0,
+    "reb": 26.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Virtus Segafredo Bologna",
+ "team_id": "VIR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 393109,
+  "low": 273178,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 333144
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 393109,
+   "low": 273178,
+   "model_version": "1.0",
+   "value_eur": 333144
+  }
+ ]
+}

@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 38.5,
+   "fg3_pct": 24.3,
+   "ft_pct": 88.9,
+   "games": 26,
+   "games_started": 3,
+   "label": "2021-22",
+   "minutes": 322.3,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.2,
+    "pir": 4.6,
+    "pts": 8.2,
+    "reb": 1.9,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 12.4,
+    "pir": 1.6,
+    "pts": 2.8,
+    "reb": 0.7,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 19.0,
+    "blk": 2.0,
+    "pir": 41.0,
+    "pts": 73.0,
+    "reb": 17.0,
+    "stl": 8.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.0,
+   "fg3_pct": 29.7,
+   "ft_pct": 81.8,
+   "games": 22,
+   "games_started": 22,
+   "label": "2022-23",
+   "minutes": 736.0,
+   "per36": {
+    "ast": 6.6,
+    "blk": 0.0,
+    "pir": 20.1,
+    "pts": 16.0,
+    "reb": 3.5,
+    "stl": 1.4,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 6.1,
+    "blk": 0.0,
+    "minutes": 33.5,
+    "pir": 18.7,
+    "pts": 14.9,
+    "reb": 3.2,
+    "stl": 1.3,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 134.0,
+    "blk": 0.0,
+    "pir": 411.0,
+    "pts": 327.0,
+    "reb": 71.0,
+    "stl": 28.0,
+    "tov": 64.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.7,
+   "fg3_pct": 41.6,
+   "ft_pct": 86.1,
+   "games": 41,
+   "games_started": 34,
+   "label": "2023-24",
+   "minutes": 1131.1,
+   "per36": {
+    "ast": 4.6,
+    "blk": 0.2,
+    "pir": 14.2,
+    "pts": 11.2,
+    "reb": 3.0,
+    "stl": 1.9,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.1,
+    "minutes": 27.6,
+    "pir": 10.9,
+    "pts": 8.6,
+    "reb": 2.3,
+    "stl": 1.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 143.0,
+    "blk": 5.0,
+    "pir": 447.0,
+    "pts": 351.0,
+    "reb": 94.0,
+    "stl": 61.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 55.0,
    "fg3_pct": 43.0,
    "ft_pct": 84.7,
@@ -51,10 +183,69 @@
     "stl": 35.0,
     "tov": 33.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.7,
+   "fg3_pct": 34.4,
+   "ft_pct": 81.5,
+   "games": 42,
+   "games_started": 31,
+   "label": "2025-26",
+   "minutes": 993.3,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.1,
+    "pir": 12.6,
+    "pts": 10.5,
+    "reb": 2.5,
+    "stl": 1.7,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "minutes": 23.6,
+    "pir": 8.3,
+    "pts": 6.9,
+    "reb": 1.7,
+    "stl": 1.1,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 149.0,
+    "blk": 2.0,
+    "pir": 349.0,
+    "pts": 290.0,
+    "reb": 70.0,
+    "stl": 46.0,
+    "tov": 42.0
+   }
   }
  ],
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 973278,
+  "low": 676345,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 824812
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 973278,
+   "low": 676345,
+   "model_version": "1.0",
+   "value_eur": 824812
+  }
+ ]
 }

@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 43.0,
+   "ft_pct": 80.7,
+   "games": 20,
+   "games_started": 19,
+   "label": "2022-23",
+   "minutes": 612.7,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "pir": 19.7,
+    "pts": 17.3,
+    "reb": 6.9,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 30.6,
+    "pir": 16.8,
+    "pts": 14.7,
+    "reb": 5.9,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 20.0,
+    "blk": 3.0,
+    "pir": 335.0,
+    "pts": 294.0,
+    "reb": 118.0,
+    "stl": 12.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 52.0,
    "fg3_pct": 37.5,
    "ft_pct": 50.0,
@@ -51,10 +95,69 @@
     "stl": 4.0,
     "tov": 4.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 62.5,
+   "fg3_pct": 42.9,
+   "ft_pct": 68.2,
+   "games": 16,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 332.5,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "pir": 15.2,
+    "pts": 16.7,
+    "reb": 5.2,
+    "stl": 0.8,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 20.8,
+    "pir": 8.8,
+    "pts": 9.6,
+    "reb": 3.0,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Aris Thessaloniki Betsson",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 5.0,
+    "blk": 2.0,
+    "pir": 140.0,
+    "pts": 154.0,
+    "reb": 48.0,
+    "stl": 7.0,
+    "tov": 14.0
+   }
   }
  ],
- "team": "Wolves Twinsbet Vilnius",
- "team_id": "WOL",
- "valuation": null,
- "valuation_history": []
+ "team": "Aris Thessaloniki Betsson",
+ "team_id": "ARI",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 543850,
+  "low": 377929,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 460890
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 543850,
+   "low": 377929,
+   "model_version": "1.0",
+   "value_eur": 460890
+  }
+ ]
 }

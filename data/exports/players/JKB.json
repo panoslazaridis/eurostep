@@ -1,0 +1,102 @@
+{
+ "birth_date": "1985-08-25",
+ "country": "Latvia",
+ "height_cm": 213,
+ "id": "JKB",
+ "movements": [],
+ "name": "BERZINS, KASPARS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg3_pct": 50.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 11.4,
+   "per36": {
+    "ast": 0.0,
+    "blk": 3.1,
+    "pir": 6.3,
+    "pts": 18.9,
+    "reb": 6.3,
+    "stl": 0.0,
+    "tov": 6.3
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.3,
+    "minutes": 3.8,
+    "pir": 0.7,
+    "pts": 2.0,
+    "reb": 0.7,
+    "stl": 0.0,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "pir": 2.0,
+    "pts": 6.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.8,
+   "fg3_pct": 32.8,
+   "ft_pct": 87.5,
+   "games": 19,
+   "games_started": 3,
+   "label": "2021-22",
+   "minutes": 283.2,
+   "per36": {
+    "ast": 1.1,
+    "blk": 1.1,
+    "pir": 11.6,
+    "pts": 15.1,
+    "reb": 8.3,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 14.9,
+    "pir": 4.8,
+    "pts": 6.3,
+    "reb": 3.4,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 9.0,
+    "blk": 9.0,
+    "pir": 91.0,
+    "pts": 119.0,
+    "reb": 65.0,
+    "stl": 4.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

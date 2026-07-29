@@ -9,6 +9,94 @@
  "position": "Center",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 55.0,
+   "fg3_pct": 18.2,
+   "ft_pct": 75.0,
+   "games": 11,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 82.8,
+   "per36": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "pir": 5.7,
+    "pts": 13.5,
+    "reb": 7.0,
+    "stl": 2.2,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 7.5,
+    "pir": 1.2,
+    "pts": 2.8,
+    "reb": 1.5,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 13.0,
+    "pts": 31.0,
+    "reb": 16.0,
+    "stl": 5.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.4,
+   "fg3_pct": 21.1,
+   "ft_pct": 81.2,
+   "games": 10,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 193.9,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.4,
+    "pir": 16.7,
+    "pts": 15.2,
+    "reb": 8.5,
+    "stl": 1.9,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "minutes": 19.4,
+    "pir": 9.0,
+    "pts": 8.2,
+    "reb": 4.6,
+    "stl": 1.0,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 12.0,
+    "blk": 2.0,
+    "pir": 90.0,
+    "pts": 82.0,
+    "reb": 46.0,
+    "stl": 10.0,
+    "tov": 11.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 55.8,
    "fg3_pct": 31.0,
@@ -51,10 +139,69 @@
     "stl": 18.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.0,
+   "fg3_pct": 27.7,
+   "ft_pct": 87.0,
+   "games": 23,
+   "games_started": 18,
+   "label": "2025-26",
+   "minutes": 431.6,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.3,
+    "pir": 17.3,
+    "pts": 14.3,
+    "reb": 7.7,
+    "stl": 0.5,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.1,
+    "minutes": 18.8,
+    "pir": 9.0,
+    "pts": 7.4,
+    "reb": 4.0,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 28.0,
+    "blk": 3.0,
+    "pir": 207.0,
+    "pts": 171.0,
+    "reb": 92.0,
+    "stl": 6.0,
+    "tov": 26.0
+   }
   }
  ],
- "team": "Bahcesehir College Istanbul",
- "team_id": "BAH",
- "valuation": null,
- "valuation_history": []
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 787930,
+  "low": 547545,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 667738
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 787930,
+   "low": 547545,
+   "model_version": "1.0",
+   "value_eur": 667738
+  }
+ ]
 }

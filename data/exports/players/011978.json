@@ -7,9 +7,100 @@
  "name": "BICER, ATAKAN",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
- "valuation": null,
- "valuation_history": []
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 0.1,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.1,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 3.3,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 10.9,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 3.3,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 267535,
+  "low": 185914,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 226725
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 267535,
+   "low": 185914,
+   "model_version": "1.0",
+   "value_eur": 226725
+  }
+ ]
 }

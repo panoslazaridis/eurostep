@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 61.8,
+   "fg3_pct": 40.3,
+   "ft_pct": 85.3,
+   "games": 15,
+   "games_started": 15,
+   "label": "2022-23",
+   "minutes": 399.5,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.1,
+    "pir": 17.5,
+    "pts": 17.5,
+    "reb": 6.2,
+    "stl": 0.4,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 26.6,
+    "pir": 12.9,
+    "pts": 12.9,
+    "reb": 4.6,
+    "stl": 0.3,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 27.0,
+    "blk": 1.0,
+    "pir": 194.0,
+    "pts": 194.0,
+    "reb": 69.0,
+    "stl": 4.0,
+    "tov": 29.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.8,
+   "fg3_pct": 33.3,
+   "ft_pct": 66.7,
+   "games": 17,
+   "games_started": 16,
+   "label": "2023-24",
+   "minutes": 422.6,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.5,
+    "pir": 12.5,
+    "pts": 13.5,
+    "reb": 6.9,
+    "stl": 0.9,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.4,
+    "minutes": 24.9,
+    "pir": 8.6,
+    "pts": 9.4,
+    "reb": 4.8,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 24.0,
+    "blk": 6.0,
+    "pir": 147.0,
+    "pts": 159.0,
+    "reb": 81.0,
+    "stl": 11.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 47.8,
    "fg3_pct": 38.5,
    "ft_pct": 60.0,

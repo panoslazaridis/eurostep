@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-05-07",
+ "country": "France",
+ "height_cm": 197,
+ "id": "006832",
+ "movements": [],
+ "name": "PONS, YVES",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 62.0,
+   "fg3_pct": 32.4,
+   "ft_pct": 46.2,
+   "games": 30,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 431.2,
+   "per36": {
+    "ast": 0.7,
+    "blk": 1.0,
+    "pir": 7.8,
+    "pts": 9.2,
+    "reb": 4.5,
+    "stl": 1.3,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.4,
+    "minutes": 14.4,
+    "pir": 3.1,
+    "pts": 3.7,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 8.0,
+    "blk": 12.0,
+    "pir": 94.0,
+    "pts": 110.0,
+    "reb": 54.0,
+    "stl": 15.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

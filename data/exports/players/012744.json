@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-02-02",
+ "country": "United States of America",
+ "height_cm": 196,
+ "id": "012744",
+ "movements": [],
+ "name": "CLEVELAND, ANTONIUS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 27.1,
+   "ft_pct": 70.5,
+   "games": 39,
+   "games_started": 4,
+   "label": "2023-24",
+   "minutes": 552.3,
+   "per36": {
+    "ast": 1.8,
+    "blk": 1.2,
+    "pir": 11.5,
+    "pts": 13.8,
+    "reb": 4.4,
+    "stl": 2.4,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.5,
+    "minutes": 14.2,
+    "pir": 4.5,
+    "pts": 5.4,
+    "reb": 1.7,
+    "stl": 0.9,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 28.0,
+    "blk": 19.0,
+    "pir": 176.0,
+    "pts": 211.0,
+    "reb": 68.0,
+    "stl": 37.0,
+    "tov": 19.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,162 @@
+{
+ "birth_date": "1992-09-01",
+ "country": "Lithuania",
+ "height_cm": 208,
+ "id": "002333",
+ "movements": [],
+ "name": "MOCKEVICIUS, EGIDIJUS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "ft_pct": 61.5,
+   "games": 8,
+   "games_started": 2,
+   "label": "2017-18",
+   "minutes": 113.7,
+   "per36": {
+    "ast": 1.9,
+    "blk": 1.6,
+    "pir": 23.1,
+    "pts": 15.2,
+    "reb": 15.5,
+    "stl": 1.0,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.6,
+    "minutes": 14.2,
+    "pir": 9.1,
+    "pts": 6.0,
+    "reb": 6.1,
+    "stl": 0.4,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Rytas Vilnius",
+   "team_id": "LIE",
+   "totals": {
+    "ast": 6.0,
+    "blk": 5.0,
+    "pir": 73.0,
+    "pts": 48.0,
+    "reb": 49.0,
+    "stl": 3.0,
+    "tov": 11.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 69.2,
+   "fg3_pct": 0.0,
+   "ft_pct": 0.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 35.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 17.4,
+    "pts": 18.4,
+    "reb": 11.2,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 11.8,
+    "pir": 5.7,
+    "pts": 6.0,
+    "reb": 3.7,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Wolves Twinsbet Vilnius",
+   "team_id": "WOL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 17.0,
+    "pts": 18.0,
+    "reb": 11.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 70.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 76.5,
+   "games": 6,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 118.9,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "pir": 20.6,
+    "pts": 12.4,
+    "reb": 12.1,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 19.8,
+    "pir": 11.3,
+    "pts": 6.8,
+    "reb": 6.7,
+    "stl": 0.7,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 68.0,
+    "pts": 41.0,
+    "reb": 40.0,
+    "stl": 4.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 388307,
+  "low": 269840,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 329074
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 388307,
+   "low": 269840,
+   "model_version": "1.0",
+   "value_eur": 329074
+  }
+ ]
+}

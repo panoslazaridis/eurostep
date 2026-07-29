@@ -9,6 +9,182 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 53.8,
+   "fg3_pct": 36.2,
+   "ft_pct": 75.0,
+   "games": 34,
+   "games_started": 7,
+   "label": "2020-21",
+   "minutes": 594.8,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.1,
+    "pir": 15.4,
+    "pts": 14.4,
+    "reb": 3.7,
+    "stl": 1.8,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 17.5,
+    "pir": 7.5,
+    "pts": 7.0,
+    "reb": 1.8,
+    "stl": 0.9,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 95.0,
+    "blk": 2.0,
+    "pir": 254.0,
+    "pts": 238.0,
+    "reb": 61.0,
+    "stl": 29.0,
+    "tov": 47.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.7,
+   "fg3_pct": 39.0,
+   "ft_pct": 82.1,
+   "games": 31,
+   "games_started": 31,
+   "label": "2021-22",
+   "minutes": 853.4,
+   "per36": {
+    "ast": 4.7,
+    "blk": 0.1,
+    "pir": 19.2,
+    "pts": 17.1,
+    "reb": 4.1,
+    "stl": 1.9,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 3.6,
+    "blk": 0.1,
+    "minutes": 27.5,
+    "pir": 14.7,
+    "pts": 13.1,
+    "reb": 3.2,
+    "stl": 1.5,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 112.0,
+    "blk": 3.0,
+    "pir": 456.0,
+    "pts": 406.0,
+    "reb": 98.0,
+    "stl": 45.0,
+    "tov": 60.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.5,
+   "fg3_pct": 34.3,
+   "ft_pct": 89.5,
+   "games": 28,
+   "games_started": 25,
+   "label": "2022-23",
+   "minutes": 641.6,
+   "per36": {
+    "ast": 6.8,
+    "blk": 0.0,
+    "pir": 23.3,
+    "pts": 21.0,
+    "reb": 3.3,
+    "stl": 1.7,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 4.3,
+    "blk": 0.0,
+    "minutes": 22.9,
+    "pir": 14.8,
+    "pts": 13.4,
+    "reb": 2.1,
+    "stl": 1.1,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 121.0,
+    "blk": 0.0,
+    "pir": 415.0,
+    "pts": 375.0,
+    "reb": 59.0,
+    "stl": 31.0,
+    "tov": 53.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.7,
+   "fg3_pct": 45.5,
+   "ft_pct": 80.9,
+   "games": 33,
+   "games_started": 32,
+   "label": "2023-24",
+   "minutes": 851.2,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.0,
+    "pir": 18.5,
+    "pts": 17.7,
+    "reb": 3.0,
+    "stl": 1.7,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "minutes": 25.8,
+    "pir": 13.3,
+    "pts": 12.7,
+    "reb": 2.1,
+    "stl": 1.2,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 139.0,
+    "blk": 1.0,
+    "pir": 438.0,
+    "pts": 418.0,
+    "reb": 70.0,
+    "stl": 41.0,
+    "tov": 57.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 59.2,
    "fg3_pct": 36.2,
@@ -51,10 +227,69 @@
     "stl": 14.0,
     "tov": 36.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.9,
+   "fg3_pct": 42.3,
+   "ft_pct": 87.7,
+   "games": 42,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 859.0,
+   "per36": {
+    "ast": 7.3,
+    "blk": 0.0,
+    "pir": 20.8,
+    "pts": 17.6,
+    "reb": 3.6,
+    "stl": 1.6,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "minutes": 20.5,
+    "pir": 11.8,
+    "pts": 10.0,
+    "reb": 2.0,
+    "stl": 0.9,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "totals": {
+    "ast": 175.0,
+    "blk": 1.0,
+    "pir": 496.0,
+    "pts": 419.0,
+    "reb": 86.0,
+    "stl": 38.0,
+    "tov": 68.0
+   }
   }
  ],
- "team": "Valencia Basket",
- "team_id": "PAM",
- "valuation": null,
- "valuation_history": []
+ "team": "Hapoel Shlomo Tel Aviv",
+ "team_id": "HTA",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1222327,
+  "low": 849414,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1035871
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1222327,
+   "low": 849414,
+   "model_version": "1.0",
+   "value_eur": 1035871
+  }
+ ]
 }

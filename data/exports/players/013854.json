@@ -1,0 +1,74 @@
+{
+ "birth_date": "1995-01-18",
+ "country": "United States of America",
+ "height_cm": 208,
+ "id": "013854",
+ "movements": [],
+ "name": "THOMPSON, JAMES",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 59.4,
+   "ft_pct": 46.4,
+   "games": 14,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 182.2,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.4,
+    "pir": 7.5,
+    "pts": 10.1,
+    "reb": 7.9,
+    "stl": 0.4,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 13.0,
+    "pir": 2.7,
+    "pts": 3.6,
+    "reb": 2.9,
+    "stl": 0.1,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 3.0,
+    "blk": 2.0,
+    "pir": 38.0,
+    "pts": 51.0,
+    "reb": 40.0,
+    "stl": 2.0,
+    "tov": 16.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 206379,
+  "low": 143416,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 174898
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 206379,
+   "low": 143416,
+   "model_version": "1.0",
+   "value_eur": 174898
+  }
+ ]
+}

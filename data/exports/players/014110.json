@@ -1,0 +1,64 @@
+{
+ "birth_date": "2007-06-25",
+ "country": "Germany",
+ "height_cm": 205,
+ "id": "014110",
+ "movements": [],
+ "name": "WAHREN, CHRISTOPHER",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 0.2,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.2,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "NINERS Chemnitz",
+   "team_id": "NIN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "NINERS Chemnitz",
+ "team_id": "NIN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 222625,
+  "low": 154706,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 188666
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 222625,
+   "low": 154706,
+   "model_version": "1.0",
+   "value_eur": 188666
+  }
+ ]
+}

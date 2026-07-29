@@ -1,0 +1,75 @@
+{
+ "birth_date": "2008-09-16",
+ "country": "Senegal",
+ "height_cm": 195,
+ "id": "013756",
+ "movements": [],
+ "name": "NIANG, CHEICKH",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 43.8,
+   "fg3_pct": 30.0,
+   "ft_pct": 42.5,
+   "games": 17,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 257.9,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.4,
+    "pir": 5.2,
+    "pts": 14.5,
+    "reb": 4.0,
+    "stl": 1.4,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.2,
+    "minutes": 15.2,
+    "pir": 2.2,
+    "pts": 6.1,
+    "reb": 1.7,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 3.0,
+    "pir": 37.0,
+    "pts": 104.0,
+    "reb": 29.0,
+    "stl": 10.0,
+    "tov": 18.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 80656,
+  "low": 56049,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 68353
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 80656,
+   "low": 56049,
+   "model_version": "1.0",
+   "value_eur": 68353
+  }
+ ]
+}

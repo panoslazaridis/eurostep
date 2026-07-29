@@ -6,7 +6,7 @@
  "movements": [],
  "name": "MAYS, SKYLAR",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -40,7 +40,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Beko Istanbul",
+   "team": "Fenerbahce Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 12.0,
@@ -51,10 +51,69 @@
     "stl": 6.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 48.2,
+   "fg3_pct": 47.3,
+   "ft_pct": 87.5,
+   "games": 19,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 314.5,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 21.3,
+    "reb": 6.3,
+    "stl": 2.5,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.0,
+    "minutes": 16.6,
+    "pir": 10.1,
+    "pts": 9.8,
+    "reb": 2.9,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 37.0,
+    "blk": 0.0,
+    "pir": 192.0,
+    "pts": 186.0,
+    "reb": 55.0,
+    "stl": 22.0,
+    "tov": 30.0
+   }
   }
  ],
- "team": "Fenerbahce Beko Istanbul",
- "team_id": "ULK",
- "valuation": null,
- "valuation_history": []
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 645515,
+  "low": 448578,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 547047
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 645515,
+   "low": 448578,
+   "model_version": "1.0",
+   "value_eur": 547047
+  }
+ ]
 }

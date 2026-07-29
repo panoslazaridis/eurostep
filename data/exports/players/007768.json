@@ -7,9 +7,154 @@
  "name": "LEVI, NIMROD",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
- "valuation": null,
- "valuation_history": []
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 75.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 21.6,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 11.7,
+    "pts": 18.3,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 4.3,
+    "pir": 1.4,
+    "pts": 2.2,
+    "reb": 0.6,
+    "stl": 0.0,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 11.0,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 100.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 11.3,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 6.4,
+    "pts": 9.6,
+    "reb": 3.2,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.3,
+    "pir": 0.4,
+    "pts": 0.6,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 3.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 45.0,
+   "fg3_pct": 35.3,
+   "games": 10,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 130.4,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 7.2,
+    "pts": 9.9,
+    "reb": 7.7,
+    "stl": 0.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 13.0,
+    "pir": 2.6,
+    "pts": 3.6,
+    "reb": 2.8,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 26.0,
+    "pts": 36.0,
+    "reb": 28.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 163098,
+  "low": 113339,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 138219
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 163098,
+   "low": 113339,
+   "model_version": "1.0",
+   "value_eur": 138219
+  }
+ ]
 }

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1987-05-20",
+ "country": "United States of America",
+ "height_cm": 208,
+ "id": "006503",
+ "movements": [],
+ "name": "UDOH, EKPE",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 58.6,
+   "fg3_pct": 0.0,
+   "ft_pct": 64.4,
+   "games": 31,
+   "games_started": 22,
+   "label": "2016-17",
+   "minutes": 992.9,
+   "per36": {
+    "ast": 2.5,
+    "blk": 2.5,
+    "pir": 23.2,
+    "pts": 13.6,
+    "reb": 8.7,
+    "stl": 1.1,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 2.2,
+    "minutes": 32.0,
+    "pir": 20.7,
+    "pts": 12.1,
+    "reb": 7.8,
+    "stl": 1.0,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 68.0,
+    "blk": 68.0,
+    "pir": 641.0,
+    "pts": 376.0,
+    "reb": 241.0,
+    "stl": 30.0,
+    "tov": 38.0
+   }
+  }
+ ],
+ "team": "Fenerbahce Istanbul",
+ "team_id": "ULK",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,75 @@
+{
+ "birth_date": "2001-03-18",
+ "country": "North Macedonia",
+ "height_cm": 203,
+ "id": "009429",
+ "movements": [],
+ "name": "JAKIMOVSKI, ANDREJ",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.0,
+   "fg3_pct": 29.6,
+   "ft_pct": 70.0,
+   "games": 20,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 485.3,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "pir": 17.5,
+    "pts": 16.0,
+    "reb": 9.1,
+    "stl": 1.0,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 24.3,
+    "pir": 11.8,
+    "pts": 10.8,
+    "reb": 6.1,
+    "stl": 0.7,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 14.0,
+    "blk": 2.0,
+    "pir": 236.0,
+    "pts": 216.0,
+    "reb": 122.0,
+    "stl": 14.0,
+    "tov": 21.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1038889,
+  "low": 721940,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 880415
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1038889,
+   "low": 721940,
+   "model_version": "1.0",
+   "value_eur": 880415
+  }
+ ]
+}

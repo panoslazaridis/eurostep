@@ -1,0 +1,102 @@
+{
+ "birth_date": "1995-10-22",
+ "country": "Spain",
+ "height_cm": 213,
+ "id": "004487",
+ "movements": [],
+ "name": "GUERRERO, RUBEN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "ft_pct": 53.8,
+   "games": 15,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 161.4,
+   "per36": {
+    "ast": 0.7,
+    "blk": 2.2,
+    "pir": 18.3,
+    "pts": 14.1,
+    "reb": 11.6,
+    "stl": 0.9,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.7,
+    "minutes": 10.8,
+    "pir": 5.5,
+    "pts": 4.2,
+    "reb": 3.5,
+    "stl": 0.3,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Unicaja Malaga",
+   "team_id": "MAL",
+   "totals": {
+    "ast": 3.0,
+    "blk": 10.0,
+    "pir": 82.0,
+    "pts": 63.0,
+    "reb": 52.0,
+    "stl": 4.0,
+    "tov": 10.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.4,
+   "ft_pct": 54.5,
+   "games": 16,
+   "games_started": 14,
+   "label": "2020-21",
+   "minutes": 266.6,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.9,
+    "pir": 10.0,
+    "pts": 9.2,
+    "reb": 8.0,
+    "stl": 0.4,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.4,
+    "minutes": 16.7,
+    "pir": 4.6,
+    "pts": 4.2,
+    "reb": 3.7,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Unicaja Malaga",
+   "team_id": "MAL",
+   "totals": {
+    "ast": 9.0,
+    "blk": 7.0,
+    "pir": 74.0,
+    "pts": 68.0,
+    "reb": 59.0,
+    "stl": 3.0,
+    "tov": 19.0
+   }
+  }
+ ],
+ "team": "Unicaja Malaga",
+ "team_id": "MAL",
+ "valuation": null,
+ "valuation_history": []
+}

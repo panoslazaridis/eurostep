@@ -1,0 +1,60 @@
+{
+ "birth_date": "1992-02-01",
+ "country": "United States of America",
+ "height_cm": 209,
+ "id": "005984",
+ "movements": [],
+ "name": "YOUNG, PATRIC",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 61.5,
+   "games": 30,
+   "games_started": 1,
+   "label": "2016-17",
+   "minutes": 288.4,
+   "per36": {
+    "ast": 0.5,
+    "blk": 1.4,
+    "pir": 16.4,
+    "pts": 10.2,
+    "reb": 9.0,
+    "stl": 1.1,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.4,
+    "minutes": 9.6,
+    "pir": 4.4,
+    "pts": 2.7,
+    "reb": 2.4,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 4.0,
+    "blk": 11.0,
+    "pir": 131.0,
+    "pts": 82.0,
+    "reb": 72.0,
+    "stl": 9.0,
+    "tov": 19.0
+   }
+  }
+ ],
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
+ "valuation": null,
+ "valuation_history": []
+}

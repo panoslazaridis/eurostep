@@ -9,6 +9,94 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 55.7,
+   "fg3_pct": 20.3,
+   "ft_pct": 66.7,
+   "games": 18,
+   "games_started": 15,
+   "label": "2022-23",
+   "minutes": 456.1,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.8,
+    "pir": 11.2,
+    "pts": 12.3,
+    "reb": 6.5,
+    "stl": 0.9,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.6,
+    "minutes": 25.3,
+    "pir": 7.9,
+    "pts": 8.7,
+    "reb": 4.6,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 26.0,
+    "blk": 10.0,
+    "pir": 142.0,
+    "pts": 156.0,
+    "reb": 82.0,
+    "stl": 12.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 62.9,
+   "fg3_pct": 39.5,
+   "ft_pct": 76.9,
+   "games": 18,
+   "games_started": 17,
+   "label": "2023-24",
+   "minutes": 463.0,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.9,
+    "pir": 17.5,
+    "pts": 17.3,
+    "reb": 7.2,
+    "stl": 0.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.6,
+    "minutes": 25.7,
+    "pir": 12.5,
+    "pts": 12.3,
+    "reb": 5.2,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 23.0,
+    "blk": 11.0,
+    "pir": 225.0,
+    "pts": 222.0,
+    "reb": 93.0,
+    "stl": 8.0,
+    "tov": 28.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 67.4,
    "fg3_pct": 29.7,

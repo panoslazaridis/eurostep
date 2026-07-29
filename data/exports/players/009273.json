@@ -1,0 +1,104 @@
+{
+ "birth_date": "1991-12-31",
+ "country": "United States of America",
+ "height_cm": 191,
+ "id": "009273",
+ "movements": [],
+ "name": "LARSON, TYLER",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 76.9,
+   "games": 3,
+   "games_started": 3,
+   "label": "2018-19",
+   "minutes": 80.3,
+   "per36": {
+    "ast": 4.5,
+    "blk": 0.0,
+    "pir": 23.3,
+    "pts": 18.8,
+    "reb": 5.8,
+    "stl": 2.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "minutes": 26.8,
+    "pir": 17.3,
+    "pts": 14.0,
+    "reb": 4.3,
+    "stl": 2.0,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 10.0,
+    "blk": 0.0,
+    "pir": 52.0,
+    "pts": 42.0,
+    "reb": 13.0,
+    "stl": 6.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.6,
+   "fg3_pct": 32.5,
+   "ft_pct": 71.4,
+   "games": 9,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 201.3,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.0,
+    "pir": 22.4,
+    "pts": 20.6,
+    "reb": 6.4,
+    "stl": 1.1,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.0,
+    "minutes": 22.4,
+    "pir": 13.9,
+    "pts": 12.8,
+    "reb": 4.0,
+    "stl": 0.7,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "EWE Baskets Oldenburg",
+   "team_id": "OLD",
+   "totals": {
+    "ast": 33.0,
+    "blk": 0.0,
+    "pir": 125.0,
+    "pts": 115.0,
+    "reb": 36.0,
+    "stl": 6.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "EWE Baskets Oldenburg",
+ "team_id": "OLD",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 62.4,
+   "fg3_pct": 25.6,
+   "ft_pct": 71.7,
+   "games": 33,
+   "games_started": 10,
+   "label": "2021-22",
+   "minutes": 608.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 1.1,
+    "pir": 18.9,
+    "pts": 17.2,
+    "reb": 6.7,
+    "stl": 1.7,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.6,
+    "minutes": 18.4,
+    "pir": 9.7,
+    "pts": 8.8,
+    "reb": 3.5,
+    "stl": 0.9,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 25.0,
+    "blk": 19.0,
+    "pir": 319.0,
+    "pts": 290.0,
+    "reb": 114.0,
+    "stl": 29.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.7,
+   "fg3_pct": 30.0,
+   "ft_pct": 64.0,
+   "games": 27,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 330.4,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "pir": 9.0,
+    "pts": 8.5,
+    "reb": 7.5,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 12.2,
+    "pir": 3.1,
+    "pts": 2.9,
+    "reb": 2.6,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 5.0,
+    "blk": 3.0,
+    "pir": 83.0,
+    "pts": 78.0,
+    "reb": 69.0,
+    "stl": 8.0,
+    "tov": 10.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.4,
+   "fg3_pct": 24.2,
+   "ft_pct": 60.0,
+   "games": 37,
+   "games_started": 20,
+   "label": "2023-24",
+   "minutes": 542.3,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.7,
+    "pir": 10.2,
+    "pts": 8.4,
+    "reb": 6.7,
+    "stl": 1.6,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.3,
+    "minutes": 14.7,
+    "pir": 4.1,
+    "pts": 3.4,
+    "reb": 2.7,
+    "stl": 0.6,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 15.0,
+    "blk": 10.0,
+    "pir": 153.0,
+    "pts": 126.0,
+    "reb": 101.0,
+    "stl": 24.0,
+    "tov": 9.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 65.2,
    "fg3_pct": 31.6,
    "ft_pct": 68.4,
@@ -51,10 +183,69 @@
     "stl": 12.0,
     "tov": 20.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 64.4,
+   "fg3_pct": 18.8,
+   "ft_pct": 91.7,
+   "games": 35,
+   "games_started": 17,
+   "label": "2025-26",
+   "minutes": 557.0,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.8,
+    "pir": 17.5,
+    "pts": 14.0,
+    "reb": 8.1,
+    "stl": 1.2,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 15.9,
+    "pir": 7.7,
+    "pts": 6.2,
+    "reb": 3.6,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 30.0,
+    "blk": 12.0,
+    "pir": 271.0,
+    "pts": 216.0,
+    "reb": 126.0,
+    "stl": 19.0,
+    "tov": 27.0
+   }
   }
  ],
  "team": "FC Bayern Munich",
  "team_id": "MUN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 786005,
+  "low": 546206,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 666106
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 786005,
+   "low": 546206,
+   "model_version": "1.0",
+   "value_eur": 666106
+  }
+ ]
 }

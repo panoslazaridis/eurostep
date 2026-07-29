@@ -1,0 +1,104 @@
+{
+ "birth_date": "1994-11-22",
+ "country": "France",
+ "height_cm": 205,
+ "id": "002671",
+ "movements": [],
+ "name": "CHASSANG, ALEXANDRE",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.9,
+   "fg3_pct": 46.9,
+   "ft_pct": 70.8,
+   "games": 17,
+   "games_started": 12,
+   "label": "2021-22",
+   "minutes": 339.1,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.5,
+    "pir": 11.9,
+    "pts": 12.7,
+    "reb": 5.2,
+    "stl": 0.6,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.3,
+    "minutes": 19.9,
+    "pir": 6.6,
+    "pts": 7.1,
+    "reb": 2.9,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 23.0,
+    "blk": 5.0,
+    "pir": 112.0,
+    "pts": 120.0,
+    "reb": 49.0,
+    "stl": 6.0,
+    "tov": 19.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 36.0,
+   "fg3_pct": 35.7,
+   "ft_pct": 80.0,
+   "games": 19,
+   "games_started": 2,
+   "label": "2022-23",
+   "minutes": 258.9,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.3,
+    "pir": 8.1,
+    "pts": 9.3,
+    "reb": 5.8,
+    "stl": 1.8,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.1,
+    "minutes": 13.6,
+    "pir": 3.1,
+    "pts": 3.5,
+    "reb": 2.2,
+    "stl": 0.7,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 17.0,
+    "blk": 2.0,
+    "pir": 58.0,
+    "pts": 67.0,
+    "reb": 42.0,
+    "stl": 13.0,
+    "tov": 16.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": null,
+ "valuation_history": []
+}

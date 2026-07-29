@@ -1,0 +1,60 @@
+{
+ "birth_date": "1989-05-01",
+ "country": "Germany",
+ "height_cm": 201,
+ "id": "LHL",
+ "movements": [],
+ "name": "SCHWETHELM, PHILIPP",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 48.1,
+   "ft_pct": 100.0,
+   "games": 16,
+   "games_started": 16,
+   "label": "2019-20",
+   "minutes": 290.5,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "pir": 12.1,
+    "pts": 11.0,
+    "reb": 4.1,
+    "stl": 1.4,
+    "tov": 0.4
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.2,
+    "minutes": 18.2,
+    "pir": 6.1,
+    "pts": 5.6,
+    "reb": 2.1,
+    "stl": 0.7,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "EWE Baskets Oldenburg",
+   "team_id": "OLD",
+   "totals": {
+    "ast": 17.0,
+    "blk": 3.0,
+    "pir": 98.0,
+    "pts": 89.0,
+    "reb": 33.0,
+    "stl": 11.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "EWE Baskets Oldenburg",
+ "team_id": "OLD",
+ "valuation": null,
+ "valuation_history": []
+}

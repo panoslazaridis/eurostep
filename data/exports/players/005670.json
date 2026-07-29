@@ -9,6 +9,314 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 43.9,
+   "fg3_pct": 12.2,
+   "ft_pct": 79.5,
+   "games": 16,
+   "games_started": 3,
+   "label": "2017-18",
+   "minutes": 335.1,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "pir": 7.6,
+    "pts": 11.1,
+    "reb": 3.5,
+    "stl": 1.6,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "minutes": 20.9,
+    "pir": 4.4,
+    "pts": 6.4,
+    "reb": 2.1,
+    "stl": 0.9,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 36.0,
+    "blk": 0.0,
+    "pir": 71.0,
+    "pts": 103.0,
+    "reb": 33.0,
+    "stl": 15.0,
+    "tov": 24.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.3,
+   "fg3_pct": 26.1,
+   "ft_pct": 72.7,
+   "games": 8,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 211.9,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.3,
+    "pir": 14.6,
+    "pts": 13.9,
+    "reb": 4.1,
+    "stl": 1.9,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.2,
+    "minutes": 26.5,
+    "pir": 10.8,
+    "pts": 10.2,
+    "reb": 3.0,
+    "stl": 1.4,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 25.0,
+    "blk": 2.0,
+    "pir": 86.0,
+    "pts": 82.0,
+    "reb": 24.0,
+    "stl": 11.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.2,
+   "fg3_pct": 14.3,
+   "ft_pct": 72.7,
+   "games": 22,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 188.0,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.4,
+    "pir": 2.7,
+    "pts": 8.0,
+    "reb": 2.3,
+    "stl": 0.6,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 8.5,
+    "pir": 0.6,
+    "pts": 1.9,
+    "reb": 0.5,
+    "stl": 0.1,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 14.0,
+    "blk": 2.0,
+    "pir": 14.0,
+    "pts": 42.0,
+    "reb": 12.0,
+    "stl": 3.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 36.8,
+   "fg3_pct": 37.5,
+   "ft_pct": 80.0,
+   "games": 22,
+   "games_started": 4,
+   "label": "2020-21",
+   "minutes": 116.5,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.0,
+    "pir": 4.6,
+    "pts": 8.3,
+    "reb": 3.1,
+    "stl": 0.9,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "minutes": 5.3,
+    "pir": 0.7,
+    "pts": 1.2,
+    "reb": 0.5,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 16.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 27.0,
+    "reb": 10.0,
+    "stl": 3.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 42.7,
+   "fg3_pct": 28.9,
+   "ft_pct": 82.0,
+   "games": 15,
+   "games_started": 15,
+   "label": "2021-22",
+   "minutes": 406.4,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "pir": 11.6,
+    "pts": 13.8,
+    "reb": 4.1,
+    "stl": 1.1,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "minutes": 27.1,
+    "pir": 8.7,
+    "pts": 10.4,
+    "reb": 3.1,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 44.0,
+    "blk": 0.0,
+    "pir": 131.0,
+    "pts": 156.0,
+    "reb": 46.0,
+    "stl": 12.0,
+    "tov": 35.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 42.4,
+   "fg3_pct": 41.5,
+   "ft_pct": 83.1,
+   "games": 16,
+   "games_started": 15,
+   "label": "2022-23",
+   "minutes": 438.5,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 18.6,
+    "pts": 17.0,
+    "reb": 4.7,
+    "stl": 1.6,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "minutes": 27.4,
+    "pir": 14.2,
+    "pts": 12.9,
+    "reb": 3.6,
+    "stl": 1.2,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 73.0,
+    "blk": 0.0,
+    "pir": 227.0,
+    "pts": 207.0,
+    "reb": 57.0,
+    "stl": 19.0,
+    "tov": 43.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 42.9,
+   "fg3_pct": 28.6,
+   "ft_pct": 88.9,
+   "games": 26,
+   "games_started": 8,
+   "label": "2023-24",
+   "minutes": 362.4,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 7.4,
+    "pts": 11.9,
+    "reb": 2.6,
+    "stl": 1.7,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 13.9,
+    "pir": 2.8,
+    "pts": 4.6,
+    "reb": 1.0,
+    "stl": 0.7,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 28.0,
+    "blk": 0.0,
+    "pir": 74.0,
+    "pts": 120.0,
+    "reb": 26.0,
+    "stl": 17.0,
+    "tov": 20.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 26.7,
    "fg3_pct": 41.7,
@@ -40,7 +348,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "EA7 Emporio Armani Milan",
+   "team": "Armani Olimpia Milan",
    "team_id": "MIL",
    "totals": {
     "ast": 14.0,
@@ -51,10 +359,69 @@
     "stl": 4.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 66.7,
+   "fg3_pct": 50.0,
+   "ft_pct": 57.1,
+   "games": 7,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 41.3,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "pir": 5.2,
+    "pts": 12.2,
+    "reb": 1.7,
+    "stl": 0.9,
+    "tov": 4.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 5.9,
+    "pir": 0.9,
+    "pts": 2.0,
+    "reb": 0.3,
+    "stl": 0.1,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 14.0,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "EA7 Emporio Armani Milan",
+ "team": "Armani Olimpia Milan",
  "team_id": "MIL",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 368617,
+  "low": 256158,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 312388
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 368617,
+   "low": 256158,
+   "model_version": "1.0",
+   "value_eur": 312388
+  }
+ ]
 }

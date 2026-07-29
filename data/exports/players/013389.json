@@ -51,10 +51,69 @@
     "stl": 19.0,
     "tov": 34.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.0,
+   "fg3_pct": 29.6,
+   "ft_pct": 75.9,
+   "games": 27,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 453.1,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.1,
+    "pir": 17.1,
+    "pts": 17.2,
+    "reb": 2.5,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 16.8,
+    "pir": 8.0,
+    "pts": 8.0,
+    "reb": 1.1,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": null,
+   "team_id": "OLY;IST",
+   "totals": {
+    "ast": 64.0,
+    "blk": 1.0,
+    "pir": 215.0,
+    "pts": 217.0,
+    "reb": 31.0,
+    "stl": 18.0,
+    "tov": 33.0
+   }
   }
  ],
  "team": null,
- "team_id": "OLY;TEL",
- "valuation": null,
- "valuation_history": []
+ "team_id": "OLY;IST",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1236801,
+  "low": 859472,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1048137
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1236801,
+   "low": 859472,
+   "model_version": "1.0",
+   "value_eur": 1048137
+  }
+ ]
 }

@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 47.5,
+   "fg3_pct": 36.1,
+   "ft_pct": 71.4,
+   "games": 27,
+   "games_started": 8,
+   "label": "2023-24",
+   "minutes": 416.6,
+   "per36": {
+    "ast": 1.6,
+    "blk": 1.0,
+    "pir": 13.8,
+    "pts": 9.1,
+    "reb": 7.0,
+    "stl": 1.7,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.4,
+    "minutes": 15.4,
+    "pir": 5.9,
+    "pts": 3.9,
+    "reb": 3.0,
+    "stl": 0.7,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 19.0,
+    "blk": 11.0,
+    "pir": 160.0,
+    "pts": 105.0,
+    "reb": 81.0,
+    "stl": 20.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 50.0,
    "fg3_pct": 45.0,
    "ft_pct": 75.0,

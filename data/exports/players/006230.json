@@ -1,0 +1,103 @@
+{
+ "birth_date": "1997-07-19",
+ "country": "Serbia",
+ "height_cm": 211,
+ "id": "006230",
+ "movements": [],
+ "name": "POPOVIC, NIKOLA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 65.0,
+   "ft_pct": 77.3,
+   "games": 8,
+   "games_started": 5,
+   "label": "2022-23",
+   "minutes": 147.6,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.7,
+    "pir": 19.0,
+    "pts": 16.8,
+    "reb": 9.3,
+    "stl": 0.5,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.4,
+    "minutes": 18.4,
+    "pir": 9.8,
+    "pts": 8.6,
+    "reb": 4.8,
+    "stl": 0.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 7.0,
+    "blk": 3.0,
+    "pir": 78.0,
+    "pts": 69.0,
+    "reb": 38.0,
+    "stl": 2.0,
+    "tov": 9.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.1,
+   "fg3_pct": 0.0,
+   "ft_pct": 84.6,
+   "games": 14,
+   "games_started": 11,
+   "label": "2023-24",
+   "minutes": 269.4,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.3,
+    "pir": 20.2,
+    "pts": 19.2,
+    "reb": 7.2,
+    "stl": 1.1,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.1,
+    "minutes": 19.2,
+    "pir": 10.8,
+    "pts": 10.3,
+    "reb": 3.9,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 21.0,
+    "blk": 2.0,
+    "pir": 151.0,
+    "pts": 144.0,
+    "reb": 54.0,
+    "stl": 8.0,
+    "tov": 21.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

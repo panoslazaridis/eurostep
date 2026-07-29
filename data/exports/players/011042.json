@@ -1,0 +1,104 @@
+{
+ "birth_date": "1995-02-07",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "011042",
+ "movements": [],
+ "name": "REYNOLDS, CAMERON",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 32.6,
+   "fg3_pct": 32.7,
+   "ft_pct": 79.4,
+   "games": 15,
+   "games_started": 15,
+   "label": "2021-22",
+   "minutes": 442.9,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.3,
+    "pir": 9.9,
+    "pts": 15.8,
+    "reb": 5.0,
+    "stl": 0.7,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.3,
+    "minutes": 29.5,
+    "pir": 8.1,
+    "pts": 13.0,
+    "reb": 4.1,
+    "stl": 0.5,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 20.0,
+    "blk": 4.0,
+    "pir": 122.0,
+    "pts": 195.0,
+    "reb": 62.0,
+    "stl": 8.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.7,
+   "fg3_pct": 36.4,
+   "ft_pct": 88.9,
+   "games": 19,
+   "games_started": 18,
+   "label": "2022-23",
+   "minutes": 443.2,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.6,
+    "pir": 11.0,
+    "pts": 15.0,
+    "reb": 5.0,
+    "stl": 1.1,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.4,
+    "minutes": 23.3,
+    "pir": 7.2,
+    "pts": 9.7,
+    "reb": 3.2,
+    "stl": 0.7,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 9.0,
+    "blk": 8.0,
+    "pir": 136.0,
+    "pts": 185.0,
+    "reb": 61.0,
+    "stl": 13.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,104 @@
+{
+ "birth_date": "1998-04-10",
+ "country": "Croatia",
+ "height_cm": 189,
+ "id": "006007",
+ "movements": [],
+ "name": "PERKOVIC, TONI",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 16.7,
+   "fg3_pct": 42.9,
+   "ft_pct": 50.0,
+   "games": 4,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 31.8,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 2.3,
+    "pts": 13.6,
+    "reb": 6.8,
+    "stl": 1.1,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 7.9,
+    "pir": 0.5,
+    "pts": 3.0,
+    "reb": 1.5,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 12.0,
+    "reb": 6.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 30.0,
+   "ft_pct": 66.7,
+   "games": 4,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 46.0,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.8,
+    "pir": 14.9,
+    "pts": 13.3,
+    "reb": 6.3,
+    "stl": 1.6,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "minutes": 11.5,
+    "pir": 4.8,
+    "pts": 4.2,
+    "reb": 2.0,
+    "stl": 0.5,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 19.0,
+    "pts": 17.0,
+    "reb": 8.0,
+    "stl": 2.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Cedevita Zagreb",
+ "team_id": "CED",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,104 @@
+{
+ "birth_date": "1985-12-02",
+ "country": "United States of America",
+ "height_cm": 198,
+ "id": "008049",
+ "movements": [],
+ "name": "WRIGHT, DORELL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 41.9,
+   "fg3_pct": 42.2,
+   "ft_pct": 87.3,
+   "games": 27,
+   "games_started": 22,
+   "label": "2017-18",
+   "minutes": 696.8,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.6,
+    "pir": 17.9,
+    "pts": 16.2,
+    "reb": 7.6,
+    "stl": 1.2,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.4,
+    "minutes": 25.8,
+    "pir": 12.8,
+    "pts": 11.6,
+    "reb": 5.4,
+    "stl": 0.9,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 45.0,
+    "blk": 12.0,
+    "pir": 346.0,
+    "pts": 314.0,
+    "reb": 147.0,
+    "stl": 24.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.3,
+   "fg3_pct": 44.9,
+   "ft_pct": 80.0,
+   "games": 18,
+   "games_started": 4,
+   "label": "2018-19",
+   "minutes": 403.9,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.9,
+    "pir": 19.3,
+    "pts": 16.9,
+    "reb": 5.5,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.6,
+    "minutes": 22.4,
+    "pir": 12.0,
+    "pts": 10.6,
+    "reb": 3.4,
+    "stl": 0.7,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 37.0,
+    "blk": 10.0,
+    "pir": 216.0,
+    "pts": 190.0,
+    "reb": 62.0,
+    "stl": 12.0,
+    "tov": 18.0
+   }
+  }
+ ],
+ "team": "Lokomotiv Kuban Krasnodar",
+ "team_id": "TIV",
+ "valuation": null,
+ "valuation_history": []
+}

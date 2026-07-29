@@ -9,6 +9,314 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 43.1,
+   "fg3_pct": 31.8,
+   "ft_pct": 73.9,
+   "games": 13,
+   "games_started": 12,
+   "label": "2016-17",
+   "minutes": 392.2,
+   "per36": {
+    "ast": 8.0,
+    "blk": 0.2,
+    "pir": 18.8,
+    "pts": 15.7,
+    "reb": 3.2,
+    "stl": 2.7,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 6.7,
+    "blk": 0.2,
+    "minutes": 30.2,
+    "pir": 15.8,
+    "pts": 13.2,
+    "reb": 2.7,
+    "stl": 2.2,
+    "tov": 3.5
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "UCAM Murcia",
+   "team_id": "MUR",
+   "totals": {
+    "ast": 87.0,
+    "blk": 2.0,
+    "pir": 205.0,
+    "pts": 171.0,
+    "reb": 35.0,
+    "stl": 29.0,
+    "tov": 45.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 41.9,
+   "fg3_pct": 37.6,
+   "ft_pct": 83.3,
+   "games": 30,
+   "games_started": 28,
+   "label": "2017-18",
+   "minutes": 693.4,
+   "per36": {
+    "ast": 7.0,
+    "blk": 0.1,
+    "pir": 16.1,
+    "pts": 12.3,
+    "reb": 3.7,
+    "stl": 2.2,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.1,
+    "minutes": 23.1,
+    "pir": 10.3,
+    "pts": 7.9,
+    "reb": 2.4,
+    "stl": 1.4,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 134.0,
+    "blk": 2.0,
+    "pir": 310.0,
+    "pts": 236.0,
+    "reb": 72.0,
+    "stl": 42.0,
+    "tov": 59.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 39.7,
+   "fg3_pct": 37.4,
+   "ft_pct": 89.3,
+   "games": 34,
+   "games_started": 14,
+   "label": "2018-19",
+   "minutes": 802.8,
+   "per36": {
+    "ast": 7.9,
+    "blk": 0.0,
+    "pir": 19.8,
+    "pts": 13.3,
+    "reb": 4.0,
+    "stl": 2.5,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 5.2,
+    "blk": 0.0,
+    "minutes": 23.6,
+    "pir": 13.0,
+    "pts": 8.7,
+    "reb": 2.6,
+    "stl": 1.6,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 177.0,
+    "blk": 0.0,
+    "pir": 441.0,
+    "pts": 296.0,
+    "reb": 90.0,
+    "stl": 55.0,
+    "tov": 72.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.3,
+   "fg3_pct": 31.0,
+   "ft_pct": 87.0,
+   "games": 28,
+   "games_started": 27,
+   "label": "2019-20",
+   "minutes": 669.1,
+   "per36": {
+    "ast": 10.7,
+    "blk": 0.0,
+    "pir": 23.2,
+    "pts": 14.9,
+    "reb": 3.4,
+    "stl": 2.1,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 7.1,
+    "blk": 0.0,
+    "minutes": 23.9,
+    "pir": 15.4,
+    "pts": 9.9,
+    "reb": 2.2,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 199.0,
+    "blk": 0.0,
+    "pir": 431.0,
+    "pts": 277.0,
+    "reb": 63.0,
+    "stl": 39.0,
+    "tov": 73.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.1,
+   "fg3_pct": 27.5,
+   "ft_pct": 82.6,
+   "games": 10,
+   "games_started": 8,
+   "label": "2020-21",
+   "minutes": 257.6,
+   "per36": {
+    "ast": 9.4,
+    "blk": 0.0,
+    "pir": 19.0,
+    "pts": 13.0,
+    "reb": 3.5,
+    "stl": 2.8,
+    "tov": 3.8
+   },
+   "per_game": {
+    "ast": 6.7,
+    "blk": 0.0,
+    "minutes": 25.8,
+    "pir": 13.6,
+    "pts": 9.3,
+    "reb": 2.5,
+    "stl": 2.0,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 67.0,
+    "blk": 0.0,
+    "pir": 136.0,
+    "pts": 93.0,
+    "reb": 25.0,
+    "stl": 20.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 89.7,
+   "games": 9,
+   "games_started": 7,
+   "label": "2022-23",
+   "minutes": 257.1,
+   "per36": {
+    "ast": 7.4,
+    "blk": 0.0,
+    "pir": 23.5,
+    "pts": 18.9,
+    "reb": 3.5,
+    "stl": 2.4,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 5.9,
+    "blk": 0.0,
+    "minutes": 28.6,
+    "pir": 18.7,
+    "pts": 15.0,
+    "reb": 2.8,
+    "stl": 1.9,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 53.0,
+    "blk": 0.0,
+    "pir": 168.0,
+    "pts": 135.0,
+    "reb": 25.0,
+    "stl": 17.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.8,
+   "fg3_pct": 32.2,
+   "ft_pct": 86.6,
+   "games": 37,
+   "games_started": 36,
+   "label": "2023-24",
+   "minutes": 935.8,
+   "per36": {
+    "ast": 9.2,
+    "blk": 0.0,
+    "pir": 23.8,
+    "pts": 16.4,
+    "reb": 4.1,
+    "stl": 1.8,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 6.5,
+    "blk": 0.0,
+    "minutes": 25.3,
+    "pir": 16.7,
+    "pts": 11.5,
+    "reb": 2.9,
+    "stl": 1.3,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 240.0,
+    "blk": 1.0,
+    "pir": 619.0,
+    "pts": 425.0,
+    "reb": 107.0,
+    "stl": 48.0,
+    "tov": 89.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 56.1,
    "fg3_pct": 33.8,
@@ -51,10 +359,69 @@
     "stl": 40.0,
     "tov": 91.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.3,
+   "fg3_pct": 42.1,
+   "ft_pct": 84.4,
+   "games": 44,
+   "games_started": 37,
+   "label": "2025-26",
+   "minutes": 1073.1,
+   "per36": {
+    "ast": 7.5,
+    "blk": 0.0,
+    "pir": 21.3,
+    "pts": 17.7,
+    "reb": 2.8,
+    "stl": 1.7,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "minutes": 24.4,
+    "pir": 14.4,
+    "pts": 12.0,
+    "reb": 1.9,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 224.0,
+    "blk": 0.0,
+    "pir": 635.0,
+    "pts": 528.0,
+    "reb": 84.0,
+    "stl": 50.0,
+    "tov": 90.0
+   }
   }
  ],
  "team": "Real Madrid",
  "team_id": "MAD",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1532860,
+  "low": 1065207,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1299034
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1532860,
+   "low": 1065207,
+   "model_version": "1.0",
+   "value_eur": 1299034
+  }
+ ]
 }

@@ -1,0 +1,103 @@
+{
+ "birth_date": "1998-01-29",
+ "country": "Italy",
+ "height_cm": 190,
+ "id": "006707",
+ "movements": [],
+ "name": "BALDASSO, TOMMASO",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 66.7,
+   "fg3_pct": 75.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 17.9,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 20.1,
+    "pts": 26.2,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 6.0,
+    "pir": 3.3,
+    "pts": 4.3,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 10.0,
+    "pts": 13.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 40.0,
+   "ft_pct": 50.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 30.2,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.0,
+    "pir": 1.2,
+    "pts": 8.3,
+    "reb": 1.2,
+    "stl": 1.2,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 7.5,
+    "pir": 0.2,
+    "pts": 1.8,
+    "reb": 0.2,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 1.0,
+    "pts": 7.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
+ "valuation": null,
+ "valuation_history": []
+}

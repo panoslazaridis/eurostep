@@ -1,0 +1,75 @@
+{
+ "birth_date": "1995-02-28",
+ "country": "Germany",
+ "height_cm": 201,
+ "id": "013917",
+ "movements": [],
+ "name": "SENGFELDER, CHRISTIAN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 65.2,
+   "fg3_pct": 34.1,
+   "ft_pct": 70.0,
+   "games": 18,
+   "games_started": 10,
+   "label": "2025-26",
+   "minutes": 363.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.1,
+    "pir": 17.8,
+    "pts": 18.1,
+    "reb": 7.9,
+    "stl": 1.6,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 20.2,
+    "pir": 10.0,
+    "pts": 10.2,
+    "reb": 4.4,
+    "stl": 0.9,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 15.0,
+    "blk": 1.0,
+    "pir": 180.0,
+    "pts": 183.0,
+    "reb": 80.0,
+    "stl": 16.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 799551,
+  "low": 555620,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 677586
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 799551,
+   "low": 555620,
+   "model_version": "1.0",
+   "value_eur": 677586
+  }
+ ]
+}

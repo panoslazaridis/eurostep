@@ -1,0 +1,60 @@
+{
+ "birth_date": "1989-02-20",
+ "country": "Lithuania",
+ "height_cm": null,
+ "id": "LCW",
+ "movements": [],
+ "name": "JANAVICIUS, ZYGIMANTAS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 21.9,
+   "ft_pct": 54.5,
+   "games": 14,
+   "games_started": 1,
+   "label": "2016-17",
+   "minutes": 208.3,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.0,
+    "pir": 6.6,
+    "pts": 9.2,
+    "reb": 3.8,
+    "stl": 0.9,
+    "tov": 5.2
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 14.9,
+    "pir": 2.7,
+    "pts": 3.8,
+    "reb": 1.6,
+    "stl": 0.4,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 34.0,
+    "blk": 0.0,
+    "pir": 38.0,
+    "pts": 53.0,
+    "reb": 22.0,
+    "stl": 5.0,
+    "tov": 30.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

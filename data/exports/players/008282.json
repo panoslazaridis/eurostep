@@ -9,6 +9,133 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 3.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -11.4,
+    "pts": 0.0,
+    "reb": 11.4,
+    "stl": 0.0,
+    "tov": 11.4
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 3.1,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 44.4,
+   "fg3_pct": 35.3,
+   "ft_pct": 66.7,
+   "games": 4,
+   "games_started": 1,
+   "label": "2020-21",
+   "minutes": 92.3,
+   "per36": {
+    "ast": 10.1,
+    "blk": 0.4,
+    "pir": 13.3,
+    "pts": 11.7,
+    "reb": 2.7,
+    "stl": 0.8,
+    "tov": 4.7
+   },
+   "per_game": {
+    "ast": 6.5,
+    "blk": 0.2,
+    "minutes": 23.1,
+    "pir": 8.5,
+    "pts": 7.5,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Frutti Extra Bursaspor",
+   "team_id": "BBU",
+   "totals": {
+    "ast": 26.0,
+    "blk": 1.0,
+    "pir": 34.0,
+    "pts": 30.0,
+    "reb": 7.0,
+    "stl": 2.0,
+    "tov": 12.0
+   }
+  },
+  {
+   "competition": "E",
+   "games": 3,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 7.7,
+   "per36": {
+    "ast": 4.7,
+    "blk": 0.0,
+    "pir": -4.7,
+    "pts": 0.0,
+    "reb": 4.7,
+    "stl": 0.0,
+    "tov": 14.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 2.6,
+    "pir": -0.3,
+    "pts": 0.0,
+    "reb": 0.3,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 100.0,
    "fg3_pct": 0.0,

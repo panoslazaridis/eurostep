@@ -9,6 +9,50 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 56.5,
+   "fg3_pct": 27.0,
+   "ft_pct": 69.0,
+   "games": 17,
+   "games_started": 15,
+   "label": "2022-23",
+   "minutes": 441.9,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.9,
+    "pir": 16.6,
+    "pts": 17.4,
+    "reb": 4.3,
+    "stl": 2.6,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.6,
+    "minutes": 26.0,
+    "pir": 12.0,
+    "pts": 12.5,
+    "reb": 3.1,
+    "stl": 1.9,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 35.0,
+    "blk": 11.0,
+    "pir": 204.0,
+    "pts": 213.0,
+    "reb": 53.0,
+    "stl": 32.0,
+    "tov": 48.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 28.6,
    "fg3_pct": 0.0,
@@ -51,10 +95,69 @@
     "stl": 1.0,
     "tov": 4.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.5,
+   "fg3_pct": 25.0,
+   "ft_pct": 81.0,
+   "games": 23,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 309.9,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.6,
+    "pir": 10.0,
+    "pts": 12.2,
+    "reb": 6.3,
+    "stl": 0.8,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.2,
+    "minutes": 13.5,
+    "pir": 3.7,
+    "pts": 4.6,
+    "reb": 2.3,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 16.0,
+    "blk": 5.0,
+    "pir": 86.0,
+    "pts": 105.0,
+    "reb": 54.0,
+    "stl": 7.0,
+    "tov": 10.0
+   }
   }
  ],
  "team": "AS Monaco",
  "team_id": "MCO",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 319283,
+  "low": 221874,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 270579
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 319283,
+   "low": 221874,
+   "model_version": "1.0",
+   "value_eur": 270579
+  }
+ ]
 }

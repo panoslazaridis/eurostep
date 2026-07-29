@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-03-03",
+ "country": "Turkiye",
+ "height_cm": 202,
+ "id": "006573",
+ "movements": [],
+ "name": "GULASLAN, ERDI",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 68.4,
+   "fg3_pct": 33.3,
+   "ft_pct": 94.7,
+   "games": 12,
+   "games_started": 10,
+   "label": "2021-22",
+   "minutes": 265.4,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.1,
+    "pir": 13.2,
+    "pts": 10.0,
+    "reb": 3.5,
+    "stl": 1.4,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 22.1,
+    "pir": 8.1,
+    "pts": 6.2,
+    "reb": 2.2,
+    "stl": 0.8,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 22.0,
+    "blk": 1.0,
+    "pir": 97.0,
+    "pts": 74.0,
+    "reb": 26.0,
+    "stl": 10.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,74 @@
+{
+ "birth_date": "1996-06-28",
+ "country": "Nigeria",
+ "height_cm": 208,
+ "id": "014029",
+ "movements": [],
+ "name": "IZUNDU, EBUKA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 71.3,
+   "ft_pct": 76.6,
+   "games": 33,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 474.9,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.4,
+    "pir": 25.9,
+    "pts": 19.9,
+    "reb": 10.6,
+    "stl": 1.1,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.5,
+    "minutes": 14.4,
+    "pir": 10.3,
+    "pts": 8.0,
+    "reb": 4.2,
+    "stl": 0.4,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 12.0,
+    "blk": 18.0,
+    "pir": 341.0,
+    "pts": 263.0,
+    "reb": 140.0,
+    "stl": 14.0,
+    "tov": 20.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1830373,
+  "low": 1271954,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1551164
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1830373,
+   "low": 1271954,
+   "model_version": "1.0",
+   "value_eur": 1551164
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "birth_date": "1990-05-01",
+ "country": "France",
+ "height_cm": 198,
+ "id": "004192",
+ "movements": [],
+ "name": "LANG, NICOLAS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 42.9,
+   "fg3_pct": 50.0,
+   "ft_pct": 83.3,
+   "games": 13,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 165.9,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 8.5,
+    "pts": 11.5,
+    "reb": 3.0,
+    "stl": 0.4,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 12.8,
+    "pir": 3.0,
+    "pts": 4.1,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": 39.0,
+    "pts": 53.0,
+    "reb": 14.0,
+    "stl": 2.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 48.4,
+   "ft_pct": 100.0,
+   "games": 10,
+   "games_started": 4,
+   "label": "2019-20",
+   "minutes": 217.4,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "pir": 8.4,
+    "pts": 10.9,
+    "reb": 2.3,
+    "stl": 1.0,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.0,
+    "minutes": 21.7,
+    "pir": 5.1,
+    "pts": 6.6,
+    "reb": 1.4,
+    "stl": 0.6,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Limoges CSP",
+   "team_id": "LMG",
+   "totals": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": 51.0,
+    "pts": 66.0,
+    "reb": 14.0,
+    "stl": 6.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Limoges CSP",
+ "team_id": "LMG",
+ "valuation": null,
+ "valuation_history": []
+}

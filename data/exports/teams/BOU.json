@@ -4,6 +4,38 @@
  "name": "Cosea JL Bourg-en-Bresse",
  "roster": [
   {
+   "birth_date": "1983-05-18",
+   "country": "Bulgaria",
+   "id": "000498",
+   "name": "ROWLAND, EARL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1985-02-05",
+   "country": "Bosnia and Herzegovina",
+   "id": "001820",
+   "name": "WRIGHT, ZACK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-11-22",
+   "country": "France",
+   "id": "002671",
+   "name": "CHASSANG, ALEXANDRE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-05-06",
+   "country": "Croatia",
+   "id": "004187",
+   "name": "BUVA, IVAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "1996-05-06",
    "country": "Belarus",
    "id": "004525",
@@ -20,12 +52,34 @@
    "valuation": null
   },
   {
-   "birth_date": "2000-03-05",
+   "birth_date": "1994-07-20",
    "country": "France",
-   "id": "006904",
-   "name": "AYAYI, JOEL",
+   "id": "005266",
+   "name": "LABANCA, ANTONY",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 59000,
+    "low": 41000,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 50000
+   }
+  },
+  {
+   "birth_date": "1991-02-08",
+   "country": "United States of America",
+   "id": "006058",
+   "name": "CHERRY, WILL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 140974,
+    "low": 97965,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 119470
+   }
   },
   {
    "birth_date": "1991-11-25",
@@ -33,6 +87,37 @@
    "id": "007288",
    "name": "JEFFERSON, BRANDON",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-03-24",
+   "country": "France",
+   "id": "007931",
+   "name": "ROOS, MAXIME",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-04-13",
+   "country": "Australia",
+   "id": "008062",
+   "name": "MCDOWELL-WHITE, WILL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 819623,
+    "low": 569568,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 694596
+   }
+  },
+  {
+   "birth_date": "1995-01-05",
+   "country": "United States of America",
+   "id": "008983",
+   "name": "MIKA, ERIC",
+   "position": "Center",
    "valuation": null
   },
   {
@@ -44,10 +129,26 @@
    "valuation": null
   },
   {
-   "birth_date": "2001-01-20",
+   "birth_date": "1992-01-17",
+   "country": "Haiti",
+   "id": "009750",
+   "name": "MASSENAT, FRANTZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-01-15",
+   "country": "United States of America",
+   "id": "010447",
+   "name": "ALLEN, KADEEM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-01-04",
    "country": "France",
-   "id": "010449",
-   "name": "BENITEZ, HUGO",
+   "id": "010448",
+   "name": "REY, THEO",
    "position": "Guard",
    "valuation": null
   },
@@ -60,6 +161,141 @@
    "valuation": null
   },
   {
+   "birth_date": "1997-01-10",
+   "country": "France",
+   "id": "010451",
+   "name": "ASCERIC, LUKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1987-10-13",
+   "country": "United States of America",
+   "id": "010453",
+   "name": "PEACOCK, ZACHERY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-09-26",
+   "country": "United Kingdom",
+   "id": "010454",
+   "name": "SCRUBB, THOMAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-12-15",
+   "country": "France",
+   "id": "010470",
+   "name": "DAVAL-BRAQUET, THIBAULT",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-01-21",
+   "country": "France",
+   "id": "010546",
+   "name": "MOULARE, ASSEMIAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 408997,
+    "low": 284218,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 346608
+   }
+  },
+  {
+   "birth_date": "2001-02-18",
+   "country": "France",
+   "id": "010552",
+   "name": "DARY-SAGNES, TOM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-10-08",
+   "country": "France",
+   "id": "010659",
+   "name": "SIMON, ARTHUR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-06-03",
+   "country": "France",
+   "id": "010674",
+   "name": "VUCEVIC, VUK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2005-04-08",
+   "country": "France",
+   "id": "010718",
+   "name": "RISACHER, ZACCHARIE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-02-19",
+   "country": "United States of America",
+   "id": "011151",
+   "name": "HARRIS JR., CALVIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-07-27",
+   "country": "France",
+   "id": "011161",
+   "name": "JULIEN, AXEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-08-19",
+   "country": "France",
+   "id": "011163",
+   "name": "COSSE, HUGO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-11-05",
+   "country": "France",
+   "id": "011164",
+   "name": "FALCOZ, CORENTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-04-26",
+   "country": "France",
+   "id": "011252",
+   "name": "BENITEZ, ELIAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-06-20",
+   "country": "United States of America",
+   "id": "011268",
+   "name": "DALTON, HAYDEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-08-01",
+   "country": "France",
+   "id": "011303",
+   "name": "BOUBA, ARTHUR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "2005-04-10",
    "country": "France",
    "id": "011550",
@@ -68,10 +304,72 @@
    "valuation": null
   },
   {
+   "birth_date": "1997-05-22",
+   "country": "United States of America",
+   "id": "011833",
+   "name": "FLOYD, JORDAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "2001-09-03",
    "country": "France",
    "id": "011837",
    "name": "KOKILA, KEVIN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 902861,
+    "low": 627412,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 765137
+   }
+  },
+  {
+   "birth_date": "2002-06-09",
+   "country": "France",
+   "id": "011842",
+   "name": "GALIN, MAXIME",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-09-07",
+   "country": "United States of America",
+   "id": "012617",
+   "name": "LEWIS, JEQUAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-10-09",
+   "country": "Nigeria",
+   "id": "012619",
+   "name": "OMENAKA, GODWIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-07-18",
+   "country": "France",
+   "id": "012698",
+   "name": "MOKOKA, ADAM",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1186890,
+    "low": 824787,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1005839
+   }
+  },
+  {
+   "birth_date": "2003-01-10",
+   "country": "France",
+   "id": "012755",
+   "name": "SOW, MOULAYE",
    "position": "Center",
    "valuation": null
   },
@@ -84,25 +382,188 @@
    "valuation": null
   },
   {
-   "birth_date": "1998-02-21",
-   "country": "United States of America",
-   "id": "013265",
-   "name": "USHER, JORDAN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
    "birth_date": "2000-03-26",
    "country": "United States of America",
    "id": "013266",
    "name": "CASTANEDA, XAVIER",
    "position": "Guard",
    "valuation": null
+  },
+  {
+   "birth_date": "2005-03-08",
+   "country": "France",
+   "id": "013267",
+   "name": "KANE, KHADIM",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 211743,
+    "low": 147144,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 179444
+   }
+  },
+  {
+   "birth_date": "2006-06-23",
+   "country": "France",
+   "id": "013351",
+   "name": "MONNET, LENI",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 309378,
+    "low": 214991,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 262185
+   }
+  },
+  {
+   "birth_date": "2007-12-31",
+   "country": "France",
+   "id": "013497",
+   "name": "GUEDEGBE, ISAAC",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 226825,
+    "low": 157624,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 192225
+   }
+  },
+  {
+   "birth_date": "1999-06-02",
+   "country": "United States of America",
+   "id": "013859",
+   "name": "MCGHEE, DARIUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1081428,
+    "low": 751501,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 916465
+   }
+  },
+  {
+   "birth_date": "1999-06-28",
+   "country": "United States of America",
+   "id": "013860",
+   "name": "SHUMATE, JAY",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 265516,
+    "low": 184511,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 225014
+   }
+  },
+  {
+   "birth_date": "2000-09-24",
+   "country": "United States of America",
+   "id": "013898",
+   "name": "MITCHELL, VINCENT",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 576366,
+    "low": 400525,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 488446
+   }
+  },
+  {
+   "birth_date": "2007-10-05",
+   "country": "France",
+   "id": "013899",
+   "name": "EKANGA, JUWAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 250283,
+    "low": 173926,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 212105
+   }
+  },
+  {
+   "birth_date": "1999-02-05",
+   "country": "South Sudan",
+   "id": "013900",
+   "name": "GACH, BOTH",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1481539,
+    "low": 1029544,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1255542
+   }
+  },
+  {
+   "birth_date": "2001-02-23",
+   "country": "France",
+   "id": "013901",
+   "name": "MBAYA, YVANN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 302042,
+    "low": 209893,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 255968
+   }
+  },
+  {
+   "birth_date": "2000-09-26",
+   "country": "United States of America",
+   "id": "013902",
+   "name": "LINDO, RICARDO",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 668531,
+    "low": 464572,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 566552
+   }
+  },
+  {
+   "birth_date": "1997-11-12",
+   "country": "United States of America",
+   "id": "014182",
+   "name": "AGEE, TAJUAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 370604,
+    "low": 257539,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 314072
+   }
   }
  ],
  "roster_source": "latest_season_stats",
  "season_ids": [
-  "U2024"
+  "U2020",
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
- "short_code": "Bourg"
+ "short_code": "Cosea JL Bourg"
 }

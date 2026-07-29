@@ -39,7 +39,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Hapoel Bank Yahav Jerusalem",
+   "team": "Hapoel Midtown Jerusalem",
    "team_id": "JER",
    "totals": {
     "ast": 7.0,
@@ -50,10 +50,69 @@
     "stl": 4.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 73.9,
+   "fg3_pct": 0.0,
+   "ft_pct": 73.2,
+   "games": 17,
+   "games_started": 16,
+   "label": "2025-26",
+   "minutes": 332.9,
+   "per36": {
+    "ast": 0.4,
+    "blk": 2.7,
+    "pir": 32.9,
+    "pts": 19.1,
+    "reb": 17.5,
+    "stl": 0.6,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 1.5,
+    "minutes": 19.6,
+    "pir": 17.9,
+    "pts": 10.4,
+    "reb": 9.5,
+    "stl": 0.4,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 4.0,
+    "blk": 25.0,
+    "pir": 304.0,
+    "pts": 177.0,
+    "reb": 162.0,
+    "stl": 6.0,
+    "tov": 21.0
+   }
   }
  ],
- "team": "Hapoel Bank Yahav Jerusalem",
+ "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1615541,
+  "low": 1122664,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1369103
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1615541,
+   "low": 1122664,
+   "model_version": "1.0",
+   "value_eur": 1369103
+  }
+ ]
 }

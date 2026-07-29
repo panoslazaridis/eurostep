@@ -1,0 +1,60 @@
+{
+ "birth_date": "1991-01-21",
+ "country": "Russian Federation",
+ "height_cm": 203,
+ "id": "001110",
+ "movements": [],
+ "name": "BARINOV, NIKITA",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 0.0,
+   "ft_pct": 75.0,
+   "games": 8,
+   "games_started": 2,
+   "label": "2017-18",
+   "minutes": 58.6,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.6,
+    "pir": 3.7,
+    "pts": 6.8,
+    "reb": 3.7,
+    "stl": 0.6,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.1,
+    "minutes": 7.3,
+    "pir": 0.8,
+    "pts": 1.4,
+    "reb": 0.8,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Zenit St Petersburg",
+   "team_id": "DYR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 6.0,
+    "pts": 11.0,
+    "reb": 6.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Zenit St Petersburg",
+ "team_id": "DYR",
+ "valuation": null,
+ "valuation_history": []
+}

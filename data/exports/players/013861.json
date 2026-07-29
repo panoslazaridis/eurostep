@@ -1,0 +1,75 @@
+{
+ "birth_date": "2001-10-02",
+ "country": "United States of America",
+ "height_cm": 188,
+ "id": "013861",
+ "movements": [],
+ "name": "STEWARD, DJ",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.6,
+   "fg3_pct": 32.4,
+   "ft_pct": 87.0,
+   "games": 18,
+   "games_started": 17,
+   "label": "2025-26",
+   "minutes": 532.7,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.3,
+    "pir": 15.6,
+    "pts": 18.4,
+    "reb": 4.2,
+    "stl": 0.9,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.3,
+    "minutes": 29.6,
+    "pir": 12.8,
+    "pts": 15.1,
+    "reb": 3.4,
+    "stl": 0.7,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 58.0,
+    "blk": 5.0,
+    "pir": 231.0,
+    "pts": 272.0,
+    "reb": 62.0,
+    "stl": 13.0,
+    "tov": 49.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1207495,
+  "low": 839106,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1023301
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1207495,
+   "low": 839106,
+   "model_version": "1.0",
+   "value_eur": 1023301
+  }
+ ]
+}

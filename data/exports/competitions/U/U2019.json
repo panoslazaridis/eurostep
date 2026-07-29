@@ -1,0 +1,602 @@
+{
+ "competition": "U",
+ "label": "2019-20",
+ "leaders": {
+  "ast": [
+   {
+    "games": 7,
+    "player": "CHRISTON, SEMAJ",
+    "player_id": "009888",
+    "team": "Limoges CSP",
+    "team_id": "LMG",
+    "value": 8.0
+   },
+   {
+    "games": 9,
+    "player": "COBBS, JUSTIN",
+    "player_id": "005969",
+    "team": "Buducnost VOLI Podgorica",
+    "team_id": "BUD",
+    "value": 7.3
+   },
+   {
+    "games": 15,
+    "player": "CRAFT, AARON",
+    "player_id": "006468",
+    "team": "Dolomiti Energia Trento",
+    "team_id": "TRN",
+    "value": 6.9
+   },
+   {
+    "games": 10,
+    "player": "HAYES, KILLIAN",
+    "player_id": "009661",
+    "team": "ratiopharm ulm",
+    "team_id": "ULM",
+    "value": 6.2
+   },
+   {
+    "games": 16,
+    "player": "MARKOVIC, STEFAN",
+    "player_id": "LME",
+    "team": "Virtus Segafredo Bologna",
+    "team_id": "VIR",
+    "value": 5.8
+   },
+   {
+    "games": 13,
+    "player": "HALL, LANGSTON",
+    "player_id": "009578",
+    "team": "Promitheas Patras",
+    "team_id": "PAT",
+    "value": 5.7
+   },
+   {
+    "games": 15,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "Virtus Segafredo Bologna",
+    "team_id": "VIR",
+    "value": 5.5
+   },
+   {
+    "games": 10,
+    "player": "HAMILTON, ALEX",
+    "player_id": "009880",
+    "team": "Maccabi Rishon LeZion",
+    "team_id": "RIS",
+    "value": 5.3
+   },
+   {
+    "games": 16,
+    "player": "HANNAH, CLEVIN",
+    "player_id": "006402",
+    "team": "MoraBanc Andorra",
+    "team_id": "ANR",
+    "value": 5.2
+   },
+   {
+    "games": 14,
+    "player": "ERMIS, BARIS",
+    "player_id": "JIR",
+    "team": "Tofas Bursa",
+    "team_id": "BUR",
+    "value": 5.1
+   }
+  ],
+  "pir": [
+   {
+    "games": 10,
+    "player": "HAMILTON, ALEX",
+    "player_id": "009880",
+    "team": "Maccabi Rishon LeZion",
+    "team_id": "RIS",
+    "value": 21.7
+   },
+   {
+    "games": 15,
+    "player": "MAHALBASIC, RASID",
+    "player_id": "003042",
+    "team": "EWE Baskets Oldenburg",
+    "team_id": "OLD",
+    "value": 21.3
+   },
+   {
+    "games": 16,
+    "player": "MCCOLLUM, ERRICK",
+    "player_id": "005216",
+    "team": "UNICS Kazan",
+    "team_id": "UNK",
+    "value": 20.4
+   },
+   {
+    "games": 9,
+    "player": "COBBS, JUSTIN",
+    "player_id": "005969",
+    "team": "Buducnost VOLI Podgorica",
+    "team_id": "BUD",
+    "value": 19.9
+   },
+   {
+    "games": 7,
+    "player": "CHRISTON, SEMAJ",
+    "player_id": "009888",
+    "team": "Limoges CSP",
+    "team_id": "LMG",
+    "value": 19.7
+   },
+   {
+    "games": 9,
+    "player": "MARTIN, HASSAN",
+    "player_id": "009540",
+    "team": "Buducnost VOLI Podgorica",
+    "team_id": "BUD",
+    "value": 19.4
+   },
+   {
+    "games": 15,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "Virtus Segafredo Bologna",
+    "team_id": "VIR",
+    "value": 18.8
+   },
+   {
+    "games": 16,
+    "player": "WILLIAMS, DEVIN",
+    "player_id": "009465",
+    "team": "Tofas Bursa",
+    "team_id": "BUR",
+    "value": 18.1
+   },
+   {
+    "games": 10,
+    "player": "MILLER-MCINTYRE, CODI",
+    "player_id": "009048",
+    "team": "Cedevita Olimpija Ljubljana",
+    "team_id": "LJU",
+    "value": 17.0
+   },
+   {
+    "games": 16,
+    "player": "AUGUSTE, ZACH",
+    "player_id": "007948",
+    "team": "Galatasaray Doga Sigorta Istanbul",
+    "team_id": "GAL",
+    "value": 16.9
+   }
+  ],
+  "pts": [
+   {
+    "games": 15,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "Virtus Segafredo Bologna",
+    "team_id": "VIR",
+    "value": 17.8
+   },
+   {
+    "games": 7,
+    "player": "CHRISTON, SEMAJ",
+    "player_id": "009888",
+    "team": "Limoges CSP",
+    "team_id": "LMG",
+    "value": 17.6
+   },
+   {
+    "games": 16,
+    "player": "MCCOLLUM, ERRICK",
+    "player_id": "005216",
+    "team": "UNICS Kazan",
+    "team_id": "UNK",
+    "value": 17.1
+   },
+   {
+    "games": 15,
+    "player": "PREPELIC, KLEMEN",
+    "player_id": "002661",
+    "team": "Joventut Badalona",
+    "team_id": "JOV",
+    "value": 17.0
+   },
+   {
+    "games": 15,
+    "player": "MAHALBASIC, RASID",
+    "player_id": "003042",
+    "team": "EWE Baskets Oldenburg",
+    "team_id": "OLD",
+    "value": 16.3
+   },
+   {
+    "games": 16,
+    "player": "HARRISON, AARON",
+    "player_id": "008930",
+    "team": "Galatasaray Doga Sigorta Istanbul",
+    "team_id": "GAL",
+    "value": 15.9
+   },
+   {
+    "games": 8,
+    "player": "CHERY, KENNY",
+    "player_id": "009572",
+    "team": "Nanterre 92",
+    "team_id": "NTR",
+    "value": 15.9
+   },
+   {
+    "games": 10,
+    "player": "HAMILTON, ALEX",
+    "player_id": "009880",
+    "team": "Maccabi Rishon LeZion",
+    "team_id": "RIS",
+    "value": 15.8
+   },
+   {
+    "games": 9,
+    "player": "COBBS, JUSTIN",
+    "player_id": "005969",
+    "team": "Buducnost VOLI Podgorica",
+    "team_id": "BUD",
+    "value": 15.4
+   },
+   {
+    "games": 10,
+    "player": "MILLER-MCINTYRE, CODI",
+    "player_id": "009048",
+    "team": "Cedevita Olimpija Ljubljana",
+    "team_id": "LJU",
+    "value": 15.2
+   }
+  ],
+  "reb": [
+   {
+    "games": 10,
+    "player": "WILLIAMS, ALAN",
+    "player_id": "009673",
+    "team": "Lokomotiv Kuban Krasnodar",
+    "team_id": "TIV",
+    "value": 9.4
+   },
+   {
+    "games": 16,
+    "player": "WILLIAMS, DEVIN",
+    "player_id": "009465",
+    "team": "Tofas Bursa",
+    "team_id": "BUR",
+    "value": 8.1
+   },
+   {
+    "games": 15,
+    "player": "HAMILTON, JOHNNY",
+    "player_id": "009782",
+    "team": "Darussafaka Tekfen Istanbul",
+    "team_id": "DAR",
+    "value": 8.1
+   },
+   {
+    "games": 9,
+    "player": "MARTIN, HASSAN",
+    "player_id": "009540",
+    "team": "Buducnost VOLI Podgorica",
+    "team_id": "BUD",
+    "value": 8.0
+   },
+   {
+    "games": 9,
+    "player": "WILLIAMS, JOHNATHAN",
+    "player_id": "009878",
+    "team": "Maccabi Rishon LeZion",
+    "team_id": "RIS",
+    "value": 7.8
+   },
+   {
+    "games": 7,
+    "player": "POYTHRESS, ALEX",
+    "player_id": "009960",
+    "team": "Galatasaray Doga Sigorta Istanbul",
+    "team_id": "GAL",
+    "value": 7.1
+   },
+   {
+    "games": 16,
+    "player": "AUGUSTE, ZACH",
+    "player_id": "007948",
+    "team": "Galatasaray Doga Sigorta Istanbul",
+    "team_id": "GAL",
+    "value": 7.1
+   },
+   {
+    "games": 6,
+    "player": "MONROE, DARRYL",
+    "player_id": "009881",
+    "team": "Maccabi Rishon LeZion",
+    "team_id": "RIS",
+    "value": 7.0
+   },
+   {
+    "games": 6,
+    "player": "MAVROKEFALIDIS, LOUKAS",
+    "player_id": "JRC",
+    "team": "Promitheas Patras",
+    "team_id": "PAT",
+    "value": 6.7
+   },
+   {
+    "games": 15,
+    "player": "MAHALBASIC, RASID",
+    "player_id": "003042",
+    "team": "EWE Baskets Oldenburg",
+    "team_id": "OLD",
+    "value": 6.7
+   }
+  ]
+ },
+ "season_id": "U2019",
+ "standings": [
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 2,
+   "points_against": 791,
+   "points_for": 846,
+   "position": 1,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "wins": 8
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 3,
+   "points_against": 766,
+   "points_for": 853,
+   "position": 2,
+   "team": "MoraBanc Andorra",
+   "team_id": "ANR",
+   "wins": 7
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 4,
+   "points_against": 732,
+   "points_for": 763,
+   "position": 3,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "wins": 6
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 4,
+   "points_against": 751,
+   "points_for": 771,
+   "position": 4,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "wins": 6
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 8,
+   "points_against": 862,
+   "points_for": 740,
+   "position": 5,
+   "team": "Maccabi Rishon LeZion",
+   "team_id": "RIS",
+   "wins": 2
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 9,
+   "points_against": 864,
+   "points_for": 793,
+   "position": 6,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "wins": 1
+  },
+  {
+   "games": 10,
+   "group": "B",
+   "losses": 2,
+   "points_against": 713,
+   "points_for": 759,
+   "position": 1,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "wins": 8
+  },
+  {
+   "games": 10,
+   "group": "B",
+   "losses": 3,
+   "points_against": 722,
+   "points_for": 767,
+   "position": 2,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "wins": 7
+  },
+  {
+   "games": 10,
+   "group": "B",
+   "losses": 5,
+   "points_against": 822,
+   "points_for": 804,
+   "position": 3,
+   "team": "Tofas Bursa",
+   "team_id": "BUR",
+   "wins": 5
+  },
+  {
+   "games": 10,
+   "group": "B",
+   "losses": 6,
+   "points_against": 811,
+   "points_for": 800,
+   "position": 4,
+   "team": "Rytas Vilnius",
+   "team_id": "LIE",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "B",
+   "losses": 6,
+   "points_against": 780,
+   "points_for": 797,
+   "position": 5,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "B",
+   "losses": 8,
+   "points_against": 827,
+   "points_for": 748,
+   "position": 6,
+   "team": "Limoges CSP",
+   "team_id": "LMG",
+   "wins": 2
+  },
+  {
+   "games": 10,
+   "group": "C",
+   "losses": 4,
+   "points_against": 775,
+   "points_for": 783,
+   "position": 1,
+   "team": "UNICS Kazan",
+   "team_id": "UNK",
+   "wins": 6
+  },
+  {
+   "games": 10,
+   "group": "C",
+   "losses": 4,
+   "points_against": 725,
+   "points_for": 705,
+   "position": 2,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "wins": 6
+  },
+  {
+   "games": 10,
+   "group": "C",
+   "losses": 5,
+   "points_against": 708,
+   "points_for": 746,
+   "position": 3,
+   "team": "Darussafaka Tekfen Istanbul",
+   "team_id": "DAR",
+   "wins": 5
+  },
+  {
+   "games": 10,
+   "group": "C",
+   "losses": 5,
+   "points_against": 834,
+   "points_for": 838,
+   "position": 4,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "wins": 5
+  },
+  {
+   "games": 10,
+   "group": "C",
+   "losses": 6,
+   "points_against": 809,
+   "points_for": 792,
+   "position": 5,
+   "team": "Nanterre 92",
+   "team_id": "NTR",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "C",
+   "losses": 6,
+   "points_against": 812,
+   "points_for": 799,
+   "position": 6,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "D",
+   "losses": 3,
+   "points_against": 774,
+   "points_for": 845,
+   "position": 1,
+   "team": "Unicaja Malaga",
+   "team_id": "MAL",
+   "wins": 7
+  },
+  {
+   "games": 10,
+   "group": "D",
+   "losses": 4,
+   "points_against": 792,
+   "points_for": 813,
+   "position": 2,
+   "team": "Galatasaray Doga Sigorta Istanbul",
+   "team_id": "GAL",
+   "wins": 6
+  },
+  {
+   "games": 10,
+   "group": "D",
+   "losses": 4,
+   "points_against": 850,
+   "points_for": 840,
+   "position": 3,
+   "team": "EWE Baskets Oldenburg",
+   "team_id": "OLD",
+   "wins": 6
+  },
+  {
+   "games": 10,
+   "group": "D",
+   "losses": 5,
+   "points_against": 817,
+   "points_for": 797,
+   "position": 4,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "wins": 5
+  },
+  {
+   "games": 10,
+   "group": "D",
+   "losses": 7,
+   "points_against": 775,
+   "points_for": 784,
+   "position": 5,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "wins": 3
+  },
+  {
+   "games": 10,
+   "group": "D",
+   "losses": 7,
+   "points_against": 781,
+   "points_for": 710,
+   "position": 6,
+   "team": "Asseco Arka Gdynia",
+   "team_id": "SOP",
+   "wins": 3
+  }
+ ],
+ "standings_round": 10
+}

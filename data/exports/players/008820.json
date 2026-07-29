@@ -1,0 +1,104 @@
+{
+ "birth_date": "1995-10-25",
+ "country": "Australia",
+ "height_cm": 211,
+ "id": "008820",
+ "movements": [],
+ "name": "LANDALE, JOCK",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 68.3,
+   "fg3_pct": 38.1,
+   "ft_pct": 48.1,
+   "games": 16,
+   "games_started": 12,
+   "label": "2018-19",
+   "minutes": 401.8,
+   "per36": {
+    "ast": 2.6,
+    "blk": 1.0,
+    "pir": 21.6,
+    "pts": 16.0,
+    "reb": 9.3,
+    "stl": 0.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.7,
+    "minutes": 25.1,
+    "pir": 15.1,
+    "pts": 11.2,
+    "reb": 6.5,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 29.0,
+    "blk": 11.0,
+    "pir": 241.0,
+    "pts": 179.0,
+    "reb": 104.0,
+    "stl": 8.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 64.6,
+   "fg3_pct": 30.2,
+   "ft_pct": 82.1,
+   "games": 25,
+   "games_started": 19,
+   "label": "2019-20",
+   "minutes": 513.6,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.4,
+    "pir": 18.3,
+    "pts": 19.3,
+    "reb": 7.6,
+    "stl": 0.8,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "minutes": 20.5,
+    "pir": 10.4,
+    "pts": 11.0,
+    "reb": 4.4,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 24.0,
+    "blk": 6.0,
+    "pir": 261.0,
+    "pts": 276.0,
+    "reb": 109.0,
+    "stl": 12.0,
+    "tov": 31.0
+   }
+  }
+ ],
+ "team": "Zalgiris Kaunas",
+ "team_id": "ZAL",
+ "valuation": null,
+ "valuation_history": []
+}

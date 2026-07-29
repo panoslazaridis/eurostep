@@ -6,8 +6,42 @@
  "movements": [],
  "name": "OZBEK, ATA",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
+  {
+   "competition": "U",
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 0.7,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.7,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
   {
    "competition": "U",
    "games": 2,
@@ -37,7 +71,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Fibabanka Istanbul",
+   "team": "Besiktas GAIN Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 0.0,
@@ -50,7 +84,7 @@
    }
   }
  ],
- "team": "Besiktas Fibabanka Istanbul",
+ "team": "Besiktas GAIN Istanbul",
  "team_id": "BES",
  "valuation": null,
  "valuation_history": []

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1987-06-18",
+ "country": "Serbia",
+ "height_cm": 206,
+ "id": "JMR",
+ "movements": [],
+ "name": "SAVOVIC, BORIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 35.3,
+   "fg3_pct": 43.3,
+   "ft_pct": 76.5,
+   "games": 6,
+   "games_started": 5,
+   "label": "2016-17",
+   "minutes": 177.2,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.4,
+    "pir": 15.0,
+    "pts": 15.4,
+    "reb": 6.5,
+    "stl": 0.4,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.3,
+    "minutes": 29.5,
+    "pir": 12.3,
+    "pts": 12.7,
+    "reb": 5.3,
+    "stl": 0.3,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 6.0,
+    "blk": 2.0,
+    "pir": 74.0,
+    "pts": 76.0,
+    "reb": 32.0,
+    "stl": 2.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

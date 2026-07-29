@@ -10,6 +10,270 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 58.8,
+   "fg3_pct": 20.0,
+   "ft_pct": 80.0,
+   "games": 12,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 69.8,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.5,
+    "pir": 11.9,
+    "pts": 16.0,
+    "reb": 3.1,
+    "stl": 0.0,
+    "tov": 6.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 5.8,
+    "pir": 1.9,
+    "pts": 2.6,
+    "reb": 0.5,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 7.0,
+    "blk": 1.0,
+    "pir": 23.0,
+    "pts": 31.0,
+    "reb": 6.0,
+    "stl": 0.0,
+    "tov": 12.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 41.7,
+   "fg3_pct": 50.0,
+   "ft_pct": 75.0,
+   "games": 10,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 64.2,
+   "per36": {
+    "ast": 7.3,
+    "blk": 0.0,
+    "pir": 11.2,
+    "pts": 12.3,
+    "reb": 2.8,
+    "stl": 1.7,
+    "tov": 5.6
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.0,
+    "minutes": 6.4,
+    "pir": 2.0,
+    "pts": 2.2,
+    "reb": 0.5,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 22.0,
+    "reb": 5.0,
+    "stl": 3.0,
+    "tov": 10.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.8,
+   "fg3_pct": 38.8,
+   "ft_pct": 75.6,
+   "games": 31,
+   "games_started": 5,
+   "label": "2020-21",
+   "minutes": 648.5,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.0,
+    "pir": 11.8,
+    "pts": 12.0,
+    "reb": 3.0,
+    "stl": 0.9,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.0,
+    "minutes": 20.9,
+    "pir": 6.8,
+    "pts": 7.0,
+    "reb": 1.7,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 78.0,
+    "blk": 0.0,
+    "pir": 212.0,
+    "pts": 216.0,
+    "reb": 54.0,
+    "stl": 17.0,
+    "tov": 48.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.1,
+   "fg3_pct": 56.8,
+   "ft_pct": 71.4,
+   "games": 37,
+   "games_started": 2,
+   "label": "2021-22",
+   "minutes": 620.9,
+   "per36": {
+    "ast": 5.7,
+    "blk": 0.1,
+    "pir": 15.8,
+    "pts": 15.1,
+    "reb": 3.5,
+    "stl": 0.8,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "minutes": 16.8,
+    "pir": 7.4,
+    "pts": 7.1,
+    "reb": 1.6,
+    "stl": 0.4,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 98.0,
+    "blk": 1.0,
+    "pir": 273.0,
+    "pts": 261.0,
+    "reb": 60.0,
+    "stl": 13.0,
+    "tov": 63.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 41.7,
+   "fg3_pct": 41.3,
+   "ft_pct": 77.6,
+   "games": 39,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 576.4,
+   "per36": {
+    "ast": 6.4,
+    "blk": 0.1,
+    "pir": 16.2,
+    "pts": 13.0,
+    "reb": 4.9,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.1,
+    "minutes": 14.8,
+    "pir": 6.6,
+    "pts": 5.3,
+    "reb": 2.0,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 102.0,
+    "blk": 2.0,
+    "pir": 259.0,
+    "pts": 208.0,
+    "reb": 78.0,
+    "stl": 10.0,
+    "tov": 38.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 27.7,
+   "ft_pct": 65.2,
+   "games": 36,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 558.6,
+   "per36": {
+    "ast": 6.5,
+    "blk": 0.1,
+    "pir": 12.8,
+    "pts": 12.4,
+    "reb": 3.9,
+    "stl": 0.6,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 15.5,
+    "pir": 5.5,
+    "pts": 5.3,
+    "reb": 1.7,
+    "stl": 0.3,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 101.0,
+    "blk": 2.0,
+    "pir": 198.0,
+    "pts": 192.0,
+    "reb": 61.0,
+    "stl": 10.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 60.2,
    "fg3_pct": 37.1,
    "ft_pct": 85.7,
@@ -40,7 +304,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Maccabi Playtika Tel Aviv",
+   "team": "Maccabi Rapyd Tel Aviv",
    "team_id": "TEL",
    "totals": {
     "ast": 130.0,
@@ -53,7 +317,7 @@
    }
   }
  ],
- "team": "Maccabi Playtika Tel Aviv",
+ "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": null,
  "valuation_history": []

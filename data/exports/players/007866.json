@@ -10,6 +10,270 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 50.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 12.4,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.0,
+    "pir": 5.8,
+    "pts": 8.7,
+    "reb": 8.7,
+    "stl": 2.9,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 3.1,
+    "pir": 0.5,
+    "pts": 0.8,
+    "reb": 0.8,
+    "stl": 0.2,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 3.0,
+    "reb": 3.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.0,
+   "fg3_pct": 20.0,
+   "ft_pct": 55.0,
+   "games": 27,
+   "games_started": 10,
+   "label": "2018-19",
+   "minutes": 372.2,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.4,
+    "pir": 10.5,
+    "pts": 11.0,
+    "reb": 7.7,
+    "stl": 0.8,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 13.8,
+    "pir": 4.0,
+    "pts": 4.2,
+    "reb": 3.0,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 8.0,
+    "blk": 4.0,
+    "pir": 109.0,
+    "pts": 114.0,
+    "reb": 80.0,
+    "stl": 8.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.1,
+   "fg3_pct": 29.6,
+   "ft_pct": 76.1,
+   "games": 28,
+   "games_started": 5,
+   "label": "2019-20",
+   "minutes": 389.3,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.6,
+    "pir": 18.6,
+    "pts": 15.1,
+    "reb": 9.5,
+    "stl": 2.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 13.9,
+    "pir": 7.2,
+    "pts": 5.8,
+    "reb": 3.7,
+    "stl": 0.9,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 13.0,
+    "blk": 7.0,
+    "pir": 201.0,
+    "pts": 163.0,
+    "reb": 103.0,
+    "stl": 24.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.5,
+   "fg3_pct": 29.5,
+   "ft_pct": 71.2,
+   "games": 34,
+   "games_started": 23,
+   "label": "2020-21",
+   "minutes": 690.6,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.5,
+    "pir": 20.0,
+    "pts": 16.5,
+    "reb": 9.6,
+    "stl": 1.2,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 20.3,
+    "pir": 11.3,
+    "pts": 9.3,
+    "reb": 5.4,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 31.0,
+    "blk": 10.0,
+    "pir": 384.0,
+    "pts": 317.0,
+    "reb": 184.0,
+    "stl": 23.0,
+    "tov": 40.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.0,
+   "fg3_pct": 29.6,
+   "ft_pct": 81.8,
+   "games": 13,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 227.2,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.8,
+    "pir": 18.9,
+    "pts": 15.7,
+    "reb": 8.6,
+    "stl": 1.6,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.4,
+    "minutes": 17.5,
+    "pir": 9.2,
+    "pts": 7.6,
+    "reb": 4.2,
+    "stl": 0.8,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 16.0,
+    "blk": 5.0,
+    "pir": 119.0,
+    "pts": 99.0,
+    "reb": 54.0,
+    "stl": 10.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.2,
+   "fg3_pct": 34.5,
+   "ft_pct": 74.5,
+   "games": 38,
+   "games_started": 35,
+   "label": "2023-24",
+   "minutes": 1070.1,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.5,
+    "pir": 17.2,
+    "pts": 14.4,
+    "reb": 7.9,
+    "stl": 1.0,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.4,
+    "minutes": 28.2,
+    "pir": 13.4,
+    "pts": 11.3,
+    "reb": 6.2,
+    "stl": 0.8,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 34.0,
+    "blk": 15.0,
+    "pir": 510.0,
+    "pts": 428.0,
+    "reb": 234.0,
+    "stl": 31.0,
+    "tov": 39.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 53.3,
    "fg3_pct": 43.1,
    "ft_pct": 66.7,
@@ -51,10 +315,69 @@
     "stl": 18.0,
     "tov": 23.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.8,
+   "fg3_pct": 23.3,
+   "ft_pct": 81.2,
+   "games": 31,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 401.2,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.7,
+    "pir": 14.9,
+    "pts": 13.3,
+    "reb": 7.8,
+    "stl": 1.1,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "minutes": 12.9,
+    "pir": 5.4,
+    "pts": 4.8,
+    "reb": 2.8,
+    "stl": 0.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 17.0,
+    "blk": 8.0,
+    "pir": 166.0,
+    "pts": 148.0,
+    "reb": 87.0,
+    "stl": 12.0,
+    "tov": 17.0
+   }
   }
  ],
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 850607,
+  "low": 591100,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 720854
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 850607,
+   "low": 591100,
+   "model_version": "1.0",
+   "value_eur": 720854
+  }
+ ]
 }

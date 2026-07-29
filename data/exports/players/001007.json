@@ -1,0 +1,59 @@
+{
+ "birth_date": "1991-05-12",
+ "country": "Israel",
+ "height_cm": 197,
+ "id": "001007",
+ "movements": [],
+ "name": "TISHMAN, NIMROD",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 43.8,
+   "fg3_pct": 22.2,
+   "games": 9,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 117.9,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.3,
+    "pir": 4.6,
+    "pts": 6.1,
+    "reb": 2.1,
+    "stl": 3.4,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "minutes": 13.1,
+    "pir": 1.7,
+    "pts": 2.2,
+    "reb": 0.8,
+    "stl": 1.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Maccabi Rishon LeZion",
+   "team_id": "RIS",
+   "totals": {
+    "ast": 14.0,
+    "blk": 1.0,
+    "pir": 15.0,
+    "pts": 20.0,
+    "reb": 7.0,
+    "stl": 11.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Maccabi Rishon LeZion",
+ "team_id": "RIS",
+ "valuation": null,
+ "valuation_history": []
+}

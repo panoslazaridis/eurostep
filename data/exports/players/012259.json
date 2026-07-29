@@ -9,6 +9,94 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 36.4,
+   "fg3_pct": 28.6,
+   "ft_pct": 100.0,
+   "games": 12,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 106.0,
+   "per36": {
+    "ast": 8.1,
+    "blk": 0.0,
+    "pir": 8.5,
+    "pts": 10.2,
+    "reb": 1.4,
+    "stl": 0.7,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 8.8,
+    "pir": 2.1,
+    "pts": 2.5,
+    "reb": 0.3,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 24.0,
+    "blk": 0.0,
+    "pir": 25.0,
+    "pts": 30.0,
+    "reb": 4.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 52.4,
+   "ft_pct": 44.4,
+   "games": 4,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 81.6,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 15.9,
+    "pts": 21.6,
+    "reb": 3.5,
+    "stl": 0.4,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "minutes": 20.4,
+    "pir": 9.0,
+    "pts": 12.2,
+    "reb": 2.0,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 9.0,
+    "blk": 0.0,
+    "pir": 36.0,
+    "pts": 49.0,
+    "reb": 8.0,
+    "stl": 1.0,
+    "tov": 5.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 12.5,
    "fg3_pct": 18.8,

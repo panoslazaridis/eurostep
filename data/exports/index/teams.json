@@ -1,13 +1,23 @@
 [
  {
+  "id": "ANR",
+  "name": "MoraBanc Andorra",
+  "short_code": "MoraBanc Andorra"
+ },
+ {
+  "id": "ANT",
+  "name": "Telenet Giants Antwerp",
+  "short_code": "Telenet Giants Antwerp"
+ },
+ {
   "id": "ARI",
-  "name": "Aris Midea Thessaloniki",
+  "name": "Aris Thessaloniki Betsson",
   "short_code": "Aris"
  },
  {
   "id": "ASV",
   "name": "LDLC ASVEL Villeurbanne",
-  "short_code": "ASVEL"
+  "short_code": "LDLC ASVEL Villeurbanne"
  },
  {
   "id": "BAH",
@@ -15,34 +25,74 @@
   "short_code": "Bahcesehir"
  },
  {
+  "id": "BAM",
+  "name": "Brose Bamberg",
+  "short_code": "Brose Bamberg"
+ },
+ {
   "id": "BAR",
   "name": "FC Barcelona",
-  "short_code": "Barcelona"
+  "short_code": "FC Barcelona"
  },
  {
   "id": "BAS",
-  "name": "Baskonia Vitoria-Gasteiz",
+  "name": "Kosner Baskonia Vitoria-Gasteiz",
   "short_code": "Baskonia"
+ },
+ {
+  "id": "BBU",
+  "name": "Frutti Extra Bursaspor",
+  "short_code": "Frutti Extra Bursaspor"
+ },
+ {
+  "id": "BCR",
+  "name": "Roma Basketball",
+  "short_code": "Roma"
  },
  {
   "id": "BER",
   "name": "ALBA Berlin",
-  "short_code": "ALBA"
+  "short_code": "ALBA Berlin"
  },
  {
   "id": "BES",
-  "name": "Besiktas Fibabanka Istanbul",
+  "name": "Besiktas GAIN Istanbul",
   "short_code": "Besiktas"
+ },
+ {
+  "id": "BGS",
+  "name": "Recoletas Salud San Pablo Burgos ",
+  "short_code": "Burgos"
+ },
+ {
+  "id": "BIL",
+  "name": "RETAbet Bilbao Basket",
+  "short_code": "RETAbet Bilbao Basket"
+ },
+ {
+  "id": "BLK",
+  "name": "Balkan Botevgrad",
+  "short_code": "Balkan"
  },
  {
   "id": "BOU",
   "name": "Cosea JL Bourg-en-Bresse",
-  "short_code": "Bourg"
+  "short_code": "Cosea JL Bourg"
+ },
+ {
+  "id": "BRE",
+  "name": "Germani Brescia",
+  "short_code": "Germani Brescia"
  },
  {
   "id": "BUD",
   "name": "Buducnost VOLI Podgorica",
-  "short_code": "Buducnost"
+  "short_code": "Buducnost VOLI"
+ },
+ {
+  "id": "BUR",
+  "name": "Tofas Bursa",
+  "short_code": "Tofas Bursa"
  },
  {
   "id": "CAN",
@@ -50,9 +100,49 @@
   "short_code": "Gran Canaria"
  },
  {
+  "id": "CED",
+  "name": "Cedevita Zagreb",
+  "short_code": "Cedevita Zagreb"
+ },
+ {
   "id": "CLU",
   "name": "U-BT Cluj-Napoca",
-  "short_code": "Cluj"
+  "short_code": "U-BT Cluj"
+ },
+ {
+  "id": "CSK",
+  "name": "CSKA Moscow",
+  "short_code": "CSKA Moscow"
+ },
+ {
+  "id": "DAR",
+  "name": "Darussafaka Tekfen Istanbul",
+  "short_code": "Darussafaka Tekfen Istanbul"
+ },
+ {
+  "id": "DUB",
+  "name": "Dubai Basketball",
+  "short_code": "Dubai"
+ },
+ {
+  "id": "DYR",
+  "name": "Zenit St Petersburg",
+  "short_code": "Zenit St Petersburg"
+ },
+ {
+  "id": "FRA",
+  "name": "Skyliners Frankfurt",
+  "short_code": "Skyliners"
+ },
+ {
+  "id": "FUE",
+  "name": "Montakit Fuenlabrada",
+  "short_code": "Montakit Fuenlabrada"
+ },
+ {
+  "id": "GAL",
+  "name": "Galatasaray Doga Sigorta Istanbul",
+  "short_code": "Galatasaray Doga Sigorta Istanbul"
  },
  {
   "id": "HAM",
@@ -71,8 +161,8 @@
  },
  {
   "id": "JER",
-  "name": "Hapoel Bank Yahav Jerusalem",
-  "short_code": "Hapoel Jerusalem"
+  "name": "Hapoel Midtown Jerusalem",
+  "short_code": "Hapoel JLM"
  },
  {
   "id": "JOV",
@@ -80,19 +170,64 @@
   "short_code": "Joventut"
  },
  {
+  "id": "KHI",
+  "name": "Khimki Moscow Region",
+  "short_code": "Khimki Moscow Region"
+ },
+ {
+  "id": "KLA",
+  "name": "Neptunas Klaipeda",
+  "short_code": "Neptunas"
+ },
+ {
+  "id": "LEM",
+  "name": "Le Mans Sarthe Basket",
+  "short_code": "Le Mans Sarthe"
+ },
+ {
+  "id": "LIE",
+  "name": "Rytas Vilnius",
+  "short_code": "Rytas Vilnius"
+ },
+ {
   "id": "LJU",
   "name": "Cedevita Olimpija Ljubljana",
-  "short_code": "Cedevita Olimpija"
+  "short_code": "Cedevita Olimp"
  },
  {
   "id": "LKB",
-  "name": "7Bet-Lietkabelis Panevezys",
+  "name": "Lietkabelis Panevezys",
   "short_code": "Lietkabelis"
+ },
+ {
+  "id": "LLI",
+  "name": "London Lions",
+  "short_code": "London"
+ },
+ {
+  "id": "LMG",
+  "name": "Limoges CSP",
+  "short_code": "Limoges CSP"
  },
  {
   "id": "MAD",
   "name": "Real Madrid",
-  "short_code": "Real"
+  "short_code": "Real Madrid"
+ },
+ {
+  "id": "MAL",
+  "name": "Unicaja Malaga",
+  "short_code": "Unicaja Malaga"
+ },
+ {
+  "id": "MAN",
+  "name": "Kids&Us Manresa ",
+  "short_code": "K&U Manresa"
+ },
+ {
+  "id": "MBA",
+  "name": "Mornar Bar",
+  "short_code": "Mornar Bar"
  },
  {
   "id": "MCO",
@@ -101,18 +236,63 @@
  },
  {
   "id": "MIL",
-  "name": "EA7 Emporio Armani Milan",
+  "name": "Armani Olimpia Milan",
   "short_code": "Milan"
+ },
+ {
+  "id": "MRO",
+  "name": "Maxima Roma",
+  "short_code": "Maxima Roma"
  },
  {
   "id": "MUN",
   "name": "FC Bayern Munich",
-  "short_code": "Bayern"
+  "short_code": "FC Bayern Munich"
+ },
+ {
+  "id": "MUR",
+  "name": "UCAM Murcia",
+  "short_code": "UCAM Murcia"
+ },
+ {
+  "id": "NAP",
+  "name": "Napoli Basketball",
+  "short_code": "Napoli"
+ },
+ {
+  "id": "NIN",
+  "name": "NINERS Chemnitz",
+  "short_code": "Chemnitz"
+ },
+ {
+  "id": "NIO",
+  "name": "Panionios Cosmorama Travel Athens",
+  "short_code": "Panionios"
+ },
+ {
+  "id": "NOV",
+  "name": "Nizhny Novgorod",
+  "short_code": "Nizhny Novgorod"
+ },
+ {
+  "id": "NTR",
+  "name": "Nanterre 92",
+  "short_code": "Nanterre 92"
+ },
+ {
+  "id": "OLD",
+  "name": "EWE Baskets Oldenburg",
+  "short_code": "EWE Baskets Oldenburg"
  },
  {
   "id": "OLY",
   "name": "Olympiacos Piraeus",
   "short_code": "Olympiacos"
+ },
+ {
+  "id": "PAI",
+  "name": "Boulogne Metropolitans 92",
+  "short_code": "Boulogne Metropolitans 92"
  },
  {
   "id": "PAM",
@@ -125,9 +305,24 @@
   "short_code": "Panathinaikos"
  },
  {
+  "id": "PAO",
+  "name": "PAOK Thessaloniki ",
+  "short_code": "PAOK"
+ },
+ {
   "id": "PAR",
-  "name": "Partizan Mozzart Bet Belgrade",
-  "short_code": "Partizan"
+  "name": "Partizan NIS Belgrade",
+  "short_code": "Partizan NIS Belgrade"
+ },
+ {
+  "id": "PAT",
+  "name": "Promitheas Patras",
+  "short_code": "Promitheas Patras"
+ },
+ {
+  "id": "PMT",
+  "name": "Prometey Slobozhanske",
+  "short_code": "Prometey"
  },
  {
   "id": "PRS",
@@ -136,18 +331,73 @@
  },
  {
   "id": "RED",
-  "name": "Crvena Zvezda Meridianbet Belgrade",
-  "short_code": "Crvena Zvezda"
+  "name": "Crvena Zvezda mts Belgrade",
+  "short_code": "Crvena Zvezda mts Belgrade"
+ },
+ {
+  "id": "REG",
+  "name": "Grissin Bon Reggio Emilia",
+  "short_code": "Grissin Bon Reggio Emilia"
+ },
+ {
+  "id": "RIG",
+  "name": "Riga Zelli ",
+  "short_code": "Riga Zelli "
+ },
+ {
+  "id": "RIS",
+  "name": "Maccabi Rishon LeZion",
+  "short_code": "Maccabi Rishon LeZion"
+ },
+ {
+  "id": "RTK",
+  "name": "Rostock Seawolves ",
+  "short_code": " Rostock"
+ },
+ {
+  "id": "SIA",
+  "name": "Siauliai Basketball",
+  "short_code": "Siauliai "
+ },
+ {
+  "id": "SKO",
+  "name": "MZT Skopje Aerodrom",
+  "short_code": "MZT Skopje Aerodrom"
+ },
+ {
+  "id": "SOP",
+  "name": "Asseco Arka Gdynia",
+  "short_code": "Asseco Arka Gdynia"
  },
  {
   "id": "TEL",
-  "name": "Maccabi Playtika Tel Aviv",
+  "name": "Maccabi Rapyd Tel Aviv",
   "short_code": "Maccabi"
+ },
+ {
+  "id": "TIV",
+  "name": "Lokomotiv Kuban Krasnodar",
+  "short_code": "Lokomotiv Kuban Krasnodar"
+ },
+ {
+  "id": "TNF",
+  "name": "La Laguna Tenerife",
+  "short_code": "LL Tenerife"
+ },
+ {
+  "id": "TOR",
+  "name": "Fiat Turin",
+  "short_code": "Fiat Turin"
  },
  {
   "id": "TRN",
   "name": "Dolomiti Energia Trento",
   "short_code": "Trento"
+ },
+ {
+  "id": "TRT",
+  "name": "Baglietto Derthona Tortona",
+  "short_code": "Derthona"
  },
  {
   "id": "TSO",
@@ -161,18 +411,23 @@
  },
  {
   "id": "ULK",
-  "name": "Fenerbahce Beko Istanbul",
+  "name": "Fenerbahce Istanbul",
   "short_code": "Fenerbahce"
  },
  {
   "id": "ULM",
-  "name": "ratiopharm Ulm",
+  "name": "ratiopharm ulm",
   "short_code": "Ulm"
+ },
+ {
+  "id": "UNK",
+  "name": "UNICS Kazan",
+  "short_code": "UNICS Kazan"
  },
  {
   "id": "VIR",
   "name": "Virtus Segafredo Bologna",
-  "short_code": "Virtus"
+  "short_code": "Virtus Segafredo Bologna"
  },
  {
   "id": "VNC",
@@ -183,6 +438,11 @@
   "id": "WOL",
   "name": "Wolves Twinsbet Vilnius",
   "short_code": "Wolves"
+ },
+ {
+  "id": "WRO",
+  "name": "Slask Wroclaw",
+  "short_code": "Slask"
  },
  {
   "id": "ZAL",

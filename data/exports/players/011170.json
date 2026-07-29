@@ -1,0 +1,103 @@
+{
+ "birth_date": "1998-01-17",
+ "country": "Poland",
+ "height_cm": 202,
+ "id": "011170",
+ "movements": [],
+ "name": "TOMCZAK, SZYMON",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "ft_pct": 50.0,
+   "games": 11,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 126.4,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.6,
+    "pir": 12.0,
+    "pts": 10.0,
+    "reb": 7.7,
+    "stl": 1.1,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.2,
+    "minutes": 11.5,
+    "pir": 3.8,
+    "pts": 3.2,
+    "reb": 2.5,
+    "stl": 0.4,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 7.0,
+    "blk": 2.0,
+    "pir": 42.0,
+    "pts": 35.0,
+    "reb": 27.0,
+    "stl": 4.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 0.0,
+   "ft_pct": 55.6,
+   "games": 12,
+   "games_started": 2,
+   "label": "2022-23",
+   "minutes": 170.6,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.4,
+    "pir": 10.1,
+    "pts": 7.8,
+    "reb": 5.9,
+    "stl": 1.9,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 14.2,
+    "pir": 4.0,
+    "pts": 3.1,
+    "reb": 2.3,
+    "stl": 0.8,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 9.0,
+    "blk": 2.0,
+    "pir": 48.0,
+    "pts": 37.0,
+    "reb": 28.0,
+    "stl": 9.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": null,
+ "valuation_history": []
+}

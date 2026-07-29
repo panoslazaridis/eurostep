@@ -1,0 +1,104 @@
+{
+ "birth_date": "1991-10-30",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "010569",
+ "movements": [],
+ "name": "EDDIE, JARELL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 44.9,
+   "ft_pct": 90.5,
+   "games": 32,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 543.6,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "pir": 8.9,
+    "pts": 12.5,
+    "reb": 4.5,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 17.0,
+    "pir": 4.2,
+    "pts": 5.9,
+    "reb": 2.1,
+    "stl": 0.3,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 13.0,
+    "blk": 4.0,
+    "pir": 135.0,
+    "pts": 189.0,
+    "reb": 68.0,
+    "stl": 9.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 44.4,
+   "fg3_pct": 47.2,
+   "ft_pct": 93.1,
+   "games": 19,
+   "games_started": 17,
+   "label": "2023-24",
+   "minutes": 449.6,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "pir": 13.1,
+    "pts": 15.5,
+    "reb": 5.8,
+    "stl": 0.9,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.2,
+    "minutes": 23.7,
+    "pir": 8.6,
+    "pts": 10.2,
+    "reb": 3.8,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 18.0,
+    "blk": 3.0,
+    "pir": 163.0,
+    "pts": 193.0,
+    "reb": 72.0,
+    "stl": 11.0,
+    "tov": 28.0
+   }
+  }
+ ],
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
+ "valuation": null,
+ "valuation_history": []
+}

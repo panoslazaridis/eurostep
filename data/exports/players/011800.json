@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-03-20",
+ "country": "Italy",
+ "height_cm": 198,
+ "id": "011800",
+ "movements": [],
+ "name": "MEINDL, LEONARDO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.7,
+   "fg3_pct": 36.7,
+   "ft_pct": 65.4,
+   "games": 18,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 503.6,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.4,
+    "pir": 19.9,
+    "pts": 18.7,
+    "reb": 7.6,
+    "stl": 1.6,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.3,
+    "minutes": 28.0,
+    "pir": 15.5,
+    "pts": 14.6,
+    "reb": 5.9,
+    "stl": 1.2,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 41.0,
+    "blk": 6.0,
+    "pir": 279.0,
+    "pts": 262.0,
+    "reb": 106.0,
+    "stl": 22.0,
+    "tov": 45.0
+   }
+  }
+ ],
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 58.7,
+   "fg3_pct": 36.1,
+   "ft_pct": 90.2,
+   "games": 31,
+   "games_started": 22,
+   "label": "2022-23",
+   "minutes": 616.0,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.8,
+    "pir": 13.7,
+    "pts": 12.7,
+    "reb": 5.2,
+    "stl": 0.6,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "minutes": 19.9,
+    "pir": 7.5,
+    "pts": 7.0,
+    "reb": 2.9,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 49.0,
+    "blk": 13.0,
+    "pir": 234.0,
+    "pts": 217.0,
+    "reb": 89.0,
+    "stl": 11.0,
+    "tov": 24.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 66.7,
    "fg3_pct": 37.5,
    "ft_pct": 50.0,
@@ -51,10 +95,69 @@
     "stl": 4.0,
     "tov": 2.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 45.1,
+   "ft_pct": 76.2,
+   "games": 21,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 285.3,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.6,
+    "pir": 11.4,
+    "pts": 12.7,
+    "reb": 5.4,
+    "stl": 0.8,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.2,
+    "minutes": 13.6,
+    "pir": 4.3,
+    "pts": 4.8,
+    "reb": 2.0,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 13.0,
+    "blk": 5.0,
+    "pir": 90.0,
+    "pts": 101.0,
+    "reb": 43.0,
+    "stl": 6.0,
+    "tov": 13.0
+   }
   }
  ],
  "team": "Paris Basketball",
  "team_id": "PRS",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 411705,
+  "low": 286100,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 348903
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 411705,
+   "low": 286100,
+   "model_version": "1.0",
+   "value_eur": 348903
+  }
+ ]
 }

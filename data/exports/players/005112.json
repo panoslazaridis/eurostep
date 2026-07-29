@@ -1,0 +1,104 @@
+{
+ "birth_date": "1991-08-29",
+ "country": "United States of America",
+ "height_cm": 180,
+ "id": "005112",
+ "movements": [],
+ "name": "JACKSON, PIERRE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 55.0,
+   "fg3_pct": 60.0,
+   "ft_pct": 81.8,
+   "games": 2,
+   "games_started": 2,
+   "label": "2016-17",
+   "minutes": 68.3,
+   "per36": {
+    "ast": 6.3,
+    "blk": 0.0,
+    "pir": 35.9,
+    "pts": 35.3,
+    "reb": 3.7,
+    "stl": 1.1,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "minutes": 34.1,
+    "pir": 34.0,
+    "pts": 33.5,
+    "reb": 3.5,
+    "stl": 1.0,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 12.0,
+    "blk": 0.0,
+    "pir": 68.0,
+    "pts": 67.0,
+    "reb": 7.0,
+    "stl": 2.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.6,
+   "fg3_pct": 36.7,
+   "ft_pct": 86.2,
+   "games": 29,
+   "games_started": 28,
+   "label": "2017-18",
+   "minutes": 743.4,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 20.3,
+    "reb": 4.1,
+    "stl": 1.4,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "minutes": 25.6,
+    "pir": 14.3,
+    "pts": 14.5,
+    "reb": 2.9,
+    "stl": 1.0,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 123.0,
+    "blk": 1.0,
+    "pir": 414.0,
+    "pts": 420.0,
+    "reb": 85.0,
+    "stl": 28.0,
+    "tov": 77.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

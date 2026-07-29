@@ -1,0 +1,104 @@
+{
+ "birth_date": "1987-05-15",
+ "country": "United States of America",
+ "height_cm": 185,
+ "id": "003367",
+ "movements": [],
+ "name": "RICE, TYRESE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 42.7,
+   "fg3_pct": 32.0,
+   "ft_pct": 82.2,
+   "games": 30,
+   "games_started": 30,
+   "label": "2016-17",
+   "minutes": 888.7,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.1,
+    "pir": 12.9,
+    "pts": 15.8,
+    "reb": 2.0,
+    "stl": 1.4,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 4.9,
+    "blk": 0.1,
+    "minutes": 29.6,
+    "pir": 10.6,
+    "pts": 13.0,
+    "reb": 1.6,
+    "stl": 1.1,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 146.0,
+    "blk": 3.0,
+    "pir": 319.0,
+    "pts": 389.0,
+    "reb": 49.0,
+    "stl": 34.0,
+    "tov": 77.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 43.9,
+   "fg3_pct": 38.0,
+   "ft_pct": 93.3,
+   "games": 28,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 488.5,
+   "per36": {
+    "ast": 5.7,
+    "blk": 0.1,
+    "pir": 17.8,
+    "pts": 20.6,
+    "reb": 2.4,
+    "stl": 0.8,
+    "tov": 3.8
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "minutes": 17.4,
+    "pir": 8.6,
+    "pts": 10.0,
+    "reb": 1.1,
+    "stl": 0.4,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 78.0,
+    "blk": 1.0,
+    "pir": 241.0,
+    "pts": 279.0,
+    "reb": 32.0,
+    "stl": 11.0,
+    "tov": 51.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

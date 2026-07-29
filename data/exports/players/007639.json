@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 65.1,
+   "fg3_pct": 44.4,
+   "ft_pct": 85.7,
+   "games": 25,
+   "games_started": 5,
+   "label": "2023-24",
+   "minutes": 249.4,
+   "per36": {
+    "ast": 1.6,
+    "blk": 1.4,
+    "pir": 17.6,
+    "pts": 15.3,
+    "reb": 8.9,
+    "stl": 1.4,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 10.0,
+    "pir": 4.9,
+    "pts": 4.2,
+    "reb": 2.5,
+    "stl": 0.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 11.0,
+    "blk": 10.0,
+    "pir": 122.0,
+    "pts": 106.0,
+    "reb": 62.0,
+    "stl": 10.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 67.7,
    "fg3_pct": 25.0,
    "ft_pct": 76.7,

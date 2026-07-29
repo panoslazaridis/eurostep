@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-08-16",
+ "country": "United States of America",
+ "height_cm": 189,
+ "id": "013969",
+ "movements": [],
+ "name": "SMITH, MARK",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 40.9,
+   "ft_pct": 79.7,
+   "games": 16,
+   "games_started": 14,
+   "label": "2025-26",
+   "minutes": 437.1,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.0,
+    "pir": 18.4,
+    "pts": 18.1,
+    "reb": 5.4,
+    "stl": 1.2,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "minutes": 27.3,
+    "pir": 13.9,
+    "pts": 13.8,
+    "reb": 4.1,
+    "stl": 0.9,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 52.0,
+    "blk": 0.0,
+    "pir": 223.0,
+    "pts": 220.0,
+    "reb": 65.0,
+    "stl": 15.0,
+    "tov": 36.0
+   }
+  }
+ ],
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1423234,
+  "low": 989027,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1206131
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1423234,
+   "low": 989027,
+   "model_version": "1.0",
+   "value_eur": 1206131
+  }
+ ]
+}

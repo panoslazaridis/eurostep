@@ -1,0 +1,74 @@
+{
+ "birth_date": "2005-02-05",
+ "country": "Senegal",
+ "height_cm": 209,
+ "id": "012403",
+ "movements": [],
+ "name": "FAYE, MOUHAMED",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 65.2,
+   "ft_pct": 49.0,
+   "games": 38,
+   "games_started": 23,
+   "label": "2025-26",
+   "minutes": 652.6,
+   "per36": {
+    "ast": 0.5,
+    "blk": 2.1,
+    "pir": 14.8,
+    "pts": 9.7,
+    "reb": 10.5,
+    "stl": 0.8,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 1.0,
+    "minutes": 17.2,
+    "pir": 7.1,
+    "pts": 4.6,
+    "reb": 5.0,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 9.0,
+    "blk": 38.0,
+    "pir": 268.0,
+    "pts": 175.0,
+    "reb": 190.0,
+    "stl": 14.0,
+    "tov": 32.0
+   }
+  }
+ ],
+ "team": "Paris Basketball",
+ "team_id": "PRS",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1061146,
+  "low": 737407,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 899277
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1061146,
+   "low": 737407,
+   "model_version": "1.0",
+   "value_eur": 899277
+  }
+ ]
+}

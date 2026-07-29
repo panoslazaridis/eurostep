@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-01-15",
+ "country": "United States of America",
+ "height_cm": 189,
+ "id": "010447",
+ "movements": [],
+ "name": "ALLEN, KADEEM",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.2,
+   "fg3_pct": 41.2,
+   "ft_pct": 75.0,
+   "games": 9,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 170.7,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.4,
+    "pir": 19.4,
+    "pts": 18.1,
+    "reb": 3.2,
+    "stl": 2.3,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.2,
+    "minutes": 19.0,
+    "pir": 10.2,
+    "pts": 9.6,
+    "reb": 1.7,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 24.0,
+    "blk": 2.0,
+    "pir": 92.0,
+    "pts": 86.0,
+    "reb": 15.0,
+    "stl": 11.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": null,
+ "valuation_history": []
+}

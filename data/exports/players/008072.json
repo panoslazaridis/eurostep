@@ -10,6 +10,221 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 50.0,
+   "ft_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 7.3,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 34.4,
+    "pts": 14.7,
+    "reb": 19.6,
+    "stl": 4.9,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 7.3,
+    "pir": 7.0,
+    "pts": 3.0,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 3.0,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 63.6,
+   "ft_pct": 50.0,
+   "games": 14,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 106.2,
+   "per36": {
+    "ast": 2.0,
+    "blk": 1.4,
+    "pir": 13.9,
+    "pts": 11.9,
+    "reb": 7.8,
+    "stl": 2.7,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.3,
+    "minutes": 7.6,
+    "pir": 2.9,
+    "pts": 2.5,
+    "reb": 1.6,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 4.0,
+    "pir": 41.0,
+    "pts": 35.0,
+    "reb": 23.0,
+    "stl": 8.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.2,
+   "ft_pct": 53.7,
+   "games": 20,
+   "games_started": 4,
+   "label": "2021-22",
+   "minutes": 309.0,
+   "per36": {
+    "ast": 2.2,
+    "blk": 1.9,
+    "pir": 17.4,
+    "pts": 13.3,
+    "reb": 9.1,
+    "stl": 0.9,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.8,
+    "minutes": 15.4,
+    "pir": 7.5,
+    "pts": 5.7,
+    "reb": 3.9,
+    "stl": 0.4,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 19.0,
+    "blk": 16.0,
+    "pir": 149.0,
+    "pts": 114.0,
+    "reb": 78.0,
+    "stl": 8.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 65.7,
+   "ft_pct": 59.7,
+   "games": 22,
+   "games_started": 6,
+   "label": "2022-23",
+   "minutes": 417.8,
+   "per36": {
+    "ast": 1.1,
+    "blk": 2.1,
+    "pir": 20.1,
+    "pts": 15.6,
+    "reb": 9.3,
+    "stl": 1.2,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 1.1,
+    "minutes": 19.0,
+    "pir": 10.6,
+    "pts": 8.2,
+    "reb": 4.9,
+    "stl": 0.6,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 13.0,
+    "blk": 24.0,
+    "pir": 233.0,
+    "pts": 181.0,
+    "reb": 108.0,
+    "stl": 14.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.0,
+   "ft_pct": 62.5,
+   "games": 13,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 122.5,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.6,
+    "pir": 10.0,
+    "pts": 10.6,
+    "reb": 7.3,
+    "stl": 0.9,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.2,
+    "minutes": 9.4,
+    "pir": 2.6,
+    "pts": 2.8,
+    "reb": 1.9,
+    "stl": 0.2,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 4.0,
+    "blk": 2.0,
+    "pir": 34.0,
+    "pts": 36.0,
+    "reb": 25.0,
+    "stl": 3.0,
+    "tov": 12.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 62.9,
    "fg3_pct": 0.0,
    "ft_pct": 52.8,
@@ -40,7 +255,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Baskonia Vitoria-Gasteiz",
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
     "ast": 15.0,
@@ -51,10 +266,68 @@
     "stl": 11.0,
     "tov": 22.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 69.1,
+   "ft_pct": 56.2,
+   "games": 28,
+   "games_started": 23,
+   "label": "2025-26",
+   "minutes": 468.5,
+   "per36": {
+    "ast": 1.4,
+    "blk": 1.3,
+    "pir": 13.2,
+    "pts": 8.6,
+    "reb": 9.0,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.6,
+    "minutes": 16.7,
+    "pir": 6.1,
+    "pts": 4.0,
+    "reb": 4.2,
+    "stl": 0.5,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 18.0,
+    "blk": 17.0,
+    "pir": 172.0,
+    "pts": 112.0,
+    "reb": 117.0,
+    "stl": 14.0,
+    "tov": 26.0
+   }
   }
  ],
- "team": "Baskonia Vitoria-Gasteiz",
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 756652,
+  "low": 525809,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 641231
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 756652,
+   "low": 525809,
+   "model_version": "1.0",
+   "value_eur": 641231
+  }
+ ]
 }

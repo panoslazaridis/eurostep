@@ -10,6 +10,91 @@
  "seasons": [
   {
    "competition": "U",
+   "games": 2,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 5.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -7.1,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.5,
+    "pir": -0.5,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 32.0,
+   "fg3_pct": 29.2,
+   "ft_pct": 40.0,
+   "games": 16,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 205.7,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 1.9,
+    "pts": 7.2,
+    "reb": 3.0,
+    "stl": 0.9,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 12.9,
+    "pir": 0.7,
+    "pts": 2.6,
+    "reb": 1.1,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "totals": {
+    "ast": 17.0,
+    "blk": 0.0,
+    "pir": 11.0,
+    "pts": 41.0,
+    "reb": 17.0,
+    "stl": 5.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 44.4,
    "fg3_pct": 23.3,
    "ft_pct": 60.0,

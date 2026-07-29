@@ -10,6 +10,402 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 50.6,
+   "fg3_pct": 54.2,
+   "ft_pct": 77.8,
+   "games": 24,
+   "games_started": 13,
+   "label": "2016-17",
+   "minutes": 499.4,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.5,
+    "pir": 20.8,
+    "pts": 18.6,
+    "reb": 7.3,
+    "stl": 1.3,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.3,
+    "minutes": 20.8,
+    "pir": 12.0,
+    "pts": 10.8,
+    "reb": 4.2,
+    "stl": 0.8,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 33.0,
+    "blk": 7.0,
+    "pir": 289.0,
+    "pts": 258.0,
+    "reb": 101.0,
+    "stl": 18.0,
+    "tov": 47.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.4,
+   "fg3_pct": 32.6,
+   "ft_pct": 68.1,
+   "games": 33,
+   "games_started": 17,
+   "label": "2017-18",
+   "minutes": 841.2,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.8,
+    "pir": 25.7,
+    "pts": 19.3,
+    "reb": 8.6,
+    "stl": 1.1,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.5,
+    "minutes": 25.5,
+    "pir": 18.2,
+    "pts": 13.7,
+    "reb": 6.1,
+    "stl": 0.8,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 72.0,
+    "blk": 18.0,
+    "pir": 601.0,
+    "pts": 451.0,
+    "reb": 200.0,
+    "stl": 26.0,
+    "tov": 51.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.6,
+   "fg3_pct": 39.3,
+   "ft_pct": 52.9,
+   "games": 20,
+   "games_started": 15,
+   "label": "2018-19",
+   "minutes": 489.8,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.6,
+    "pir": 19.1,
+    "pts": 16.8,
+    "reb": 6.2,
+    "stl": 1.7,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "minutes": 24.5,
+    "pir": 13.0,
+    "pts": 11.4,
+    "reb": 4.2,
+    "stl": 1.1,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 33.0,
+    "blk": 8.0,
+    "pir": 260.0,
+    "pts": 229.0,
+    "reb": 85.0,
+    "stl": 23.0,
+    "tov": 34.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.6,
+   "fg3_pct": 39.1,
+   "ft_pct": 76.9,
+   "games": 28,
+   "games_started": 28,
+   "label": "2019-20",
+   "minutes": 851.5,
+   "per36": {
+    "ast": 3.4,
+    "blk": 0.5,
+    "pir": 21.9,
+    "pts": 18.8,
+    "reb": 6.6,
+    "stl": 1.2,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.5,
+    "minutes": 30.4,
+    "pir": 18.5,
+    "pts": 15.9,
+    "reb": 5.6,
+    "stl": 1.0,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 81.0,
+    "blk": 13.0,
+    "pir": 519.0,
+    "pts": 444.0,
+    "reb": 156.0,
+    "stl": 28.0,
+    "tov": 79.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.8,
+   "fg3_pct": 31.5,
+   "ft_pct": 65.1,
+   "games": 37,
+   "games_started": 35,
+   "label": "2020-21",
+   "minutes": 921.6,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.4,
+    "pir": 17.5,
+    "pts": 16.2,
+    "reb": 7.1,
+    "stl": 1.7,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.2,
+    "minutes": 24.9,
+    "pir": 12.1,
+    "pts": 11.2,
+    "reb": 4.9,
+    "stl": 1.2,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 84.0,
+    "blk": 9.0,
+    "pir": 449.0,
+    "pts": 415.0,
+    "reb": 183.0,
+    "stl": 43.0,
+    "tov": 79.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.3,
+   "fg3_pct": 34.1,
+   "ft_pct": 73.3,
+   "games": 15,
+   "games_started": 13,
+   "label": "2021-22",
+   "minutes": 372.2,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.4,
+    "pir": 20.5,
+    "pts": 18.5,
+    "reb": 6.8,
+    "stl": 1.4,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.3,
+    "minutes": 24.8,
+    "pir": 14.1,
+    "pts": 12.7,
+    "reb": 4.7,
+    "stl": 0.9,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 37.0,
+    "blk": 4.0,
+    "pir": 212.0,
+    "pts": 191.0,
+    "reb": 70.0,
+    "stl": 14.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 47.8,
+   "fg3_pct": 21.1,
+   "ft_pct": 60.0,
+   "games": 8,
+   "games_started": 6,
+   "label": "2021-22",
+   "minutes": 184.7,
+   "per36": {
+    "ast": 5.5,
+    "blk": 1.6,
+    "pir": 18.7,
+    "pts": 12.7,
+    "reb": 8.6,
+    "stl": 1.2,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 1.0,
+    "minutes": 23.1,
+    "pir": 12.0,
+    "pts": 8.1,
+    "reb": 5.5,
+    "stl": 0.8,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 28.0,
+    "blk": 8.0,
+    "pir": 96.0,
+    "pts": 65.0,
+    "reb": 44.0,
+    "stl": 6.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.8,
+   "fg3_pct": 46.2,
+   "ft_pct": 75.3,
+   "games": 23,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 520.2,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.6,
+    "pir": 18.3,
+    "pts": 15.0,
+    "reb": 4.9,
+    "stl": 1.5,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.4,
+    "minutes": 22.6,
+    "pir": 11.5,
+    "pts": 9.4,
+    "reb": 3.1,
+    "stl": 0.9,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 72.0,
+    "blk": 9.0,
+    "pir": 265.0,
+    "pts": 217.0,
+    "reb": 71.0,
+    "stl": 21.0,
+    "tov": 48.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.5,
+   "fg3_pct": 25.5,
+   "ft_pct": 78.8,
+   "games": 33,
+   "games_started": 31,
+   "label": "2023-24",
+   "minutes": 904.8,
+   "per36": {
+    "ast": 4.4,
+    "blk": 0.3,
+    "pir": 22.8,
+    "pts": 19.1,
+    "reb": 6.6,
+    "stl": 1.3,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 3.3,
+    "blk": 0.2,
+    "minutes": 27.4,
+    "pir": 17.4,
+    "pts": 14.5,
+    "reb": 5.0,
+    "stl": 1.0,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 110.0,
+    "blk": 7.0,
+    "pir": 574.0,
+    "pts": 480.0,
+    "reb": 166.0,
+    "stl": 33.0,
+    "tov": 88.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 51.2,
    "fg3_pct": 36.2,
    "ft_pct": 82.4,
@@ -51,10 +447,69 @@
     "stl": 19.0,
     "tov": 71.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.6,
+   "fg3_pct": 36.5,
+   "ft_pct": 81.9,
+   "games": 34,
+   "games_started": 29,
+   "label": "2025-26",
+   "minutes": 848.2,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.5,
+    "pir": 22.2,
+    "pts": 17.9,
+    "reb": 6.7,
+    "stl": 1.1,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.3,
+    "minutes": 24.9,
+    "pir": 15.4,
+    "pts": 12.4,
+    "reb": 4.6,
+    "stl": 0.8,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 90.0,
+    "blk": 11.0,
+    "pir": 522.0,
+    "pts": 422.0,
+    "reb": 157.0,
+    "stl": 26.0,
+    "tov": 62.0
+   }
   }
  ],
- "team": "Virtus Segafredo Bologna",
- "team_id": "VIR",
- "valuation": null,
- "valuation_history": []
+ "team": "FC Barcelona",
+ "team_id": "BAR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1899940,
+  "low": 1320297,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1610119
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1899940,
+   "low": 1320297,
+   "model_version": "1.0",
+   "value_eur": 1610119
+  }
+ ]
 }

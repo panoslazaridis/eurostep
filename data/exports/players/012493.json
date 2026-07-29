@@ -7,9 +7,43 @@
  "name": "IANNUZZI, PIETRO",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 1.0,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Umana Reyer Venice",
+ "team_id": "VNC",
  "valuation": null,
  "valuation_history": []
 }

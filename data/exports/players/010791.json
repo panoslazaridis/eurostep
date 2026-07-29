@@ -10,6 +10,178 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 70.0,
+   "ft_pct": 0.0,
+   "games": 4,
+   "games_started": 1,
+   "label": "2020-21",
+   "minutes": 47.7,
+   "per36": {
+    "ast": 0.8,
+    "blk": 3.0,
+    "pir": 12.1,
+    "pts": 10.6,
+    "reb": 9.8,
+    "stl": 0.0,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 1.0,
+    "minutes": 11.9,
+    "pir": 4.0,
+    "pts": 3.5,
+    "reb": 3.2,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 1.0,
+    "blk": 4.0,
+    "pir": 16.0,
+    "pts": 14.0,
+    "reb": 13.0,
+    "stl": 0.0,
+    "tov": 4.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 70.4,
+   "ft_pct": 65.8,
+   "games": 21,
+   "games_started": 4,
+   "label": "2021-22",
+   "minutes": 260.0,
+   "per36": {
+    "ast": 0.1,
+    "blk": 1.7,
+    "pir": 25.2,
+    "pts": 17.3,
+    "reb": 12.6,
+    "stl": 0.3,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.6,
+    "minutes": 12.4,
+    "pir": 8.7,
+    "pts": 6.0,
+    "reb": 4.3,
+    "stl": 0.1,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 1.0,
+    "blk": 12.0,
+    "pir": 182.0,
+    "pts": 125.0,
+    "reb": 91.0,
+    "stl": 2.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 70.7,
+   "ft_pct": 53.7,
+   "games": 31,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 410.6,
+   "per36": {
+    "ast": 0.6,
+    "blk": 2.8,
+    "pir": 21.1,
+    "pts": 16.3,
+    "reb": 10.3,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 1.0,
+    "minutes": 13.2,
+    "pir": 7.8,
+    "pts": 6.0,
+    "reb": 3.8,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 7.0,
+    "blk": 32.0,
+    "pir": 241.0,
+    "pts": 186.0,
+    "reb": 117.0,
+    "stl": 9.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.7,
+   "ft_pct": 68.2,
+   "games": 28,
+   "games_started": 11,
+   "label": "2023-24",
+   "minutes": 465.4,
+   "per36": {
+    "ast": 0.5,
+    "blk": 1.9,
+    "pir": 19.5,
+    "pts": 12.2,
+    "reb": 11.7,
+    "stl": 0.9,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.9,
+    "minutes": 16.6,
+    "pir": 9.0,
+    "pts": 5.6,
+    "reb": 5.4,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 7.0,
+    "blk": 24.0,
+    "pir": 252.0,
+    "pts": 158.0,
+    "reb": 151.0,
+    "stl": 11.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 52.6,
    "ft_pct": 33.3,
    "games": 5,

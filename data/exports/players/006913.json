@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-03-23",
+ "country": "Lithuania",
+ "height_cm": 206,
+ "id": "006913",
+ "movements": [],
+ "name": "POSKA, PAULIUS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 75.0,
+   "fg3_pct": 33.3,
+   "ft_pct": 66.7,
+   "games": 4,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 50.5,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.7,
+    "pir": 9.3,
+    "pts": 13.5,
+    "reb": 3.6,
+    "stl": 2.1,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "minutes": 12.6,
+    "pir": 3.2,
+    "pts": 4.8,
+    "reb": 1.2,
+    "stl": 0.8,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 13.0,
+    "pts": 19.0,
+    "reb": 5.0,
+    "stl": 3.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

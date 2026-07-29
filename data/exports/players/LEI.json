@@ -1,0 +1,60 @@
+{
+ "birth_date": "1988-04-14",
+ "country": "Croatia",
+ "height_cm": 201,
+ "id": "LEI",
+ "movements": [],
+ "name": "SAKIC, ZELJKO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 29.6,
+   "fg3_pct": 47.8,
+   "ft_pct": 77.3,
+   "games": 6,
+   "games_started": 2,
+   "label": "2022-23",
+   "minutes": 152.9,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "pir": 12.2,
+    "pts": 15.5,
+    "reb": 4.0,
+    "stl": 0.9,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "minutes": 25.5,
+    "pir": 8.7,
+    "pts": 11.0,
+    "reb": 2.8,
+    "stl": 0.7,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 14.0,
+    "blk": 0.0,
+    "pir": 52.0,
+    "pts": 66.0,
+    "reb": 17.0,
+    "stl": 4.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

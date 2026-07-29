@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 45.7,
+   "fg3_pct": 35.7,
+   "ft_pct": 93.0,
+   "games": 29,
+   "games_started": 21,
+   "label": "2023-24",
+   "minutes": 699.5,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.3,
+    "pir": 12.9,
+    "pts": 16.8,
+    "reb": 4.9,
+    "stl": 1.1,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.2,
+    "minutes": 24.1,
+    "pir": 8.6,
+    "pts": 11.2,
+    "reb": 3.3,
+    "stl": 0.8,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 70.0,
+    "blk": 5.0,
+    "pir": 250.0,
+    "pts": 326.0,
+    "reb": 95.0,
+    "stl": 22.0,
+    "tov": 57.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 57.5,
    "fg3_pct": 46.9,
    "ft_pct": 92.9,
@@ -40,7 +84,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Partizan Mozzart Bet Belgrade",
+   "team": "Partizan NIS Belgrade",
    "team_id": "PAR",
    "totals": {
     "ast": 71.0,
@@ -51,10 +95,69 @@
     "stl": 27.0,
     "tov": 49.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.6,
+   "fg3_pct": 39.2,
+   "ft_pct": 90.5,
+   "games": 37,
+   "games_started": 33,
+   "label": "2025-26",
+   "minutes": 1040.9,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.2,
+    "pir": 14.1,
+    "pts": 17.5,
+    "reb": 3.6,
+    "stl": 1.1,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.2,
+    "minutes": 28.1,
+    "pir": 11.0,
+    "pts": 13.7,
+    "reb": 2.8,
+    "stl": 0.9,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 85.0,
+    "blk": 7.0,
+    "pir": 408.0,
+    "pts": 507.0,
+    "reb": 105.0,
+    "stl": 33.0,
+    "tov": 75.0
+   }
   }
  ],
- "team": "Partizan Mozzart Bet Belgrade",
+ "team": "Partizan NIS Belgrade",
  "team_id": "PAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1514630,
+  "low": 1052539,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1283585
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1514630,
+   "low": 1052539,
+   "model_version": "1.0",
+   "value_eur": 1283585
+  }
+ ]
 }

@@ -1,0 +1,74 @@
+{
+ "birth_date": "1999-06-26",
+ "country": "Austria",
+ "height_cm": 210,
+ "id": "013857",
+ "movements": [],
+ "name": "BRAJKOVIC, LUKA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "ft_pct": 50.0,
+   "games": 8,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 101.8,
+   "per36": {
+    "ast": 2.1,
+    "blk": 2.5,
+    "pir": 20.5,
+    "pts": 13.4,
+    "reb": 11.3,
+    "stl": 0.7,
+    "tov": 0.4
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.9,
+    "minutes": 12.7,
+    "pir": 7.2,
+    "pts": 4.8,
+    "reb": 4.0,
+    "stl": 0.2,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 6.0,
+    "blk": 7.0,
+    "pir": 58.0,
+    "pts": 38.0,
+    "reb": 32.0,
+    "stl": 2.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 506220,
+  "low": 351780,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 429000
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 506220,
+   "low": 351780,
+   "model_version": "1.0",
+   "value_eur": 429000
+  }
+ ]
+}

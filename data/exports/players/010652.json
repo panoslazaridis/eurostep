@@ -9,6 +9,49 @@
  "position": "Center",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 64.5,
+   "ft_pct": 58.8,
+   "games": 9,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 169.8,
+   "per36": {
+    "ast": 0.8,
+    "blk": 2.1,
+    "pir": 14.4,
+    "pts": 10.6,
+    "reb": 8.5,
+    "stl": 0.8,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 1.1,
+    "minutes": 18.9,
+    "pir": 7.6,
+    "pts": 5.6,
+    "reb": 4.4,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 4.0,
+    "blk": 10.0,
+    "pir": 68.0,
+    "pts": 50.0,
+    "reb": 40.0,
+    "stl": 4.0,
+    "tov": 9.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 72.1,
    "ft_pct": 60.7,
@@ -39,7 +82,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Fibabanka Istanbul",
+   "team": "Besiktas GAIN Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 22.0,
@@ -52,7 +95,7 @@
    }
   }
  ],
- "team": "Besiktas Fibabanka Istanbul",
+ "team": "Besiktas GAIN Istanbul",
  "team_id": "BES",
  "valuation": null,
  "valuation_history": []

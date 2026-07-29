@@ -1,47 +1,22 @@
 {
  "id": "JER",
  "movements": [],
- "name": "Hapoel Bank Yahav Jerusalem",
+ "name": "Hapoel Midtown Jerusalem",
  "roster": [
   {
-   "birth_date": "1998-05-12",
-   "country": "Israel",
-   "id": "006625",
-   "name": "ZOOSMAN, YOVEL",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-10-03",
+   "birth_date": "1994-11-24",
    "country": "United States of America",
-   "id": "008912",
-   "name": "CARRINGTON, KHADEEN",
+   "id": "011192",
+   "name": "SMITH, JALEEN",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2002-07-16",
-   "country": "Israel",
-   "id": "009879",
-   "name": "DOVRAT, NOAM",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-05-08",
-   "country": "United States of America",
-   "id": "010431",
-   "name": "MORGAN, JEREMY",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1994-11-05",
-   "country": "Israel",
-   "id": "010681",
-   "name": "KOULECHOV, EGOR",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 887606,
+    "low": 616811,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 752209
+   }
   },
   {
    "birth_date": "1997-09-14",
@@ -49,60 +24,31 @@
    "id": "011970",
    "name": "HARPER, JARED",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2796846,
+    "low": 1943571,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2370209
+   }
   },
   {
-   "birth_date": "1999-03-01",
+   "birth_date": "1996-10-08",
    "country": "United States of America",
-   "id": "013276",
-   "name": "SMITH, JUSTIN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-04-29",
-   "country": "United States of America",
-   "id": "013277",
-   "name": "JOHNSON, CHRIS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-01-08",
-   "country": "United States of America",
-   "id": "013278",
-   "name": "WILEY, AUSTIN",
+   "id": "012714",
+   "name": "CACOK, DEVONTAE",
    "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-12-08",
-   "country": "Israel",
-   "id": "013279",
-   "name": "CHACHASHVILI, GABRIEL",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2004-10-10",
-   "country": "Israel",
-   "id": "013280",
-   "name": "HASSON, YARIN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1996-09-26",
-   "country": "Israel",
-   "id": "013281",
-   "name": "CORNELIUS, OR",
-   "position": "Guard",
    "valuation": null
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "U2016",
+  "U2017",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
- "short_code": "Hapoel Jerusalem"
+ "short_code": "Hapoel JLM"
 }

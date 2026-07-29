@@ -1,0 +1,102 @@
+{
+ "birth_date": "2004-04-25",
+ "country": "Spain",
+ "height_cm": 199,
+ "id": "010709",
+ "movements": [],
+ "name": "RODRIGUEZ, JORDI",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 4.4,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 24.5,
+    "pts": 16.3,
+    "reb": 0.0,
+    "stl": 8.2,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 4.4,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 41.7,
+   "ft_pct": 100.0,
+   "games": 10,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 59.6,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "pir": 12.1,
+    "pts": 15.1,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 6.0,
+    "pir": 2.0,
+    "pts": 2.5,
+    "reb": 0.5,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 25.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Joventut Badalona",
+ "team_id": "JOV",
+ "valuation": null,
+ "valuation_history": []
+}

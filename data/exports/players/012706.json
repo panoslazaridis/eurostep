@@ -7,9 +7,53 @@
  "name": "RABINOWITZ, YONATAN",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 15.0,
+   "per36": {
+    "ast": 4.8,
+    "blk": 0.0,
+    "pir": 4.8,
+    "pts": 4.8,
+    "reb": 0.0,
+    "stl": 4.8,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 2.5,
+    "pir": 0.3,
+    "pts": 0.3,
+    "reb": 0.0,
+    "stl": 0.3,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 2.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Hapoel Shlomo Tel Aviv",
+ "team_id": "HTA",
  "valuation": null,
  "valuation_history": []
 }

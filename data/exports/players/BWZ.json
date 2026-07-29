@@ -1,0 +1,60 @@
+{
+ "birth_date": "1985-10-26",
+ "country": "Italy",
+ "height_cm": 213,
+ "id": "BWZ",
+ "movements": [],
+ "name": "BARGNANI, ANDREA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 30.4,
+   "ft_pct": 75.0,
+   "games": 15,
+   "games_started": 5,
+   "label": "2016-17",
+   "minutes": 240.7,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.2,
+    "pir": 13.9,
+    "pts": 19.7,
+    "reb": 4.0,
+    "stl": 0.1,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.5,
+    "minutes": 16.0,
+    "pir": 6.2,
+    "pts": 8.8,
+    "reb": 1.8,
+    "stl": 0.1,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 6.0,
+    "blk": 8.0,
+    "pir": 93.0,
+    "pts": 132.0,
+    "reb": 27.0,
+    "stl": 1.0,
+    "tov": 21.0
+   }
+  }
+ ],
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
+ "valuation": null,
+ "valuation_history": []
+}

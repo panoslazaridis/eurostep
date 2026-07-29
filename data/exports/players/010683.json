@@ -1,0 +1,104 @@
+{
+ "birth_date": "1998-06-19",
+ "country": "United States of America",
+ "height_cm": 183,
+ "id": "010683",
+ "movements": [],
+ "name": "PETERS, LAMAR",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 64.3,
+   "fg3_pct": 60.0,
+   "ft_pct": 50.0,
+   "games": 3,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 95.5,
+   "per36": {
+    "ast": 8.3,
+    "blk": 0.0,
+    "pir": 25.3,
+    "pts": 21.1,
+    "reb": 2.3,
+    "stl": 1.9,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 7.3,
+    "blk": 0.0,
+    "minutes": 31.8,
+    "pir": 22.3,
+    "pts": 18.7,
+    "reb": 2.0,
+    "stl": 1.7,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Frutti Extra Bursaspor",
+   "team_id": "BBU",
+   "totals": {
+    "ast": 22.0,
+    "blk": 0.0,
+    "pir": 67.0,
+    "pts": 56.0,
+    "reb": 6.0,
+    "stl": 5.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.5,
+   "fg3_pct": 27.5,
+   "ft_pct": 30.0,
+   "games": 15,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 260.8,
+   "per36": {
+    "ast": 5.7,
+    "blk": 0.1,
+    "pir": 1.1,
+    "pts": 9.7,
+    "reb": 1.8,
+    "stl": 1.4,
+    "tov": 4.4
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.1,
+    "minutes": 17.4,
+    "pir": 0.5,
+    "pts": 4.7,
+    "reb": 0.9,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 41.0,
+    "blk": 1.0,
+    "pir": 8.0,
+    "pts": 70.0,
+    "reb": 13.0,
+    "stl": 10.0,
+    "tov": 32.0
+   }
+  }
+ ],
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
+ "valuation": null,
+ "valuation_history": []
+}

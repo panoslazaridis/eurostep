@@ -9,6 +9,226 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 25.0,
+   "ft_pct": 87.5,
+   "games": 5,
+   "games_started": 4,
+   "label": "2017-18",
+   "minutes": 93.7,
+   "per36": {
+    "ast": 4.2,
+    "blk": 1.2,
+    "pir": 9.6,
+    "pts": 7.3,
+    "reb": 4.2,
+    "stl": 0.8,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.6,
+    "minutes": 18.7,
+    "pir": 5.0,
+    "pts": 3.8,
+    "reb": 2.2,
+    "stl": 0.4,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Rytas Vilnius",
+   "team_id": "LIE",
+   "totals": {
+    "ast": 11.0,
+    "blk": 3.0,
+    "pir": 25.0,
+    "pts": 19.0,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 44.3,
+   "fg3_pct": 34.6,
+   "ft_pct": 77.8,
+   "games": 18,
+   "games_started": 7,
+   "label": "2018-19",
+   "minutes": 482.4,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.3,
+    "pir": 12.5,
+    "pts": 8.1,
+    "reb": 6.6,
+    "stl": 1.6,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.2,
+    "minutes": 26.8,
+    "pir": 9.3,
+    "pts": 6.1,
+    "reb": 4.9,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Rytas Vilnius",
+   "team_id": "LIE",
+   "totals": {
+    "ast": 37.0,
+    "blk": 4.0,
+    "pir": 168.0,
+    "pts": 109.0,
+    "reb": 88.0,
+    "stl": 21.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 55.8,
+   "fg3_pct": 57.7,
+   "ft_pct": 78.8,
+   "games": 16,
+   "games_started": 12,
+   "label": "2019-20",
+   "minutes": 435.1,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.5,
+    "pir": 18.5,
+    "pts": 10.7,
+    "reb": 6.3,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.4,
+    "minutes": 27.2,
+    "pir": 14.0,
+    "pts": 8.1,
+    "reb": 4.8,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Rytas Vilnius",
+   "team_id": "LIE",
+   "totals": {
+    "ast": 43.0,
+    "blk": 6.0,
+    "pir": 224.0,
+    "pts": 129.0,
+    "reb": 76.0,
+    "stl": 14.0,
+    "tov": 18.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.2,
+   "fg3_pct": 25.4,
+   "ft_pct": 87.3,
+   "games": 37,
+   "games_started": 11,
+   "label": "2022-23",
+   "minutes": 834.2,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.4,
+    "pir": 11.8,
+    "pts": 8.4,
+    "reb": 5.8,
+    "stl": 1.8,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.3,
+    "minutes": 22.5,
+    "pir": 7.4,
+    "pts": 5.3,
+    "reb": 3.6,
+    "stl": 1.1,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 61.0,
+    "blk": 10.0,
+    "pir": 274.0,
+    "pts": 195.0,
+    "reb": 135.0,
+    "stl": 42.0,
+    "tov": 45.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.5,
+   "fg3_pct": 38.9,
+   "ft_pct": 70.4,
+   "games": 22,
+   "games_started": 6,
+   "label": "2023-24",
+   "minutes": 459.6,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.2,
+    "pir": 9.9,
+    "pts": 8.5,
+    "reb": 5.7,
+    "stl": 1.0,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.1,
+    "minutes": 20.9,
+    "pir": 5.7,
+    "pts": 5.0,
+    "reb": 3.3,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 20.0,
+    "blk": 2.0,
+    "pir": 126.0,
+    "pts": 109.0,
+    "reb": 73.0,
+    "stl": 13.0,
+    "tov": 21.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 46.5,
    "fg3_pct": 38.0,
@@ -51,10 +271,69 @@
     "stl": 34.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.7,
+   "fg3_pct": 50.6,
+   "ft_pct": 82.6,
+   "games": 38,
+   "games_started": 24,
+   "label": "2025-26",
+   "minutes": 685.2,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.5,
+    "pir": 15.2,
+    "pts": 10.5,
+    "reb": 5.2,
+    "stl": 1.8,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "minutes": 18.0,
+    "pir": 7.6,
+    "pts": 5.3,
+    "reb": 2.6,
+    "stl": 0.9,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 46.0,
+    "blk": 9.0,
+    "pir": 289.0,
+    "pts": 200.0,
+    "reb": 99.0,
+    "stl": 34.0,
+    "tov": 16.0
+   }
   }
  ],
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 564048,
+  "low": 391965,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 478007
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 564048,
+   "low": 391965,
+   "model_version": "1.0",
+   "value_eur": 478007
+  }
+ ]
 }

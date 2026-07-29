@@ -10,6 +10,49 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 62.4,
+   "ft_pct": 64.3,
+   "games": 37,
+   "games_started": 21,
+   "label": "2016-17",
+   "minutes": 670.0,
+   "per36": {
+    "ast": 0.6,
+    "blk": 1.9,
+    "pir": 21.4,
+    "pts": 14.5,
+    "reb": 11.2,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 1.0,
+    "minutes": 18.1,
+    "pir": 10.8,
+    "pts": 7.3,
+    "reb": 5.6,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 12.0,
+    "blk": 36.0,
+    "pir": 399.0,
+    "pts": 269.0,
+    "reb": 209.0,
+    "stl": 18.0,
+    "tov": 38.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 58.5,
    "ft_pct": 72.5,
    "games": 36,
@@ -39,7 +82,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Beko Istanbul",
+   "team": "Fenerbahce Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 21.0,
@@ -50,10 +93,68 @@
     "stl": 15.0,
     "tov": 31.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.9,
+   "ft_pct": 67.7,
+   "games": 43,
+   "games_started": 40,
+   "label": "2025-26",
+   "minutes": 711.4,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.8,
+    "pir": 10.6,
+    "pts": 8.4,
+    "reb": 8.7,
+    "stl": 0.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 16.5,
+    "pir": 4.9,
+    "pts": 3.9,
+    "reb": 4.0,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 19.0,
+    "blk": 16.0,
+    "pir": 210.0,
+    "pts": 166.0,
+    "reb": 171.0,
+    "stl": 14.0,
+    "tov": 43.0
+   }
   }
  ],
- "team": "Fenerbahce Beko Istanbul",
+ "team": "Fenerbahce Istanbul",
  "team_id": "ULK",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 393846,
+  "low": 273689,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 333768
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 393846,
+   "low": 273689,
+   "model_version": "1.0",
+   "value_eur": 333768
+  }
+ ]
 }

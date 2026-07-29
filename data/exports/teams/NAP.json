@@ -1,0 +1,81 @@
+{
+ "id": "NAP",
+ "movements": [],
+ "name": "Napoli Basketball",
+ "roster": [
+  {
+   "birth_date": "1995-02-05",
+   "country": "Italy",
+   "id": "004381",
+   "name": "SPISSU, MARCO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-03-18",
+   "country": "North Macedonia",
+   "id": "009429",
+   "name": "JAKIMOVSKI, ANDREJ",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1038889,
+    "low": 721940,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 880415
+   }
+  },
+  {
+   "birth_date": "1992-10-27",
+   "country": "Italy",
+   "id": "010579",
+   "name": "PETRUCELLI, JOHN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-04-10",
+   "country": "Senegal",
+   "id": "012865",
+   "name": "SANKARE, ASSANE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-07-11",
+   "country": "United States of America",
+   "id": "014088",
+   "name": "SELJAAS, ZACHARY",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 801982,
+    "low": 557309,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 679646
+   }
+  },
+  {
+   "birth_date": "1997-05-10",
+   "country": "United States of America",
+   "id": "014123",
+   "name": "DOWTIN JR, JEFFREY",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 930747,
+    "low": 646790,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 788769
+   }
+  }
+ ],
+ "roster_source": "roster_feed",
+ "season_ids": [
+  "U2026"
+ ],
+ "short_code": "Napoli"
+}

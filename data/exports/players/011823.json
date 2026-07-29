@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 61.8,
+   "fg3_pct": 0.0,
+   "ft_pct": 66.7,
+   "games": 19,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 360.5,
+   "per36": {
+    "ast": 1.1,
+    "blk": 2.3,
+    "pir": 14.6,
+    "pts": 13.6,
+    "reb": 5.2,
+    "stl": 0.4,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 1.2,
+    "minutes": 19.0,
+    "pir": 7.7,
+    "pts": 7.2,
+    "reb": 2.7,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "totals": {
+    "ast": 11.0,
+    "blk": 23.0,
+    "pir": 146.0,
+    "pts": 136.0,
+    "reb": 52.0,
+    "stl": 4.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 64.4,
+   "fg3_pct": 0.0,
+   "ft_pct": 67.4,
+   "games": 20,
+   "games_started": 17,
+   "label": "2023-24",
+   "minutes": 368.4,
+   "per36": {
+    "ast": 0.3,
+    "blk": 1.8,
+    "pir": 22.7,
+    "pts": 19.6,
+    "reb": 7.7,
+    "stl": 0.4,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.9,
+    "minutes": 18.4,
+    "pir": 11.6,
+    "pts": 10.1,
+    "reb": 4.0,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Prometey Slobozhanske",
+   "team_id": "PMT",
+   "totals": {
+    "ast": 3.0,
+    "blk": 18.0,
+    "pir": 232.0,
+    "pts": 201.0,
+    "reb": 79.0,
+    "stl": 4.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 62.0,
    "fg3_pct": 0.0,
    "ft_pct": 76.4,
@@ -51,10 +139,68 @@
     "stl": 5.0,
     "tov": 29.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.3,
+   "ft_pct": 74.1,
+   "games": 29,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 345.8,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.7,
+    "pir": 11.9,
+    "pts": 10.6,
+    "reb": 5.2,
+    "stl": 1.1,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.2,
+    "minutes": 11.9,
+    "pir": 3.9,
+    "pts": 3.5,
+    "reb": 1.7,
+    "stl": 0.4,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "totals": {
+    "ast": 10.0,
+    "blk": 7.0,
+    "pir": 114.0,
+    "pts": 102.0,
+    "reb": 50.0,
+    "stl": 11.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "Bahcesehir College Istanbul",
- "team_id": "BAH",
- "valuation": null,
- "valuation_history": []
+ "team": "Hapoel Shlomo Tel Aviv",
+ "team_id": "HTA",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 872846,
+  "low": 606554,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 739700
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 872846,
+   "low": 606554,
+   "model_version": "1.0",
+   "value_eur": 739700
+  }
+ ]
 }

@@ -9,6 +9,82 @@
  "position": "Center",
  "seasons": [
   {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 0.8,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.8,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.3,
+   "ft_pct": 46.2,
+   "games": 17,
+   "games_started": 16,
+   "label": "2023-24",
+   "minutes": 314.2,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.7,
+    "pir": 27.6,
+    "pts": 18.8,
+    "reb": 11.5,
+    "stl": 3.2,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "minutes": 18.5,
+    "pir": 14.2,
+    "pts": 9.6,
+    "reb": 5.9,
+    "stl": 1.6,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 36.0,
+    "blk": 6.0,
+    "pir": 241.0,
+    "pts": 164.0,
+    "reb": 100.0,
+    "stl": 28.0,
+    "tov": 29.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 50.0,
    "ft_pct": 100.0,

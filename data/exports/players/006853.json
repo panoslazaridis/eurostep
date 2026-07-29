@@ -51,10 +51,69 @@
     "stl": 9.0,
     "tov": 18.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.4,
+   "fg3_pct": 38.9,
+   "ft_pct": 80.0,
+   "games": 18,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 405.3,
+   "per36": {
+    "ast": 4.7,
+    "blk": 0.4,
+    "pir": 16.3,
+    "pts": 16.2,
+    "reb": 6.0,
+    "stl": 0.6,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.2,
+    "minutes": 22.5,
+    "pir": 10.2,
+    "pts": 10.1,
+    "reb": 3.8,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 53.0,
+    "blk": 4.0,
+    "pir": 184.0,
+    "pts": 182.0,
+    "reb": 68.0,
+    "stl": 7.0,
+    "tov": 29.0
+   }
   }
  ],
- "team": "Wolves Twinsbet Vilnius",
- "team_id": "WOL",
- "valuation": null,
- "valuation_history": []
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 746174,
+  "low": 518527,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 632351
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 746174,
+   "low": 518527,
+   "model_version": "1.0",
+   "value_eur": 632351
+  }
+ ]
 }

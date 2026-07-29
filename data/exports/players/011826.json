@@ -1,0 +1,104 @@
+{
+ "birth_date": "1997-08-11",
+ "country": "United States of America",
+ "height_cm": 188,
+ "id": "011826",
+ "movements": [],
+ "name": "GUY, KYLE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.1,
+   "fg3_pct": 32.1,
+   "ft_pct": 83.3,
+   "games": 21,
+   "games_started": 9,
+   "label": "2022-23",
+   "minutes": 466.6,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.2,
+    "pir": 15.2,
+    "pts": 19.1,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.1,
+    "minutes": 22.2,
+    "pir": 9.4,
+    "pts": 11.8,
+    "reb": 1.7,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 55.0,
+    "blk": 2.0,
+    "pir": 197.0,
+    "pts": 247.0,
+    "reb": 36.0,
+    "stl": 11.0,
+    "tov": 31.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 71.4,
+   "fg3_pct": 31.6,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 85.2,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.4,
+    "pir": 8.0,
+    "pts": 13.5,
+    "reb": 3.0,
+    "stl": 0.8,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 10.6,
+    "pir": 2.4,
+    "pts": 4.0,
+    "reb": 0.9,
+    "stl": 0.2,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 19.0,
+    "pts": 32.0,
+    "reb": 7.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,74 @@
+{
+ "birth_date": "2001-10-11",
+ "country": "Nigeria",
+ "height_cm": 211,
+ "id": "014121",
+ "movements": [],
+ "name": "OMORUYI, CLIFFORD",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 16.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 6.7,
+    "pts": 4.5,
+    "reb": 11.2,
+    "stl": 0.0,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 5.4,
+    "pir": 1.0,
+    "pts": 0.7,
+    "reb": 1.7,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 828500,
+  "low": 575737,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 702119
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 828500,
+   "low": 575737,
+   "model_version": "1.0",
+   "value_eur": 702119
+  }
+ ]
+}

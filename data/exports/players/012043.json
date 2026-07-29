@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-09-01",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "012043",
+ "movements": [],
+ "name": "MOBLEY, MATTHEW",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 25.0,
+   "fg3_pct": 44.4,
+   "ft_pct": 75.0,
+   "games": 3,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 78.3,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.5,
+    "pir": 12.9,
+    "pts": 17.0,
+    "reb": 5.1,
+    "stl": 0.5,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.3,
+    "minutes": 26.1,
+    "pir": 9.3,
+    "pts": 12.3,
+    "reb": 3.7,
+    "stl": 0.3,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 8.0,
+    "blk": 1.0,
+    "pir": 28.0,
+    "pts": 37.0,
+    "reb": 11.0,
+    "stl": 1.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
+ "valuation": null,
+ "valuation_history": []
+}

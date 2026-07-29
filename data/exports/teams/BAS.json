@@ -1,15 +1,22 @@
 {
  "id": "BAS",
  "movements": [],
- "name": "Baskonia Vitoria-Gasteiz",
+ "name": "Kosner Baskonia Vitoria-Gasteiz",
  "roster": [
   {
-   "birth_date": "1995-09-01",
-   "country": "Serbia",
-   "id": "004058",
-   "name": "JARAMAZ, OGNJEN",
-   "position": "Guard",
-   "valuation": null
+   "birth_date": "1998-02-05",
+   "country": "Latvia",
+   "id": "005713",
+   "name": "KURUCS, RODIONS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 928179,
+    "low": 645006,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 786593
+   }
   },
   {
    "birth_date": "1998-01-17",
@@ -17,15 +24,14 @@
    "id": "007230",
    "name": "SEDEKERSKIS, TADAS",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2000-01-09",
-   "country": "Croatia",
-   "id": "007579",
-   "name": "SAMANIC, LUKA",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1986835,
+    "low": 1380682,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1683759
+   }
   },
   {
    "birth_date": "2002-01-15",
@@ -33,47 +39,29 @@
    "id": "008072",
    "name": "DIOP, KHALIFA",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 756652,
+    "low": 525809,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 641231
+   }
   },
   {
-   "birth_date": "1999-03-31",
-   "country": "Estonia",
-   "id": "008850",
-   "name": "RAIESTE, SANDER",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2002-04-13",
-   "country": "Russian Federation",
-   "id": "010784",
-   "name": "SAVKOV, PAVEL",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2003-01-01",
-   "country": "Spain",
-   "id": "010788",
-   "name": "QUEREJETA, JOSEBA",
+   "birth_date": "2003-01-10",
+   "country": "Italy",
+   "id": "008173",
+   "name": "SPAGNOLO, MATTEO",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2001-06-27",
-   "country": "Greece",
-   "id": "011085",
-   "name": "ROGKAVOPOULOS, NIKOLAOS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-08-07",
-   "country": "United States of America",
-   "id": "011196",
-   "name": "HALL, DONTA",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 892845,
+    "low": 620452,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 756649
+   }
   },
   {
    "birth_date": "1999-03-03",
@@ -81,52 +69,89 @@
    "id": "011948",
    "name": "HOWARD, MARKUS",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1053917,
+    "low": 732383,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 893150
+   }
   },
   {
-   "birth_date": "2004-03-19",
-   "country": "Senegal",
-   "id": "012058",
-   "name": "NDIAYE, OUSMANE",
-   "position": "Center",
-   "valuation": null
+   "birth_date": "1999-07-28",
+   "country": "United States of America",
+   "id": "012700",
+   "name": "STEWART, DJ",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1175224,
+    "low": 816681,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 995953
+   }
   },
   {
-   "birth_date": "1995-05-09",
+   "birth_date": "2002-01-07",
    "country": "France",
-   "id": "012080",
-   "name": "LUWAWU-CABARROT, TIMOTHE",
+   "id": "014026",
+   "name": "FRISCH, CLEMENT",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 488971,
+    "low": 339794,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 414383
+   }
   },
   {
-   "birth_date": "1995-12-24",
-   "country": "Nigeria",
-   "id": "012201",
-   "name": "MONEKE, CHIMA",
-   "position": "Center",
-   "valuation": null
+   "birth_date": "2008-11-16",
+   "country": "Slovenia",
+   "id": "014107",
+   "name": "JOKSIMOVIC, STEFAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 209510,
+    "low": 145591,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 177551
+   }
   },
   {
-   "birth_date": "1997-09-15",
+   "birth_date": "1997-07-04",
    "country": "United States of America",
-   "id": "012597",
-   "name": "BALDWIN, KAMAR",
+   "id": "014152",
+   "name": "SIMMONS, KOBI",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-06-12",
-   "country": "United States of America",
-   "id": "013367",
-   "name": "FORREST, TRENT",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1896196,
+    "low": 1317695,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1606946
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
  "short_code": "Baskonia"
 }

@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-12-17",
+ "country": "United States of America",
+ "height_cm": 196,
+ "id": "013922",
+ "movements": [],
+ "name": "DEVOE, MICHAEL JADEN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.9,
+   "fg3_pct": 33.3,
+   "ft_pct": 79.1,
+   "games": 20,
+   "games_started": 13,
+   "label": "2025-26",
+   "minutes": 406.5,
+   "per36": {
+    "ast": 6.1,
+    "blk": 0.0,
+    "pir": 18.4,
+    "pts": 15.9,
+    "reb": 4.3,
+    "stl": 1.2,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "minutes": 20.3,
+    "pir": 10.4,
+    "pts": 9.0,
+    "reb": 2.5,
+    "stl": 0.7,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 69.0,
+    "blk": 0.0,
+    "pir": 208.0,
+    "pts": 180.0,
+    "reb": 49.0,
+    "stl": 13.0,
+    "tov": 30.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 890909,
+  "low": 619106,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 755008
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 890909,
+   "low": 619106,
+   "model_version": "1.0",
+   "value_eur": 755008
+  }
+ ]
+}

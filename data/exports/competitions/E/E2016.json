@@ -1,0 +1,514 @@
+{
+ "competition": "E",
+ "label": "2016-17",
+ "leaders": {
+  "ast": [
+   {
+    "games": 29,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "CSKA Moscow",
+    "team_id": "CSK",
+    "value": 6.8
+   },
+   {
+    "games": 33,
+    "player": "SPANOULIS, VASSILIS",
+    "player_id": "JUO",
+    "team": "Olympiacos Piraeus",
+    "team_id": "OLY",
+    "value": 6.1
+   },
+   {
+    "games": 33,
+    "player": "LLULL, SERGIO",
+    "player_id": "TGB",
+    "team": "Real Madrid",
+    "team_id": "MAD",
+    "value": 5.9
+   },
+   {
+    "games": 25,
+    "player": "COLOM, QUINO",
+    "player_id": "006533",
+    "team": "UNICS Kazan",
+    "team_id": "UNK",
+    "value": 5.7
+   },
+   {
+    "games": 33,
+    "player": "LARKIN, SHANE",
+    "player_id": "007200",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 5.7
+   },
+   {
+    "games": 35,
+    "player": "HEURTEL, THOMAS",
+    "player_id": "KLT",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 5.6
+   },
+   {
+    "games": 23,
+    "player": "JOVIC, STEFAN",
+    "player_id": "004863",
+    "team": "Crvena Zvezda mts Belgrade",
+    "team_id": "RED",
+    "value": 5.6
+   },
+   {
+    "games": 30,
+    "player": "GULER, SINAN",
+    "player_id": "000494",
+    "team": "Galatasaray Doga Sigorta Istanbul",
+    "team_id": "GAL",
+    "value": 5.6
+   },
+   {
+    "games": 33,
+    "player": "CALATHES, NICK",
+    "player_id": "001932",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 5.5
+   },
+   {
+    "games": 30,
+    "player": "WESTERMANN, LEO",
+    "player_id": "002543",
+    "team": "Zalgiris Kaunas",
+    "team_id": "ZAL",
+    "value": 5.5
+   }
+  ],
+  "pir": [
+   {
+    "games": 28,
+    "player": "LANGFORD, KEITH",
+    "player_id": "001887",
+    "team": "UNICS Kazan",
+    "team_id": "UNK",
+    "value": 21.8
+   },
+   {
+    "games": 28,
+    "player": "DE COLO, NANDO",
+    "player_id": "002100",
+    "team": "CSKA Moscow",
+    "team_id": "CSK",
+    "value": 20.8
+   },
+   {
+    "games": 31,
+    "player": "UDOH, EKPE",
+    "player_id": "006503",
+    "team": "Fenerbahce Istanbul",
+    "team_id": "ULK",
+    "value": 20.7
+   },
+   {
+    "games": 34,
+    "player": "WANAMAKER, BRAD",
+    "player_id": "005838",
+    "team": "Darussafaka Tekfen Istanbul",
+    "team_id": "DAR",
+    "value": 17.6
+   },
+   {
+    "games": 29,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "CSKA Moscow",
+    "team_id": "CSK",
+    "value": 17.1
+   },
+   {
+    "games": 30,
+    "player": "MELLI, NICOLO",
+    "player_id": "002849",
+    "team": "Brose Bamberg",
+    "team_id": "BAM",
+    "value": 16.9
+   },
+   {
+    "games": 33,
+    "player": "LLULL, SERGIO",
+    "player_id": "TGB",
+    "team": "Real Madrid",
+    "team_id": "MAD",
+    "value": 16.8
+   },
+   {
+    "games": 30,
+    "player": "JANKUNAS, PAULIUS",
+    "player_id": "BWI",
+    "team": "Zalgiris Kaunas",
+    "team_id": "ZAL",
+    "value": 16.8
+   },
+   {
+    "games": 22,
+    "player": "BOGDANOVIC, BOGDAN",
+    "player_id": "002821",
+    "team": "Fenerbahce Istanbul",
+    "team_id": "ULK",
+    "value": 16.7
+   },
+   {
+    "games": 20,
+    "player": "GOUDELOCK, ANDREW",
+    "player_id": "004903",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 16.1
+   }
+  ],
+  "pts": [
+   {
+    "games": 28,
+    "player": "LANGFORD, KEITH",
+    "player_id": "001887",
+    "team": "UNICS Kazan",
+    "team_id": "UNK",
+    "value": 21.8
+   },
+   {
+    "games": 28,
+    "player": "DE COLO, NANDO",
+    "player_id": "002100",
+    "team": "CSKA Moscow",
+    "team_id": "CSK",
+    "value": 19.1
+   },
+   {
+    "games": 20,
+    "player": "GOUDELOCK, ANDREW",
+    "player_id": "004903",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 17.2
+   },
+   {
+    "games": 34,
+    "player": "WANAMAKER, BRAD",
+    "player_id": "005838",
+    "team": "Darussafaka Tekfen Istanbul",
+    "team_id": "DAR",
+    "value": 16.7
+   },
+   {
+    "games": 33,
+    "player": "LLULL, SERGIO",
+    "player_id": "TGB",
+    "team": "Real Madrid",
+    "team_id": "MAD",
+    "value": 16.5
+   },
+   {
+    "games": 29,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "CSKA Moscow",
+    "team_id": "CSK",
+    "value": 16.1
+   },
+   {
+    "games": 22,
+    "player": "BOGDANOVIC, BOGDAN",
+    "player_id": "002821",
+    "team": "Fenerbahce Istanbul",
+    "team_id": "ULK",
+    "value": 14.6
+   },
+   {
+    "games": 25,
+    "player": "JAMES, MIKE",
+    "player_id": "005985",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 13.1
+   },
+   {
+    "games": 33,
+    "player": "LARKIN, SHANE",
+    "player_id": "007200",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 13.1
+   },
+   {
+    "games": 34,
+    "player": "CLYBURN, WILL",
+    "player_id": "004888",
+    "team": "Darussafaka Tekfen Istanbul",
+    "team_id": "DAR",
+    "value": 13.0
+   }
+  ],
+  "reb": [
+   {
+    "games": 31,
+    "player": "UDOH, EKPE",
+    "player_id": "006503",
+    "team": "Fenerbahce Istanbul",
+    "team_id": "ULK",
+    "value": 7.8
+   },
+   {
+    "games": 30,
+    "player": "MELLI, NICOLO",
+    "player_id": "002849",
+    "team": "Brose Bamberg",
+    "team_id": "BAM",
+    "value": 7.4
+   },
+   {
+    "games": 35,
+    "player": "HONEYCUTT, TYLER",
+    "player_id": "005800",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 7.3
+   },
+   {
+    "games": 33,
+    "player": "VOIGTMANN, JOHANNES",
+    "player_id": "007201",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 7.0
+   },
+   {
+    "games": 30,
+    "player": "KUZMIC, OGNJEN",
+    "player_id": "003479",
+    "team": "Crvena Zvezda mts Belgrade",
+    "team_id": "RED",
+    "value": 7.0
+   },
+   {
+    "games": 20,
+    "player": "ZIZIC, ANTE",
+    "player_id": "004554",
+    "team": "Darussafaka Tekfen Istanbul",
+    "team_id": "DAR",
+    "value": 6.7
+   },
+   {
+    "games": 6,
+    "player": "SIMPSON, DIAMON",
+    "player_id": "007765",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 6.7
+   },
+   {
+    "games": 17,
+    "player": "DORSEY, JOEY",
+    "player_id": "003508",
+    "team": "FC Barcelona",
+    "team_id": "BAR",
+    "value": 6.3
+   },
+   {
+    "games": 35,
+    "player": "DUNSTON, BRYANT",
+    "player_id": "003048",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 6.2
+   },
+   {
+    "games": 30,
+    "player": "JANKUNAS, PAULIUS",
+    "player_id": "BWI",
+    "team": "Zalgiris Kaunas",
+    "team_id": "ZAL",
+    "value": 6.1
+   }
+  ]
+ },
+ "season_id": "E2016",
+ "standings": [
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 7,
+   "points_against": 2353,
+   "points_for": 2585,
+   "position": 1,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "wins": 23
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 8,
+   "points_against": 2355,
+   "points_for": 2608,
+   "position": 2,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "wins": 22
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 11,
+   "points_against": 2221,
+   "points_for": 2330,
+   "position": 3,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "wins": 19
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 11,
+   "points_against": 2187,
+   "points_for": 2263,
+   "position": 4,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "wins": 19
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 12,
+   "points_against": 2233,
+   "points_for": 2256,
+   "position": 5,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "wins": 18
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 13,
+   "points_against": 2467,
+   "points_for": 2472,
+   "position": 6,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "wins": 17
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 13,
+   "points_against": 2376,
+   "points_for": 2445,
+   "position": 7,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "wins": 17
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2353,
+   "points_for": 2358,
+   "position": 8,
+   "team": "Darussafaka Tekfen Istanbul",
+   "team_id": "DAR",
+   "wins": 16
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2196,
+   "points_for": 2203,
+   "position": 9,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "wins": 16
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 16,
+   "points_against": 2391,
+   "points_for": 2350,
+   "position": 10,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "wins": 14
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 18,
+   "points_against": 2232,
+   "points_for": 2134,
+   "position": 11,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "wins": 12
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 19,
+   "points_against": 2475,
+   "points_for": 2345,
+   "position": 12,
+   "team": "Galatasaray Doga Sigorta Istanbul",
+   "team_id": "GAL",
+   "wins": 11
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 20,
+   "points_against": 2404,
+   "points_for": 2369,
+   "position": 13,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "wins": 10
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 20,
+   "points_against": 2493,
+   "points_for": 2333,
+   "position": 14,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "wins": 10
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 22,
+   "points_against": 2408,
+   "points_for": 2288,
+   "position": 15,
+   "team": "UNICS Kazan",
+   "team_id": "UNK",
+   "wins": 8
+  },
+  {
+   "games": 30,
+   "group": "Regular Season",
+   "losses": 22,
+   "points_against": 2606,
+   "points_for": 2411,
+   "position": 16,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "wins": 8
+  }
+ ],
+ "standings_round": 30
+}

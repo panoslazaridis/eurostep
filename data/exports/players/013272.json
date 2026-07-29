@@ -51,10 +51,69 @@
     "stl": 16.0,
     "tov": 56.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 53.3,
+   "fg3_pct": 45.1,
+   "ft_pct": 77.8,
+   "games": 19,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 443.9,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.5,
+    "pir": 18.7,
+    "pts": 14.4,
+    "reb": 7.9,
+    "stl": 1.1,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.3,
+    "minutes": 23.4,
+    "pir": 12.1,
+    "pts": 9.3,
+    "reb": 5.1,
+    "stl": 0.7,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 45.0,
+    "blk": 6.0,
+    "pir": 230.0,
+    "pts": 177.0,
+    "reb": 97.0,
+    "stl": 14.0,
+    "tov": 21.0
+   }
   }
  ],
- "team": "Dolomiti Energia Trento",
- "team_id": "TRN",
- "valuation": null,
- "valuation_history": []
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1106149,
+  "low": 768680,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 937415
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1106149,
+   "low": 768680,
+   "model_version": "1.0",
+   "value_eur": 937415
+  }
+ ]
 }

@@ -1,0 +1,73 @@
+{
+ "birth_date": "2008-09-24",
+ "country": "Slovenia",
+ "height_cm": 196,
+ "id": "013858",
+ "movements": [],
+ "name": "CIPERLE, MAKS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 2.6,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -13.6,
+    "pts": 0.0,
+    "reb": 13.6,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.6,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 245607,
+  "low": 170676,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 208142
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 245607,
+   "low": 170676,
+   "model_version": "1.0",
+   "value_eur": 208142
+  }
+ ]
+}

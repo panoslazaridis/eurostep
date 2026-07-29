@@ -1,0 +1,104 @@
+{
+ "birth_date": "1999-08-30",
+ "country": "Serbia",
+ "height_cm": 194,
+ "id": "006985",
+ "movements": [],
+ "name": "USKOKOVIC, ALEKSA",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 52.5,
+   "fg3_pct": 35.7,
+   "ft_pct": 80.0,
+   "games": 16,
+   "games_started": 7,
+   "label": "2020-21",
+   "minutes": 220.6,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.0,
+    "pir": 10.0,
+    "pts": 11.3,
+    "reb": 3.9,
+    "stl": 0.8,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.0,
+    "minutes": 13.8,
+    "pir": 3.8,
+    "pts": 4.3,
+    "reb": 1.5,
+    "stl": 0.3,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 33.0,
+    "blk": 0.0,
+    "pir": 61.0,
+    "pts": 69.0,
+    "reb": 24.0,
+    "stl": 5.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 25.0,
+   "ft_pct": 100.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 64.7,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 7.8,
+    "pts": 6.1,
+    "reb": 5.0,
+    "stl": 1.7,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 10.8,
+    "pir": 2.3,
+    "pts": 1.8,
+    "reb": 1.5,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 9.0,
+    "blk": 0.0,
+    "pir": 14.0,
+    "pts": 11.0,
+    "reb": 9.0,
+    "stl": 3.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": null,
+ "valuation_history": []
+}

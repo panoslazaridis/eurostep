@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-11-17",
+ "country": "Croatia",
+ "height_cm": 211,
+ "id": "004549",
+ "movements": [],
+ "name": "BENDER, DRAGAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.5,
+   "fg3_pct": 34.5,
+   "ft_pct": 75.6,
+   "games": 34,
+   "games_started": 16,
+   "label": "2020-21",
+   "minutes": 650.2,
+   "per36": {
+    "ast": 1.4,
+    "blk": 1.0,
+    "pir": 12.6,
+    "pts": 12.5,
+    "reb": 7.1,
+    "stl": 0.8,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.5,
+    "minutes": 19.1,
+    "pir": 6.7,
+    "pts": 6.6,
+    "reb": 3.8,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 25.0,
+    "blk": 18.0,
+    "pir": 227.0,
+    "pts": 225.0,
+    "reb": 129.0,
+    "stl": 15.0,
+    "tov": 37.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

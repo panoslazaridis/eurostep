@@ -6,8 +6,316 @@
  "movements": [],
  "name": "MARINKOVIC, VANJA",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.8,
+   "fg3_pct": 40.0,
+   "ft_pct": 92.3,
+   "games": 8,
+   "games_started": 8,
+   "label": "2017-18",
+   "minutes": 227.7,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.8,
+    "pir": 12.2,
+    "pts": 15.8,
+    "reb": 4.6,
+    "stl": 0.3,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.6,
+    "minutes": 28.5,
+    "pir": 9.6,
+    "pts": 12.5,
+    "reb": 3.6,
+    "stl": 0.2,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 11.0,
+    "blk": 5.0,
+    "pir": 77.0,
+    "pts": 100.0,
+    "reb": 29.0,
+    "stl": 2.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 43.5,
+   "fg3_pct": 35.6,
+   "ft_pct": 72.7,
+   "games": 16,
+   "games_started": 15,
+   "label": "2018-19",
+   "minutes": 466.1,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.2,
+    "pir": 9.9,
+    "pts": 15.4,
+    "reb": 2.8,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.1,
+    "minutes": 29.1,
+    "pir": 8.0,
+    "pts": 12.4,
+    "reb": 2.2,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 37.0,
+    "blk": 2.0,
+    "pir": 128.0,
+    "pts": 199.0,
+    "reb": 36.0,
+    "stl": 7.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.4,
+   "fg3_pct": 32.9,
+   "ft_pct": 83.3,
+   "games": 27,
+   "games_started": 11,
+   "label": "2019-20",
+   "minutes": 402.0,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 9.4,
+    "pts": 15.3,
+    "reb": 2.5,
+    "stl": 1.0,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 14.9,
+    "pir": 3.9,
+    "pts": 6.3,
+    "reb": 1.0,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 105.0,
+    "pts": 171.0,
+    "reb": 28.0,
+    "stl": 11.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.8,
+   "fg3_pct": 36.2,
+   "ft_pct": 85.7,
+   "games": 15,
+   "games_started": 8,
+   "label": "2020-21",
+   "minutes": 217.4,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 7.1,
+    "pts": 15.7,
+    "reb": 3.1,
+    "stl": 0.5,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 14.5,
+    "pir": 2.9,
+    "pts": 6.3,
+    "reb": 1.3,
+    "stl": 0.2,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 9.0,
+    "blk": 0.0,
+    "pir": 43.0,
+    "pts": 95.0,
+    "reb": 19.0,
+    "stl": 3.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 39.1,
+   "fg3_pct": 32.9,
+   "ft_pct": 100.0,
+   "games": 26,
+   "games_started": 5,
+   "label": "2021-22",
+   "minutes": 346.8,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.0,
+    "pir": 4.5,
+    "pts": 9.2,
+    "reb": 2.4,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 13.3,
+    "pir": 1.7,
+    "pts": 3.4,
+    "reb": 0.9,
+    "stl": 0.2,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 15.0,
+    "blk": 0.0,
+    "pir": 43.0,
+    "pts": 89.0,
+    "reb": 23.0,
+    "stl": 5.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.6,
+   "fg3_pct": 40.3,
+   "ft_pct": 81.0,
+   "games": 34,
+   "games_started": 16,
+   "label": "2022-23",
+   "minutes": 675.3,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "pir": 11.6,
+    "pts": 16.4,
+    "reb": 2.8,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 19.9,
+    "pir": 6.4,
+    "pts": 9.1,
+    "reb": 1.6,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 38.0,
+    "blk": 1.0,
+    "pir": 218.0,
+    "pts": 308.0,
+    "reb": 53.0,
+    "stl": 17.0,
+    "tov": 21.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.9,
+   "fg3_pct": 38.4,
+   "ft_pct": 80.6,
+   "games": 37,
+   "games_started": 28,
+   "label": "2023-24",
+   "minutes": 955.6,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.0,
+    "pir": 12.1,
+    "pts": 15.3,
+    "reb": 3.4,
+    "stl": 0.5,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 25.8,
+    "pir": 8.7,
+    "pts": 11.0,
+    "reb": 2.5,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 57.0,
+    "blk": 1.0,
+    "pir": 321.0,
+    "pts": 406.0,
+    "reb": 91.0,
+    "stl": 12.0,
+    "tov": 36.0
+   }
+  },
   {
    "competition": "E",
    "fg2_pct": 57.4,
@@ -40,7 +348,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Partizan Mozzart Bet Belgrade",
+   "team": "Partizan NIS Belgrade",
    "team_id": "PAR",
    "totals": {
     "ast": 25.0,
@@ -51,10 +359,69 @@
     "stl": 12.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.9,
+   "fg3_pct": 33.3,
+   "ft_pct": 77.8,
+   "games": 19,
+   "games_started": 10,
+   "label": "2025-26",
+   "minutes": 389.4,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.1,
+    "pir": 7.3,
+    "pts": 10.4,
+    "reb": 2.9,
+    "stl": 0.9,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 20.5,
+    "pir": 4.2,
+    "pts": 5.9,
+    "reb": 1.6,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 15.0,
+    "blk": 1.0,
+    "pir": 79.0,
+    "pts": 113.0,
+    "reb": 31.0,
+    "stl": 10.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Partizan Mozzart Bet Belgrade",
+ "team": "Partizan NIS Belgrade",
  "team_id": "PAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 619272,
+  "low": 430341,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 524807
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 619272,
+   "low": 430341,
+   "model_version": "1.0",
+   "value_eur": 524807
+  }
+ ]
 }

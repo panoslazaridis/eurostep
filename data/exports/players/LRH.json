@@ -1,0 +1,104 @@
+{
+ "birth_date": "1989-07-13",
+ "country": "Greece",
+ "height_cm": 206,
+ "id": "LRH",
+ "movements": [],
+ "name": "GIANNOPOULOS, CHARIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.2,
+   "fg3_pct": 37.9,
+   "ft_pct": 91.7,
+   "games": 5,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 149.9,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "pir": 13.5,
+    "pts": 14.9,
+    "reb": 3.8,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "minutes": 30.0,
+    "pir": 11.2,
+    "pts": 12.4,
+    "reb": 3.2,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 56.0,
+    "pts": 62.0,
+    "reb": 16.0,
+    "stl": 3.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.5,
+   "fg3_pct": 23.8,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 123.4,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 7.3,
+    "pts": 8.5,
+    "reb": 5.0,
+    "stl": 0.9,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 17.6,
+    "pir": 3.6,
+    "pts": 4.1,
+    "reb": 2.4,
+    "stl": 0.4,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": 25.0,
+    "pts": 29.0,
+    "reb": 17.0,
+    "stl": 3.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Promitheas Patras",
+ "team_id": "PAT",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,75 @@
+{
+ "birth_date": "1992-12-04",
+ "country": "United States of America",
+ "height_cm": 190,
+ "id": "014167",
+ "movements": [],
+ "name": "DESHIELDS, KERON",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 45.5,
+   "fg3_pct": 46.2,
+   "ft_pct": 83.3,
+   "games": 3,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 59.3,
+   "per36": {
+    "ast": 6.1,
+    "blk": 0.0,
+    "pir": 24.3,
+    "pts": 26.1,
+    "reb": 3.6,
+    "stl": 1.2,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "minutes": 19.8,
+    "pir": 13.3,
+    "pts": 14.3,
+    "reb": 2.0,
+    "stl": 0.7,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panionios Cosmorama Travel Athens",
+   "team_id": "NIO",
+   "totals": {
+    "ast": 10.0,
+    "blk": 0.0,
+    "pir": 40.0,
+    "pts": 43.0,
+    "reb": 6.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Panionios Cosmorama Travel Athens",
+ "team_id": "NIO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 299871,
+  "low": 208384,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 254128
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 299871,
+   "low": 208384,
+   "model_version": "1.0",
+   "value_eur": 254128
+  }
+ ]
+}

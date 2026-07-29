@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 39.8,
+   "ft_pct": 84.2,
+   "games": 20,
+   "games_started": 17,
+   "label": "2021-22",
+   "minutes": 574.1,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.1,
+    "pir": 18.4,
+    "pts": 17.6,
+    "reb": 3.3,
+    "stl": 0.9,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 4.2,
+    "blk": 0.1,
+    "minutes": 28.7,
+    "pir": 14.7,
+    "pts": 14.1,
+    "reb": 2.6,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Frutti Extra Bursaspor",
+   "team_id": "BBU",
+   "totals": {
+    "ast": 83.0,
+    "blk": 2.0,
+    "pir": 293.0,
+    "pts": 281.0,
+    "reb": 52.0,
+    "stl": 15.0,
+    "tov": 46.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 41.7,
+   "fg3_pct": 62.5,
+   "ft_pct": 88.9,
+   "games": 4,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 79.1,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "pir": 14.6,
+    "pts": 15.0,
+    "reb": 2.7,
+    "stl": 1.4,
+    "tov": 4.6
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.0,
+    "minutes": 19.8,
+    "pir": 8.0,
+    "pts": 8.2,
+    "reb": 1.5,
+    "stl": 0.8,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": 32.0,
+    "pts": 33.0,
+    "reb": 6.0,
+    "stl": 3.0,
+    "tov": 10.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 41.7,
+   "fg3_pct": 36.8,
+   "ft_pct": 98.4,
+   "games": 16,
+   "games_started": 13,
+   "label": "2023-24",
+   "minutes": 421.9,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.2,
+    "pir": 20.1,
+    "pts": 19.9,
+    "reb": 2.7,
+    "stl": 1.9,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 3.8,
+    "blk": 0.1,
+    "minutes": 26.4,
+    "pir": 14.8,
+    "pts": 14.6,
+    "reb": 2.0,
+    "stl": 1.4,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 61.0,
+    "blk": 2.0,
+    "pir": 236.0,
+    "pts": 233.0,
+    "reb": 32.0,
+    "stl": 22.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 44.4,
    "fg3_pct": 33.7,
    "ft_pct": 86.5,

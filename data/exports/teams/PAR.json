@@ -1,31 +1,60 @@
 {
  "id": "PAR",
  "movements": [],
- "name": "Partizan Mozzart Bet Belgrade",
+ "name": "Partizan NIS Belgrade",
  "roster": [
+  {
+   "birth_date": "1991-09-30",
+   "country": "France",
+   "id": "004194",
+   "name": "LAUVERGNE, JOFFREY",
+   "position": "Center",
+   "valuation": null
+  },
   {
    "birth_date": "1997-01-09",
    "country": "Serbia",
    "id": "004761",
    "name": "MARINKOVIC, VANJA",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-07-28",
-   "country": "France",
-   "id": "006591",
-   "name": "NTILIKINA, FRANK",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 619272,
+    "low": 430341,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 524807
+   }
   },
   {
-   "birth_date": "1999-11-08",
-   "country": "Germany",
-   "id": "006760",
-   "name": "BONGA, ISAAC",
-   "position": "Forward",
-   "valuation": null
+   "birth_date": "1997-10-21",
+   "country": "Serbia",
+   "id": "005637",
+   "name": "TANASKOVIC, NIKOLA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1108602,
+    "low": 770385,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 939494
+   }
+  },
+  {
+   "birth_date": "1999-11-09",
+   "country": "Italy",
+   "id": "006739",
+   "name": "PAJOLA, ALESSANDRO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 851154,
+    "low": 591479,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 721317
+   }
   },
   {
    "birth_date": "2001-06-14",
@@ -33,7 +62,14 @@
    "id": "007632",
    "name": "NAKIC, MARIO",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 464014,
+    "low": 322451,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 393233
+   }
   },
   {
    "birth_date": "2000-01-20",
@@ -41,55 +77,74 @@
    "id": "007736",
    "name": "LAKIC, ARIJAN",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 245971,
+    "low": 170929,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 208450
+   }
   },
   {
-   "birth_date": "1991-07-25",
-   "country": "United States of America",
-   "id": "007870",
-   "name": "DAVIES, BRANDON",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2001-12-26",
-   "country": "Serbia",
-   "id": "008232",
-   "name": "POKUSEVSKI, ALEKSEJ",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1994-12-04",
-   "country": "Denmark",
-   "id": "010781",
-   "name": "LUNDBERG, IFFE",
+   "birth_date": "1995-08-11",
+   "country": "Italy",
+   "id": "007947",
+   "name": "VILDOZA, LUCA",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 957926,
+    "low": 665677,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 811802
+   }
   },
   {
-   "birth_date": "2000-05-01",
-   "country": "Serbia",
-   "id": "011050",
-   "name": "KOPRIVICA, BALSA",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-08-11",
-   "country": "Canada",
-   "id": "011836",
-   "name": "MIKE, ISIAHA",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-05-03",
+   "birth_date": "1995-06-21",
    "country": "United States of America",
-   "id": "011981",
-   "name": "JONES, TYRIQUE",
+   "id": "009664",
+   "name": "WILLIS, DEREK",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 788451,
+    "low": 547906,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 668179
+   }
+  },
+  {
+   "birth_date": "1994-07-23",
+   "country": "Nigeria",
+   "id": "009733",
+   "name": "JEKIRI, TONYE",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1331606,
+    "low": 925353,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1128480
+   }
+  },
+  {
+   "birth_date": "1997-03-05",
+   "country": "United States of America",
+   "id": "010390",
+   "name": "HAYES, KEVARRIUS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1266777,
+    "low": 880302,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1073540
+   }
   },
   {
    "birth_date": "2006-08-24",
@@ -97,15 +152,29 @@
    "id": "012167",
    "name": "BOSNJAKOVIC, MITAR",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 496081,
+    "low": 344734,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 420408
+   }
   },
   {
-   "birth_date": "1995-02-10",
-   "country": "United States of America",
-   "id": "012720",
-   "name": "BROWN, STERLING",
+   "birth_date": "2008-03-06",
+   "country": "Serbia",
+   "id": "012943",
+   "name": "MIJAILOVIC, UROS",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 332621,
+    "low": 231144,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 281883
+   }
   },
   {
    "birth_date": "1997-12-23",
@@ -113,20 +182,43 @@
    "id": "013369",
    "name": "JONES, CARLIK",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3875515,
+    "low": 2693154,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 3284335
+   }
   },
   {
-   "birth_date": "2000-03-24",
+   "birth_date": "1997-07-09",
    "country": "United States of America",
-   "id": "013370",
-   "name": "WASHINGTON, DUANE",
-   "position": "Guard",
-   "valuation": null
+   "id": "014009",
+   "name": "STEVENS, LAMAR",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1119535,
+    "low": 777982,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 948759
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026",
+  "U2017",
+  "U2018",
+  "U2019",
+  "U2020",
+  "U2021"
  ],
- "short_code": "Partizan"
+ "short_code": "Partizan NIS Belgrade"
 }

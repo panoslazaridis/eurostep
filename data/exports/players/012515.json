@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 16.7,
+   "fg3_pct": 50.0,
+   "ft_pct": 100.0,
+   "games": 6,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 59.9,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.6,
+    "pir": 1.8,
+    "pts": 4.2,
+    "reb": 4.2,
+    "stl": 1.8,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 10.0,
+    "pir": 0.5,
+    "pts": 1.2,
+    "reb": 1.2,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 3.0,
+    "pts": 7.0,
+    "reb": 7.0,
+    "stl": 3.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 53.3,
    "fg3_pct": 38.1,
    "ft_pct": 73.3,
@@ -51,10 +95,69 @@
     "stl": 22.0,
     "tov": 1.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 68.0,
+   "fg3_pct": 45.8,
+   "ft_pct": 62.5,
+   "games": 36,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 276.8,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.4,
+    "pir": 15.3,
+    "pts": 9.4,
+    "reb": 8.3,
+    "stl": 1.8,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 7.7,
+    "pir": 3.3,
+    "pts": 2.0,
+    "reb": 1.8,
+    "stl": 0.4,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 14.0,
+    "blk": 3.0,
+    "pir": 118.0,
+    "pts": 72.0,
+    "reb": 64.0,
+    "stl": 14.0,
+    "tov": 6.0
+   }
   }
  ],
  "team": "AS Monaco",
  "team_id": "MCO",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 270297,
+  "low": 187834,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 229066
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 270297,
+   "low": 187834,
+   "model_version": "1.0",
+   "value_eur": 229066
+  }
+ ]
 }

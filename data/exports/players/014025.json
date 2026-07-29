@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-05-08",
+ "country": "United States of America",
+ "height_cm": 206,
+ "id": "014025",
+ "movements": [],
+ "name": "SWIDER, COLE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.9,
+   "fg3_pct": 48.1,
+   "ft_pct": 94.7,
+   "games": 30,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 270.4,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "pir": 15.6,
+    "pts": 21.3,
+    "reb": 4.3,
+    "stl": 0.8,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 9.0,
+    "pir": 3.9,
+    "pts": 5.3,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 8.0,
+    "blk": 0.0,
+    "pir": 117.0,
+    "pts": 160.0,
+    "reb": 32.0,
+    "stl": 6.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 375791,
+  "low": 261142,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 318467
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 375791,
+   "low": 261142,
+   "model_version": "1.0",
+   "value_eur": 318467
+  }
+ ]
+}

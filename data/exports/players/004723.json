@@ -1,0 +1,161 @@
+{
+ "birth_date": "1997-05-29",
+ "country": "Italy",
+ "height_cm": 203,
+ "id": "004723",
+ "movements": [],
+ "name": "NIKOLIC, STEFAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 13.0,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": -2.8,
+    "pts": 0.0,
+    "reb": 11.1,
+    "stl": 0.0,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 2.6,
+    "pir": -0.2,
+    "pts": 0.0,
+    "reb": 0.8,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 11.7,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -27.7,
+    "pts": 0.0,
+    "reb": 3.1,
+    "stl": 0.0,
+    "tov": 9.2
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.9,
+    "pir": -2.2,
+    "pts": 0.0,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -9.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 71.7,
+   "fg3_pct": 25.0,
+   "ft_pct": 81.2,
+   "games": 14,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 224.7,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "pir": 21.3,
+    "pts": 20.8,
+    "reb": 5.0,
+    "stl": 1.4,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 16.1,
+    "pir": 9.5,
+    "pts": 9.3,
+    "reb": 2.2,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 9.0,
+    "blk": 1.0,
+    "pir": 133.0,
+    "pts": 130.0,
+    "reb": 31.0,
+    "stl": 9.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Umana Reyer Venice",
+ "team_id": "VNC",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 598270,
+  "low": 415747,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 507009
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 598270,
+   "low": 415747,
+   "model_version": "1.0",
+   "value_eur": 507009
+  }
+ ]
+}

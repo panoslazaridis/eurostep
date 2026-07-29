@@ -1,0 +1,536 @@
+{
+ "competition": "E",
+ "label": "2023-24",
+ "leaders": {
+  "ast": [
+   {
+    "games": 39,
+    "player": "MILLER-MCINTYRE, CODI",
+    "player_id": "009048",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 7.3
+   },
+   {
+    "games": 37,
+    "player": "CAMPAZZO, FACUNDO",
+    "player_id": "005928",
+    "team": "Real Madrid",
+    "team_id": "MAD",
+    "value": 6.5
+   },
+   {
+    "games": 38,
+    "player": "BROWN, LORENZO",
+    "player_id": "009622",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 6.1
+   },
+   {
+    "games": 27,
+    "player": "TEODOSIC, MILOS",
+    "player_id": "JDR",
+    "team": "Crvena Zvezda mts Belgrade",
+    "team_id": "RED",
+    "value": 5.9
+   },
+   {
+    "games": 34,
+    "player": "SLOUKAS, KOSTAS",
+    "player_id": "001926",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 5.6
+   },
+   {
+    "games": 33,
+    "player": "LEE, PARIS",
+    "player_id": "011225",
+    "team": "LDLC ASVEL Villeurbanne",
+    "team_id": "ASV",
+    "value": 5.5
+   },
+   {
+    "games": 39,
+    "player": "JAMES, MIKE",
+    "player_id": "005985",
+    "team": "AS Monaco",
+    "team_id": "MCO",
+    "value": 5.1
+   },
+   {
+    "games": 35,
+    "player": "LARKIN, SHANE",
+    "player_id": "007200",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 5.1
+   },
+   {
+    "games": 30,
+    "player": "BALDWIN IV, WADE",
+    "player_id": "009863",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 4.9
+   },
+   {
+    "games": 38,
+    "player": "CALATHES, NICK",
+    "player_id": "001932",
+    "team": "Fenerbahce Istanbul",
+    "team_id": "ULK",
+    "value": 4.8
+   }
+  ],
+  "pir": [
+   {
+    "games": 35,
+    "player": "LARKIN, SHANE",
+    "player_id": "007200",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 19.9
+   },
+   {
+    "games": 41,
+    "player": "LESSORT, MATHIAS",
+    "player_id": "003842",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 19.6
+   },
+   {
+    "games": 39,
+    "player": "JAMES, MIKE",
+    "player_id": "005985",
+    "team": "AS Monaco",
+    "team_id": "MCO",
+    "value": 19.4
+   },
+   {
+    "games": 30,
+    "player": "BALDWIN IV, WADE",
+    "player_id": "009863",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 19.1
+   },
+   {
+    "games": 21,
+    "player": "MIROTIC, NIKOLA",
+    "player_id": "000796",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 18.9
+   },
+   {
+    "games": 34,
+    "player": "MONEKE, CHIMA",
+    "player_id": "012201",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 18.3
+   },
+   {
+    "games": 34,
+    "player": "EVANS, KEENAN",
+    "player_id": "011218",
+    "team": "Zalgiris Kaunas",
+    "team_id": "ZAL",
+    "value": 18.3
+   },
+   {
+    "games": 33,
+    "player": "SHENGELIA, TORNIKE",
+    "player_id": "001133",
+    "team": "Virtus Segafredo Bologna",
+    "team_id": "VIR",
+    "value": 17.4
+   },
+   {
+    "games": 29,
+    "player": "SHIELDS, SHAVON",
+    "player_id": "007831",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 16.8
+   },
+   {
+    "games": 37,
+    "player": "CAMPAZZO, FACUNDO",
+    "player_id": "005928",
+    "team": "Real Madrid",
+    "team_id": "MAD",
+    "value": 16.7
+   }
+  ],
+  "pts": [
+   {
+    "games": 39,
+    "player": "HOWARD, MARKUS",
+    "player_id": "011948",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 19.5
+   },
+   {
+    "games": 39,
+    "player": "JAMES, MIKE",
+    "player_id": "005985",
+    "team": "AS Monaco",
+    "team_id": "MCO",
+    "value": 17.9
+   },
+   {
+    "games": 30,
+    "player": "BALDWIN IV, WADE",
+    "player_id": "009863",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 17.4
+   },
+   {
+    "games": 34,
+    "player": "EVANS, KEENAN",
+    "player_id": "011218",
+    "team": "Zalgiris Kaunas",
+    "team_id": "ZAL",
+    "value": 17.3
+   },
+   {
+    "games": 21,
+    "player": "MIROTIC, NIKOLA",
+    "player_id": "000796",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 16.9
+   },
+   {
+    "games": 35,
+    "player": "LARKIN, SHANE",
+    "player_id": "007200",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 16.8
+   },
+   {
+    "games": 35,
+    "player": "NUNN, KENDRICK",
+    "player_id": "012774",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 16.0
+   },
+   {
+    "games": 29,
+    "player": "SHIELDS, SHAVON",
+    "player_id": "007831",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 15.7
+   },
+   {
+    "games": 28,
+    "player": "PUNTER, KEVIN",
+    "player_id": "009862",
+    "team": "Partizan NIS Belgrade",
+    "team_id": "PAR",
+    "value": 15.0
+   },
+   {
+    "games": 33,
+    "player": "SHENGELIA, TORNIKE",
+    "player_id": "001133",
+    "team": "Virtus Segafredo Bologna",
+    "team_id": "VIR",
+    "value": 14.5
+   }
+  ],
+  "reb": [
+   {
+    "games": 39,
+    "player": "NEBO, JOSH",
+    "player_id": "011199",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 7.1
+   },
+   {
+    "games": 28,
+    "player": "IBAKA, SERGE",
+    "player_id": "003583",
+    "team": "FC Bayern Munich",
+    "team_id": "MUN",
+    "value": 6.8
+   },
+   {
+    "games": 35,
+    "player": "SEDEKERSKIS, TADAS",
+    "player_id": "007230",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 6.7
+   },
+   {
+    "games": 31,
+    "player": "FALL, YOUSSOUPHA",
+    "player_id": "006568",
+    "team": "LDLC ASVEL Villeurbanne",
+    "team_id": "ASV",
+    "value": 6.6
+   },
+   {
+    "games": 34,
+    "player": "MONEKE, CHIMA",
+    "player_id": "012201",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 6.6
+   },
+   {
+    "games": 34,
+    "player": "TAVARES, WALTER",
+    "player_id": "005791",
+    "team": "Real Madrid",
+    "team_id": "MAD",
+    "value": 6.5
+   },
+   {
+    "games": 41,
+    "player": "LESSORT, MATHIAS",
+    "player_id": "003842",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 6.3
+   },
+   {
+    "games": 38,
+    "player": "MITOGLOU, KONSTANTINOS",
+    "player_id": "007866",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
+    "value": 6.2
+   },
+   {
+    "games": 33,
+    "player": "BOLOMBOY, JOEL",
+    "player_id": "009035",
+    "team": "Crvena Zvezda mts Belgrade",
+    "team_id": "RED",
+    "value": 6.0
+   },
+   {
+    "games": 21,
+    "player": "MIROTIC, NIKOLA",
+    "player_id": "000796",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 5.7
+   }
+  ]
+ },
+ "season_id": "E2023",
+ "standings": [
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 7,
+   "points_against": 2681,
+   "points_for": 2924,
+   "position": 1,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "wins": 27
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 11,
+   "points_against": 2580,
+   "points_for": 2752,
+   "position": 2,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "wins": 23
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 11,
+   "points_against": 2671,
+   "points_for": 2770,
+   "position": 3,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "wins": 23
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 12,
+   "points_against": 2692,
+   "points_for": 2812,
+   "position": 4,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "wins": 22
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 12,
+   "points_against": 2526,
+   "points_for": 2643,
+   "position": 5,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "wins": 22
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2708,
+   "points_for": 2843,
+   "position": 6,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "wins": 20
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2939,
+   "points_for": 2969,
+   "position": 7,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "wins": 20
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 16,
+   "points_against": 2865,
+   "points_for": 2847,
+   "position": 8,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "wins": 18
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 17,
+   "points_against": 2855,
+   "points_for": 2871,
+   "position": 9,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "wins": 17
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 17,
+   "points_against": 2804,
+   "points_for": 2728,
+   "position": 10,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "wins": 17
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 18,
+   "points_against": 2802,
+   "points_for": 2782,
+   "position": 11,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "wins": 16
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 19,
+   "points_against": 2631,
+   "points_for": 2645,
+   "position": 12,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "wins": 15
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 20,
+   "points_against": 2674,
+   "points_for": 2578,
+   "position": 13,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "wins": 14
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 20,
+   "points_against": 2692,
+   "points_for": 2694,
+   "position": 14,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "wins": 14
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 21,
+   "points_against": 2724,
+   "points_for": 2604,
+   "position": 15,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "wins": 13
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 23,
+   "points_against": 2816,
+   "points_for": 2764,
+   "position": 16,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "wins": 11
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 25,
+   "points_against": 2859,
+   "points_for": 2646,
+   "position": 17,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "wins": 9
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 29,
+   "points_against": 2944,
+   "points_for": 2591,
+   "position": 18,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "wins": 5
+  }
+ ],
+ "standings_round": 34
+}

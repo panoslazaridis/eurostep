@@ -1,0 +1,119 @@
+{
+ "birth_date": "1997-03-30",
+ "country": "Italy",
+ "height_cm": 190,
+ "id": "007921",
+ "movements": [],
+ "name": "CANDI, LEONARDO",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 47.8,
+   "fg3_pct": 26.7,
+   "ft_pct": 75.0,
+   "games": 21,
+   "games_started": 6,
+   "label": "2017-18",
+   "minutes": 381.2,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.3,
+    "pir": 4.3,
+    "pts": 6.0,
+    "reb": 2.2,
+    "stl": 1.1,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 18.2,
+    "pir": 2.2,
+    "pts": 3.0,
+    "reb": 1.1,
+    "stl": 0.6,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Grissin Bon Reggio Emilia",
+   "team_id": "REG",
+   "totals": {
+    "ast": 22.0,
+    "blk": 3.0,
+    "pir": 46.0,
+    "pts": 64.0,
+    "reb": 23.0,
+    "stl": 12.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.4,
+   "fg3_pct": 35.8,
+   "ft_pct": 72.0,
+   "games": 19,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 362.7,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.2,
+    "pir": 12.8,
+    "pts": 11.2,
+    "reb": 3.4,
+    "stl": 1.6,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 19.1,
+    "pir": 6.8,
+    "pts": 5.9,
+    "reb": 1.8,
+    "stl": 0.8,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 54.0,
+    "blk": 2.0,
+    "pir": 129.0,
+    "pts": 113.0,
+    "reb": 34.0,
+    "stl": 16.0,
+    "tov": 27.0
+   }
+  }
+ ],
+ "team": "Umana Reyer Venice",
+ "team_id": "VNC",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 450316,
+  "low": 312931,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 381624
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 450316,
+   "low": 312931,
+   "model_version": "1.0",
+   "value_eur": 381624
+  }
+ ]
+}

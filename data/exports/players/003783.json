@@ -9,6 +9,138 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 30.2,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "pir": -7.1,
+    "pts": 2.4,
+    "reb": 1.2,
+    "stl": 1.2,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 4.3,
+    "pir": -0.9,
+    "pts": 0.3,
+    "reb": 0.1,
+    "stl": 0.1,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": -6.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.1,
+   "fg3_pct": 28.6,
+   "ft_pct": 46.2,
+   "games": 16,
+   "games_started": 12,
+   "label": "2019-20",
+   "minutes": 320.9,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.1,
+    "pir": 8.6,
+    "pts": 8.5,
+    "reb": 2.5,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 20.1,
+    "pir": 4.8,
+    "pts": 4.8,
+    "reb": 1.4,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Tofas Bursa",
+   "team_id": "BUR",
+   "totals": {
+    "ast": 44.0,
+    "blk": 1.0,
+    "pir": 77.0,
+    "pts": 76.0,
+    "reb": 22.0,
+    "stl": 8.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 52.1,
+   "fg3_pct": 41.7,
+   "ft_pct": 75.0,
+   "games": 20,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 387.8,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.4,
+    "pir": 8.9,
+    "pts": 8.8,
+    "reb": 2.6,
+    "stl": 1.4,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.2,
+    "minutes": 19.4,
+    "pir": 4.8,
+    "pts": 4.8,
+    "reb": 1.4,
+    "stl": 0.8,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 41.0,
+    "blk": 4.0,
+    "pir": 96.0,
+    "pts": 95.0,
+    "reb": 28.0,
+    "stl": 15.0,
+    "tov": 20.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 51.7,
    "fg3_pct": 46.4,
@@ -40,7 +172,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Fibabanka Istanbul",
+   "team": "Besiktas GAIN Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 61.0,
@@ -51,10 +183,69 @@
     "stl": 17.0,
     "tov": 22.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 65.7,
+   "fg3_pct": 35.3,
+   "ft_pct": 87.0,
+   "games": 23,
+   "games_started": 16,
+   "label": "2025-26",
+   "minutes": 440.2,
+   "per36": {
+    "ast": 7.8,
+    "blk": 0.1,
+    "pir": 18.1,
+    "pts": 12.1,
+    "reb": 3.8,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 4.1,
+    "blk": 0.0,
+    "minutes": 19.1,
+    "pir": 9.6,
+    "pts": 6.4,
+    "reb": 2.0,
+    "stl": 0.6,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 95.0,
+    "blk": 1.0,
+    "pir": 221.0,
+    "pts": 148.0,
+    "reb": 47.0,
+    "stl": 13.0,
+    "tov": 20.0
+   }
   }
  ],
- "team": "Besiktas Fibabanka Istanbul",
+ "team": "Besiktas GAIN Istanbul",
  "team_id": "BES",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 534956,
+  "low": 371749,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 453353
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 534956,
+   "low": 371749,
+   "model_version": "1.0",
+   "value_eur": 453353
+  }
+ ]
 }

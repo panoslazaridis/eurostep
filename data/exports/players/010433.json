@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-03-07",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "010433",
+ "movements": [],
+ "name": "MAYE, LUKE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 47.3,
+   "fg3_pct": 30.3,
+   "ft_pct": 87.1,
+   "games": 14,
+   "games_started": 11,
+   "label": "2020-21",
+   "minutes": 355.1,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.8,
+    "pir": 15.8,
+    "pts": 15.9,
+    "reb": 9.1,
+    "stl": 0.3,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.6,
+    "minutes": 25.4,
+    "pir": 11.1,
+    "pts": 11.2,
+    "reb": 6.4,
+    "stl": 0.2,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 19.0,
+    "blk": 8.0,
+    "pir": 156.0,
+    "pts": 157.0,
+    "reb": 90.0,
+    "stl": 3.0,
+    "tov": 22.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": null,
+ "valuation_history": []
+}

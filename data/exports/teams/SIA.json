@@ -1,0 +1,58 @@
+{
+ "id": "SIA",
+ "movements": [],
+ "name": "Siauliai Basketball",
+ "roster": [
+  {
+   "birth_date": "1993-05-02",
+   "country": "Lithuania",
+   "id": "001487",
+   "name": "JOGELA, TAURAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-08-04",
+   "country": "Lithuania",
+   "id": "006158",
+   "name": "LUKOSIUNAS, KAROLIS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 292257,
+    "low": 203094,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 247676
+   }
+  },
+  {
+   "birth_date": "2000-05-28",
+   "country": "Lithuania",
+   "id": "007524",
+   "name": "VENSKUS, ERIKAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-07-19",
+   "country": "Lithuania",
+   "id": "013883",
+   "name": "PACEVICIUS, MARTYNAS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 571545,
+    "low": 397176,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 484361
+   }
+  }
+ ],
+ "roster_source": "roster_feed",
+ "season_ids": [
+  "U2026"
+ ],
+ "short_code": "Siauliai "
+}

@@ -9,6 +9,94 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 51.3,
+   "fg3_pct": 30.0,
+   "ft_pct": 85.5,
+   "games": 31,
+   "games_started": 14,
+   "label": "2022-23",
+   "minutes": 708.2,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.1,
+    "pir": 11.4,
+    "pts": 16.7,
+    "reb": 2.3,
+    "stl": 1.0,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.0,
+    "minutes": 22.8,
+    "pir": 7.2,
+    "pts": 10.6,
+    "reb": 1.5,
+    "stl": 0.6,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 64.0,
+    "blk": 1.0,
+    "pir": 224.0,
+    "pts": 329.0,
+    "reb": 46.0,
+    "stl": 20.0,
+    "tov": 43.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.9,
+   "fg3_pct": 25.4,
+   "ft_pct": 76.7,
+   "games": 23,
+   "games_started": 19,
+   "label": "2023-24",
+   "minutes": 637.8,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.1,
+    "pir": 14.1,
+    "pts": 19.2,
+    "reb": 3.0,
+    "stl": 1.4,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 27.7,
+    "pir": 10.8,
+    "pts": 14.8,
+    "reb": 2.3,
+    "stl": 1.0,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 65.0,
+    "blk": 2.0,
+    "pir": 249.0,
+    "pts": 341.0,
+    "reb": 53.0,
+    "stl": 24.0,
+    "tov": 50.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 53.2,
    "fg3_pct": 30.7,
@@ -40,7 +128,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Fibabanka Istanbul",
+   "team": "Besiktas GAIN Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 41.0,
@@ -51,10 +139,69 @@
     "stl": 15.0,
     "tov": 34.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 35.5,
+   "ft_pct": 74.1,
+   "games": 23,
+   "games_started": 20,
+   "label": "2025-26",
+   "minutes": 558.8,
+   "per36": {
+    "ast": 4.4,
+    "blk": 0.3,
+    "pir": 14.6,
+    "pts": 20.6,
+    "reb": 3.7,
+    "stl": 1.2,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 3.0,
+    "blk": 0.2,
+    "minutes": 24.3,
+    "pir": 9.9,
+    "pts": 13.9,
+    "reb": 2.5,
+    "stl": 0.8,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 68.0,
+    "blk": 4.0,
+    "pir": 227.0,
+    "pts": 320.0,
+    "reb": 58.0,
+    "stl": 19.0,
+    "tov": 56.0
+   }
   }
  ],
- "team": "Besiktas Fibabanka Istanbul",
+ "team": "Besiktas GAIN Istanbul",
  "team_id": "BES",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 937309,
+  "low": 651350,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 794330
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 937309,
+   "low": 651350,
+   "model_version": "1.0",
+   "value_eur": 794330
+  }
+ ]
 }

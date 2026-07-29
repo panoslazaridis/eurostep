@@ -1,0 +1,75 @@
+{
+ "birth_date": "2000-11-25",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "014124",
+ "movements": [],
+ "name": "HORTON TUCKER, TALEN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.1,
+   "fg3_pct": 26.5,
+   "ft_pct": 75.7,
+   "games": 41,
+   "games_started": 33,
+   "label": "2025-26",
+   "minutes": 977.3,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.7,
+    "pir": 22.0,
+    "pts": 23.7,
+    "reb": 5.7,
+    "stl": 1.1,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.5,
+    "minutes": 23.8,
+    "pir": 14.5,
+    "pts": 15.7,
+    "reb": 3.8,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 89.0,
+    "blk": 20.0,
+    "pir": 596.0,
+    "pts": 643.0,
+    "reb": 154.0,
+    "stl": 29.0,
+    "tov": 87.0
+   }
+  }
+ ],
+ "team": "Fenerbahce Istanbul",
+ "team_id": "ULK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2984525,
+  "low": 2073992,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2529259
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2984525,
+   "low": 2073992,
+   "model_version": "1.0",
+   "value_eur": 2529259
+  }
+ ]
+}

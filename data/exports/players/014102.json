@@ -1,0 +1,74 @@
+{
+ "birth_date": "2001-01-19",
+ "country": "Bahamas",
+ "height_cm": 211,
+ "id": "014102",
+ "movements": [],
+ "name": "JONES, KAI",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 92.1,
+   "ft_pct": 66.7,
+   "games": 36,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 556.5,
+   "per36": {
+    "ast": 1.1,
+    "blk": 2.9,
+    "pir": 17.2,
+    "pts": 8.4,
+    "reb": 8.2,
+    "stl": 1.2,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 1.2,
+    "minutes": 15.5,
+    "pir": 7.4,
+    "pts": 3.6,
+    "reb": 3.5,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 17.0,
+    "blk": 45.0,
+    "pir": 266.0,
+    "pts": 130.0,
+    "reb": 127.0,
+    "stl": 19.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1143246,
+  "low": 794459,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 968853
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1143246,
+   "low": 794459,
+   "model_version": "1.0",
+   "value_eur": 968853
+  }
+ ]
+}

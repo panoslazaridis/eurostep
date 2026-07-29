@@ -9,6 +9,226 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 47.8,
+   "fg3_pct": 28.6,
+   "ft_pct": 100.0,
+   "games": 16,
+   "games_started": 3,
+   "label": "2019-20",
+   "minutes": 175.3,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "pir": 9.4,
+    "pts": 9.4,
+    "reb": 7.6,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 11.0,
+    "pir": 2.9,
+    "pts": 2.9,
+    "reb": 2.3,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 46.0,
+    "pts": 46.0,
+    "reb": 37.0,
+    "stl": 2.0,
+    "tov": 4.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.4,
+   "fg3_pct": 18.2,
+   "ft_pct": 80.0,
+   "games": 18,
+   "games_started": 4,
+   "label": "2020-21",
+   "minutes": 260.1,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.6,
+    "pir": 10.5,
+    "pts": 7.8,
+    "reb": 6.6,
+    "stl": 1.2,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.2,
+    "minutes": 14.5,
+    "pir": 4.2,
+    "pts": 3.1,
+    "reb": 2.7,
+    "stl": 0.5,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 10.0,
+    "blk": 4.0,
+    "pir": 76.0,
+    "pts": 56.0,
+    "reb": 48.0,
+    "stl": 9.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.2,
+   "fg3_pct": 31.7,
+   "ft_pct": 76.1,
+   "games": 18,
+   "games_started": 15,
+   "label": "2021-22",
+   "minutes": 428.5,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.3,
+    "pir": 18.8,
+    "pts": 16.0,
+    "reb": 7.5,
+    "stl": 1.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "minutes": 23.8,
+    "pir": 12.4,
+    "pts": 10.6,
+    "reb": 4.9,
+    "stl": 0.7,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 26.0,
+    "blk": 3.0,
+    "pir": 224.0,
+    "pts": 190.0,
+    "reb": 89.0,
+    "stl": 12.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.6,
+   "fg3_pct": 49.3,
+   "ft_pct": 85.5,
+   "games": 21,
+   "games_started": 16,
+   "label": "2022-23",
+   "minutes": 552.7,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.1,
+    "pir": 19.7,
+    "pts": 17.6,
+    "reb": 5.3,
+    "stl": 0.8,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "minutes": 26.3,
+    "pir": 14.4,
+    "pts": 12.9,
+    "reb": 3.9,
+    "stl": 0.6,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 26.0,
+    "blk": 1.0,
+    "pir": 303.0,
+    "pts": 270.0,
+    "reb": 82.0,
+    "stl": 12.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.5,
+   "fg3_pct": 27.3,
+   "ft_pct": 69.2,
+   "games": 26,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 340.3,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 7.6,
+    "pts": 8.1,
+    "reb": 6.0,
+    "stl": 0.6,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 13.1,
+    "pir": 2.8,
+    "pts": 3.0,
+    "reb": 2.2,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 10.0,
+    "blk": 3.0,
+    "pir": 72.0,
+    "pts": 77.0,
+    "reb": 57.0,
+    "stl": 6.0,
+    "tov": 13.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 58.6,
    "fg3_pct": 23.9,
@@ -51,10 +271,69 @@
     "stl": 18.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.7,
+   "fg3_pct": 29.4,
+   "ft_pct": 79.1,
+   "games": 40,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 746.2,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.2,
+    "pir": 13.2,
+    "pts": 10.8,
+    "reb": 6.6,
+    "stl": 1.0,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 18.7,
+    "pir": 6.8,
+    "pts": 5.6,
+    "reb": 3.4,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 39.0,
+    "blk": 5.0,
+    "pir": 274.0,
+    "pts": 224.0,
+    "reb": 137.0,
+    "stl": 21.0,
+    "tov": 22.0
+   }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 640850,
+  "low": 445337,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 543094
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 640850,
+   "low": 445337,
+   "model_version": "1.0",
+   "value_eur": 543094
+  }
+ ]
 }

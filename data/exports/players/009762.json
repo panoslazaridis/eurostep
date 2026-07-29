@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-01-03",
+ "country": "United Kingdom",
+ "height_cm": 203,
+ "id": "009762",
+ "movements": [],
+ "name": "SEARS, JUSTIN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.5,
+   "fg3_pct": 0.0,
+   "ft_pct": 81.2,
+   "games": 13,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 189.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 1.1,
+    "pir": 21.5,
+    "pts": 17.9,
+    "reb": 7.4,
+    "stl": 1.9,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.5,
+    "minutes": 14.5,
+    "pir": 8.7,
+    "pts": 7.2,
+    "reb": 3.0,
+    "stl": 0.8,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "EWE Baskets Oldenburg",
+   "team_id": "OLD",
+   "totals": {
+    "ast": 8.0,
+    "blk": 6.0,
+    "pir": 113.0,
+    "pts": 94.0,
+    "reb": 39.0,
+    "stl": 10.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "EWE Baskets Oldenburg",
+ "team_id": "OLD",
+ "valuation": null,
+ "valuation_history": []
+}

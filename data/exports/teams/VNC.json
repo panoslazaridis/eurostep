@@ -4,44 +4,34 @@
  "name": "Umana Reyer Venice",
  "roster": [
   {
-   "birth_date": "1994-10-07",
-   "country": "Italy",
-   "id": "003759",
-   "name": "TESSITORI,  AMEDEO",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-07-22",
-   "country": "Italy",
-   "id": "005177",
-   "name": "FERNANDEZ, JUAN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-03-25",
-   "country": "Italy",
-   "id": "005404",
-   "name": "MORETTI, DAVIDE",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-12-04",
-   "country": "Italy",
-   "id": "006571",
-   "name": "LEVER, ALESSANDRO",
+   "birth_date": "1998-03-19",
+   "country": "Germany",
+   "id": "006919",
+   "name": "OLINDE, LOUIS",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 975939,
+    "low": 678194,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 827067
+   }
   },
   {
-   "birth_date": "1992-06-01",
-   "country": "United States of America",
-   "id": "007759",
-   "name": "MUNFORD, XAVIER",
+   "birth_date": "1997-03-30",
+   "country": "Italy",
+   "id": "007921",
+   "name": "CANDI, LEONARDO",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 450316,
+    "low": 312931,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 381624
+   }
   },
   {
    "birth_date": "1992-10-20",
@@ -49,76 +39,57 @@
    "id": "008052",
    "name": "WILTJER, KYLE",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 713130,
+    "low": 495565,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 604348
+   }
   },
   {
-   "birth_date": "1994-08-24",
-   "country": "Canada",
-   "id": "008858",
-   "name": "ENNIS, TYLER",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2003-05-22",
+   "birth_date": "2002-02-15",
    "country": "Italy",
-   "id": "009400",
-   "name": "CASARIN, DAVIDE",
+   "id": "008250",
+   "name": "GRANT, SASHA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-04-07",
+   "country": "Argentina",
+   "id": "011664",
+   "name": "MARETTO, OCTAVIO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-03-09",
+   "country": "United States of America",
+   "id": "014013",
+   "name": "WATSON, GLYNN",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1994-04-06",
-   "country": "United States of America",
-   "id": "011909",
-   "name": "PARKS, JORDAN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-02-17",
-   "country": "United States of America",
-   "id": "011928",
-   "name": "SIMMS, AAMIR",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-04-03",
-   "country": "Georgia",
-   "id": "012588",
-   "name": "JANELIDZE, GIGA",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-08-14",
-   "country": "Canada",
-   "id": "012796",
-   "name": "KABENGELE, MFIONDU",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1991-07-29",
-   "country": "United States of America",
-   "id": "012800",
-   "name": "McGRUDER, RODNEY",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-03-24",
-   "country": "United Kingdom",
-   "id": "013305",
-   "name": "WHEATLE, CARL",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2392355,
+    "low": 1662484,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2027420
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "U2019",
+  "U2020",
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
  "short_code": "Reyer Venice"
 }

@@ -10,6 +10,270 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 43.8,
+   "fg3_pct": 41.2,
+   "ft_pct": 69.6,
+   "games": 24,
+   "games_started": 2,
+   "label": "2017-18",
+   "minutes": 316.2,
+   "per36": {
+    "ast": 5.6,
+    "blk": 0.2,
+    "pir": 10.7,
+    "pts": 12.2,
+    "reb": 3.4,
+    "stl": 1.4,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "minutes": 13.2,
+    "pir": 3.9,
+    "pts": 4.5,
+    "reb": 1.2,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 49.0,
+    "blk": 2.0,
+    "pir": 94.0,
+    "pts": 107.0,
+    "reb": 30.0,
+    "stl": 12.0,
+    "tov": 36.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.4,
+   "fg3_pct": 37.2,
+   "ft_pct": 87.9,
+   "games": 34,
+   "games_started": 17,
+   "label": "2018-19",
+   "minutes": 766.2,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.2,
+    "pir": 15.4,
+    "pts": 14.5,
+    "reb": 3.6,
+    "stl": 1.7,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 3.8,
+    "blk": 0.1,
+    "minutes": 22.5,
+    "pir": 9.6,
+    "pts": 9.1,
+    "reb": 2.3,
+    "stl": 1.1,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 128.0,
+    "blk": 5.0,
+    "pir": 328.0,
+    "pts": 309.0,
+    "reb": 77.0,
+    "stl": 36.0,
+    "tov": 57.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.0,
+   "fg3_pct": 28.8,
+   "ft_pct": 100.0,
+   "games": 16,
+   "games_started": 7,
+   "label": "2019-20",
+   "minutes": 370.1,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.7,
+    "pir": 10.7,
+    "pts": 11.0,
+    "reb": 3.0,
+    "stl": 1.8,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.4,
+    "minutes": 23.1,
+    "pir": 6.9,
+    "pts": 7.1,
+    "reb": 1.9,
+    "stl": 1.1,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 51.0,
+    "blk": 7.0,
+    "pir": 110.0,
+    "pts": 113.0,
+    "reb": 31.0,
+    "stl": 18.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.0,
+   "fg3_pct": 38.8,
+   "ft_pct": 76.1,
+   "games": 32,
+   "games_started": 18,
+   "label": "2020-21",
+   "minutes": 805.8,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.1,
+    "pir": 14.6,
+    "pts": 14.7,
+    "reb": 2.9,
+    "stl": 2.3,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.1,
+    "minutes": 25.2,
+    "pir": 10.2,
+    "pts": 10.2,
+    "reb": 2.0,
+    "stl": 1.6,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 112.0,
+    "blk": 3.0,
+    "pir": 326.0,
+    "pts": 328.0,
+    "reb": 65.0,
+    "stl": 51.0,
+    "tov": 74.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.9,
+   "fg3_pct": 35.5,
+   "ft_pct": 90.1,
+   "games": 29,
+   "games_started": 24,
+   "label": "2022-23",
+   "minutes": 703.0,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.1,
+    "pir": 18.2,
+    "pts": 18.7,
+    "reb": 3.7,
+    "stl": 2.1,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.1,
+    "minutes": 24.2,
+    "pir": 12.2,
+    "pts": 12.6,
+    "reb": 2.5,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 114.0,
+    "blk": 2.0,
+    "pir": 355.0,
+    "pts": 366.0,
+    "reb": 73.0,
+    "stl": 41.0,
+    "tov": 76.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 42.0,
+   "fg3_pct": 36.6,
+   "ft_pct": 76.2,
+   "games": 28,
+   "games_started": 5,
+   "label": "2023-24",
+   "minutes": 418.5,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "pir": 11.1,
+    "pts": 13.8,
+    "reb": 3.6,
+    "stl": 1.5,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 14.9,
+    "pir": 4.6,
+    "pts": 5.7,
+    "reb": 1.5,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 41.0,
+    "blk": 0.0,
+    "pir": 129.0,
+    "pts": 160.0,
+    "reb": 42.0,
+    "stl": 17.0,
+    "tov": 29.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 48.7,
    "fg3_pct": 36.8,
    "ft_pct": 82.4,
@@ -51,10 +315,69 @@
     "stl": 24.0,
     "tov": 32.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.6,
+   "fg3_pct": 35.0,
+   "ft_pct": 82.9,
+   "games": 31,
+   "games_started": 19,
+   "label": "2025-26",
+   "minutes": 659.6,
+   "per36": {
+    "ast": 7.4,
+    "blk": 0.0,
+    "pir": 16.8,
+    "pts": 12.8,
+    "reb": 3.7,
+    "stl": 2.3,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 4.4,
+    "blk": 0.0,
+    "minutes": 21.3,
+    "pir": 9.9,
+    "pts": 7.6,
+    "reb": 2.2,
+    "stl": 1.4,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 136.0,
+    "blk": 0.0,
+    "pir": 307.0,
+    "pts": 235.0,
+    "reb": 68.0,
+    "stl": 43.0,
+    "tov": 45.0
+   }
   }
  ],
- "team": "Olympiacos Piraeus",
- "team_id": "OLY",
- "valuation": null,
- "valuation_history": []
+ "team": "Virtus Segafredo Bologna",
+ "team_id": "VIR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 957926,
+  "low": 665677,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 811802
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 957926,
+   "low": 665677,
+   "model_version": "1.0",
+   "value_eur": 811802
+  }
+ ]
 }

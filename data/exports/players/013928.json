@@ -1,0 +1,75 @@
+{
+ "birth_date": "1997-06-16",
+ "country": "United States of America",
+ "height_cm": 190,
+ "id": "013928",
+ "movements": [],
+ "name": "BOWMAN, KY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.9,
+   "fg3_pct": 23.3,
+   "ft_pct": 69.4,
+   "games": 12,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 254.9,
+   "per36": {
+    "ast": 4.5,
+    "blk": 0.1,
+    "pir": 16.4,
+    "pts": 16.0,
+    "reb": 4.7,
+    "stl": 1.4,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.1,
+    "minutes": 21.2,
+    "pir": 9.7,
+    "pts": 9.4,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 32.0,
+    "blk": 1.0,
+    "pir": 116.0,
+    "pts": 113.0,
+    "reb": 33.0,
+    "stl": 10.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "Umana Reyer Venice",
+ "team_id": "VNC",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 720707,
+  "low": 500830,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 610769
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 720707,
+   "low": 500830,
+   "model_version": "1.0",
+   "value_eur": 610769
+  }
+ ]
+}

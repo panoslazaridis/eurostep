@@ -10,6 +10,358 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 53.6,
+   "fg3_pct": 38.0,
+   "ft_pct": 87.0,
+   "games": 30,
+   "games_started": 12,
+   "label": "2016-17",
+   "minutes": 607.6,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.9,
+    "pir": 14.9,
+    "pts": 20.9,
+    "reb": 2.5,
+    "stl": 0.8,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.5,
+    "minutes": 20.3,
+    "pir": 8.4,
+    "pts": 11.7,
+    "reb": 1.4,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 51.0,
+    "blk": 15.0,
+    "pir": 251.0,
+    "pts": 352.0,
+    "reb": 43.0,
+    "stl": 13.0,
+    "tov": 48.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.2,
+   "fg3_pct": 40.0,
+   "ft_pct": 89.4,
+   "games": 33,
+   "games_started": 17,
+   "label": "2017-18",
+   "minutes": 704.2,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.7,
+    "pir": 17.8,
+    "pts": 21.0,
+    "reb": 4.1,
+    "stl": 1.2,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.4,
+    "minutes": 21.3,
+    "pir": 10.6,
+    "pts": 12.4,
+    "reb": 2.4,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 59.0,
+    "blk": 13.0,
+    "pir": 349.0,
+    "pts": 410.0,
+    "reb": 80.0,
+    "stl": 24.0,
+    "tov": 39.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.6,
+   "fg3_pct": 40.0,
+   "ft_pct": 91.2,
+   "games": 35,
+   "games_started": 19,
+   "label": "2018-19",
+   "minutes": 718.1,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.6,
+    "pir": 13.7,
+    "pts": 16.7,
+    "reb": 2.3,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.3,
+    "minutes": 20.5,
+    "pir": 7.8,
+    "pts": 9.5,
+    "reb": 1.3,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 80.0,
+    "blk": 12.0,
+    "pir": 273.0,
+    "pts": 333.0,
+    "reb": 46.0,
+    "stl": 10.0,
+    "tov": 37.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.2,
+   "fg3_pct": 39.8,
+   "ft_pct": 82.1,
+   "games": 26,
+   "games_started": 15,
+   "label": "2019-20",
+   "minutes": 551.9,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.5,
+    "pir": 13.4,
+    "pts": 16.2,
+    "reb": 2.7,
+    "stl": 1.6,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.3,
+    "minutes": 21.2,
+    "pir": 7.9,
+    "pts": 9.5,
+    "reb": 1.6,
+    "stl": 0.9,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 44.0,
+    "blk": 7.0,
+    "pir": 206.0,
+    "pts": 248.0,
+    "reb": 42.0,
+    "stl": 24.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.2,
+   "fg3_pct": 49.3,
+   "ft_pct": 90.9,
+   "games": 38,
+   "games_started": 21,
+   "label": "2020-21",
+   "minutes": 813.6,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.6,
+    "pir": 15.8,
+    "pts": 17.7,
+    "reb": 3.1,
+    "stl": 0.9,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.3,
+    "minutes": 21.4,
+    "pir": 9.4,
+    "pts": 10.6,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 68.0,
+    "blk": 13.0,
+    "pir": 356.0,
+    "pts": 401.0,
+    "reb": 69.0,
+    "stl": 20.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.4,
+   "fg3_pct": 39.6,
+   "ft_pct": 66.7,
+   "games": 35,
+   "games_started": 22,
+   "label": "2021-22",
+   "minutes": 777.0,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.5,
+    "pir": 13.5,
+    "pts": 14.9,
+    "reb": 3.2,
+    "stl": 0.9,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.3,
+    "minutes": 22.2,
+    "pir": 8.3,
+    "pts": 9.2,
+    "reb": 2.0,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 67.0,
+    "blk": 10.0,
+    "pir": 292.0,
+    "pts": 321.0,
+    "reb": 70.0,
+    "stl": 19.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.2,
+   "fg3_pct": 48.6,
+   "ft_pct": 87.0,
+   "games": 30,
+   "games_started": 25,
+   "label": "2022-23",
+   "minutes": 757.8,
+   "per36": {
+    "ast": 2.9,
+    "blk": 1.1,
+    "pir": 16.0,
+    "pts": 15.4,
+    "reb": 2.9,
+    "stl": 1.6,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.8,
+    "minutes": 25.3,
+    "pir": 11.2,
+    "pts": 10.8,
+    "reb": 2.1,
+    "stl": 1.1,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 61.0,
+    "blk": 24.0,
+    "pir": 337.0,
+    "pts": 324.0,
+    "reb": 62.0,
+    "stl": 34.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.1,
+   "fg3_pct": 39.2,
+   "ft_pct": 85.7,
+   "games": 31,
+   "games_started": 9,
+   "label": "2023-24",
+   "minutes": 718.2,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.6,
+    "pir": 14.9,
+    "pts": 15.7,
+    "reb": 3.4,
+    "stl": 1.1,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.4,
+    "minutes": 23.2,
+    "pir": 9.6,
+    "pts": 10.1,
+    "reb": 2.2,
+    "stl": 0.7,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 70.0,
+    "blk": 11.0,
+    "pir": 297.0,
+    "pts": 313.0,
+    "reb": 67.0,
+    "stl": 21.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 57.6,
    "fg3_pct": 45.9,
    "ft_pct": 86.4,
@@ -51,10 +403,69 @@
     "stl": 24.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.9,
+   "fg3_pct": 35.7,
+   "ft_pct": 100.0,
+   "games": 21,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 260.5,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.6,
+    "pir": 13.5,
+    "pts": 14.9,
+    "reb": 3.6,
+    "stl": 1.7,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.2,
+    "minutes": 12.4,
+    "pir": 4.7,
+    "pts": 5.1,
+    "reb": 1.2,
+    "stl": 0.6,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 23.0,
+    "blk": 4.0,
+    "pir": 98.0,
+    "pts": 108.0,
+    "reb": 26.0,
+    "stl": 12.0,
+    "tov": 10.0
+   }
   }
  ],
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 248325,
+  "low": 172564,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 210445
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 248325,
+   "low": 172564,
+   "model_version": "1.0",
+   "value_eur": 210445
+  }
+ ]
 }

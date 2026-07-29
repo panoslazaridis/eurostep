@@ -1,0 +1,103 @@
+{
+ "birth_date": "2005-05-03",
+ "country": "Greece",
+ "height_cm": 198,
+ "id": "010089",
+ "movements": [],
+ "name": "VASILEIOU, NIKOLAOS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 50.0,
+   "games": 3,
+   "games_started": 1,
+   "label": "2020-21",
+   "minutes": 54.7,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "pir": 3.3,
+    "pts": 7.2,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 18.2,
+    "pir": 1.7,
+    "pts": 3.7,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 5.0,
+    "pts": 11.0,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "fg3_pct": 33.3,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 44.1,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "pir": 8.2,
+    "pts": 7.3,
+    "reb": 0.8,
+    "stl": 0.0,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 8.8,
+    "pir": 2.0,
+    "pts": 1.8,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 10.0,
+    "pts": 9.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Promitheas Patras",
+ "team_id": "PAT",
+ "valuation": null,
+ "valuation_history": []
+}

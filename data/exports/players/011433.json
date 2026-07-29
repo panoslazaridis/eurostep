@@ -10,6 +10,48 @@
  "seasons": [
   {
    "competition": "E",
+   "fg3_pct": 20.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 15.3,
+   "per36": {
+    "ast": 4.7,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 7.1,
+    "reb": 2.4,
+    "stl": 0.0,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 3.1,
+    "pir": 0.0,
+    "pts": 0.6,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 3.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 12.5,
    "fg3_pct": 50.0,
    "ft_pct": 100.0,
@@ -40,7 +82,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Maccabi Playtika Tel Aviv",
+   "team": "Maccabi Rapyd Tel Aviv",
    "team_id": "TEL",
    "totals": {
     "ast": 16.0,
@@ -53,7 +95,7 @@
    }
   }
  ],
- "team": "Maccabi Playtika Tel Aviv",
+ "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": null,
  "valuation_history": []

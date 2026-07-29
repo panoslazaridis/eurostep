@@ -10,6 +10,179 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 25.0,
+   "fg3_pct": 50.0,
+   "games": 10,
+   "games_started": 5,
+   "label": "2020-21",
+   "minutes": 45.2,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "pir": 2.4,
+    "pts": 5.6,
+    "reb": 7.2,
+    "stl": 0.8,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 4.5,
+    "pir": 0.3,
+    "pts": 0.7,
+    "reb": 0.9,
+    "stl": 0.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 7.0,
+    "reb": 9.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 80.0,
+   "fg3_pct": 42.9,
+   "games": 10,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 62.0,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.6,
+    "pir": 10.4,
+    "pts": 9.9,
+    "reb": 6.4,
+    "stl": 1.2,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 6.2,
+    "pir": 1.8,
+    "pts": 1.7,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 18.0,
+    "pts": 17.0,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 64.3,
+   "fg3_pct": 18.2,
+   "ft_pct": 0.0,
+   "games": 19,
+   "games_started": 2,
+   "label": "2022-23",
+   "minutes": 132.6,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.3,
+    "pir": 2.4,
+    "pts": 6.5,
+    "reb": 5.7,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 7.0,
+    "pir": 0.5,
+    "pts": 1.3,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 9.0,
+    "pts": 24.0,
+    "reb": 21.0,
+    "stl": 4.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.8,
+   "fg3_pct": 22.2,
+   "games": 30,
+   "games_started": 8,
+   "label": "2023-24",
+   "minutes": 199.1,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.2,
+    "pir": 0.2,
+    "pts": 4.7,
+    "reb": 3.4,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 6.6,
+    "pir": 0.0,
+    "pts": 0.9,
+    "reb": 0.6,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 9.0,
+    "blk": 1.0,
+    "pir": 1.0,
+    "pts": 26.0,
+    "reb": 19.0,
+    "stl": 3.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 50.0,
    "fg3_pct": 42.9,
    "ft_pct": 80.0,
@@ -40,7 +213,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Baskonia Vitoria-Gasteiz",
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
     "ast": 9.0,
@@ -53,7 +226,7 @@
    }
   }
  ],
- "team": "Baskonia Vitoria-Gasteiz",
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": null,
  "valuation_history": []

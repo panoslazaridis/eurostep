@@ -50,10 +50,68 @@
     "stl": 20.0,
     "tov": 21.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 59.8,
+   "ft_pct": 74.7,
+   "games": 33,
+   "games_started": 19,
+   "label": "2025-26",
+   "minutes": 611.6,
+   "per36": {
+    "ast": 2.4,
+    "blk": 1.4,
+    "pir": 20.3,
+    "pts": 15.5,
+    "reb": 8.1,
+    "stl": 1.1,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.7,
+    "minutes": 18.5,
+    "pir": 10.5,
+    "pts": 8.0,
+    "reb": 4.2,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 40.0,
+    "blk": 24.0,
+    "pir": 345.0,
+    "pts": 264.0,
+    "reb": 138.0,
+    "stl": 18.0,
+    "tov": 49.0
+   }
   }
  ],
  "team": "Virtus Segafredo Bologna",
  "team_id": "VIR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1680953,
+  "low": 1168120,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1424537
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1680953,
+   "low": 1168120,
+   "model_version": "1.0",
+   "value_eur": 1424537
+  }
+ ]
 }

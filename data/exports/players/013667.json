@@ -51,10 +51,69 @@
     "stl": 5.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.1,
+   "fg3_pct": 50.0,
+   "ft_pct": 73.9,
+   "games": 37,
+   "games_started": 22,
+   "label": "2025-26",
+   "minutes": 640.7,
+   "per36": {
+    "ast": 1.4,
+    "blk": 1.1,
+    "pir": 20.3,
+    "pts": 16.3,
+    "reb": 8.9,
+    "stl": 1.1,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.5,
+    "minutes": 17.3,
+    "pir": 9.8,
+    "pts": 7.8,
+    "reb": 4.3,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": null,
+   "team_id": "PAR;MAD",
+   "totals": {
+    "ast": 25.0,
+    "blk": 20.0,
+    "pir": 361.0,
+    "pts": 290.0,
+    "reb": 159.0,
+    "stl": 19.0,
+    "tov": 58.0
+   }
   }
  ],
- "team": "Real Madrid",
- "team_id": "MAD",
- "valuation": null,
- "valuation_history": []
+ "team": null,
+ "team_id": "PAR;MAD",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1418955,
+  "low": 986054,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1202505
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1418955,
+   "low": 986054,
+   "model_version": "1.0",
+   "value_eur": 1202505
+  }
+ ]
 }

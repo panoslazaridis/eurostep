@@ -15,7 +15,7 @@
     "games": 26,
     "player": "BLATT, TAMIR",
     "player_id": "011193",
-    "team": "Maccabi Playtika Tel Aviv",
+    "team": "Maccabi Rapyd Tel Aviv",
     "team_id": "TEL",
     "value": 6.7
    },
@@ -47,7 +47,7 @@
     "games": 34,
     "player": "JONES, CARLIK",
     "player_id": "013369",
-    "team": "Partizan Mozzart Bet Belgrade",
+    "team": "Partizan NIS Belgrade",
     "team_id": "PAR",
     "value": 5.4
    },
@@ -79,7 +79,7 @@
     "games": 34,
     "player": "FORREST, TRENT",
     "player_id": "013367",
-    "team": "Baskonia Vitoria-Gasteiz",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
     "team_id": "BAS",
     "value": 4.7
    }
@@ -105,7 +105,7 @@
     "games": 30,
     "player": "MIROTIC, NIKOLA",
     "player_id": "000796",
-    "team": "EA7 Emporio Armani Milan",
+    "team": "Armani Olimpia Milan",
     "team_id": "MIL",
     "value": 22.0
    },
@@ -129,7 +129,7 @@
     "games": 34,
     "player": "LEDAY, ZACH",
     "player_id": "008987",
-    "team": "EA7 Emporio Armani Milan",
+    "team": "Armani Olimpia Milan",
     "team_id": "MIL",
     "value": 19.4
    },
@@ -145,7 +145,7 @@
     "games": 33,
     "player": "MONEKE, CHIMA",
     "player_id": "012201",
-    "team": "Baskonia Vitoria-Gasteiz",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
     "team_id": "BAS",
     "value": 18.6
    },
@@ -153,7 +153,7 @@
     "games": 39,
     "player": "HAYES-DAVIS, NIGEL",
     "player_id": "008962",
-    "team": "Fenerbahce Beko Istanbul",
+    "team": "Fenerbahce Istanbul",
     "team_id": "ULK",
     "value": 18.3
    },
@@ -161,7 +161,7 @@
     "games": 24,
     "player": "HOARD, JAYLEN",
     "player_id": "006835",
-    "team": "Maccabi Playtika Tel Aviv",
+    "team": "Maccabi Rapyd Tel Aviv",
     "team_id": "TEL",
     "value": 17.5
    }
@@ -203,7 +203,7 @@
     "games": 30,
     "player": "MIROTIC, NIKOLA",
     "player_id": "000796",
-    "team": "EA7 Emporio Armani Milan",
+    "team": "Armani Olimpia Milan",
     "team_id": "MIL",
     "value": 17.7
    },
@@ -219,7 +219,7 @@
     "games": 39,
     "player": "HAYES-DAVIS, NIGEL",
     "player_id": "008962",
-    "team": "Fenerbahce Beko Istanbul",
+    "team": "Fenerbahce Istanbul",
     "team_id": "ULK",
     "value": 16.7
    },
@@ -243,7 +243,7 @@
     "games": 34,
     "player": "LEDAY, ZACH",
     "player_id": "008987",
-    "team": "EA7 Emporio Armani Milan",
+    "team": "Armani Olimpia Milan",
     "team_id": "MIL",
     "value": 16.0
    }
@@ -253,7 +253,7 @@
     "games": 18,
     "player": "BOLOMBOY, JOEL",
     "player_id": "009035",
-    "team": "Crvena Zvezda Meridianbet Belgrade",
+    "team": "Crvena Zvezda mts Belgrade",
     "team_id": "RED",
     "value": 8.3
    },
@@ -309,7 +309,7 @@
     "games": 30,
     "player": "MIROTIC, NIKOLA",
     "player_id": "000796",
-    "team": "EA7 Emporio Armani Milan",
+    "team": "Armani Olimpia Milan",
     "team_id": "MIL",
     "value": 6.4
    },
@@ -332,6 +332,205 @@
   ]
  },
  "season_id": "E2024",
- "standings": [],
- "standings_round": null
+ "standings": [
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 10,
+   "points_against": 2770,
+   "points_for": 2941,
+   "position": 1,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "wins": 24
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 11,
+   "points_against": 2760,
+   "points_for": 2829,
+   "position": 2,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "wins": 23
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 12,
+   "points_against": 2843,
+   "points_for": 2990,
+   "position": 3,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "wins": 22
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 13,
+   "points_against": 2801,
+   "points_for": 2913,
+   "position": 4,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "wins": 21
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2837,
+   "points_for": 2966,
+   "position": 5,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "wins": 20
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2788,
+   "points_for": 2941,
+   "position": 6,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "wins": 20
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 14,
+   "points_against": 2797,
+   "points_for": 2870,
+   "position": 7,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "wins": 20
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 15,
+   "points_against": 2910,
+   "points_for": 2940,
+   "position": 8,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "wins": 19
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 15,
+   "points_against": 2984,
+   "points_for": 2965,
+   "position": 9,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "wins": 19
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 16,
+   "points_against": 2714,
+   "points_for": 2776,
+   "position": 10,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "wins": 18
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 17,
+   "points_against": 2934,
+   "points_for": 2896,
+   "position": 11,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "wins": 17
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 18,
+   "points_against": 2724,
+   "points_for": 2780,
+   "position": 12,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "wins": 16
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 19,
+   "points_against": 2669,
+   "points_for": 2626,
+   "position": 13,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "wins": 15
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 20,
+   "points_against": 2830,
+   "points_for": 2795,
+   "position": 14,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "wins": 14
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 21,
+   "points_against": 2897,
+   "points_for": 2740,
+   "position": 15,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "wins": 13
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 23,
+   "points_against": 3052,
+   "points_for": 2921,
+   "position": 16,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "wins": 11
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 25,
+   "points_against": 2834,
+   "points_for": 2683,
+   "position": 17,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "wins": 9
+  },
+  {
+   "games": 34,
+   "group": "Regular Season",
+   "losses": 29,
+   "points_against": 3074,
+   "points_for": 2646,
+   "position": 18,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "wins": 5
+  }
+ ],
+ "standings_round": 34
 }

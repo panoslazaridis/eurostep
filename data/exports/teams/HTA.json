@@ -4,12 +4,49 @@
  "name": "Hapoel Shlomo Tel Aviv",
  "roster": [
   {
-   "birth_date": "1988-07-12",
-   "country": "United States of America",
-   "id": "001927",
-   "name": "BEVERLEY, PATRICK",
+   "birth_date": "1994-01-13",
+   "country": "Serbia",
+   "id": "002580",
+   "name": "MICIC, VASILIJE",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1479413,
+    "low": 1028066,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1253740
+   }
+  },
+  {
+   "birth_date": "1991-10-30",
+   "country": "Czech Republic",
+   "id": "002939",
+   "name": "SATORANSKY, TOMAS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 983767,
+    "low": 683634,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 833701
+   }
+  },
+  {
+   "birth_date": "1995-06-15",
+   "country": "Israel",
+   "id": "004161",
+   "name": "SEGEV, ITAY",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 765893,
+    "low": 532230,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 649062
+   }
   },
   {
    "birth_date": "1992-03-02",
@@ -17,23 +54,74 @@
    "id": "004846",
    "name": "TIMOR, BAR",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 289455,
+    "low": 201146,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 245301
+   }
   },
   {
-   "birth_date": "1989-11-28",
-   "country": "United States of America",
-   "id": "005181",
-   "name": "RAGLAND, JOE",
+   "birth_date": "1994-08-24",
+   "country": "Canada",
+   "id": "008858",
+   "name": "ENNIS, TYLER",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 825315,
+    "low": 573524,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 699420
+   }
   },
   {
-   "birth_date": "1995-03-29",
-   "country": "Ghana",
-   "id": "009818",
-   "name": "BENTIL, BENJAMIN",
-   "position": "Forward",
-   "valuation": null
+   "birth_date": "1995-10-03",
+   "country": "United States of America",
+   "id": "008912",
+   "name": "CARRINGTON, KHADEEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1208756,
+    "low": 839983,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1024370
+   }
+  },
+  {
+   "birth_date": "1994-05-30",
+   "country": "United States of America",
+   "id": "008987",
+   "name": "LEDAY, ZACH",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2935781,
+    "low": 2040119,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2487950
+   }
+  },
+  {
+   "birth_date": "1995-04-19",
+   "country": "United States of America",
+   "id": "009846",
+   "name": "BRYANT, ELIJAH",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3115014,
+    "low": 2164671,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2639843
+   }
   },
   {
    "birth_date": "1992-12-29",
@@ -44,60 +132,49 @@
    "valuation": null
   },
   {
-   "birth_date": "1995-06-03",
-   "country": "United States of America",
-   "id": "010386",
-   "name": "FOSTER, MARCUS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
    "birth_date": "1994-11-07",
    "country": "Israel",
    "id": "010550",
    "name": "GINAT, TOMER",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2000-12-21",
-   "country": "Israel",
-   "id": "011052",
-   "name": "MADAR, YAM",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-05-04",
-   "country": "United States of America",
-   "id": "011157",
-   "name": "MOTLEY, JOHNATHAN",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2004-10-20",
-   "country": "Israel",
-   "id": "011386",
-   "name": "YAACOV, NOAM",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 625223,
+    "low": 434477,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 529850
+   }
   },
   {
    "birth_date": "1995-09-21",
-   "country": "Brazil",
-   "id": "012096",
-   "name": "CABOCLO, BRUNO",
-   "position": "Forward",
-   "valuation": null
+   "country": "United States of America",
+   "id": "011823",
+   "name": "ODIASE, TAI",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 872846,
+    "low": 606554,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 739700
+   }
   },
   {
-   "birth_date": "1998-03-25",
-   "country": "Israel",
-   "id": "013282",
-   "name": "RUINA, MIRON",
+   "birth_date": "1999-09-20",
+   "country": "United States of America",
+   "id": "012788",
+   "name": "OTURU, DAN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3038809,
+    "low": 2111714,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2575262
+   }
   },
   {
    "birth_date": "2000-09-25",
@@ -105,7 +182,14 @@
    "id": "013283",
    "name": "PALATIN, GUY",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 417428,
+    "low": 290077,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 353753
+   }
   },
   {
    "birth_date": "1994-09-12",
@@ -113,7 +197,14 @@
    "id": "013284",
    "name": "WAINRIGHT, ISH",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 360721,
+    "low": 250670,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 305696
+   }
   },
   {
    "birth_date": "1996-10-04",
@@ -121,19 +212,22 @@
    "id": "013402",
    "name": "BLAKENEY, ANTONIO",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2000-07-14",
-   "country": "United States of America",
-   "id": "013506",
-   "name": "BINGHAM, MARCUS",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1541286,
+    "low": 1071063,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1306175
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
+  "E2025",
+  "E2026",
+  "U2022",
+  "U2023",
   "U2024"
  ],
  "short_code": "Hapoel Tel Aviv"

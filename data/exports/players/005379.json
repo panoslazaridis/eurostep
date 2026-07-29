@@ -1,0 +1,73 @@
+{
+ "birth_date": "1997-04-10",
+ "country": "Slovenia",
+ "height_cm": 203,
+ "id": "005379",
+ "movements": [],
+ "name": "CANCAR, VLATKO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 15.4,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -11.7,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 4.7
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 7.7,
+    "pir": -2.5,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -5.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 460620,
+  "low": 320091,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 390356
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 460620,
+   "low": 320091,
+   "model_version": "1.0",
+   "value_eur": 390356
+  }
+ ]
+}

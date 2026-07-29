@@ -1,0 +1,104 @@
+{
+ "birth_date": "1985-09-12",
+ "country": "Italy",
+ "height_cm": null,
+ "id": "002083",
+ "movements": [],
+ "name": "POETA, GIUSEPPE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 39.1,
+   "fg3_pct": 9.1,
+   "ft_pct": 83.3,
+   "games": 16,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 235.8,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.0,
+    "pir": 12.4,
+    "pts": 9.5,
+    "reb": 3.7,
+    "stl": 2.3,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 14.7,
+    "pir": 5.1,
+    "pts": 3.9,
+    "reb": 1.5,
+    "stl": 0.9,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Fiat Turin",
+   "team_id": "TOR",
+   "totals": {
+    "ast": 32.0,
+    "blk": 0.0,
+    "pir": 81.0,
+    "pts": 62.0,
+    "reb": 24.0,
+    "stl": 15.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.2,
+   "fg3_pct": 60.0,
+   "ft_pct": 70.6,
+   "games": 9,
+   "games_started": 4,
+   "label": "2018-19",
+   "minutes": 181.3,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.0,
+    "pir": 17.5,
+    "pts": 11.1,
+    "reb": 3.2,
+    "stl": 1.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "minutes": 20.1,
+    "pir": 9.8,
+    "pts": 6.2,
+    "reb": 1.8,
+    "stl": 0.9,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Fiat Turin",
+   "team_id": "TOR",
+   "totals": {
+    "ast": 26.0,
+    "blk": 0.0,
+    "pir": 88.0,
+    "pts": 56.0,
+    "reb": 16.0,
+    "stl": 8.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "Fiat Turin",
+ "team_id": "TOR",
+ "valuation": null,
+ "valuation_history": []
+}

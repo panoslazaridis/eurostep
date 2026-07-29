@@ -10,6 +10,92 @@
  "seasons": [
   {
    "competition": "U",
+   "fg3_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 7.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 10.1,
+    "pts": 15.1,
+    "reb": 10.1,
+    "stl": 0.0,
+    "tov": 5.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 7.1,
+    "pir": 2.0,
+    "pts": 3.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 3.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 55.0,
+   "fg3_pct": 40.7,
+   "ft_pct": 50.0,
+   "games": 19,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 191.3,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.4,
+    "pir": 6.8,
+    "pts": 10.7,
+    "reb": 3.2,
+    "stl": 0.9,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 10.1,
+    "pir": 1.9,
+    "pts": 3.0,
+    "reb": 0.9,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 14.0,
+    "blk": 2.0,
+    "pir": 36.0,
+    "pts": 57.0,
+    "reb": 17.0,
+    "stl": 5.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 52.6,
    "fg3_pct": 30.8,
    "ft_pct": 100.0,
@@ -40,7 +126,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "ratiopharm Ulm",
+   "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
     "ast": 21.0,
@@ -51,10 +137,69 @@
     "stl": 6.0,
     "tov": 16.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 43.2,
+   "fg3_pct": 39.3,
+   "ft_pct": 81.0,
+   "games": 18,
+   "games_started": 18,
+   "label": "2025-26",
+   "minutes": 523.0,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.2,
+    "pir": 14.3,
+    "pts": 13.6,
+    "reb": 4.3,
+    "stl": 1.7,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 4.7,
+    "blk": 0.2,
+    "minutes": 29.1,
+    "pir": 11.6,
+    "pts": 11.0,
+    "reb": 3.4,
+    "stl": 1.4,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 85.0,
+    "blk": 3.0,
+    "pir": 208.0,
+    "pts": 198.0,
+    "reb": 62.0,
+    "stl": 25.0,
+    "tov": 38.0
+   }
   }
  ],
- "team": "ratiopharm Ulm",
+ "team": "ratiopharm ulm",
  "team_id": "ULM",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 575261,
+  "low": 399758,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 487510
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 575261,
+   "low": 399758,
+   "model_version": "1.0",
+   "value_eur": 487510
+  }
+ ]
 }

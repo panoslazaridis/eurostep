@@ -1,0 +1,118 @@
+{
+ "birth_date": "1996-07-28",
+ "country": "Spain",
+ "height_cm": 209,
+ "id": "005596",
+ "movements": [],
+ "name": "SIMA, YANKUBA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "ft_pct": 75.0,
+   "games": 9,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 80.7,
+   "per36": {
+    "ast": 2.2,
+    "blk": 1.8,
+    "pir": 16.1,
+    "pts": 12.0,
+    "reb": 8.5,
+    "stl": 2.7,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.4,
+    "minutes": 9.0,
+    "pir": 4.0,
+    "pts": 3.0,
+    "reb": 2.1,
+    "stl": 0.7,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 5.0,
+    "blk": 4.0,
+    "pir": 36.0,
+    "pts": 27.0,
+    "reb": 19.0,
+    "stl": 6.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 33.3,
+   "ft_pct": 50.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 49.5,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.7,
+    "pir": 2.2,
+    "pts": 13.8,
+    "reb": 6.6,
+    "stl": 0.7,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.2,
+    "minutes": 8.2,
+    "pir": 0.5,
+    "pts": 3.2,
+    "reb": 1.5,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 3.0,
+    "pts": 19.0,
+    "reb": 9.0,
+    "stl": 1.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 624758,
+  "low": 434153,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 529456
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 624758,
+   "low": 434153,
+   "model_version": "1.0",
+   "value_eur": 529456
+  }
+ ]
+}

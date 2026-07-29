@@ -9,6 +9,50 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 48.5,
+   "fg3_pct": 41.7,
+   "ft_pct": 55.6,
+   "games": 20,
+   "games_started": 9,
+   "label": "2020-21",
+   "minutes": 280.6,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.3,
+    "pir": 8.7,
+    "pts": 15.3,
+    "reb": 3.1,
+    "stl": 1.0,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.1,
+    "minutes": 14.0,
+    "pir": 3.4,
+    "pts": 6.0,
+    "reb": 1.2,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 19.0,
+    "blk": 2.0,
+    "pir": 68.0,
+    "pts": 119.0,
+    "reb": 24.0,
+    "stl": 8.0,
+    "tov": 19.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 65.3,
    "fg3_pct": 42.6,

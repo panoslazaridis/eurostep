@@ -7,9 +7,54 @@
  "name": "KESSENS, MICHAEL",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 60.0,
+   "games": 13,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 176.1,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.8,
+    "pir": 12.5,
+    "pts": 11.5,
+    "reb": 8.6,
+    "stl": 1.4,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.3,
+    "minutes": 13.5,
+    "pir": 4.7,
+    "pts": 4.3,
+    "reb": 3.2,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 15.0,
+    "blk": 4.0,
+    "pir": 61.0,
+    "pts": 56.0,
+    "reb": 42.0,
+    "stl": 7.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Paris Basketball",
+ "team_id": "PRS",
  "valuation": null,
  "valuation_history": []
 }

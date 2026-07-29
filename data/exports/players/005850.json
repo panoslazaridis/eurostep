@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-08-09",
+ "country": "United States of America",
+ "height_cm": 185,
+ "id": "005850",
+ "movements": [],
+ "name": "TAYLOR, TONY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 49.5,
+   "fg3_pct": 36.3,
+   "ft_pct": 77.2,
+   "games": 21,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 512.6,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.1,
+    "pir": 15.7,
+    "pts": 18.0,
+    "reb": 2.9,
+    "stl": 1.0,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.1,
+    "minutes": 24.4,
+    "pir": 10.7,
+    "pts": 12.2,
+    "reb": 2.0,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 74.0,
+    "blk": 2.0,
+    "pir": 224.0,
+    "pts": 257.0,
+    "reb": 42.0,
+    "stl": 14.0,
+    "tov": 33.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": null,
+ "valuation_history": []
+}

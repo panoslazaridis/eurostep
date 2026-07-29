@@ -1,0 +1,75 @@
+{
+ "birth_date": "1991-10-09",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "014174",
+ "movements": [],
+ "name": "NUNEZ, ANGEL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.9,
+   "fg3_pct": 37.2,
+   "ft_pct": 62.5,
+   "games": 11,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 234.0,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.6,
+    "pir": 9.5,
+    "pts": 12.5,
+    "reb": 5.8,
+    "stl": 1.1,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 21.3,
+    "pir": 5.6,
+    "pts": 7.4,
+    "reb": 3.5,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 4.0,
+    "blk": 4.0,
+    "pir": 62.0,
+    "pts": 81.0,
+    "reb": 38.0,
+    "stl": 7.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 179619,
+  "low": 124820,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 152220
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 179619,
+   "low": 124820,
+   "model_version": "1.0",
+   "value_eur": 152220
+  }
+ ]
+}

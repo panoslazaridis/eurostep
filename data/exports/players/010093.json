@@ -1,0 +1,103 @@
+{
+ "birth_date": "1993-12-30",
+ "country": "United States of America",
+ "height_cm": 183,
+ "id": "010093",
+ "movements": [],
+ "name": "SYKES, KEIFER",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 32.6,
+   "fg3_pct": 36.4,
+   "ft_pct": 84.6,
+   "games": 12,
+   "games_started": 5,
+   "label": "2019-20",
+   "minutes": 225.9,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.2,
+    "pir": 5.9,
+    "pts": 13.9,
+    "reb": 2.2,
+    "stl": 0.8,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "minutes": 18.8,
+    "pir": 3.1,
+    "pts": 7.2,
+    "reb": 1.2,
+    "stl": 0.4,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 24.0,
+    "blk": 1.0,
+    "pir": 37.0,
+    "pts": 87.0,
+    "reb": 14.0,
+    "stl": 5.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 25.0,
+   "fg3_pct": 30.0,
+   "games": 3,
+   "games_started": 1,
+   "label": "2020-21",
+   "minutes": 47.9,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 8.3,
+    "pts": 8.3,
+    "reb": 3.8,
+    "stl": 0.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.0,
+    "minutes": 16.0,
+    "pir": 3.7,
+    "pts": 3.7,
+    "reb": 1.7,
+    "stl": 0.0,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 8.0,
+    "blk": 0.0,
+    "pir": 11.0,
+    "pts": 11.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

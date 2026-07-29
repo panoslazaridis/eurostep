@@ -1,0 +1,383 @@
+{
+ "birth_date": "1993-01-27",
+ "country": "Italy",
+ "height_cm": 200,
+ "id": "003527",
+ "movements": [],
+ "name": "ABASS, AWUDU",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 41.9,
+   "fg3_pct": 42.1,
+   "ft_pct": 84.0,
+   "games": 23,
+   "games_started": 11,
+   "label": "2016-17",
+   "minutes": 368.5,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.6,
+    "pir": 8.3,
+    "pts": 10.3,
+    "reb": 4.3,
+    "stl": 0.9,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "minutes": 16.0,
+    "pir": 3.7,
+    "pts": 4.6,
+    "reb": 1.9,
+    "stl": 0.4,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 12.0,
+    "blk": 6.0,
+    "pir": 85.0,
+    "pts": 105.0,
+    "reb": 44.0,
+    "stl": 9.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 28.6,
+   "fg3_pct": 12.5,
+   "ft_pct": 66.7,
+   "games": 10,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 47.6,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 5.3,
+    "pts": 6.8,
+    "reb": 8.3,
+    "stl": 3.8,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 4.8,
+    "pir": 0.7,
+    "pts": 0.9,
+    "reb": 1.1,
+    "stl": 0.5,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 9.0,
+    "reb": 11.0,
+    "stl": 5.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.8,
+   "fg3_pct": 26.5,
+   "ft_pct": 79.2,
+   "games": 10,
+   "games_started": 10,
+   "label": "2018-19",
+   "minutes": 289.8,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.2,
+    "pir": 15.3,
+    "pts": 13.4,
+    "reb": 7.8,
+    "stl": 0.7,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.2,
+    "minutes": 29.0,
+    "pir": 12.3,
+    "pts": 10.8,
+    "reb": 6.3,
+    "stl": 0.6,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "totals": {
+    "ast": 15.0,
+    "blk": 2.0,
+    "pir": 123.0,
+    "pts": 108.0,
+    "reb": 63.0,
+    "stl": 6.0,
+    "tov": 12.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 53.2,
+   "fg3_pct": 33.9,
+   "ft_pct": 88.9,
+   "games": 15,
+   "games_started": 15,
+   "label": "2019-20",
+   "minutes": 398.1,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.5,
+    "pir": 17.5,
+    "pts": 16.7,
+    "reb": 6.5,
+    "stl": 0.9,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.3,
+    "minutes": 26.5,
+    "pir": 12.9,
+    "pts": 12.3,
+    "reb": 4.8,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "totals": {
+    "ast": 30.0,
+    "blk": 5.0,
+    "pir": 194.0,
+    "pts": 185.0,
+    "reb": 72.0,
+    "stl": 10.0,
+    "tov": 31.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 55.9,
+   "fg3_pct": 42.4,
+   "ft_pct": 90.3,
+   "games": 19,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 286.0,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.9,
+    "pir": 14.6,
+    "pts": 13.6,
+    "reb": 4.8,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.4,
+    "minutes": 15.1,
+    "pir": 6.1,
+    "pts": 5.7,
+    "reb": 2.0,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 13.0,
+    "blk": 7.0,
+    "pir": 116.0,
+    "pts": 108.0,
+    "reb": 38.0,
+    "stl": 9.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.1,
+   "fg3_pct": 58.8,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 117.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.6,
+    "pir": 12.3,
+    "pts": 14.4,
+    "reb": 2.2,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 16.7,
+    "pir": 5.7,
+    "pts": 6.7,
+    "reb": 1.0,
+    "stl": 0.6,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 5.0,
+    "blk": 2.0,
+    "pir": 40.0,
+    "pts": 47.0,
+    "reb": 7.0,
+    "stl": 4.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.1,
+   "fg3_pct": 31.6,
+   "ft_pct": 84.6,
+   "games": 31,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 398.6,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.3,
+    "pir": 9.9,
+    "pts": 12.3,
+    "reb": 4.7,
+    "stl": 1.1,
+    "tov": 0.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 12.9,
+    "pir": 3.5,
+    "pts": 4.4,
+    "reb": 1.7,
+    "stl": 0.4,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 13.0,
+    "blk": 3.0,
+    "pir": 110.0,
+    "pts": 136.0,
+    "reb": 52.0,
+    "stl": 12.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.8,
+   "fg3_pct": 33.3,
+   "ft_pct": 64.3,
+   "games": 31,
+   "games_started": 14,
+   "label": "2025-26",
+   "minutes": 507.7,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.3,
+    "pir": 5.2,
+    "pts": 7.0,
+    "reb": 3.3,
+    "stl": 0.7,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 16.4,
+    "pir": 2.4,
+    "pts": 3.2,
+    "reb": 1.5,
+    "stl": 0.3,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dubai Basketball",
+   "team_id": "DUB",
+   "totals": {
+    "ast": 17.0,
+    "blk": 4.0,
+    "pir": 73.0,
+    "pts": 99.0,
+    "reb": 47.0,
+    "stl": 10.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Dubai Basketball",
+ "team_id": "DUB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 133054,
+  "low": 92461,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 112758
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 133054,
+   "low": 92461,
+   "model_version": "1.0",
+   "value_eur": 112758
+  }
+ ]
+}

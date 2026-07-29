@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-01-14",
+ "country": "United States of America",
+ "height_cm": 185,
+ "id": "014159",
+ "movements": [],
+ "name": "FLOWERS, MICHAEL",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 52.5,
+   "fg3_pct": 32.8,
+   "ft_pct": 85.9,
+   "games": 14,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 368.2,
+   "per36": {
+    "ast": 4.8,
+    "blk": 0.3,
+    "pir": 19.1,
+    "pts": 17.9,
+    "reb": 2.8,
+    "stl": 1.7,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.2,
+    "minutes": 26.3,
+    "pir": 13.9,
+    "pts": 13.1,
+    "reb": 2.1,
+    "stl": 1.2,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 49.0,
+    "blk": 3.0,
+    "pir": 195.0,
+    "pts": 183.0,
+    "reb": 29.0,
+    "stl": 17.0,
+    "tov": 35.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1421774,
+  "low": 988013,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1204894
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1421774,
+   "low": 988013,
+   "model_version": "1.0",
+   "value_eur": 1204894
+  }
+ ]
+}

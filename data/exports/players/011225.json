@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 47.4,
+   "fg3_pct": 35.3,
+   "ft_pct": 86.3,
+   "games": 36,
+   "games_started": 9,
+   "label": "2021-22",
+   "minutes": 700.8,
+   "per36": {
+    "ast": 4.4,
+    "blk": 0.0,
+    "pir": 12.9,
+    "pts": 13.3,
+    "reb": 2.7,
+    "stl": 2.1,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 19.5,
+    "pir": 7.0,
+    "pts": 7.2,
+    "reb": 1.4,
+    "stl": 1.1,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 86.0,
+    "blk": 0.0,
+    "pir": 252.0,
+    "pts": 259.0,
+    "reb": 52.0,
+    "stl": 41.0,
+    "tov": 37.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 43.2,
+   "fg3_pct": 33.3,
+   "ft_pct": 81.1,
+   "games": 33,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 896.4,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 13.7,
+    "pts": 14.8,
+    "reb": 2.4,
+    "stl": 1.8,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 3.8,
+    "blk": 0.0,
+    "minutes": 27.2,
+    "pir": 10.3,
+    "pts": 11.2,
+    "reb": 1.8,
+    "stl": 1.4,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 127.0,
+    "blk": 0.0,
+    "pir": 340.0,
+    "pts": 368.0,
+    "reb": 61.0,
+    "stl": 45.0,
+    "tov": 66.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.9,
+   "fg3_pct": 35.2,
+   "ft_pct": 92.5,
+   "games": 33,
+   "games_started": 32,
+   "label": "2023-24",
+   "minutes": 923.5,
+   "per36": {
+    "ast": 7.1,
+    "blk": 0.0,
+    "pir": 17.7,
+    "pts": 14.7,
+    "reb": 2.4,
+    "stl": 2.1,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 5.5,
+    "blk": 0.0,
+    "minutes": 28.0,
+    "pir": 13.7,
+    "pts": 11.5,
+    "reb": 1.9,
+    "stl": 1.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 182.0,
+    "blk": 0.0,
+    "pir": 453.0,
+    "pts": 378.0,
+    "reb": 62.0,
+    "stl": 55.0,
+    "tov": 69.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 30.0,
    "fg3_pct": 34.1,
    "ft_pct": 84.2,

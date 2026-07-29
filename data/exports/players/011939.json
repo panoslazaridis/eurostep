@@ -1,0 +1,60 @@
+{
+ "birth_date": "1995-07-12",
+ "country": "United States of America",
+ "height_cm": 180,
+ "id": "011939",
+ "movements": [],
+ "name": "JACKSON-CARTWRIGHT, PARKER",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 35.7,
+   "fg3_pct": 29.0,
+   "ft_pct": 82.4,
+   "games": 15,
+   "games_started": 6,
+   "label": "2022-23",
+   "minutes": 237.6,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.2,
+    "pir": 10.8,
+    "pts": 12.3,
+    "reb": 4.8,
+    "stl": 1.8,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.1,
+    "minutes": 15.8,
+    "pir": 4.7,
+    "pts": 5.4,
+    "reb": 2.1,
+    "stl": 0.8,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 33.0,
+    "blk": 1.0,
+    "pir": 71.0,
+    "pts": 81.0,
+    "reb": 32.0,
+    "stl": 12.0,
+    "tov": 23.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

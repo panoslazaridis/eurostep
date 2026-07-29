@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 40.9,
+   "fg3_pct": 35.2,
+   "ft_pct": 92.9,
+   "games": 21,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 368.6,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.1,
+    "pir": 9.7,
+    "pts": 15.1,
+    "reb": 4.0,
+    "stl": 0.8,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 17.6,
+    "pir": 4.7,
+    "pts": 7.4,
+    "reb": 2.0,
+    "stl": 0.4,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 42.0,
+    "blk": 1.0,
+    "pir": 99.0,
+    "pts": 155.0,
+    "reb": 41.0,
+    "stl": 8.0,
+    "tov": 38.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.8,
+   "fg3_pct": 22.9,
+   "ft_pct": 60.0,
+   "games": 18,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 165.8,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.0,
+    "pir": 3.7,
+    "pts": 11.5,
+    "reb": 2.8,
+    "stl": 1.1,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 9.2,
+    "pir": 0.9,
+    "pts": 2.9,
+    "reb": 0.7,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": null,
+   "team_id": "OLY;ZAL",
+   "totals": {
+    "ast": 19.0,
+    "blk": 0.0,
+    "pir": 17.0,
+    "pts": 53.0,
+    "reb": 13.0,
+    "stl": 5.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "E",
    "games": 4,
    "games_started": 0,
    "label": "2024-25",

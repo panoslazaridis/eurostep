@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 65.0,
+   "fg3_pct": 36.6,
+   "ft_pct": 78.1,
+   "games": 19,
+   "games_started": 19,
+   "label": "2023-24",
+   "minutes": 494.6,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "pir": 15.6,
+    "pts": 17.0,
+    "reb": 4.7,
+    "stl": 2.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.3,
+    "minutes": 26.0,
+    "pir": 11.3,
+    "pts": 12.3,
+    "reb": 3.4,
+    "stl": 1.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 29.0,
+    "blk": 6.0,
+    "pir": 215.0,
+    "pts": 233.0,
+    "reb": 65.0,
+    "stl": 28.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 53.1,
    "fg3_pct": 20.0,
    "ft_pct": 80.0,
@@ -40,7 +84,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Midea Thessaloniki",
+   "team": "Aris Thessaloniki Betsson",
    "team_id": "ARI",
    "totals": {
     "ast": 1.0,
@@ -53,7 +97,7 @@
    }
   }
  ],
- "team": "Aris Midea Thessaloniki",
+ "team": "Aris Thessaloniki Betsson",
  "team_id": "ARI",
  "valuation": null,
  "valuation_history": []

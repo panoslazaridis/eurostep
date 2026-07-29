@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-09-24",
+ "country": "United States of America",
+ "height_cm": null,
+ "id": "014206",
+ "movements": [],
+ "name": "MOBLEY, ISAIAH",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 41.7,
+   "ft_pct": 77.8,
+   "games": 7,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 127.9,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.6,
+    "pir": 16.6,
+    "pts": 12.4,
+    "reb": 7.9,
+    "stl": 1.4,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.3,
+    "minutes": 18.3,
+    "pir": 8.4,
+    "pts": 6.3,
+    "reb": 4.0,
+    "stl": 0.7,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 14.0,
+    "blk": 2.0,
+    "pir": 59.0,
+    "pts": 44.0,
+    "reb": 28.0,
+    "stl": 5.0,
+    "tov": 6.0
+   }
+  }
+ ],
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 404135,
+  "low": 280840,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 342488
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 404135,
+   "low": 280840,
+   "model_version": "1.0",
+   "value_eur": 342488
+  }
+ ]
+}

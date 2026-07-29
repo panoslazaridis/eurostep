@@ -4,11 +4,90 @@
  "name": "Cedevita Olimpija Ljubljana",
  "roster": [
   {
+   "birth_date": "1988-04-16",
+   "country": "Slovenia",
+   "id": "000437",
+   "name": "MULALIC, MIRKO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1987-08-19",
+   "country": "Slovenia",
+   "id": "001235",
+   "name": "KLOBUCAR, JAKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-11-27",
+   "country": "Slovenia",
+   "id": "001739",
+   "name": "MARINKOVIC, IVAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-04-25",
+   "country": "Serbia",
+   "id": "002561",
+   "name": "RADICEVIC, NIKOLA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-11-07",
+   "country": "Austria",
+   "id": "003042",
+   "name": "MAHALBASIC, RASID",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-05-20",
+   "country": "Slovenia",
+   "id": "003283",
+   "name": "RUPNIK, LUKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-02-20",
+   "country": "Slovenia",
+   "id": "003288",
+   "name": "DIMEC, ZIGA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "1990-06-30",
    "country": "Slovenia",
    "id": "003452",
    "name": "BLAZIC, JAKA",
    "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 304208,
+    "low": 211399,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 257804
+   }
+  },
+  {
+   "birth_date": "1989-06-22",
+   "country": "Slovenia",
+   "id": "003514",
+   "name": "DRAGIC, ZORAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-11-27",
+   "country": "Slovenia",
+   "id": "003515",
+   "name": "MURIC, EDO",
+   "position": "Forward",
    "valuation": null
   },
   {
@@ -16,6 +95,171 @@
    "country": "Slovenia",
    "id": "003703",
    "name": "NIKOLIC, ALEKSEJ",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1300515,
+    "low": 903748,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1102132
+   }
+  },
+  {
+   "birth_date": "1995-01-24",
+   "country": "Slovenia",
+   "id": "004055",
+   "name": "REBEC, MATIC",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-09-01",
+   "country": "Serbia",
+   "id": "004058",
+   "name": "JARAMAZ, OGNJEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 226621,
+    "low": 157482,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 192052
+   }
+  },
+  {
+   "birth_date": "1986-01-13",
+   "country": "Slovenia",
+   "id": "004221",
+   "name": "BUBNIC, DRAZEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1989-11-10",
+   "country": "United States of America",
+   "id": "004355",
+   "name": "PULLEN, JACOB",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-03-31",
+   "country": "United States of America",
+   "id": "004469",
+   "name": "ALIBEGOVIC, AMAR",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-02-26",
+   "country": "Croatia",
+   "id": "004639",
+   "name": "SKARA, DAVID",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 761520,
+    "low": 529191,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 645356
+   }
+  },
+  {
+   "birth_date": "1990-01-02",
+   "country": "United States of America",
+   "id": "005224",
+   "name": "CARMICHAEL, JACKIE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-06-12",
+   "country": "Slovenia",
+   "id": "005375",
+   "name": "MESICEK, BLAZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-04-22",
+   "country": "Slovenia",
+   "id": "005380",
+   "name": "JURCEK, ZIGA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-04-03",
+   "country": "Serbia",
+   "id": "005615",
+   "name": "RADOVANOVIC, MARKO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-08-18",
+   "country": "Slovenia",
+   "id": "005865",
+   "name": "HROVAT, GREGOR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-03-04",
+   "country": "Canada",
+   "id": "005896",
+   "name": "EJIM, MELVIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-03-16",
+   "country": "United States of America",
+   "id": "005969",
+   "name": "COBBS, JUSTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-03-25",
+   "country": "United States of America",
+   "id": "007066",
+   "name": "JONES, SHAWN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-09-30",
+   "country": "Slovenia",
+   "id": "007287",
+   "name": "BARBARIC, JAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-03-26",
+   "country": "Switzerland",
+   "id": "007289",
+   "name": "MLADJAN, MARKO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-05-17",
+   "country": "Slovenia",
+   "id": "007291",
+   "name": "PELKO, JURE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-12-27",
+   "country": "United States of America",
+   "id": "007436",
+   "name": "BOATRIGHT, RYAN",
    "position": "Guard",
    "valuation": null
   },
@@ -28,11 +272,50 @@
    "valuation": null
   },
   {
+   "birth_date": "1993-11-16",
+   "country": "United States of America",
+   "id": "007872",
+   "name": "ADAMS, JOSH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-08-26",
+   "country": "United States of America",
+   "id": "008883",
+   "name": "ARMAND, SEAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-10-28",
+   "country": "United States of America",
+   "id": "008930",
+   "name": "HARRISON, AARON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "2001-02-04",
    "country": "Slovenia",
    "id": "009392",
    "name": "RADOVIC, ROK",
    "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 167150,
+    "low": 116155,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 141653
+   }
+  },
+  {
+   "birth_date": "2001-03-30",
+   "country": "Croatia",
+   "id": "009395",
+   "name": "MATKOVIC, KARLO",
+   "position": "Center",
    "valuation": null
   },
   {
@@ -40,6 +323,36 @@
    "country": "Slovenia",
    "id": "009431",
    "name": "DANEU, ZIGA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 318795,
+    "low": 221536,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 270166
+   }
+  },
+  {
+   "birth_date": "2001-11-09",
+   "country": "Slovenia",
+   "id": "009432",
+   "name": "CERKVENIK, MIHA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 150294,
+    "low": 104441,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 127368
+   }
+  },
+  {
+   "birth_date": "1993-06-23",
+   "country": "United States of America",
+   "id": "009568",
+   "name": "HOPKINS, MIKAEL",
    "position": "Center",
    "valuation": null
   },
@@ -52,11 +365,90 @@
    "valuation": null
   },
   {
+   "birth_date": "1991-09-03",
+   "country": "United States of America",
+   "id": "009817",
+   "name": "BROWN, RION",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-08-11",
+   "country": "Slovenia",
+   "id": "010415",
+   "name": "HODZIC, ALEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-11-23",
+   "country": "Serbia",
+   "id": "010551",
+   "name": "JEREMIC, MARKO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-05-23",
+   "country": "Slovenia",
+   "id": "010594",
+   "name": "SCUKA, LUKA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-02-26",
+   "country": "Russian Federation",
+   "id": "010771",
+   "name": "SHASHKOV, ALEXANDER",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-04-14",
+   "country": "Slovenia",
+   "id": "010912",
+   "name": "TODOROVIC, VUKASIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "2001-04-29",
    "country": "Slovenia",
    "id": "011261",
    "name": "GLAS, GREGOR",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-12-13",
+   "country": "Slovenia",
+   "id": "011299",
+   "name": "HABOT, BLAZ",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-10-04",
+   "country": "Greece",
+   "id": "011396",
+   "name": "CHOUGKAZ, NIKOS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 420674,
+    "low": 292333,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 356504
+   }
+  },
+  {
+   "birth_date": "1996-10-18",
+   "country": "Slovenia",
+   "id": "011812",
+   "name": "KOSI, JAN",
+   "position": "Center",
    "valuation": null
   },
   {
@@ -73,7 +465,29 @@
    "id": "012700",
    "name": "STEWART, DJ",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1175224,
+    "low": 816681,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 995953
+   }
+  },
+  {
+   "birth_date": "2007-03-07",
+   "country": "Turkiye",
+   "id": "012812",
+   "name": "USTUN, DERIN CAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 264264,
+    "low": 183641,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 223953
+   }
   },
   {
    "birth_date": "2006-11-11",
@@ -84,20 +498,19 @@
    "valuation": null
   },
   {
-   "birth_date": "1998-04-09",
-   "country": "United States of America",
-   "id": "013260",
-   "name": "JONES, DEVANTE",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-01-23",
-   "country": "United States of America",
-   "id": "013261",
-   "name": "LEMAR, BRYNTON",
-   "position": "Guard",
-   "valuation": null
+   "birth_date": "2008-01-10",
+   "country": "France",
+   "id": "013063",
+   "name": "HOUINDO, CAMERON",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 254063,
+    "low": 176552,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 215308
+   }
   },
   {
    "birth_date": "2001-08-05",
@@ -114,11 +527,156 @@
    "name": "TASIC, DANILO",
    "position": "Center",
    "valuation": null
+  },
+  {
+   "birth_date": "1998-07-04",
+   "country": "United States of America",
+   "id": "013855",
+   "name": "GIBSON, UMOJA",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2001903,
+    "low": 1391152,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1696528
+   }
+  },
+  {
+   "birth_date": "2000-11-27",
+   "country": "United States of America",
+   "id": "013856",
+   "name": "GIRARD III, JOSEPH",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 229657,
+    "low": 159592,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 194625
+   }
+  },
+  {
+   "birth_date": "1999-06-26",
+   "country": "Austria",
+   "id": "013857",
+   "name": "BRAJKOVIC, LUKA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 506220,
+    "low": 351780,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 429000
+   }
+  },
+  {
+   "birth_date": "2008-09-24",
+   "country": "Slovenia",
+   "id": "013858",
+   "name": "CIPERLE, MAKS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 245607,
+    "low": 170676,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 208142
+   }
+  },
+  {
+   "birth_date": "2000-09-01",
+   "country": "Ireland",
+   "id": "013973",
+   "name": "KENNEDY, THOMAS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1058508,
+    "low": 735573,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 897041
+   }
+  },
+  {
+   "birth_date": "2000-05-25",
+   "country": "United States of America",
+   "id": "014166",
+   "name": "MCNAIR JR, WILLIAM",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 442861,
+    "low": 307750,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 375306
+   }
+  },
+  {
+   "birth_date": "2000-04-20",
+   "country": "United States of America",
+   "id": "014222",
+   "name": "HURT, MATTHEW",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 458844,
+    "low": 318857,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 388851
+   }
+  },
+  {
+   "birth_date": "1984-12-05",
+   "country": "Croatia",
+   "id": "CJA",
+   "name": "UKIC, ROKO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1985-10-03",
+   "country": "Montenegro",
+   "id": "JPP",
+   "name": "MILOSEVIC, STEVAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1989-11-28",
+   "country": "Russian Federation",
+   "id": "LCL",
+   "name": "SHASHKOV, SEMEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1989-03-18",
+   "country": "Croatia",
+   "id": "LEE",
+   "name": "KRUSLIN, FILIP",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "latest_season_stats",
  "season_ids": [
-  "U2024"
+  "U2016",
+  "U2019",
+  "U2020",
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
- "short_code": "Cedevita Olimpija"
+ "short_code": "Cedevita Olimp"
 }

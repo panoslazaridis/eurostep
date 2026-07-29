@@ -1,0 +1,104 @@
+{
+ "birth_date": "1988-04-26",
+ "country": "France",
+ "height_cm": 202,
+ "id": "003650",
+ "movements": [],
+ "name": "BOUNGOU-COLO, NOBEL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.5,
+   "fg3_pct": 34.4,
+   "ft_pct": 75.0,
+   "games": 13,
+   "games_started": 12,
+   "label": "2016-17",
+   "minutes": 275.2,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "pir": 15.8,
+    "pts": 14.1,
+    "reb": 5.4,
+    "stl": 1.4,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 21.2,
+    "pir": 9.3,
+    "pts": 8.3,
+    "reb": 3.2,
+    "stl": 0.8,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Khimki Moscow Region",
+   "team_id": "KHI",
+   "totals": {
+    "ast": 7.0,
+    "blk": 2.0,
+    "pir": 121.0,
+    "pts": 108.0,
+    "reb": 41.0,
+    "stl": 11.0,
+    "tov": 9.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 27.3,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 73.4,
+   "per36": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "pir": 12.7,
+    "pts": 10.3,
+    "reb": 4.4,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "minutes": 14.7,
+    "pir": 5.2,
+    "pts": 4.2,
+    "reb": 1.8,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Boulogne Metropolitans 92",
+   "team_id": "PAI",
+   "totals": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": 26.0,
+    "pts": 21.0,
+    "reb": 9.0,
+    "stl": 2.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Boulogne Metropolitans 92",
+ "team_id": "PAI",
+ "valuation": null,
+ "valuation_history": []
+}

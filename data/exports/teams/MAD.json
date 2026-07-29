@@ -9,15 +9,14 @@
    "id": "003108",
    "name": "HEZONJA, MARIO",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1989-09-18",
-   "country": "Spain",
-   "id": "003583",
-   "name": "IBAKA, SERGE",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2109250,
+    "low": 1465750,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1787500
+   }
   },
   {
    "birth_date": "1995-12-15",
@@ -25,7 +24,14 @@
    "id": "003733",
    "name": "ABALDE, ALBERTO",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 441436,
+    "low": 306761,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 374099
+   }
   },
   {
    "birth_date": "1992-03-22",
@@ -33,7 +39,14 @@
    "id": "005791",
    "name": "TAVARES, WALTER",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1985444,
+    "low": 1379715,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1682580
+   }
   },
   {
    "birth_date": "1991-03-23",
@@ -41,15 +54,29 @@
    "id": "005928",
    "name": "CAMPAZZO, FACUNDO",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1532860,
+    "low": 1065207,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1299034
+   }
   },
   {
-   "birth_date": "1999-05-08",
-   "country": "Bosnia and Herzegovina",
-   "id": "006540",
-   "name": "MUSA, DZANAN",
-   "position": "Forward",
-   "valuation": null
+   "birth_date": "2001-06-12",
+   "country": "France",
+   "id": "007027",
+   "name": "MALEDON, THEO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3045828,
+    "low": 2116593,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2581211
+   }
   },
   {
    "birth_date": "2002-03-09",
@@ -57,7 +84,29 @@
    "id": "007630",
    "name": "GARUBA, USMAN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 687241,
+    "low": 477574,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 582408
+   }
+  },
+  {
+   "birth_date": "2002-06-01",
+   "country": "Italy",
+   "id": "008384",
+   "name": "PROCIDA, GABRIELE",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 708892,
+    "low": 492619,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 600756
+   }
   },
   {
    "birth_date": "1995-02-08",
@@ -65,15 +114,44 @@
    "id": "009005",
    "name": "DECK, GABRIEL",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1134826,
+    "low": 788607,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 961717
+   }
   },
   {
-   "birth_date": "2004-06-26",
+   "birth_date": "2005-06-07",
    "country": "Spain",
-   "id": "009213",
-   "name": "NDIAYE, ELI",
+   "id": "010105",
+   "name": "ALMANSA, IZAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 483812,
+    "low": 336209,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 410011
+   }
+  },
+  {
+   "birth_date": "2001-01-03",
+   "country": "Spain",
+   "id": "010393",
+   "name": "PRADILLA, JAIME",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1292982,
+    "low": 898513,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1095748
+   }
   },
   {
    "birth_date": "1997-07-15",
@@ -81,55 +159,59 @@
    "id": "011247",
    "name": "FELIZ, ANDRES",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1017064,
+    "low": 706773,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 861919
+   }
   },
   {
-   "birth_date": "2006-02-05",
-   "country": "Spain",
-   "id": "011649",
-   "name": "GONZALEZ, HUGO",
+   "birth_date": "1995-05-09",
+   "country": "France",
+   "id": "012080",
+   "name": "LUWAWU-CABARROT, TIMOTHE",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1973872,
+    "low": 1371673,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1672773
+   }
   },
   {
-   "birth_date": "2007-10-12",
-   "country": "Senegal",
-   "id": "012168",
-   "name": "GUEYE, SIDI",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2007-01-12",
-   "country": "Germany",
-   "id": "012199",
-   "name": "DURU, DECLAN",
+   "birth_date": "2000-04-20",
+   "country": "Finland",
+   "id": "012613",
+   "name": "JANTUNEN, MIKAEL",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 864446,
+    "low": 600717,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 732582
+   }
   },
   {
-   "birth_date": "1994-04-29",
-   "country": "Canada",
-   "id": "013378",
-   "name": "RATHAN-MAYES, XAVIER",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-11-25",
+   "birth_date": "1998-08-18",
    "country": "United States of America",
-   "id": "013666",
-   "name": "SMITH JR, DENNIS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-08-15",
-   "country": "Angola",
-   "id": "013667",
-   "name": "FERNANDO, BRUNO",
+   "id": "014006",
+   "name": "OKEKE, CHUMA",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1307041,
+    "low": 908282,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1107662
+   }
   },
   {
    "birth_date": "1987-11-15",
@@ -137,12 +219,29 @@
    "id": "TGB",
    "name": "LLULL, SERGIO",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 87017,
+    "low": 60470,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 73744
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
- "short_code": "Real"
+ "short_code": "Real Madrid"
 }

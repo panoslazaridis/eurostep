@@ -51,10 +51,69 @@
     "stl": 9.0,
     "tov": 19.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.9,
+   "fg3_pct": 25.9,
+   "ft_pct": 56.2,
+   "games": 36,
+   "games_started": 11,
+   "label": "2025-26",
+   "minutes": 503.6,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "pir": 11.7,
+    "pts": 8.0,
+    "reb": 8.1,
+    "stl": 1.2,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 14.0,
+    "pir": 4.6,
+    "pts": 3.1,
+    "reb": 3.2,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 28.0,
+    "blk": 2.0,
+    "pir": 164.0,
+    "pts": 112.0,
+    "reb": 114.0,
+    "stl": 17.0,
+    "tov": 17.0
+   }
   }
  ],
  "team": "Paris Basketball",
  "team_id": "PRS",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 375677,
+  "low": 261064,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 318371
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 375677,
+   "low": 261064,
+   "model_version": "1.0",
+   "value_eur": 318371
+  }
+ ]
 }

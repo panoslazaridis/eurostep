@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 46.8,
+   "fg3_pct": 47.6,
+   "ft_pct": 72.9,
+   "games": 14,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 321.6,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 16.1,
+    "pts": 15.6,
+    "reb": 4.7,
+    "stl": 0.4,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.0,
+    "minutes": 23.0,
+    "pir": 10.3,
+    "pts": 9.9,
+    "reb": 3.0,
+    "stl": 0.3,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 25.0,
+    "blk": 0.0,
+    "pir": 144.0,
+    "pts": 139.0,
+    "reb": 42.0,
+    "stl": 4.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 58.7,
    "fg3_pct": 32.9,
    "ft_pct": 83.9,
@@ -40,7 +84,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 47.0,
@@ -53,7 +97,7 @@
    }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
+ "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": null,
  "valuation_history": []

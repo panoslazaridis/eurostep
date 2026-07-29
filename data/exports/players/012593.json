@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 58.9,
+   "fg3_pct": 34.1,
+   "ft_pct": 82.1,
+   "games": 16,
+   "games_started": 10,
+   "label": "2023-24",
+   "minutes": 343.3,
+   "per36": {
+    "ast": 6.4,
+    "blk": 0.2,
+    "pir": 18.9,
+    "pts": 15.0,
+    "reb": 4.7,
+    "stl": 1.5,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 3.8,
+    "blk": 0.1,
+    "minutes": 21.5,
+    "pir": 11.2,
+    "pts": 8.9,
+    "reb": 2.8,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 61.0,
+    "blk": 2.0,
+    "pir": 180.0,
+    "pts": 143.0,
+    "reb": 45.0,
+    "stl": 14.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 44.3,
    "fg3_pct": 13.2,
    "ft_pct": 77.3,
@@ -51,10 +95,69 @@
     "stl": 14.0,
     "tov": 43.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.5,
+   "fg3_pct": 37.7,
+   "ft_pct": 81.9,
+   "games": 36,
+   "games_started": 31,
+   "label": "2025-26",
+   "minutes": 911.8,
+   "per36": {
+    "ast": 6.4,
+    "blk": 0.2,
+    "pir": 16.0,
+    "pts": 11.7,
+    "reb": 4.1,
+    "stl": 1.1,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.1,
+    "minutes": 25.3,
+    "pir": 11.3,
+    "pts": 8.2,
+    "reb": 2.9,
+    "stl": 0.8,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 161.0,
+    "blk": 4.0,
+    "pir": 406.0,
+    "pts": 296.0,
+    "reb": 104.0,
+    "stl": 27.0,
+    "tov": 61.0
+   }
   }
  ],
- "team": "Dolomiti Energia Trento",
- "team_id": "TRN",
- "valuation": null,
- "valuation_history": []
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1279417,
+  "low": 889086,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1084252
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1279417,
+   "low": 889086,
+   "model_version": "1.0",
+   "value_eur": 1084252
+  }
+ ]
 }

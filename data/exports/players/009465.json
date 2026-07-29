@@ -1,0 +1,103 @@
+{
+ "birth_date": "1994-05-31",
+ "country": "United States of America",
+ "height_cm": 206,
+ "id": "009465",
+ "movements": [],
+ "name": "WILLIAMS, DEVIN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 43.8,
+   "ft_pct": 66.7,
+   "games": 6,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 66.4,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.0,
+    "pir": 10.8,
+    "pts": 10.8,
+    "reb": 8.1,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 11.1,
+    "pir": 3.3,
+    "pts": 3.3,
+    "reb": 2.5,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 20.0,
+    "reb": 15.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 55.1,
+   "fg3_pct": 0.0,
+   "ft_pct": 69.8,
+   "games": 16,
+   "games_started": 15,
+   "label": "2019-20",
+   "minutes": 407.0,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.2,
+    "pir": 25.6,
+    "pts": 21.3,
+    "reb": 11.5,
+    "stl": 0.7,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.1,
+    "minutes": 25.4,
+    "pir": 18.1,
+    "pts": 15.1,
+    "reb": 8.1,
+    "stl": 0.5,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Tofas Bursa",
+   "team_id": "BUR",
+   "totals": {
+    "ast": 24.0,
+    "blk": 2.0,
+    "pir": 289.0,
+    "pts": 241.0,
+    "reb": 130.0,
+    "stl": 8.0,
+    "tov": 36.0
+   }
+  }
+ ],
+ "team": "Tofas Bursa",
+ "team_id": "BUR",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,75 @@
+{
+ "birth_date": "2001-01-03",
+ "country": "Poland",
+ "height_cm": 193,
+ "id": "013918",
+ "movements": [],
+ "name": "KULIKOWSKI, BLAZEJ",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 41.7,
+   "fg3_pct": 35.1,
+   "ft_pct": 76.9,
+   "games": 18,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 302.4,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 7.6,
+    "pts": 9.5,
+    "reb": 3.3,
+    "stl": 0.6,
+    "tov": 0.4
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "minutes": 16.8,
+    "pir": 3.6,
+    "pts": 4.4,
+    "reb": 1.6,
+    "stl": 0.3,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": 64.0,
+    "pts": 80.0,
+    "reb": 28.0,
+    "stl": 5.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 157415,
+  "low": 109390,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 133403
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 157415,
+   "low": 109390,
+   "model_version": "1.0",
+   "value_eur": 133403
+  }
+ ]
+}

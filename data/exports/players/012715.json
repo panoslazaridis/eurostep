@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 46.4,
+   "fg3_pct": 40.7,
+   "ft_pct": 78.9,
+   "games": 28,
+   "games_started": 6,
+   "label": "2023-24",
+   "minutes": 527.7,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.1,
+    "pir": 13.2,
+    "pts": 14.4,
+    "reb": 6.5,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 18.8,
+    "pir": 6.9,
+    "pts": 7.5,
+    "reb": 3.4,
+    "stl": 0.6,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 17.0,
+    "blk": 2.0,
+    "pir": 193.0,
+    "pts": 211.0,
+    "reb": 96.0,
+    "stl": 16.0,
+    "tov": 24.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 43.8,
    "fg3_pct": 37.5,
    "ft_pct": 50.0,

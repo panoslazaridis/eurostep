@@ -9,6 +9,138 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 37.3,
+   "fg3_pct": 40.4,
+   "ft_pct": 92.9,
+   "games": 14,
+   "games_started": 6,
+   "label": "2021-22",
+   "minutes": 361.2,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.1,
+    "pir": 7.4,
+    "pts": 12.0,
+    "reb": 2.3,
+    "stl": 0.8,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.1,
+    "minutes": 25.8,
+    "pir": 5.3,
+    "pts": 8.6,
+    "reb": 1.6,
+    "stl": 0.6,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 24.0,
+    "blk": 1.0,
+    "pir": 74.0,
+    "pts": 120.0,
+    "reb": 23.0,
+    "stl": 8.0,
+    "tov": 24.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.9,
+   "fg3_pct": 14.3,
+   "ft_pct": 100.0,
+   "games": 16,
+   "games_started": 4,
+   "label": "2022-23",
+   "minutes": 144.9,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 8.4,
+    "reb": 2.0,
+    "stl": 2.0,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 9.1,
+    "pir": 0.8,
+    "pts": 2.1,
+    "reb": 0.5,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 9.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 34.0,
+    "reb": 8.0,
+    "stl": 8.0,
+    "tov": 9.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 37.7,
+   "fg3_pct": 42.6,
+   "ft_pct": 92.3,
+   "games": 30,
+   "games_started": 19,
+   "label": "2023-24",
+   "minutes": 497.4,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "pir": 7.8,
+    "pts": 10.5,
+    "reb": 2.2,
+    "stl": 2.3,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 16.6,
+    "pir": 3.6,
+    "pts": 4.8,
+    "reb": 1.0,
+    "stl": 1.1,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 31.0,
+    "blk": 0.0,
+    "pir": 108.0,
+    "pts": 145.0,
+    "reb": 31.0,
+    "stl": 32.0,
+    "tov": 23.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 46.8,
    "fg3_pct": 39.1,
@@ -51,10 +183,69 @@
     "stl": 19.0,
     "tov": 32.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 28.6,
+   "ft_pct": 50.0,
+   "games": 20,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 249.7,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "pir": 5.2,
+    "pts": 5.2,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "minutes": 12.5,
+    "pir": 1.8,
+    "pts": 1.8,
+    "reb": 1.4,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 24.0,
+    "blk": 0.0,
+    "pir": 36.0,
+    "pts": 36.0,
+    "reb": 28.0,
+    "stl": 7.0,
+    "tov": 11.0
+   }
   }
  ],
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 278854,
+  "low": 193779,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 236317
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 278854,
+   "low": 193779,
+   "model_version": "1.0",
+   "value_eur": 236317
+  }
+ ]
 }

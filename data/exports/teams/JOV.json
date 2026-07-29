@@ -4,6 +4,14 @@
  "name": "Joventut Badalona",
  "roster": [
   {
+   "birth_date": "1992-04-07",
+   "country": "Spain",
+   "id": "001611",
+   "name": "VENTURA, ALBERT",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1993-06-16",
    "country": "Spain",
    "id": "002361",
@@ -28,6 +36,22 @@
    "valuation": null
   },
   {
+   "birth_date": "1988-01-02",
+   "country": "United States of America",
+   "id": "004902",
+   "name": "HARANGODY, LUKE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-08-29",
+   "country": "United States of America",
+   "id": "005094",
+   "name": "THOMAS, DESHAUN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1989-04-12",
    "country": "Hungary",
    "id": "005099",
@@ -44,6 +68,38 @@
    "valuation": null
   },
   {
+   "birth_date": "2000-06-24",
+   "country": "Spain",
+   "id": "007465",
+   "name": "PARRADO, ARNAU",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-04-07",
+   "country": "Latvia",
+   "id": "009126",
+   "name": "HELMANIS, KRISS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-01-24",
+   "country": "Canada",
+   "id": "009572",
+   "name": "CHERY, KENNY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-12-12",
+   "country": "Israel",
+   "id": "009574",
+   "name": "DAWSON, SHAWN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "1994-05-06",
    "country": "United States of America",
    "id": "009672",
@@ -52,11 +108,99 @@
    "valuation": null
   },
   {
+   "birth_date": "1997-10-23",
+   "country": "Sweden",
+   "id": "009682",
+   "name": "BIRGANDER, SIMON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-01-25",
+   "country": "United States of America",
+   "id": "009951",
+   "name": "BUFORD, PERRIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "2002-10-16",
    "country": "Netherlands",
    "id": "010161",
    "name": "KRAAG, YANNICK",
    "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-05-10",
+   "country": "Spain",
+   "id": "010166",
+   "name": "ALLEN, MIGUEL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-05-08",
+   "country": "Slovakia",
+   "id": "010458",
+   "name": "BRODZIANSKY, VLADIMIR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-07-19",
+   "country": "Guinea",
+   "id": "010677",
+   "name": "EVANS, SHANNON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2005-02-16",
+   "country": "Portugal",
+   "id": "010708",
+   "name": "PREY, RUBEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-04-25",
+   "country": "Spain",
+   "id": "010709",
+   "name": "RODRIGUEZ, JORDI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-09-07",
+   "country": "United States of America",
+   "id": "010778",
+   "name": "JACKSON, DEMETRIUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-07-16",
+   "country": "Italy",
+   "id": "011838",
+   "name": "OKEKE, LEORNARDO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-01-13",
+   "country": "United States of America",
+   "id": "011841",
+   "name": "ELLENSON, HENRY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-11-01",
+   "country": "United States of America",
+   "id": "012076",
+   "name": "ONUAKU , CHINANU",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -92,11 +236,11 @@
    "valuation": null
   },
   {
-   "birth_date": "1999-08-02",
+   "birth_date": "1997-09-23",
    "country": "United States of America",
-   "id": "013285",
-   "name": "DOTSON, DEVON",
-   "position": "Guard",
+   "id": "012780",
+   "name": "COOK, TYLER CALVIN",
+   "position": "Center",
    "valuation": null
   },
   {
@@ -124,6 +268,14 @@
    "valuation": null
   },
   {
+   "birth_date": "1983-08-16",
+   "country": "Greece",
+   "id": "ABN",
+   "name": "ZISIS, NIKOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1987-03-02",
    "country": "Spain",
    "id": "JUG",
@@ -134,6 +286,11 @@
  ],
  "roster_source": "latest_season_stats",
  "season_ids": [
+  "U2019",
+  "U2020",
+  "U2021",
+  "U2022",
+  "U2023",
   "U2024"
  ],
  "short_code": "Joventut"

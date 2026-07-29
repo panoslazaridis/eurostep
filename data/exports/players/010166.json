@@ -7,9 +7,96 @@
  "name": "ALLEN, MIGUEL",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 0.0,
+   "games": 4,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 33.0,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "pir": 7.6,
+    "pts": 8.7,
+    "reb": 6.5,
+    "stl": 1.1,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 8.2,
+    "pir": 1.8,
+    "pts": 2.0,
+    "reb": 1.5,
+    "stl": 0.2,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 8.0,
+    "reb": 6.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.2,
+   "ft_pct": 50.0,
+   "games": 6,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 66.7,
+   "per36": {
+    "ast": 1.1,
+    "blk": 1.1,
+    "pir": 11.9,
+    "pts": 10.3,
+    "reb": 8.1,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.3,
+    "minutes": 11.1,
+    "pir": 3.7,
+    "pts": 3.2,
+    "reb": 2.5,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 2.0,
+    "blk": 2.0,
+    "pir": 22.0,
+    "pts": 19.0,
+    "reb": 15.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Joventut Badalona",
+ "team_id": "JOV",
  "valuation": null,
  "valuation_history": []
 }

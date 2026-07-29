@@ -51,10 +51,69 @@
     "stl": 19.0,
     "tov": 48.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.9,
+   "fg3_pct": 35.6,
+   "ft_pct": 80.6,
+   "games": 34,
+   "games_started": 29,
+   "label": "2025-26",
+   "minutes": 922.4,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "pir": 21.1,
+    "pts": 22.5,
+    "reb": 5.9,
+    "stl": 1.5,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.3,
+    "minutes": 27.1,
+    "pir": 15.9,
+    "pts": 16.9,
+    "reb": 4.4,
+    "stl": 1.1,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 54.0,
+    "blk": 9.0,
+    "pir": 541.0,
+    "pts": 576.0,
+    "reb": 151.0,
+    "stl": 38.0,
+    "tov": 76.0
+   }
   }
  ],
- "team": "Anadolu Efes Istanbul",
- "team_id": "IST",
- "valuation": null,
- "valuation_history": []
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2309081,
+  "low": 1604616,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1956849
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2309081,
+   "low": 1604616,
+   "model_version": "1.0",
+   "value_eur": 1956849
+  }
+ ]
 }

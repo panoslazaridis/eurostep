@@ -9,6 +9,92 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "ft_pct": 100.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 2.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 50.2,
+    "pts": 33.5,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.1,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.2,
+   "fg3_pct": 19.4,
+   "ft_pct": 79.4,
+   "games": 18,
+   "games_started": 9,
+   "label": "2022-23",
+   "minutes": 266.4,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.1,
+    "pir": 10.9,
+    "pts": 10.9,
+    "reb": 3.5,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "minutes": 14.8,
+    "pir": 4.5,
+    "pts": 4.5,
+    "reb": 1.4,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 28.0,
+    "blk": 1.0,
+    "pir": 81.0,
+    "pts": 81.0,
+    "reb": 26.0,
+    "stl": 9.0,
+    "tov": 11.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 60.4,
    "fg3_pct": 27.5,
@@ -40,7 +126,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 21.0,
@@ -51,10 +137,69 @@
     "stl": 17.0,
     "tov": 20.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 22.2,
+   "fg3_pct": 43.8,
+   "ft_pct": 100.0,
+   "games": 17,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 73.5,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 7.4,
+    "pts": 15.2,
+    "reb": 4.9,
+    "stl": 0.5,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 4.3,
+    "pir": 0.9,
+    "pts": 1.8,
+    "reb": 0.6,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 31.0,
+    "reb": 10.0,
+    "stl": 1.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
- "team_id": "LKB",
- "valuation": null,
- "valuation_history": []
+ "team": "Zalgiris Kaunas",
+ "team_id": "ZAL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 579632,
+  "low": 402795,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 491214
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 579632,
+   "low": 402795,
+   "model_version": "1.0",
+   "value_eur": 491214
+  }
+ ]
 }

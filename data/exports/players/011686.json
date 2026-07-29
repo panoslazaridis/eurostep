@@ -1,0 +1,64 @@
+{
+ "birth_date": "2006-05-26",
+ "country": "Serbia",
+ "height_cm": 196,
+ "id": "011686",
+ "movements": [],
+ "name": "RADOSIC, OGNJEN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 0.8,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.8,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 614606,
+  "low": 427099,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 520853
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 614606,
+   "low": 427099,
+   "model_version": "1.0",
+   "value_eur": 520853
+  }
+ ]
+}

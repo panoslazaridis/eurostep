@@ -10,6 +10,179 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 52.0,
+   "ft_pct": 61.9,
+   "games": 15,
+   "games_started": 5,
+   "label": "2018-19",
+   "minutes": 196.4,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.7,
+    "pir": 20.3,
+    "pts": 19.1,
+    "reb": 10.8,
+    "stl": 1.1,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 13.1,
+    "pir": 7.4,
+    "pts": 6.9,
+    "reb": 3.9,
+    "stl": 0.4,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 14.0,
+    "blk": 4.0,
+    "pir": 111.0,
+    "pts": 104.0,
+    "reb": 59.0,
+    "stl": 6.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 63.6,
+   "ft_pct": 66.7,
+   "games": 2,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 37.5,
+   "per36": {
+    "ast": 1.0,
+    "blk": 2.9,
+    "pir": 31.7,
+    "pts": 23.0,
+    "reb": 9.6,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 1.5,
+    "minutes": 18.8,
+    "pir": 16.5,
+    "pts": 12.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 1.0,
+    "blk": 3.0,
+    "pir": 33.0,
+    "pts": 24.0,
+    "reb": 10.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 52.5,
+   "fg3_pct": 0.0,
+   "ft_pct": 69.1,
+   "games": 18,
+   "games_started": 15,
+   "label": "2021-22",
+   "minutes": 371.4,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.8,
+    "pir": 17.9,
+    "pts": 18.9,
+    "reb": 8.4,
+    "stl": 1.1,
+    "tov": 4.3
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.4,
+    "minutes": 20.6,
+    "pir": 10.3,
+    "pts": 10.8,
+    "reb": 4.8,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 21.0,
+    "blk": 8.0,
+    "pir": 185.0,
+    "pts": 195.0,
+    "reb": 87.0,
+    "stl": 11.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "ft_pct": 76.0,
+   "games": 10,
+   "games_started": 6,
+   "label": "2023-24",
+   "minutes": 119.0,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.9,
+    "pir": 16.6,
+    "pts": 22.1,
+    "reb": 6.7,
+    "stl": 0.0,
+    "tov": 6.7
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "minutes": 11.9,
+    "pir": 5.5,
+    "pts": 7.3,
+    "reb": 2.2,
+    "stl": 0.0,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Wolves Twinsbet Vilnius",
+   "team_id": "WOL",
+   "totals": {
+    "ast": 5.0,
+    "blk": 3.0,
+    "pir": 55.0,
+    "pts": 73.0,
+    "reb": 22.0,
+    "stl": 0.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 52.6,
    "ft_pct": 78.3,
    "games": 6,
@@ -39,7 +212,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 7.0,
@@ -52,7 +225,7 @@
    }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
+ "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": null,
  "valuation_history": []

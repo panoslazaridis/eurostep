@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 58.3,
+   "fg3_pct": 29.4,
+   "ft_pct": 73.3,
+   "games": 33,
+   "games_started": 22,
+   "label": "2023-24",
+   "minutes": 693.1,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.3,
+    "pir": 16.9,
+    "pts": 15.8,
+    "reb": 5.1,
+    "stl": 2.2,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.2,
+    "minutes": 21.0,
+    "pir": 9.9,
+    "pts": 9.2,
+    "reb": 3.0,
+    "stl": 1.3,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 103.0,
+    "blk": 6.0,
+    "pir": 326.0,
+    "pts": 304.0,
+    "reb": 99.0,
+    "stl": 43.0,
+    "tov": 67.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 52.2,
    "fg3_pct": 51.4,
    "ft_pct": 87.5,
@@ -51,10 +95,69 @@
     "stl": 12.0,
     "tov": 29.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.1,
+   "fg3_pct": 33.7,
+   "ft_pct": 71.4,
+   "games": 26,
+   "games_started": 16,
+   "label": "2025-26",
+   "minutes": 570.5,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.3,
+    "pir": 11.7,
+    "pts": 15.9,
+    "reb": 4.0,
+    "stl": 1.7,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.2,
+    "minutes": 21.9,
+    "pir": 7.1,
+    "pts": 9.7,
+    "reb": 2.4,
+    "stl": 1.0,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 65.0,
+    "blk": 4.0,
+    "pir": 185.0,
+    "pts": 252.0,
+    "reb": 63.0,
+    "stl": 27.0,
+    "tov": 41.0
+   }
   }
  ],
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1209531,
+  "low": 840522,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1025027
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1209531,
+   "low": 840522,
+   "model_version": "1.0",
+   "value_eur": 1025027
+  }
+ ]
 }

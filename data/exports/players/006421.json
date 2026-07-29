@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-03-21",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "006421",
+ "movements": [],
+ "name": "MILLER, DARIUS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 52.0,
+   "fg3_pct": 41.1,
+   "ft_pct": 88.9,
+   "games": 30,
+   "games_started": 19,
+   "label": "2016-17",
+   "minutes": 814.2,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.6,
+    "pir": 13.3,
+    "pts": 16.2,
+    "reb": 3.6,
+    "stl": 0.8,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.4,
+    "minutes": 27.1,
+    "pir": 10.0,
+    "pts": 12.2,
+    "reb": 2.7,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 61.0,
+    "blk": 13.0,
+    "pir": 301.0,
+    "pts": 366.0,
+    "reb": 82.0,
+    "stl": 18.0,
+    "tov": 45.0
+   }
+  }
+ ],
+ "team": "Brose Bamberg",
+ "team_id": "BAM",
+ "valuation": null,
+ "valuation_history": []
+}

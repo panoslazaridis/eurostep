@@ -9,6 +9,50 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 45.2,
+   "fg3_pct": 39.5,
+   "ft_pct": 79.5,
+   "games": 21,
+   "games_started": 20,
+   "label": "2023-24",
+   "minutes": 583.1,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "pir": 15.2,
+    "pts": 16.2,
+    "reb": 6.4,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 27.8,
+    "pir": 11.8,
+    "pts": 12.5,
+    "reb": 4.9,
+    "stl": 0.9,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 18.0,
+    "blk": 6.0,
+    "pir": 247.0,
+    "pts": 263.0,
+    "reb": 103.0,
+    "stl": 18.0,
+    "tov": 32.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 44.3,
    "fg3_pct": 16.7,
@@ -51,10 +95,69 @@
     "stl": 8.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 47.4,
+   "fg3_pct": 26.8,
+   "ft_pct": 72.6,
+   "games": 21,
+   "games_started": 15,
+   "label": "2025-26",
+   "minutes": 454.0,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "pir": 10.1,
+    "pts": 11.9,
+    "reb": 4.1,
+    "stl": 1.7,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "minutes": 21.6,
+    "pir": 6.1,
+    "pts": 7.1,
+    "reb": 2.5,
+    "stl": 1.0,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 25.0,
+    "blk": 1.0,
+    "pir": 128.0,
+    "pts": 150.0,
+    "reb": 52.0,
+    "stl": 22.0,
+    "tov": 24.0
+   }
   }
  ],
- "team": "Zalgiris Kaunas",
- "team_id": "ZAL",
- "valuation": null,
- "valuation_history": []
+ "team": "Bahcesehir College Istanbul",
+ "team_id": "BAH",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 419264,
+  "low": 291353,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 355309
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 419264,
+   "low": 291353,
+   "model_version": "1.0",
+   "value_eur": 355309
+  }
+ ]
 }

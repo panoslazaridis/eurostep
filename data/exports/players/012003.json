@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 42.3,
+   "fg3_pct": 41.4,
+   "ft_pct": 84.5,
+   "games": 20,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 517.2,
+   "per36": {
+    "ast": 7.0,
+    "blk": 0.1,
+    "pir": 18.7,
+    "pts": 17.1,
+    "reb": 2.5,
+    "stl": 1.7,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 5.0,
+    "blk": 0.1,
+    "minutes": 25.9,
+    "pir": 13.4,
+    "pts": 12.2,
+    "reb": 1.8,
+    "stl": 1.2,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 100.0,
+    "blk": 1.0,
+    "pir": 268.0,
+    "pts": 245.0,
+    "reb": 36.0,
+    "stl": 25.0,
+    "tov": 46.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 47.4,
    "fg3_pct": 35.8,
    "ft_pct": 87.9,

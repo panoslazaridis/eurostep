@@ -1,0 +1,75 @@
+{
+ "birth_date": "2008-01-10",
+ "country": "France",
+ "height_cm": 206,
+ "id": "013063",
+ "movements": [],
+ "name": "HOUINDO, CAMERON",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.1,
+   "fg3_pct": 0.0,
+   "ft_pct": 45.5,
+   "games": 10,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 68.7,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 11.5,
+    "pts": 16.8,
+    "reb": 9.4,
+    "stl": 0.0,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 6.9,
+    "pir": 2.2,
+    "pts": 3.2,
+    "reb": 1.8,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 32.0,
+    "reb": 18.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 254063,
+  "low": 176552,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 215308
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 254063,
+   "low": 176552,
+   "model_version": "1.0",
+   "value_eur": 215308
+  }
+ ]
+}

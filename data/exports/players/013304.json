@@ -50,10 +50,68 @@
     "stl": 13.0,
     "tov": 36.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 76.9,
+   "ft_pct": 66.7,
+   "games": 10,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 103.0,
+   "per36": {
+    "ast": 1.4,
+    "blk": 1.4,
+    "pir": 16.1,
+    "pts": 16.1,
+    "reb": 8.0,
+    "stl": 0.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 10.3,
+    "pir": 4.6,
+    "pts": 4.6,
+    "reb": 2.3,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 4.0,
+    "blk": 4.0,
+    "pir": 46.0,
+    "pts": 46.0,
+    "reb": 23.0,
+    "stl": 0.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "U-BT Cluj-Napoca",
- "team_id": "CLU",
- "valuation": null,
- "valuation_history": []
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 906886,
+  "low": 630209,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 768548
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 906886,
+   "low": 630209,
+   "model_version": "1.0",
+   "value_eur": 768548
+  }
+ ]
 }

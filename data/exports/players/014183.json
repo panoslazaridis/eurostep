@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-01-06",
+ "country": "Canada",
+ "height_cm": 211,
+ "id": "014183",
+ "movements": [],
+ "name": "AIMAQ, FARDAWS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.4,
+   "fg3_pct": 25.0,
+   "ft_pct": 58.3,
+   "games": 10,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 228.9,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.6,
+    "pir": 23.1,
+    "pts": 16.0,
+    "reb": 15.1,
+    "stl": 0.8,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "minutes": 22.9,
+    "pir": 14.7,
+    "pts": 10.2,
+    "reb": 9.6,
+    "stl": 0.5,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 16.0,
+    "blk": 4.0,
+    "pir": 147.0,
+    "pts": 102.0,
+    "reb": 96.0,
+    "stl": 5.0,
+    "tov": 20.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1363990,
+  "low": 947857,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1155924
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1363990,
+   "low": 947857,
+   "model_version": "1.0",
+   "value_eur": 1155924
+  }
+ ]
+}

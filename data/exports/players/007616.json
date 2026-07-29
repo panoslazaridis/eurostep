@@ -1,0 +1,60 @@
+{
+ "birth_date": "1991-11-14",
+ "country": "United States of America",
+ "height_cm": 211,
+ "id": "007616",
+ "movements": [],
+ "name": "KIRK, ALEX",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 55.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 66.7,
+   "games": 16,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 159.6,
+   "per36": {
+    "ast": 1.1,
+    "blk": 3.2,
+    "pir": 12.6,
+    "pts": 12.2,
+    "reb": 8.1,
+    "stl": 0.2,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.9,
+    "minutes": 10.0,
+    "pir": 3.5,
+    "pts": 3.4,
+    "reb": 2.2,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 5.0,
+    "blk": 14.0,
+    "pir": 56.0,
+    "pts": 54.0,
+    "reb": 36.0,
+    "stl": 1.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 47.1,
+   "fg3_pct": 40.5,
+   "ft_pct": 83.6,
+   "games": 18,
+   "games_started": 12,
+   "label": "2023-24",
+   "minutes": 442.9,
+   "per36": {
+    "ast": 4.6,
+    "blk": 0.5,
+    "pir": 17.4,
+    "pts": 17.4,
+    "reb": 2.8,
+    "stl": 1.7,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.3,
+    "minutes": 24.6,
+    "pir": 11.9,
+    "pts": 11.9,
+    "reb": 1.9,
+    "stl": 1.2,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 57.0,
+    "blk": 6.0,
+    "pir": 214.0,
+    "pts": 214.0,
+    "reb": 35.0,
+    "stl": 21.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 46.9,
    "fg3_pct": 29.5,
    "ft_pct": 84.1,
@@ -51,10 +95,69 @@
     "stl": 15.0,
     "tov": 36.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 37.8,
+   "ft_pct": 85.3,
+   "games": 38,
+   "games_started": 38,
+   "label": "2025-26",
+   "minutes": 1123.0,
+   "per36": {
+    "ast": 7.4,
+    "blk": 0.2,
+    "pir": 19.1,
+    "pts": 15.5,
+    "reb": 3.3,
+    "stl": 1.2,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 6.1,
+    "blk": 0.2,
+    "minutes": 29.6,
+    "pir": 15.7,
+    "pts": 12.7,
+    "reb": 2.7,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dubai Basketball",
+   "team_id": "DUB",
+   "totals": {
+    "ast": 232.0,
+    "blk": 7.0,
+    "pir": 597.0,
+    "pts": 482.0,
+    "reb": 102.0,
+    "stl": 37.0,
+    "tov": 76.0
+   }
   }
  ],
- "team": "Buducnost VOLI Podgorica",
- "team_id": "BUD",
- "valuation": null,
- "valuation_history": []
+ "team": "Dubai Basketball",
+ "team_id": "DUB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2116897,
+  "low": 1471064,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1793981
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2116897,
+   "low": 1471064,
+   "model_version": "1.0",
+   "value_eur": 1793981
+  }
+ ]
 }

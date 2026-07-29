@@ -1,0 +1,192 @@
+{
+ "birth_date": "1995-12-09",
+ "country": "Lithuania",
+ "height_cm": 191,
+ "id": "004664",
+ "movements": [],
+ "name": "VALINSKAS, PAULIUS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 8.6,
+   "per36": {
+    "ast": 8.4,
+    "blk": 0.0,
+    "pir": 25.1,
+    "pts": 25.1,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 1.7,
+    "pir": 1.2,
+    "pts": 1.2,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 6.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 42.4,
+   "fg3_pct": 31.0,
+   "ft_pct": 75.0,
+   "games": 25,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 224.3,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.2,
+    "pir": 10.3,
+    "pts": 11.2,
+    "reb": 4.8,
+    "stl": 0.8,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 9.0,
+    "pir": 2.6,
+    "pts": 2.8,
+    "reb": 1.2,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 20.0,
+    "blk": 1.0,
+    "pir": 64.0,
+    "pts": 70.0,
+    "reb": 30.0,
+    "stl": 5.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 40.4,
+   "fg3_pct": 45.5,
+   "ft_pct": 66.7,
+   "games": 9,
+   "games_started": 7,
+   "label": "2020-21",
+   "minutes": 235.6,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 7.9,
+    "pts": 15.1,
+    "reb": 3.1,
+    "stl": 0.6,
+    "tov": 5.0
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "minutes": 26.2,
+    "pir": 5.8,
+    "pts": 11.0,
+    "reb": 2.2,
+    "stl": 0.4,
+    "tov": 3.7
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 52.0,
+    "pts": 99.0,
+    "reb": 20.0,
+    "stl": 4.0,
+    "tov": 33.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.2,
+   "fg3_pct": 48.3,
+   "ft_pct": 77.4,
+   "games": 7,
+   "games_started": 5,
+   "label": "2023-24",
+   "minutes": 182.8,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 17.1,
+    "pts": 18.1,
+    "reb": 2.2,
+    "stl": 0.4,
+    "tov": 4.7
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.0,
+    "minutes": 26.1,
+    "pir": 12.4,
+    "pts": 13.1,
+    "reb": 1.6,
+    "stl": 0.3,
+    "tov": 3.4
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 26.0,
+    "blk": 0.0,
+    "pir": 87.0,
+    "pts": 92.0,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 24.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 64.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 73.4,
+   "games": 9,
+   "games_started": 9,
+   "label": "2021-22",
+   "minutes": 240.7,
+   "per36": {
+    "ast": 1.8,
+    "blk": 1.5,
+    "pir": 32.2,
+    "pts": 28.6,
+    "reb": 9.4,
+    "stl": 1.2,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 1.1,
+    "minutes": 26.7,
+    "pir": 23.9,
+    "pts": 21.2,
+    "reb": 7.0,
+    "stl": 0.9,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 12.0,
+    "blk": 10.0,
+    "pir": 215.0,
+    "pts": 191.0,
+    "reb": 63.0,
+    "stl": 8.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.4,
+   "fg3_pct": 23.1,
+   "ft_pct": 68.4,
+   "games": 36,
+   "games_started": 25,
+   "label": "2022-23",
+   "minutes": 838.0,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.6,
+    "pir": 24.7,
+    "pts": 22.4,
+    "reb": 8.3,
+    "stl": 0.9,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "minutes": 23.3,
+    "pir": 16.0,
+    "pts": 14.5,
+    "reb": 5.4,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 57.0,
+    "blk": 13.0,
+    "pir": 576.0,
+    "pts": 521.0,
+    "reb": 193.0,
+    "stl": 20.0,
+    "tov": 70.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 65.5,
+   "fg3_pct": 25.0,
+   "ft_pct": 70.9,
+   "games": 36,
+   "games_started": 19,
+   "label": "2023-24",
+   "minutes": 674.0,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "pir": 23.4,
+    "pts": 21.5,
+    "reb": 8.1,
+    "stl": 0.4,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.2,
+    "minutes": 18.7,
+    "pir": 12.2,
+    "pts": 11.2,
+    "reb": 4.2,
+    "stl": 0.2,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 40.0,
+    "blk": 8.0,
+    "pir": 438.0,
+    "pts": 402.0,
+    "reb": 151.0,
+    "stl": 7.0,
+    "tov": 73.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 60.0,
    "fg3_pct": 42.9,
    "ft_pct": 69.1,
@@ -51,10 +183,69 @@
     "stl": 8.0,
     "tov": 51.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 65.4,
+   "fg3_pct": 48.8,
+   "ft_pct": 72.7,
+   "games": 35,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 512.4,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.4,
+    "pir": 19.9,
+    "pts": 20.4,
+    "reb": 5.8,
+    "stl": 0.6,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.2,
+    "minutes": 14.6,
+    "pir": 8.1,
+    "pts": 8.3,
+    "reb": 2.4,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "totals": {
+    "ast": 32.0,
+    "blk": 6.0,
+    "pir": 283.0,
+    "pts": 290.0,
+    "reb": 83.0,
+    "stl": 9.0,
+    "tov": 40.0
+   }
   }
  ],
  "team": "Hapoel Shlomo Tel Aviv",
  "team_id": "HTA",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1661981,
+  "low": 1154936,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1408459
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1661981,
+   "low": 1154936,
+   "model_version": "1.0",
+   "value_eur": 1408459
+  }
+ ]
 }

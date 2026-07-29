@@ -1,22 +1,14 @@
 {
  "id": "TEL",
  "movements": [],
- "name": "Maccabi Playtika Tel Aviv",
+ "name": "Maccabi Rapyd Tel Aviv",
  "roster": [
   {
-   "birth_date": "1994-03-05",
+   "birth_date": "1999-10-06",
    "country": "Israel",
-   "id": "004233",
-   "name": "MENCO, RAFI",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-09-25",
-   "country": "Israel",
-   "id": "005145",
-   "name": "COHEN, JAKE",
-   "position": "Forward",
+   "id": "006020",
+   "name": "EBO, AMIT",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -25,23 +17,14 @@
    "id": "006835",
    "name": "HOARD, JAYLEN",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2000-11-19",
-   "country": "Lithuania",
-   "id": "007519",
-   "name": "JOKUBAITIS, ROKAS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1996-01-29",
-   "country": "France",
-   "id": "007855",
-   "name": "KABA, ALPHA",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3347180,
+    "low": 2326007,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2836594
+   }
   },
   {
    "birth_date": "1991-06-20",
@@ -49,31 +32,59 @@
    "id": "007990",
    "name": "DIBARTOLOMEO, JOHN",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 235712,
+    "low": 163799,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 199756
+   }
   },
   {
-   "birth_date": "1997-05-04",
-   "country": "Israel",
-   "id": "011193",
-   "name": "BLATT, TAMIR",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-07-26",
-   "country": "Canada",
-   "id": "011202",
-   "name": "SHAYOK, MARIAL",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1993-10-31",
-   "country": "Cuba",
-   "id": "011214",
-   "name": "RIVERO, JASIEL",
+   "birth_date": "1996-01-12",
+   "country": "United States of America",
+   "id": "009783",
+   "name": "COLSON, BONZIE",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1297890,
+    "low": 901923,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1099907
+   }
+  },
+  {
+   "birth_date": "1994-12-04",
+   "country": "Denmark",
+   "id": "010781",
+   "name": "LUNDBERG, IFFE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1428331,
+    "low": 992569,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1210450
+   }
+  },
+  {
+   "birth_date": "2000-12-21",
+   "country": "Israel",
+   "id": "011052",
+   "name": "MADAR, YAM",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 505402,
+    "low": 351211,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 428307
+   }
   },
   {
    "birth_date": "1996-08-11",
@@ -81,15 +92,14 @@
    "id": "011219",
    "name": "SORKIN, ROMAN",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2006-10-08",
-   "country": "Israel",
-   "id": "011433",
-   "name": "MAYER, OMER",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2141730,
+    "low": 1488321,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1815026
+   }
   },
   {
    "birth_date": "1997-04-01",
@@ -97,15 +107,14 @@
    "id": "013381",
    "name": "RAYMAN, WILLIAM",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1992-10-03",
-   "country": "United States of America",
-   "id": "013382",
-   "name": "RANDOLPH, LEVI",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 229400,
+    "low": 159413,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 194407
+   }
   },
   {
    "birth_date": "2001-04-04",
@@ -113,12 +122,74 @@
    "id": "013699",
    "name": "CLARK III, JIMMY",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1178130,
+    "low": 818701,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 998416
+   }
+  },
+  {
+   "birth_date": "1997-04-30",
+   "country": "United States of America",
+   "id": "014012",
+   "name": "LEAF, TJ",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2318725,
+    "low": 1611318,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1965022
+   }
+  },
+  {
+   "birth_date": "2001-03-27",
+   "country": "Israel",
+   "id": "014120",
+   "name": "LAVI, GUR",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 379757,
+    "low": 263898,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 321828
+   }
+  },
+  {
+   "birth_date": "1998-01-20",
+   "country": "Canada",
+   "id": "014127",
+   "name": "BRISSETT, O'SHAE J",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1730204,
+    "low": 1202345,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1466275
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
  "short_code": "Maccabi"
 }

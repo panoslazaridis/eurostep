@@ -51,10 +51,69 @@
     "stl": 15.0,
     "tov": 23.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.0,
+   "fg3_pct": 29.1,
+   "ft_pct": 76.5,
+   "games": 34,
+   "games_started": 8,
+   "label": "2025-26",
+   "minutes": 515.9,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.3,
+    "pir": 7.7,
+    "pts": 7.7,
+    "reb": 4.5,
+    "stl": 1.2,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 15.2,
+    "pir": 3.2,
+    "pts": 3.3,
+    "reb": 1.9,
+    "stl": 0.5,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 24.0,
+    "blk": 5.0,
+    "pir": 110.0,
+    "pts": 111.0,
+    "reb": 65.0,
+    "stl": 17.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "Dolomiti Energia Trento",
- "team_id": "TRN",
- "valuation": null,
- "valuation_history": []
+ "team": "FC Barcelona",
+ "team_id": "BAR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 409960,
+  "low": 284887,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 347424
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 409960,
+   "low": 284887,
+   "model_version": "1.0",
+   "value_eur": 347424
+  }
+ ]
 }

@@ -51,10 +51,69 @@
     "stl": 7.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.4,
+   "fg3_pct": 20.8,
+   "ft_pct": 83.5,
+   "games": 19,
+   "games_started": 5,
+   "label": "2025-26",
+   "minutes": 362.8,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.6,
+    "pir": 18.3,
+    "pts": 15.4,
+    "reb": 6.9,
+    "stl": 0.9,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.3,
+    "minutes": 19.1,
+    "pir": 9.7,
+    "pts": 8.2,
+    "reb": 3.7,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 12.0,
+    "blk": 6.0,
+    "pir": 184.0,
+    "pts": 155.0,
+    "reb": 70.0,
+    "stl": 9.0,
+    "tov": 23.0
+   }
   }
  ],
  "team": "Dolomiti Energia Trento",
  "team_id": "TRN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 658157,
+  "low": 457364,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 557761
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 658157,
+   "low": 457364,
+   "model_version": "1.0",
+   "value_eur": 557761
+  }
+ ]
 }

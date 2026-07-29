@@ -1,0 +1,75 @@
+{
+ "birth_date": "2006-04-08",
+ "country": "France",
+ "height_cm": 207,
+ "id": "011545",
+ "movements": [],
+ "name": "DIAKITE, MOHAMED",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 37.5,
+   "fg3_pct": 42.1,
+   "ft_pct": 71.4,
+   "games": 17,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 161.5,
+   "per36": {
+    "ast": 1.1,
+    "blk": 1.1,
+    "pir": 7.1,
+    "pts": 11.8,
+    "reb": 5.3,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.3,
+    "minutes": 9.5,
+    "pir": 1.9,
+    "pts": 3.1,
+    "reb": 1.4,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 5.0,
+    "blk": 5.0,
+    "pir": 32.0,
+    "pts": 53.0,
+    "reb": 24.0,
+    "stl": 4.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 119478,
+  "low": 83027,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 101253
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 119478,
+   "low": 83027,
+   "model_version": "1.0",
+   "value_eur": 101253
+  }
+ ]
+}

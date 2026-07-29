@@ -1,0 +1,104 @@
+{
+ "birth_date": "1997-06-21",
+ "country": "Switzerland",
+ "height_cm": 198,
+ "id": "011937",
+ "movements": [],
+ "name": "POLITE, ANTHONY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 50.0,
+   "games": 8,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 63.7,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "pir": 5.7,
+    "pts": 5.1,
+    "reb": 8.5,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 8.0,
+    "pir": 1.2,
+    "pts": 1.1,
+    "reb": 1.9,
+    "stl": 0.1,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 10.0,
+    "pts": 9.0,
+    "reb": 15.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.1,
+   "fg3_pct": 33.3,
+   "ft_pct": 83.3,
+   "games": 8,
+   "games_started": 5,
+   "label": "2022-23",
+   "minutes": 215.2,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.3,
+    "pir": 22.3,
+    "pts": 20.9,
+    "reb": 6.7,
+    "stl": 1.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "minutes": 26.9,
+    "pir": 16.6,
+    "pts": 15.6,
+    "reb": 5.0,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "totals": {
+    "ast": 11.0,
+    "blk": 2.0,
+    "pir": 133.0,
+    "pts": 125.0,
+    "reb": 40.0,
+    "stl": 10.0,
+    "tov": 13.0
+   }
+  }
+ ],
+ "team": "Veolia Towers Hamburg",
+ "team_id": "HAM",
+ "valuation": null,
+ "valuation_history": []
+}

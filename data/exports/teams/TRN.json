@@ -4,28 +4,19 @@
  "name": "Dolomiti Energia Trento",
  "roster": [
   {
-   "birth_date": "1992-06-03",
-   "country": "Lithuania",
-   "id": "002387",
-   "name": "ZUKAUSKAS, EIGIRDAS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-11-16",
-   "country": "Italy",
-   "id": "005438",
-   "name": "PECCHIA, ANDREA",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
    "birth_date": "1986-03-20",
    "country": "Italy",
    "id": "006382",
    "name": "FORRAY, TOTO",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 59000,
+    "low": 41000,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 50000
+   }
   },
   {
    "birth_date": "1999-10-16",
@@ -33,14 +24,21 @@
    "id": "006724",
    "name": "BAYEHE, JORDAN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 658157,
+    "low": 457364,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 557761
+   }
   },
   {
-   "birth_date": "2006-01-27",
-   "country": "Romania",
-   "id": "012114",
-   "name": "BADALAU, DENIS",
-   "position": "Forward",
+   "birth_date": "2002-12-26",
+   "country": "Italy",
+   "id": "010597",
+   "name": "BERTINI, ALESSANDRO",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -49,37 +47,35 @@
    "id": "012242",
    "name": "HASSAN, PATRICK",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 129444,
+    "low": 89953,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 109699
+   }
   },
   {
-   "birth_date": "2003-04-01",
-   "country": "United Kingdom",
-   "id": "012593",
-   "name": "ELLIS, QUINN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2004-05-14",
+   "birth_date": "2006-03-22",
    "country": "Italy",
-   "id": "012687",
-   "name": "NIANG, SALIOU",
+   "id": "012289",
+   "name": "AIRHIENBUWA, THEO",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 187769,
+    "low": 130484,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 159127
+   }
   },
   {
-   "birth_date": "1999-03-05",
-   "country": "United States of America",
-   "id": "013269",
-   "name": "CALE, MYLES",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-05-26",
-   "country": "United States of America",
-   "id": "013270",
-   "name": "FORD, JORDAN",
+   "birth_date": "2008-05-27",
+   "country": "Italy",
+   "id": "013114",
+   "name": "CATTAPAN, FEDERICO",
    "position": "Guard",
    "valuation": null
   },
@@ -89,52 +85,43 @@
    "id": "013271",
    "name": "MAWUGBE, SELOM",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 638591,
+    "low": 443766,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 541179
+   }
   },
   {
-   "birth_date": "1998-01-20",
-   "country": "United States of America",
-   "id": "013272",
-   "name": "LAMB, ANTHONY",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2007-02-21",
-   "country": "Italy",
-   "id": "013273",
-   "name": "PLACINSCHI, CESARE",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2009-04-13",
-   "country": "Italy",
-   "id": "013520",
-   "name": "MACHETTI, MARIO",
+   "birth_date": "2008-09-16",
+   "country": "Senegal",
+   "id": "013756",
+   "name": "NIANG, CHEICKH",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2007-03-09",
-   "country": "Italy",
-   "id": "013521",
-   "name": "TRIGGIANI, TOBIA",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2008-08-03",
-   "country": "Italy",
-   "id": "013523",
-   "name": "TRIGGIANI, VITTORIO",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 80656,
+    "low": 56049,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 68353
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "U2017",
+  "U2018",
+  "U2019",
+  "U2020",
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
  "short_code": "Trento"
 }

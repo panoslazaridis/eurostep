@@ -1,0 +1,75 @@
+{
+ "birth_date": "1997-07-11",
+ "country": "United States of America",
+ "height_cm": 200,
+ "id": "014088",
+ "movements": [],
+ "name": "SELJAAS, ZACHARY",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 52.8,
+   "fg3_pct": 30.2,
+   "ft_pct": 91.4,
+   "games": 36,
+   "games_started": 20,
+   "label": "2025-26",
+   "minutes": 727.5,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 10.4,
+    "pts": 11.9,
+    "reb": 5.3,
+    "stl": 0.7,
+    "tov": 0.5
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 20.2,
+    "pir": 5.9,
+    "pts": 6.7,
+    "reb": 3.0,
+    "stl": 0.4,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 41.0,
+    "blk": 1.0,
+    "pir": 211.0,
+    "pts": 241.0,
+    "reb": 107.0,
+    "stl": 15.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 801982,
+  "low": 557309,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 679646
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 801982,
+   "low": 557309,
+   "model_version": "1.0",
+   "value_eur": 679646
+  }
+ ]
+}

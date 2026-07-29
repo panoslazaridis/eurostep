@@ -1,0 +1,60 @@
+{
+ "birth_date": "2000-10-14",
+ "country": "Belgium",
+ "height_cm": 208,
+ "id": "010424",
+ "movements": [],
+ "name": "BLEIJENBERGH, VRENZ",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.6,
+   "fg3_pct": 37.5,
+   "ft_pct": 52.6,
+   "games": 10,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 238.6,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.9,
+    "pir": 13.0,
+    "pts": 14.2,
+    "reb": 4.7,
+    "stl": 1.2,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.6,
+    "minutes": 23.9,
+    "pir": 8.6,
+    "pts": 9.4,
+    "reb": 3.1,
+    "stl": 0.8,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Telenet Giants Antwerp",
+   "team_id": "ANT",
+   "totals": {
+    "ast": 23.0,
+    "blk": 6.0,
+    "pir": 86.0,
+    "pts": 94.0,
+    "reb": 31.0,
+    "stl": 8.0,
+    "tov": 18.0
+   }
+  }
+ ],
+ "team": "Telenet Giants Antwerp",
+ "team_id": "ANT",
+ "valuation": null,
+ "valuation_history": []
+}

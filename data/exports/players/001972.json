@@ -1,0 +1,60 @@
+{
+ "birth_date": "1983-04-11",
+ "country": "Spain",
+ "height_cm": 191,
+ "id": "001972",
+ "movements": [],
+ "name": "OLESON, BRAD",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 68.2,
+   "fg3_pct": 34.5,
+   "ft_pct": 80.0,
+   "games": 24,
+   "games_started": 18,
+   "label": "2016-17",
+   "minutes": 519.3,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.3,
+    "pir": 9.9,
+    "pts": 8.9,
+    "reb": 3.1,
+    "stl": 1.0,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.2,
+    "minutes": 21.6,
+    "pir": 6.0,
+    "pts": 5.3,
+    "reb": 1.8,
+    "stl": 0.6,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 47.0,
+    "blk": 5.0,
+    "pir": 143.0,
+    "pts": 128.0,
+    "reb": 44.0,
+    "stl": 14.0,
+    "tov": 20.0
+   }
+  }
+ ],
+ "team": "FC Barcelona",
+ "team_id": "BAR",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -51,10 +51,69 @@
     "stl": 6.0,
     "tov": 25.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.8,
+   "fg3_pct": 40.0,
+   "ft_pct": 84.5,
+   "games": 41,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 929.4,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.4,
+    "pir": 16.6,
+    "pts": 21.0,
+    "reb": 3.7,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.3,
+    "minutes": 22.7,
+    "pir": 10.5,
+    "pts": 13.2,
+    "reb": 2.3,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "totals": {
+    "ast": 40.0,
+    "blk": 11.0,
+    "pir": 429.0,
+    "pts": 541.0,
+    "reb": 95.0,
+    "stl": 15.0,
+    "tov": 42.0
+   }
   }
  ],
  "team": "Hapoel Shlomo Tel Aviv",
  "team_id": "HTA",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1541286,
+  "low": 1071063,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1306175
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1541286,
+   "low": 1071063,
+   "model_version": "1.0",
+   "value_eur": 1306175
+  }
+ ]
 }

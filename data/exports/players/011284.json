@@ -1,0 +1,119 @@
+{
+ "birth_date": "1989-11-19",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "011284",
+ "movements": [],
+ "name": "FARIED, KENNETH",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 26.7,
+   "fg3_pct": 100.0,
+   "ft_pct": 83.3,
+   "games": 7,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 53.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 8.0,
+    "pts": 10.7,
+    "reb": 11.4,
+    "stl": 0.7,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 7.7,
+    "pir": 1.7,
+    "pts": 2.3,
+    "reb": 2.4,
+    "stl": 0.1,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 16.0,
+    "reb": 17.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.2,
+   "fg3_pct": 0.0,
+   "ft_pct": 65.5,
+   "games": 35,
+   "games_started": 13,
+   "label": "2025-26",
+   "minutes": 460.1,
+   "per36": {
+    "ast": 0.8,
+    "blk": 1.7,
+    "pir": 20.7,
+    "pts": 15.8,
+    "reb": 10.8,
+    "stl": 0.9,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.6,
+    "minutes": 13.1,
+    "pir": 7.5,
+    "pts": 5.8,
+    "reb": 3.9,
+    "stl": 0.3,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 10.0,
+    "blk": 22.0,
+    "pir": 264.0,
+    "pts": 202.0,
+    "reb": 138.0,
+    "stl": 12.0,
+    "tov": 32.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 461354,
+  "low": 320601,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 390978
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 461354,
+   "low": 320601,
+   "model_version": "1.0",
+   "value_eur": 390978
+  }
+ ]
+}

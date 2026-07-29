@@ -1,0 +1,75 @@
+{
+ "birth_date": "1998-06-18",
+ "country": "Germany",
+ "height_cm": 195,
+ "id": "006634",
+ "movements": [],
+ "name": "MUSHIDI, KOSTJA",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.7,
+   "fg3_pct": 29.8,
+   "ft_pct": 64.0,
+   "games": 17,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 300.7,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.6,
+    "pir": 10.7,
+    "pts": 13.9,
+    "reb": 3.7,
+    "stl": 0.7,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.3,
+    "minutes": 17.7,
+    "pir": 5.2,
+    "pts": 6.8,
+    "reb": 1.8,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "NINERS Chemnitz",
+   "team_id": "NIN",
+   "totals": {
+    "ast": 26.0,
+    "blk": 5.0,
+    "pir": 89.0,
+    "pts": 116.0,
+    "reb": 31.0,
+    "stl": 6.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "NINERS Chemnitz",
+ "team_id": "NIN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 287639,
+  "low": 199884,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 243762
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 287639,
+   "low": 199884,
+   "model_version": "1.0",
+   "value_eur": 243762
+  }
+ ]
+}

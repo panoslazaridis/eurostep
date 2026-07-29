@@ -10,6 +10,137 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 15.5,
+   "per36": {
+    "ast": 7.0,
+    "blk": 2.3,
+    "pir": 9.3,
+    "pts": 9.3,
+    "reb": 2.3,
+    "stl": 2.3,
+    "tov": 7.0
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.5,
+    "minutes": 7.8,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 0.5,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 4.0,
+    "pts": 4.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 63.0,
+   "fg3_pct": 26.7,
+   "ft_pct": 61.1,
+   "games": 10,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 166.6,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.2,
+    "pir": 5.2,
+    "pts": 12.3,
+    "reb": 4.1,
+    "stl": 0.4,
+    "tov": 6.0
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "minutes": 16.7,
+    "pir": 2.4,
+    "pts": 5.7,
+    "reb": 1.9,
+    "stl": 0.2,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 20.0,
+    "blk": 1.0,
+    "pir": 24.0,
+    "pts": 57.0,
+    "reb": 19.0,
+    "stl": 2.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 32.0,
+   "ft_pct": 28.6,
+   "games": 18,
+   "games_started": 8,
+   "label": "2023-24",
+   "minutes": 315.1,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.3,
+    "pir": 3.3,
+    "pts": 8.0,
+    "reb": 3.9,
+    "stl": 0.5,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.2,
+    "minutes": 17.5,
+    "pir": 1.6,
+    "pts": 3.9,
+    "reb": 1.9,
+    "stl": 0.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 33.0,
+    "blk": 3.0,
+    "pir": 29.0,
+    "pts": 70.0,
+    "reb": 34.0,
+    "stl": 4.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 29.0,
    "fg3_pct": 31.8,
    "ft_pct": 66.7,

@@ -1,0 +1,145 @@
+{
+ "birth_date": "1996-05-25",
+ "country": "Turkiye",
+ "height_cm": 201,
+ "id": "005000",
+ "movements": [],
+ "name": "ULUBAY, OKBEN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "games": 2,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 3.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.6,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Darussafaka Tekfen Istanbul",
+   "team_id": "DAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.2,
+   "fg3_pct": 27.3,
+   "ft_pct": 88.9,
+   "games": 20,
+   "games_started": 4,
+   "label": "2017-18",
+   "minutes": 254.1,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.3,
+    "pir": 8.6,
+    "pts": 9.5,
+    "reb": 4.4,
+    "stl": 0.6,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 12.7,
+    "pir": 3.0,
+    "pts": 3.4,
+    "reb": 1.6,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Darussafaka Tekfen Istanbul",
+   "team_id": "DAR",
+   "totals": {
+    "ast": 20.0,
+    "blk": 2.0,
+    "pir": 61.0,
+    "pts": 67.0,
+    "reb": 31.0,
+    "stl": 4.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.4,
+   "fg3_pct": 34.4,
+   "ft_pct": 86.4,
+   "games": 19,
+   "games_started": 10,
+   "label": "2023-24",
+   "minutes": 496.0,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.4,
+    "pir": 10.3,
+    "pts": 12.3,
+    "reb": 3.8,
+    "stl": 1.7,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.3,
+    "minutes": 26.1,
+    "pir": 7.5,
+    "pts": 8.9,
+    "reb": 2.8,
+    "stl": 1.2,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 36.0,
+    "blk": 6.0,
+    "pir": 142.0,
+    "pts": 170.0,
+    "reb": 53.0,
+    "stl": 23.0,
+    "tov": 26.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": null,
+ "valuation_history": []
+}

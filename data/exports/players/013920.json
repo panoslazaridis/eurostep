@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-12-27",
+ "country": "Canada",
+ "height_cm": 201,
+ "id": "013920",
+ "movements": [],
+ "name": "KIRKWOOD, NOAH",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.4,
+   "fg3_pct": 36.8,
+   "ft_pct": 69.8,
+   "games": 16,
+   "games_started": 13,
+   "label": "2025-26",
+   "minutes": 417.1,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.2,
+    "pir": 19.1,
+    "pts": 17.5,
+    "reb": 5.9,
+    "stl": 0.9,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 4.4,
+    "blk": 0.1,
+    "minutes": 26.1,
+    "pir": 13.8,
+    "pts": 12.7,
+    "reb": 4.2,
+    "stl": 0.6,
+    "tov": 3.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 70.0,
+    "blk": 2.0,
+    "pir": 221.0,
+    "pts": 203.0,
+    "reb": 68.0,
+    "stl": 10.0,
+    "tov": 49.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1402865,
+  "low": 974872,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1188869
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1402865,
+   "low": 974872,
+   "model_version": "1.0",
+   "value_eur": 1188869
+  }
+ ]
+}

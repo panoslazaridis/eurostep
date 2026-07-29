@@ -1,0 +1,72 @@
+{
+ "birth_date": "2002-11-26",
+ "country": "Turkiye",
+ "height_cm": 206,
+ "id": "012748",
+ "movements": [],
+ "name": "COBAN, YIGIT",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 2.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 33.2,
+    "pts": 0.0,
+    "reb": 16.6,
+    "stl": 16.6,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.2,
+    "pir": 2.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Besiktas GAIN Istanbul",
+ "team_id": "BES",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 262904,
+  "low": 182696,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 222800
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 262904,
+   "low": 182696,
+   "model_version": "1.0",
+   "value_eur": 222800
+  }
+ ]
+}

@@ -10,6 +10,221 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 61.5,
+   "ft_pct": 45.2,
+   "games": 28,
+   "games_started": 6,
+   "label": "2019-20",
+   "minutes": 379.5,
+   "per36": {
+    "ast": 0.3,
+    "blk": 1.7,
+    "pir": 19.3,
+    "pts": 15.4,
+    "reb": 12.8,
+    "stl": 0.6,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.6,
+    "minutes": 13.6,
+    "pir": 7.2,
+    "pts": 5.8,
+    "reb": 4.8,
+    "stl": 0.2,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 3.0,
+    "blk": 18.0,
+    "pir": 203.0,
+    "pts": 162.0,
+    "reb": 135.0,
+    "stl": 6.0,
+    "tov": 36.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.8,
+   "ft_pct": 75.7,
+   "games": 32,
+   "games_started": 16,
+   "label": "2020-21",
+   "minutes": 375.2,
+   "per36": {
+    "ast": 1.5,
+    "blk": 2.1,
+    "pir": 24.9,
+    "pts": 21.6,
+    "reb": 9.8,
+    "stl": 1.4,
+    "tov": 5.6
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.7,
+    "minutes": 11.7,
+    "pir": 8.1,
+    "pts": 7.0,
+    "reb": 3.2,
+    "stl": 0.5,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 16.0,
+    "blk": 22.0,
+    "pir": 260.0,
+    "pts": 225.0,
+    "reb": 102.0,
+    "stl": 15.0,
+    "tov": 58.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 70.5,
+   "ft_pct": 72.5,
+   "games": 28,
+   "games_started": 9,
+   "label": "2021-22",
+   "minutes": 353.4,
+   "per36": {
+    "ast": 0.3,
+    "blk": 0.4,
+    "pir": 21.6,
+    "pts": 16.6,
+    "reb": 10.4,
+    "stl": 0.9,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.1,
+    "minutes": 12.6,
+    "pir": 7.6,
+    "pts": 5.8,
+    "reb": 3.6,
+    "stl": 0.3,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 3.0,
+    "blk": 4.0,
+    "pir": 212.0,
+    "pts": 163.0,
+    "reb": 102.0,
+    "stl": 9.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 68.5,
+   "ft_pct": 69.7,
+   "games": 34,
+   "games_started": 27,
+   "label": "2022-23",
+   "minutes": 677.9,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.6,
+    "pir": 22.5,
+    "pts": 16.8,
+    "reb": 11.1,
+    "stl": 0.5,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.3,
+    "minutes": 19.9,
+    "pir": 12.5,
+    "pts": 9.3,
+    "reb": 6.1,
+    "stl": 0.3,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 9.0,
+    "blk": 11.0,
+    "pir": 424.0,
+    "pts": 317.0,
+    "reb": 209.0,
+    "stl": 9.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.3,
+   "ft_pct": 59.2,
+   "games": 31,
+   "games_started": 29,
+   "label": "2023-24",
+   "minutes": 611.1,
+   "per36": {
+    "ast": 0.6,
+    "blk": 1.1,
+    "pir": 23.4,
+    "pts": 16.1,
+    "reb": 12.1,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.6,
+    "minutes": 19.7,
+    "pir": 12.8,
+    "pts": 8.8,
+    "reb": 6.6,
+    "stl": 0.3,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 10.0,
+    "blk": 19.0,
+    "pir": 397.0,
+    "pts": 273.0,
+    "reb": 206.0,
+    "stl": 10.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 70.1,
    "ft_pct": 66.7,
    "games": 29,
@@ -50,10 +265,68 @@
     "stl": 2.0,
     "tov": 25.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 68.8,
+   "ft_pct": 61.5,
+   "games": 18,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 134.8,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.8,
+    "pir": 23.0,
+    "pts": 13.9,
+    "reb": 10.7,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.2,
+    "minutes": 7.5,
+    "pir": 4.8,
+    "pts": 2.9,
+    "reb": 2.2,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 4.0,
+    "blk": 3.0,
+    "pir": 86.0,
+    "pts": 52.0,
+    "reb": 40.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 907239,
+  "low": 630454,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 768847
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 907239,
+   "low": 630454,
+   "model_version": "1.0",
+   "value_eur": 768847
+  }
+ ]
 }

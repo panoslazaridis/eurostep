@@ -1,0 +1,75 @@
+{
+ "birth_date": "1997-02-14",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "014168",
+ "movements": [],
+ "name": "KEY, BRAXTON",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.1,
+   "fg3_pct": 24.5,
+   "ft_pct": 64.5,
+   "games": 34,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 578.8,
+   "per36": {
+    "ast": 2.2,
+    "blk": 1.1,
+    "pir": 14.0,
+    "pts": 13.4,
+    "reb": 7.4,
+    "stl": 1.6,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.5,
+    "minutes": 17.0,
+    "pir": 6.6,
+    "pts": 6.3,
+    "reb": 3.5,
+    "stl": 0.7,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 36.0,
+    "blk": 18.0,
+    "pir": 225.0,
+    "pts": 215.0,
+    "reb": 119.0,
+    "stl": 25.0,
+    "tov": 34.0
+   }
+  }
+ ],
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 833693,
+  "low": 579346,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 706520
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 833693,
+   "low": 579346,
+   "model_version": "1.0",
+   "value_eur": 706520
+  }
+ ]
+}

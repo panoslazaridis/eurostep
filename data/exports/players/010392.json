@@ -10,6 +10,182 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 42.9,
+   "fg3_pct": 32.8,
+   "ft_pct": 76.0,
+   "games": 21,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 260.9,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.0,
+    "pir": 10.2,
+    "pts": 13.0,
+    "reb": 4.7,
+    "stl": 2.3,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "minutes": 12.4,
+    "pir": 3.5,
+    "pts": 4.5,
+    "reb": 1.6,
+    "stl": 0.8,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 30.0,
+    "blk": 0.0,
+    "pir": 74.0,
+    "pts": 94.0,
+    "reb": 34.0,
+    "stl": 17.0,
+    "tov": 21.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 31.6,
+   "ft_pct": 83.3,
+   "games": 34,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 388.5,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.1,
+    "pir": 8.2,
+    "pts": 13.3,
+    "reb": 4.4,
+    "stl": 1.0,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 11.4,
+    "pir": 2.6,
+    "pts": 4.2,
+    "reb": 1.4,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 38.0,
+    "blk": 1.0,
+    "pir": 88.0,
+    "pts": 143.0,
+    "reb": 47.0,
+    "stl": 11.0,
+    "tov": 34.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.4,
+   "fg3_pct": 37.4,
+   "ft_pct": 72.9,
+   "games": 41,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 590.7,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.1,
+    "pir": 12.1,
+    "pts": 16.0,
+    "reb": 4.4,
+    "stl": 1.2,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 14.4,
+    "pir": 4.8,
+    "pts": 6.4,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 42.0,
+    "blk": 2.0,
+    "pir": 198.0,
+    "pts": 262.0,
+    "reb": 73.0,
+    "stl": 20.0,
+    "tov": 43.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 37.7,
+   "fg3_pct": 32.1,
+   "ft_pct": 80.8,
+   "games": 37,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 485.1,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.1,
+    "pir": 10.5,
+    "pts": 14.1,
+    "reb": 2.7,
+    "stl": 1.6,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.1,
+    "minutes": 13.1,
+    "pir": 3.8,
+    "pts": 5.1,
+    "reb": 1.0,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 54.0,
+    "blk": 2.0,
+    "pir": 141.0,
+    "pts": 190.0,
+    "reb": 37.0,
+    "stl": 21.0,
+    "tov": 36.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 20.0,
    "fg3_pct": 42.3,
    "ft_pct": 80.0,
@@ -51,10 +227,68 @@
     "stl": 4.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 20.9,
+   "per36": {
+    "ast": 10.3,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 3.4,
+    "reb": 1.7,
+    "stl": 0.0,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "minutes": 3.0,
+    "pir": 0.0,
+    "pts": 0.3,
+    "reb": 0.1,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
   }
  ],
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 376526,
+  "low": 261653,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 319090
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 376526,
+   "low": 261653,
+   "model_version": "1.0",
+   "value_eur": 319090
+  }
+ ]
 }

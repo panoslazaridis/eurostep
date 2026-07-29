@@ -9,6 +9,49 @@
  "position": "Center",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 80.8,
+   "ft_pct": 33.3,
+   "games": 9,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 97.8,
+   "per36": {
+    "ast": 2.9,
+    "blk": 2.2,
+    "pir": 33.1,
+    "pts": 16.2,
+    "reb": 15.1,
+    "stl": 2.6,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.7,
+    "minutes": 10.9,
+    "pir": 10.0,
+    "pts": 4.9,
+    "reb": 4.6,
+    "stl": 0.8,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 8.0,
+    "blk": 6.0,
+    "pir": 90.0,
+    "pts": 44.0,
+    "reb": 41.0,
+    "stl": 7.0,
+    "tov": 4.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 60.0,
    "ft_pct": 0.0,
@@ -50,10 +93,68 @@
     "stl": 1.0,
     "tov": 3.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.5,
+   "ft_pct": 0.0,
+   "games": 11,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 94.8,
+   "per36": {
+    "ast": 1.9,
+    "blk": 1.9,
+    "pir": 9.1,
+    "pts": 6.1,
+    "reb": 10.2,
+    "stl": 0.8,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 8.6,
+    "pir": 2.2,
+    "pts": 1.5,
+    "reb": 2.5,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 5.0,
+    "blk": 5.0,
+    "pir": 24.0,
+    "pts": 16.0,
+    "reb": 27.0,
+    "stl": 2.0,
+    "tov": 7.0
+   }
   }
  ],
  "team": "Paris Basketball",
  "team_id": "PRS",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 629303,
+  "low": 437312,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 533308
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 629303,
+   "low": 437312,
+   "model_version": "1.0",
+   "value_eur": 533308
+  }
+ ]
 }

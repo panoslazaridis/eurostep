@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 76.0,
+   "fg3_pct": 41.3,
+   "ft_pct": 100.0,
+   "games": 11,
+   "games_started": 4,
+   "label": "2023-24",
+   "minutes": 218.1,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "pir": 13.9,
+    "pts": 17.0,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.2,
+    "minutes": 19.8,
+    "pir": 7.6,
+    "pts": 9.4,
+    "reb": 2.2,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 3.0,
+    "blk": 2.0,
+    "pir": 84.0,
+    "pts": 103.0,
+    "reb": 24.0,
+    "stl": 6.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 58.0,
    "fg3_pct": 31.0,
    "ft_pct": 100.0,
@@ -40,7 +84,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team": "Crvena Zvezda mts Belgrade",
    "team_id": "RED",
    "totals": {
     "ast": 5.0,
@@ -53,7 +97,7 @@
    }
   }
  ],
- "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team": "Crvena Zvezda mts Belgrade",
  "team_id": "RED",
  "valuation": null,
  "valuation_history": []

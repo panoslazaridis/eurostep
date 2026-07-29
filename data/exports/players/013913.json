@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-03-05",
+ "country": "United States of America",
+ "height_cm": 206,
+ "id": "013913",
+ "movements": [],
+ "name": "KREUSER, JACKSON",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 54.8,
+   "fg3_pct": 33.3,
+   "ft_pct": 84.8,
+   "games": 18,
+   "games_started": 18,
+   "label": "2025-26",
+   "minutes": 382.5,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.9,
+    "pir": 14.7,
+    "pts": 14.9,
+    "reb": 5.8,
+    "stl": 1.1,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.6,
+    "minutes": 21.2,
+    "pir": 8.7,
+    "pts": 8.8,
+    "reb": 3.4,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panionios Cosmorama Travel Athens",
+   "team_id": "NIO",
+   "totals": {
+    "ast": 17.0,
+    "blk": 10.0,
+    "pir": 156.0,
+    "pts": 158.0,
+    "reb": 62.0,
+    "stl": 12.0,
+    "tov": 22.0
+   }
+  }
+ ],
+ "team": "Panionios Cosmorama Travel Athens",
+ "team_id": "NIO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 644326,
+  "low": 447751,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 546039
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 644326,
+   "low": 447751,
+   "model_version": "1.0",
+   "value_eur": 546039
+  }
+ ]
+}

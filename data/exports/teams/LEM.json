@@ -1,0 +1,42 @@
+{
+ "id": "LEM",
+ "movements": [],
+ "name": "Le Mans Sarthe Basket",
+ "roster": [
+  {
+   "birth_date": "2004-06-26",
+   "country": "France",
+   "id": "010316",
+   "name": "AJINCA, MELVIN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 270097,
+    "low": 187694,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 228896
+   }
+  },
+  {
+   "birth_date": "2003-05-06",
+   "country": "United States of America",
+   "id": "013931",
+   "name": "STEWART, CARLOS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 358080,
+    "low": 248835,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 303458
+   }
+  }
+ ],
+ "roster_source": "roster_feed",
+ "season_ids": [
+  "U2026"
+ ],
+ "short_code": "Le Mans Sarthe"
+}

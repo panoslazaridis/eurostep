@@ -1,0 +1,104 @@
+{
+ "birth_date": "1995-09-05",
+ "country": "Canada",
+ "height_cm": 188,
+ "id": "008411",
+ "movements": [],
+ "name": "BELL-HAYNES, TRAE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 49.1,
+   "fg3_pct": 43.8,
+   "ft_pct": 69.6,
+   "games": 11,
+   "games_started": 4,
+   "label": "2018-19",
+   "minutes": 209.5,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.2,
+    "pir": 15.5,
+    "pts": 15.3,
+    "reb": 3.4,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.1,
+    "minutes": 19.0,
+    "pir": 8.2,
+    "pts": 8.1,
+    "reb": 1.8,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 30.0,
+    "blk": 1.0,
+    "pir": 90.0,
+    "pts": 89.0,
+    "reb": 20.0,
+    "stl": 8.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 36.9,
+   "fg3_pct": 32.3,
+   "ft_pct": 85.1,
+   "games": 19,
+   "games_started": 19,
+   "label": "2022-23",
+   "minutes": 525.6,
+   "per36": {
+    "ast": 6.7,
+    "blk": 0.5,
+    "pir": 13.8,
+    "pts": 15.1,
+    "reb": 3.4,
+    "stl": 1.0,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 5.2,
+    "blk": 0.4,
+    "minutes": 27.7,
+    "pir": 10.6,
+    "pts": 11.6,
+    "reb": 2.6,
+    "stl": 0.8,
+    "tov": 3.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 98.0,
+    "blk": 7.0,
+    "pir": 201.0,
+    "pts": 221.0,
+    "reb": 50.0,
+    "stl": 15.0,
+    "tov": 58.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

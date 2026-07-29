@@ -1,0 +1,59 @@
+{
+ "birth_date": "1994-11-30",
+ "country": "United States of America",
+ "height_cm": 208,
+ "id": "010622",
+ "movements": [],
+ "name": "LYNCH, REGGIE",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.8,
+   "ft_pct": 72.2,
+   "games": 19,
+   "games_started": 5,
+   "label": "2020-21",
+   "minutes": 309.6,
+   "per36": {
+    "ast": 0.9,
+    "blk": 2.3,
+    "pir": 13.5,
+    "pts": 13.1,
+    "reb": 9.7,
+    "stl": 0.9,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 1.1,
+    "minutes": 16.3,
+    "pir": 6.1,
+    "pts": 5.9,
+    "reb": 4.4,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 8.0,
+    "blk": 20.0,
+    "pir": 116.0,
+    "pts": 113.0,
+    "reb": 83.0,
+    "stl": 8.0,
+    "tov": 31.0
+   }
+  }
+ ],
+ "team": "Lokomotiv Kuban Krasnodar",
+ "team_id": "TIV",
+ "valuation": null,
+ "valuation_history": []
+}

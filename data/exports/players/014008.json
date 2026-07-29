@@ -1,0 +1,75 @@
+{
+ "birth_date": "1997-10-12",
+ "country": "United States of America",
+ "height_cm": 185,
+ "id": "014008",
+ "movements": [],
+ "name": "ROBINSON, JUSTIN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 49.5,
+   "fg3_pct": 34.3,
+   "ft_pct": 82.8,
+   "games": 36,
+   "games_started": 19,
+   "label": "2025-26",
+   "minutes": 683.0,
+   "per36": {
+    "ast": 8.6,
+    "blk": 0.1,
+    "pir": 27.2,
+    "pts": 27.7,
+    "reb": 2.8,
+    "stl": 1.7,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.1,
+    "minutes": 19.0,
+    "pir": 14.4,
+    "pts": 14.6,
+    "reb": 1.5,
+    "stl": 0.9,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 163.0,
+    "blk": 2.0,
+    "pir": 517.0,
+    "pts": 526.0,
+    "reb": 54.0,
+    "stl": 32.0,
+    "tov": 74.0
+   }
+  }
+ ],
+ "team": "Paris Basketball",
+ "team_id": "PRS",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2974541,
+  "low": 2067054,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2520798
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2974541,
+   "low": 2067054,
+   "model_version": "1.0",
+   "value_eur": 2520798
+  }
+ ]
+}

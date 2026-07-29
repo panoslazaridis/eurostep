@@ -1,39 +1,90 @@
 {
  "id": "BES",
  "movements": [],
- "name": "Besiktas Fibabanka Istanbul",
+ "name": "Besiktas GAIN Istanbul",
  "roster": [
+  {
+   "birth_date": "1995-04-06",
+   "country": "Ireland",
+   "id": "003091",
+   "name": "BIRSEN, METECAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 281461,
+    "low": 195592,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 238527
+   }
+  },
   {
    "birth_date": "1996-04-27",
    "country": "Turkiye",
    "id": "003783",
    "name": "UGURLU, BERK",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 534956,
+    "low": 371749,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 453353
+   }
   },
   {
-   "birth_date": "1998-12-22",
-   "country": "Serbia",
-   "id": "006240",
-   "name": "PLAVSIC, UROS",
+   "birth_date": "1997-01-04",
+   "country": "Croatia",
+   "id": "004554",
+   "name": "ZIZIC, ANTE",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2207538,
+    "low": 1534051,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1870795
+   }
   },
   {
-   "birth_date": "1996-05-12",
+   "birth_date": "1997-07-24",
    "country": "Turkiye",
-   "id": "007914",
-   "name": "ARSLAN, YIGIT",
+   "id": "005763",
+   "name": "KORKMAZ, FURKAN",
    "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1990-10-20",
+   "birth_date": "1993-04-05",
    "country": "United States of America",
-   "id": "008945",
-   "name": "NEEDHAM, DEREK",
+   "id": "006661",
+   "name": "WILBEKIN, SCOTTIE",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 611989,
+    "low": 425280,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 518635
+   }
+  },
+  {
+   "birth_date": "1992-10-10",
+   "country": "United States of America",
+   "id": "009025",
+   "name": "BROWN, ANTHONY",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 758987,
+    "low": 527432,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 643210
+   }
   },
   {
    "birth_date": "1994-08-03",
@@ -41,76 +92,67 @@
    "id": "009680",
    "name": "MORGAN, CONOR",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 860140,
+    "low": 597725,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 728933
+   }
   },
   {
-   "birth_date": "1996-08-21",
+   "birth_date": "1999-08-02",
    "country": "United States of America",
-   "id": "010652",
-   "name": "TERRY, EMANUEL",
+   "id": "013285",
+   "name": "DOTSON, DEVON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1315508,
+    "low": 914167,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1114838
+   }
+  },
+  {
+   "birth_date": "1995-07-13",
+   "country": "United States of America",
+   "id": "013365",
+   "name": "BROWN, VITTO",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 454217,
+    "low": 315642,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 384930
+   }
   },
   {
-   "birth_date": "2004-10-09",
-   "country": "Turkiye",
-   "id": "011379",
-   "name": "KONAN, KEREM",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-09-02",
-   "country": "United States of America",
-   "id": "011924",
-   "name": "ALLMAN, KYLE",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-09-23",
-   "country": "United States of America",
-   "id": "011927",
-   "name": "SLEVA, DUSTIN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-02-10",
-   "country": "United States of America",
-   "id": "011936",
-   "name": "MATHEWS, JONAH",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2006-01-31",
-   "country": "Turkiye",
-   "id": "012233",
-   "name": "AKSU, YAGIZ",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2005-11-17",
-   "country": "Turkiye",
-   "id": "012624",
-   "name": "OZBEK, ATA",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-08-03",
-   "country": "United States of America",
-   "id": "013255",
-   "name": "MARTIN, KELAN",
-   "position": "Forward",
-   "valuation": null
+   "birth_date": "1997-02-14",
+   "country": "Canada",
+   "id": "014207",
+   "name": "OMORUYI, EUGENE",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2223806,
+    "low": 1545357,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1884582
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "E2026",
+  "U2023",
+  "U2024",
+  "U2025"
  ],
  "short_code": "Besiktas"
 }

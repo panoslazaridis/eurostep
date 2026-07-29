@@ -1,0 +1,163 @@
+{
+ "birth_date": "1996-08-08",
+ "country": "United States of America",
+ "height_cm": 206,
+ "id": "010581",
+ "movements": [],
+ "name": "OSETKOWSKI, DYLAN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 55.1,
+   "fg3_pct": 52.0,
+   "ft_pct": 85.7,
+   "games": 10,
+   "games_started": 10,
+   "label": "2020-21",
+   "minutes": 262.9,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.1,
+    "pir": 29.8,
+    "pts": 24.5,
+    "reb": 7.3,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 26.3,
+    "pir": 21.8,
+    "pts": 17.9,
+    "reb": 5.3,
+    "stl": 1.0,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 28.0,
+    "blk": 1.0,
+    "pir": 218.0,
+    "pts": 179.0,
+    "reb": 53.0,
+    "stl": 10.0,
+    "tov": 19.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.2,
+   "fg3_pct": 31.2,
+   "ft_pct": 81.1,
+   "games": 26,
+   "games_started": 15,
+   "label": "2021-22",
+   "minutes": 503.2,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.5,
+    "pir": 11.4,
+    "pts": 11.2,
+    "reb": 5.8,
+    "stl": 1.8,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.3,
+    "minutes": 19.4,
+    "pir": 6.2,
+    "pts": 6.0,
+    "reb": 3.1,
+    "stl": 1.0,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 16.0,
+    "blk": 7.0,
+    "pir": 160.0,
+    "pts": 156.0,
+    "reb": 81.0,
+    "stl": 25.0,
+    "tov": 24.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.6,
+   "fg3_pct": 35.8,
+   "ft_pct": 88.4,
+   "games": 35,
+   "games_started": 20,
+   "label": "2025-26",
+   "minutes": 702.5,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.2,
+    "pir": 13.1,
+    "pts": 12.9,
+    "reb": 5.3,
+    "stl": 1.8,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 20.1,
+    "pir": 7.3,
+    "pts": 7.2,
+    "reb": 2.9,
+    "stl": 1.0,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 36.0,
+    "blk": 4.0,
+    "pir": 255.0,
+    "pts": 252.0,
+    "reb": 103.0,
+    "stl": 35.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Partizan NIS Belgrade",
+ "team_id": "PAR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1135932,
+  "low": 789377,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 962655
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1135932,
+   "low": 789377,
+   "model_version": "1.0",
+   "value_eur": 962655
+  }
+ ]
+}

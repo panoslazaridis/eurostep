@@ -1,0 +1,74 @@
+{
+ "birth_date": "2001-12-31",
+ "country": "Mali",
+ "height_cm": 206,
+ "id": "014108",
+ "movements": [],
+ "name": "DIARRA, ALIOU",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 68.8,
+   "ft_pct": 55.2,
+   "games": 28,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 298.0,
+   "per36": {
+    "ast": 2.4,
+    "blk": 2.1,
+    "pir": 21.7,
+    "pts": 15.2,
+    "reb": 10.5,
+    "stl": 0.8,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.6,
+    "minutes": 10.6,
+    "pir": 6.4,
+    "pts": 4.5,
+    "reb": 3.1,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 20.0,
+    "blk": 17.0,
+    "pir": 180.0,
+    "pts": 126.0,
+    "reb": 87.0,
+    "stl": 7.0,
+    "tov": 16.0
+   }
+  }
+ ],
+ "team": "Virtus Segafredo Bologna",
+ "team_id": "VIR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 900460,
+  "low": 625743,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 763102
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 900460,
+   "low": 625743,
+   "model_version": "1.0",
+   "value_eur": 763102
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "birth_date": "1992-07-18",
+ "country": "Greece",
+ "height_cm": 200,
+ "id": "007865",
+ "movements": [],
+ "name": "ANTETOKOUNMPO, THANASIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.3,
+   "fg3_pct": 28.6,
+   "ft_pct": 58.3,
+   "games": 33,
+   "games_started": 26,
+   "label": "2017-18",
+   "minutes": 372.7,
+   "per36": {
+    "ast": 1.2,
+    "blk": 1.0,
+    "pir": 12.3,
+    "pts": 11.5,
+    "reb": 7.0,
+    "stl": 1.0,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.3,
+    "minutes": 11.3,
+    "pir": 3.8,
+    "pts": 3.6,
+    "reb": 2.2,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 12.0,
+    "blk": 10.0,
+    "pir": 127.0,
+    "pts": 119.0,
+    "reb": 72.0,
+    "stl": 10.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 68.8,
+   "fg3_pct": 31.8,
+   "ft_pct": 44.8,
+   "games": 29,
+   "games_started": 9,
+   "label": "2018-19",
+   "minutes": 349.6,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.9,
+    "pir": 11.5,
+    "pts": 12.6,
+    "reb": 5.3,
+    "stl": 2.3,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.3,
+    "minutes": 12.1,
+    "pir": 3.9,
+    "pts": 4.2,
+    "reb": 1.8,
+    "stl": 0.8,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 9.0,
+    "blk": 9.0,
+    "pir": 112.0,
+    "pts": 122.0,
+    "reb": 51.0,
+    "stl": 22.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

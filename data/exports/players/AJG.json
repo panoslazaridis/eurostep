@@ -1,0 +1,60 @@
+{
+ "birth_date": "1980-04-30",
+ "country": "Spain",
+ "height_cm": 206,
+ "id": "AJG",
+ "movements": [],
+ "name": "SCOLA, LUIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 35.3,
+   "ft_pct": 65.5,
+   "games": 28,
+   "games_started": 24,
+   "label": "2019-20",
+   "minutes": 537.8,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.1,
+    "pir": 16.0,
+    "pts": 17.3,
+    "reb": 8.2,
+    "stl": 0.9,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.1,
+    "minutes": 19.2,
+    "pir": 8.5,
+    "pts": 9.2,
+    "reb": 4.4,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 31.0,
+    "blk": 2.0,
+    "pir": 239.0,
+    "pts": 258.0,
+    "reb": 122.0,
+    "stl": 14.0,
+    "tov": 35.0
+   }
+  }
+ ],
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
+ "valuation": null,
+ "valuation_history": []
+}

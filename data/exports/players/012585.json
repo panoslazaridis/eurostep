@@ -9,6 +9,50 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 61.4,
+   "fg3_pct": 36.5,
+   "ft_pct": 87.5,
+   "games": 22,
+   "games_started": 22,
+   "label": "2023-24",
+   "minutes": 596.9,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.2,
+    "pir": 23.9,
+    "pts": 21.8,
+    "reb": 3.0,
+    "stl": 0.9,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.1,
+    "minutes": 27.1,
+    "pir": 18.0,
+    "pts": 16.5,
+    "reb": 2.3,
+    "stl": 0.7,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "London Lions",
+   "team_id": "LLI",
+   "totals": {
+    "ast": 86.0,
+    "blk": 3.0,
+    "pir": 397.0,
+    "pts": 362.0,
+    "reb": 50.0,
+    "stl": 15.0,
+    "tov": 51.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 56.0,
    "fg3_pct": 27.1,
@@ -51,10 +95,69 @@
     "stl": 18.0,
     "tov": 34.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.0,
+   "fg3_pct": 36.7,
+   "ft_pct": 91.4,
+   "games": 34,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 677.8,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 22.1,
+    "pts": 24.3,
+    "reb": 2.9,
+    "stl": 0.6,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "minutes": 19.9,
+    "pir": 12.2,
+    "pts": 13.5,
+    "reb": 1.6,
+    "stl": 0.3,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 76.0,
+    "blk": 0.0,
+    "pir": 416.0,
+    "pts": 458.0,
+    "reb": 54.0,
+    "stl": 11.0,
+    "tov": 50.0
+   }
   }
  ],
  "team": "Virtus Segafredo Bologna",
  "team_id": "VIR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1871105,
+  "low": 1300260,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1585683
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1871105,
+   "low": 1300260,
+   "model_version": "1.0",
+   "value_eur": 1585683
+  }
+ ]
 }

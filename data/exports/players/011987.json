@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 44.6,
+   "fg3_pct": 34.2,
+   "ft_pct": 86.4,
+   "games": 34,
+   "games_started": 2,
+   "label": "2022-23",
+   "minutes": 522.3,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.1,
+    "pir": 11.5,
+    "pts": 18.7,
+    "reb": 3.1,
+    "stl": 1.3,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.1,
+    "minutes": 15.4,
+    "pir": 4.9,
+    "pts": 8.0,
+    "reb": 1.3,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 36.0,
+    "blk": 2.0,
+    "pir": 167.0,
+    "pts": 271.0,
+    "reb": 45.0,
+    "stl": 19.0,
+    "tov": 35.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.6,
+   "fg3_pct": 32.6,
+   "ft_pct": 91.4,
+   "games": 34,
+   "games_started": 30,
+   "label": "2023-24",
+   "minutes": 775.8,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.1,
+    "pir": 12.8,
+    "pts": 18.1,
+    "reb": 2.7,
+    "stl": 1.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 22.8,
+    "pir": 8.1,
+    "pts": 11.5,
+    "reb": 1.7,
+    "stl": 0.9,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 62.0,
+    "blk": 2.0,
+    "pir": 275.0,
+    "pts": 390.0,
+    "reb": 58.0,
+    "stl": 30.0,
+    "tov": 58.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 53.9,
    "fg3_pct": 35.6,
    "ft_pct": 91.0,
@@ -51,10 +139,69 @@
     "stl": 34.0,
     "tov": 82.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.7,
+   "fg3_pct": 31.9,
+   "ft_pct": 79.8,
+   "games": 36,
+   "games_started": 35,
+   "label": "2025-26",
+   "minutes": 915.3,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.1,
+    "pir": 15.5,
+    "pts": 24.5,
+    "reb": 3.2,
+    "stl": 1.2,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.1,
+    "minutes": 25.4,
+    "pir": 11.0,
+    "pts": 17.3,
+    "reb": 2.2,
+    "stl": 0.9,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 84.0,
+    "blk": 3.0,
+    "pir": 395.0,
+    "pts": 623.0,
+    "reb": 81.0,
+    "stl": 31.0,
+    "tov": 92.0
+   }
   }
  ],
- "team": "FC Bayern Munich",
- "team_id": "MUN",
- "valuation": null,
- "valuation_history": []
+ "team": "Virtus Segafredo Bologna",
+ "team_id": "VIR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2269355,
+  "low": 1577010,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1923183
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2269355,
+   "low": 1577010,
+   "model_version": "1.0",
+   "value_eur": 1923183
+  }
+ ]
 }

@@ -1,0 +1,59 @@
+{
+ "birth_date": "1991-12-28",
+ "country": "Greece",
+ "height_cm": 206,
+ "id": "004289",
+ "movements": [],
+ "name": "KAVVADAS, VASILIS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 69.4,
+   "ft_pct": 53.3,
+   "games": 11,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 123.8,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.9,
+    "pir": 19.5,
+    "pts": 16.9,
+    "reb": 5.5,
+    "stl": 0.3,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.3,
+    "minutes": 11.3,
+    "pir": 6.1,
+    "pts": 5.3,
+    "reb": 1.7,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 2.0,
+    "blk": 3.0,
+    "pir": 67.0,
+    "pts": 58.0,
+    "reb": 19.0,
+    "stl": 1.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

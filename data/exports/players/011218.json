@@ -7,9 +7,198 @@
  "name": "EVANS, KEENAN",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
- "valuation": null,
- "valuation_history": []
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 51.5,
+   "fg3_pct": 32.9,
+   "ft_pct": 87.9,
+   "games": 33,
+   "games_started": 32,
+   "label": "2021-22",
+   "minutes": 832.0,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.2,
+    "pir": 14.6,
+    "pts": 11.7,
+    "reb": 3.5,
+    "stl": 1.7,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.2,
+    "minutes": 25.2,
+    "pir": 10.2,
+    "pts": 8.2,
+    "reb": 2.5,
+    "stl": 1.2,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 114.0,
+    "blk": 5.0,
+    "pir": 338.0,
+    "pts": 271.0,
+    "reb": 81.0,
+    "stl": 39.0,
+    "tov": 44.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.6,
+   "fg3_pct": 45.8,
+   "ft_pct": 81.2,
+   "games": 17,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 445.9,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.3,
+    "pir": 23.9,
+    "pts": 21.8,
+    "reb": 4.4,
+    "stl": 1.4,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.2,
+    "minutes": 26.2,
+    "pir": 17.4,
+    "pts": 15.9,
+    "reb": 3.2,
+    "stl": 1.0,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 63.0,
+    "blk": 4.0,
+    "pir": 296.0,
+    "pts": 270.0,
+    "reb": 54.0,
+    "stl": 17.0,
+    "tov": 35.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.5,
+   "fg3_pct": 43.5,
+   "ft_pct": 89.5,
+   "games": 34,
+   "games_started": 34,
+   "label": "2023-24",
+   "minutes": 931.2,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.1,
+    "pir": 24.0,
+    "pts": 22.7,
+    "reb": 3.6,
+    "stl": 1.6,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.1,
+    "minutes": 27.4,
+    "pir": 18.3,
+    "pts": 17.3,
+    "reb": 2.8,
+    "stl": 1.2,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 133.0,
+    "blk": 2.0,
+    "pir": 622.0,
+    "pts": 587.0,
+    "reb": 94.0,
+    "stl": 42.0,
+    "tov": 77.0
+   }
+  },
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 2.0,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1780000,
+  "low": 1236949,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1508475
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1780000,
+   "low": 1236949,
+   "model_version": "1.0",
+   "value_eur": 1508475
+  }
+ ]
 }

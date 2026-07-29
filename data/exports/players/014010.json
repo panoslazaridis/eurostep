@@ -1,0 +1,74 @@
+{
+ "birth_date": "1999-12-14",
+ "country": "France",
+ "height_cm": 203,
+ "id": "014010",
+ "movements": [],
+ "name": "DOKOSSI, ALLAN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 71.7,
+   "ft_pct": 40.9,
+   "games": 34,
+   "games_started": 14,
+   "label": "2025-26",
+   "minutes": 549.9,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.3,
+    "pir": 19.2,
+    "pts": 11.1,
+    "reb": 12.2,
+    "stl": 2.7,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "minutes": 16.2,
+    "pir": 8.6,
+    "pts": 5.0,
+    "reb": 5.5,
+    "stl": 1.2,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 53.0,
+    "blk": 5.0,
+    "pir": 293.0,
+    "pts": 170.0,
+    "reb": 186.0,
+    "stl": 42.0,
+    "tov": 61.0
+   }
+  }
+ ],
+ "team": "Paris Basketball",
+ "team_id": "PRS",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1486001,
+  "low": 1032644,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1259323
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1486001,
+   "low": 1032644,
+   "model_version": "1.0",
+   "value_eur": 1259323
+  }
+ ]
+}

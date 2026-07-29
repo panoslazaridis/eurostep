@@ -10,6 +10,137 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 30.8,
+   "fg3_pct": 66.7,
+   "games": 10,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 46.1,
+   "per36": {
+    "ast": 6.2,
+    "blk": 0.0,
+    "pir": 4.7,
+    "pts": 10.9,
+    "reb": 1.6,
+    "stl": 2.3,
+    "tov": 5.5
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 4.6,
+    "pir": 0.6,
+    "pts": 1.4,
+    "reb": 0.2,
+    "stl": 0.3,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 8.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 14.0,
+    "reb": 2.0,
+    "stl": 3.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.2,
+   "fg3_pct": 36.1,
+   "ft_pct": 57.4,
+   "games": 20,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 405.7,
+   "per36": {
+    "ast": 7.9,
+    "blk": 0.0,
+    "pir": 17.2,
+    "pts": 13.5,
+    "reb": 5.8,
+    "stl": 2.0,
+    "tov": 5.1
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.0,
+    "minutes": 20.3,
+    "pir": 9.7,
+    "pts": 7.6,
+    "reb": 3.2,
+    "stl": 1.1,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 89.0,
+    "blk": 0.0,
+    "pir": 194.0,
+    "pts": 152.0,
+    "reb": 65.0,
+    "stl": 22.0,
+    "tov": 57.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.2,
+   "fg3_pct": 35.0,
+   "ft_pct": 58.3,
+   "games": 15,
+   "games_started": 14,
+   "label": "2023-24",
+   "minutes": 387.1,
+   "per36": {
+    "ast": 8.0,
+    "blk": 0.1,
+    "pir": 21.5,
+    "pts": 15.1,
+    "reb": 5.0,
+    "stl": 2.7,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 5.7,
+    "blk": 0.1,
+    "minutes": 25.8,
+    "pir": 15.4,
+    "pts": 10.8,
+    "reb": 3.6,
+    "stl": 1.9,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 86.0,
+    "blk": 1.0,
+    "pir": 231.0,
+    "pts": 162.0,
+    "reb": 54.0,
+    "stl": 29.0,
+    "tov": 42.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 53.4,
    "fg3_pct": 27.5,
    "ft_pct": 65.0,
@@ -51,10 +182,67 @@
     "stl": 20.0,
     "tov": 33.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 5.3,
+   "per36": {
+    "ast": 6.8,
+    "blk": 0.0,
+    "pir": -13.7,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 6.8
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 5.3,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1004793,
+  "low": 698246,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 851520
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1004793,
+   "low": 698246,
+   "model_version": "1.0",
+   "value_eur": 851520
+  }
+ ]
 }

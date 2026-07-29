@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 52.8,
+   "fg3_pct": 29.7,
+   "ft_pct": 76.9,
+   "games": 18,
+   "games_started": 5,
+   "label": "2017-18",
+   "minutes": 439.9,
+   "per36": {
+    "ast": 5.5,
+    "blk": 0.0,
+    "pir": 16.2,
+    "pts": 17.2,
+    "reb": 3.3,
+    "stl": 1.5,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.0,
+    "minutes": 24.4,
+    "pir": 11.0,
+    "pts": 11.7,
+    "reb": 2.2,
+    "stl": 1.0,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 67.0,
+    "blk": 0.0,
+    "pir": 198.0,
+    "pts": 210.0,
+    "reb": 40.0,
+    "stl": 18.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 64.3,
+   "fg3_pct": 35.4,
+   "ft_pct": 75.9,
+   "games": 16,
+   "games_started": 16,
+   "label": "2018-19",
+   "minutes": 430.6,
+   "per36": {
+    "ast": 8.0,
+    "blk": 0.0,
+    "pir": 22.4,
+    "pts": 19.7,
+    "reb": 2.6,
+    "stl": 1.8,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "minutes": 26.9,
+    "pir": 16.8,
+    "pts": 14.8,
+    "reb": 1.9,
+    "stl": 1.3,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 96.0,
+    "blk": 0.0,
+    "pir": 268.0,
+    "pts": 236.0,
+    "reb": 31.0,
+    "stl": 21.0,
+    "tov": 47.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 60.9,
    "fg3_pct": 19.4,
    "ft_pct": 75.0,

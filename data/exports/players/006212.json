@@ -10,6 +10,93 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 25.0,
+   "ft_pct": 85.7,
+   "games": 7,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 70.5,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.5,
+    "pir": 6.6,
+    "pts": 6.6,
+    "reb": 4.1,
+    "stl": 0.5,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 10.1,
+    "pir": 1.9,
+    "pts": 1.9,
+    "reb": 1.1,
+    "stl": 0.1,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 13.0,
+    "pts": 13.0,
+    "reb": 8.0,
+    "stl": 1.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 100.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 25.6,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "pir": 5.6,
+    "pts": 11.3,
+    "reb": 1.4,
+    "stl": 1.4,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 5.1,
+    "pir": 0.8,
+    "pts": 1.6,
+    "reb": 0.2,
+    "stl": 0.2,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 4.0,
+    "pts": 8.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 70.0,
    "fg3_pct": 27.3,
    "ft_pct": 90.5,
@@ -40,7 +127,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 8.0,
@@ -53,7 +140,7 @@
    }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
+ "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": null,
  "valuation_history": []

@@ -4,12 +4,43 @@
  "name": "Turk Telekom Ankara",
  "roster": [
   {
-   "birth_date": "1995-05-22",
-   "country": "Germany",
-   "id": "004056",
-   "name": "AKPINAR, ISMET",
+   "birth_date": "1986-02-23",
+   "country": "Turkiye",
+   "id": "000109",
+   "name": "CETIN, SERHAT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1987-07-01",
+   "country": "Turkiye",
+   "id": "000497",
+   "name": "YAGMUR, MEHMET",
    "position": "Guard",
    "valuation": null
+  },
+  {
+   "birth_date": "1995-05-18",
+   "country": "Turkiye",
+   "id": "004094",
+   "name": "DEMIR, BERK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-07-03",
+   "country": "Turkiye",
+   "id": "004096",
+   "name": "KOSUT, EMIRCAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 369061,
+    "low": 256466,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 312764
+   }
   },
   {
    "birth_date": "1997-01-06",
@@ -28,6 +59,78 @@
    "valuation": null
   },
   {
+   "birth_date": "1996-04-10",
+   "country": "Turkiye",
+   "id": "004801",
+   "name": "ULUSOY, ISMAIL CEM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-10-08",
+   "country": "Turkiye",
+   "id": "004991",
+   "name": "SONSIRMA, YUNUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-05-25",
+   "country": "Turkiye",
+   "id": "005000",
+   "name": "ULUBAY, OKBEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-07-09",
+   "country": "Turkiye",
+   "id": "005685",
+   "name": "AKYEL, METEHAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-08-09",
+   "country": "United States of America",
+   "id": "005850",
+   "name": "TAYLOR, TONY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1989-02-08",
+   "country": "United States of America",
+   "id": "005893",
+   "name": "JOHNSON, JAJUAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1989-04-27",
+   "country": "Turkiye",
+   "id": "006373",
+   "name": "YILDIRIM, NUSRET",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1988-01-23",
+   "country": "United States of America",
+   "id": "006441",
+   "name": "CAMPBELL, TJ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-03-03",
+   "country": "Turkiye",
+   "id": "006573",
+   "name": "GULASLAN, ERDI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "1993-02-15",
    "country": "Canada",
    "id": "006598",
@@ -36,12 +139,96 @@
    "valuation": null
   },
   {
+   "birth_date": "1996-04-17",
+   "country": "Turkiye",
+   "id": "006640",
+   "name": "OZDEMIROGLU, DOGUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 634690,
+    "low": 441055,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 537873
+   }
+  },
+  {
+   "birth_date": "1999-02-27",
+   "country": "Turkiye",
+   "id": "006693",
+   "name": "SAYBIR, YIGITCAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-05-27",
+   "country": "United States of America",
+   "id": "006883",
+   "name": "JONES, JARROD",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1988-06-24",
+   "country": "Nigeria",
+   "id": "007360",
+   "name": "ERIC, MICHAEL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-01-07",
+   "country": "Turkiye",
+   "id": "007494",
+   "name": "DONAT, SAADETTIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-07-17",
+   "country": "Turkiye",
+   "id": "007653",
+   "name": "GULTEKIN, YAVUZ",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 195051,
+    "low": 135544,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 165298
+   }
+  },
+  {
+   "birth_date": "2000-12-05",
+   "country": "Serbia",
+   "id": "007673",
+   "name": "TRIFUNOVIC, UROS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 416276,
+    "low": 289277,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 352777
+   }
+  },
+  {
    "birth_date": "1997-02-20",
    "country": "Turkiye",
    "id": "007917",
    "name": "DURMAZ, BERKAN",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 287575,
+    "low": 199840,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 243708
+   }
   },
   {
    "birth_date": "2001-07-15",
@@ -52,11 +239,35 @@
    "valuation": null
   },
   {
-   "birth_date": "1992-10-10",
+   "birth_date": "1993-03-10",
    "country": "United States of America",
-   "id": "009025",
-   "name": "BROWN, ANTHONY",
+   "id": "009580",
+   "name": "ELLIS, OCTAVIUS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-07-01",
+   "country": "United States of America",
+   "id": "009752",
+   "name": "PEREZ, ALEX",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-08-12",
+   "country": "United States of America",
+   "id": "009845",
+   "name": "SAV, TROY SELIM",
    "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1989-08-14",
+   "country": "United States of America",
+   "id": "010477",
+   "name": "BROWN, BRANDON",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -68,12 +279,90 @@
    "valuation": null
   },
   {
-   "birth_date": "2000-08-09",
-   "country": "France",
-   "id": "011935",
-   "name": "MAKOUNDOU, YOAN",
+   "birth_date": "1992-11-29",
+   "country": "Turkiye",
+   "id": "011081",
+   "name": "ENGINDENIZ, DORUKHAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-01-23",
+   "country": "Turkiye",
+   "id": "011082",
+   "name": "OGUT, CAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-07-27",
+   "country": "Turkiye",
+   "id": "011083",
+   "name": "GOZENELI, BURAK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-11-24",
+   "country": "United States of America",
+   "id": "011192",
+   "name": "SMITH, JALEEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 887606,
+    "low": 616811,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 752209
+   }
+  },
+  {
+   "birth_date": "2002-10-30",
+   "country": "Turkiye",
+   "id": "011271",
+   "name": "ACAR, BATUHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-08-23",
+   "country": "Turkiye",
+   "id": "011272",
+   "name": "DOGAN, MELIH",
    "position": "Center",
    "valuation": null
+  },
+  {
+   "birth_date": "1995-02-10",
+   "country": "United States of America",
+   "id": "011309",
+   "name": "TERRELL, JARED",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-07-31",
+   "country": "United States of America",
+   "id": "011834",
+   "name": "PALMER JR., JAMES",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-09-02",
+   "country": "United States of America",
+   "id": "011924",
+   "name": "ALLMAN, KYLE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1178132,
+    "low": 818701,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 998417
+   }
   },
   {
    "birth_date": "1996-10-21",
@@ -81,6 +370,21 @@
    "id": "011973",
    "name": "ALEXANDER, KYLE",
    "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1972890,
+    "low": 1370991,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1671941
+   }
+  },
+  {
+   "birth_date": "2001-11-21",
+   "country": "Turkiye",
+   "id": "011975",
+   "name": "GULER, BORAN",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -89,6 +393,37 @@
    "id": "011977",
    "name": "OZDOGAN, ARDA",
    "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2005-04-03",
+   "country": "Turkiye",
+   "id": "011978",
+   "name": "BICER, ATAKAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 267535,
+    "low": 185914,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 226725
+   }
+  },
+  {
+   "birth_date": "1996-07-11",
+   "country": "Turkiye",
+   "id": "011979",
+   "name": "DEMIR, ALIHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-12-11",
+   "country": "United States of America",
+   "id": "012056",
+   "name": "ADAMS, JALEN",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -108,17 +443,146 @@
    "valuation": null
   },
   {
+   "birth_date": "1997-09-06",
+   "country": "United States of America",
+   "id": "012697",
+   "name": "MC DUFFIE, MARKIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-10-15",
+   "country": "Montenegro",
+   "id": "012711",
+   "name": "SIMONOVIC, MARKO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 787930,
+    "low": 547545,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 667738
+   }
+  },
+  {
+   "birth_date": "1999-06-11",
+   "country": "United States of America",
+   "id": "012760",
+   "name": "BANKSTON, KRIS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 937631,
+    "low": 651574,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 794603
+   }
+  },
+  {
+   "birth_date": "2005-09-03",
+   "country": "Turkiye",
+   "id": "012771",
+   "name": "LIF, ERIM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-02-21",
+   "country": "United States of America",
+   "id": "013265",
+   "name": "USHER, JORDAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 722399,
+    "low": 502006,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 612203
+   }
+  },
+  {
    "birth_date": "1996-04-01",
    "country": "United States of America",
    "id": "013300",
    "name": "BESS, JAVON",
    "position": "Forward",
    "valuation": null
+  },
+  {
+   "birth_date": "1999-12-17",
+   "country": "United States of America",
+   "id": "013922",
+   "name": "DEVOE, MICHAEL JADEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 890909,
+    "low": 619106,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 755008
+   }
+  },
+  {
+   "birth_date": "1999-02-15",
+   "country": "Turkiye",
+   "id": "013923",
+   "name": "KAHRAMAN, ATA",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 228730,
+    "low": 158947,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 193839
+   }
+  },
+  {
+   "birth_date": "1980-08-02",
+   "country": "Turkiye",
+   "id": "ARV",
+   "name": "PEKER, KAYA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1986-01-06",
+   "country": "Turkiye",
+   "id": "JRI",
+   "name": "KAYA, POLAT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1983-01-30",
+   "country": "Turkiye",
+   "id": "JVE",
+   "name": "AKIN, CAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1986-07-28",
+   "country": "Turkiye",
+   "id": "JYB",
+   "name": "ERDEN, SEMIH",
+   "position": "Center",
+   "valuation": null
   }
  ],
  "roster_source": "latest_season_stats",
  "season_ids": [
-  "U2024"
+  "U2018",
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
  "short_code": "Turk Telekom"
 }

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1983-03-23",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "000134",
+ "movements": [],
+ "name": "THOMPSON, DIJON",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 80.0,
+   "ft_pct": 58.3,
+   "games": 6,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 64.0,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.6,
+    "pir": 23.1,
+    "pts": 17.4,
+    "reb": 9.6,
+    "stl": 1.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 10.7,
+    "pir": 6.8,
+    "pts": 5.2,
+    "reb": 2.8,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 41.0,
+    "pts": 31.0,
+    "reb": 17.0,
+    "stl": 3.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -51,10 +51,69 @@
     "stl": 15.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.3,
+   "fg3_pct": 47.5,
+   "ft_pct": 72.1,
+   "games": 19,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 419.8,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.9,
+    "pir": 17.9,
+    "pts": 14.6,
+    "reb": 4.4,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.5,
+    "minutes": 22.1,
+    "pir": 11.0,
+    "pts": 8.9,
+    "reb": 2.7,
+    "stl": 0.7,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 39.0,
+    "blk": 10.0,
+    "pir": 209.0,
+    "pts": 170.0,
+    "reb": 51.0,
+    "stl": 14.0,
+    "tov": 17.0
+   }
   }
  ],
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 778785,
+  "low": 541190,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 659988
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 778785,
+   "low": 541190,
+   "model_version": "1.0",
+   "value_eur": 659988
+  }
+ ]
 }

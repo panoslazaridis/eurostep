@@ -1,0 +1,60 @@
+{
+ "birth_date": "2000-03-22",
+ "country": "Russian Federation",
+ "height_cm": 202,
+ "id": "008140",
+ "movements": [],
+ "name": "ODINOKOV, VLADISLAV",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.0,
+   "fg3_pct": 71.4,
+   "ft_pct": 25.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 68.5,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "pir": 3.7,
+    "pts": 11.6,
+    "reb": 2.1,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 9.8,
+    "pir": 1.0,
+    "pts": 3.1,
+    "reb": 0.6,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Khimki Moscow Region",
+   "team_id": "KHI",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 22.0,
+    "reb": 4.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Khimki Moscow Region",
+ "team_id": "KHI",
+ "valuation": null,
+ "valuation_history": []
+}

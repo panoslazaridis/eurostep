@@ -1,0 +1,60 @@
+{
+ "birth_date": "1988-10-23",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "009038",
+ "movements": [],
+ "name": "CRAWFORD, JORDAN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 52.5,
+   "fg3_pct": 36.9,
+   "ft_pct": 76.1,
+   "games": 14,
+   "games_started": 14,
+   "label": "2020-21",
+   "minutes": 353.4,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.1,
+    "pir": 20.4,
+    "pts": 23.6,
+    "reb": 2.6,
+    "stl": 1.1,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.1,
+    "minutes": 25.2,
+    "pir": 14.3,
+    "pts": 16.6,
+    "reb": 1.9,
+    "stl": 0.8,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 31.0,
+    "blk": 1.0,
+    "pir": 200.0,
+    "pts": 232.0,
+    "reb": 26.0,
+    "stl": 11.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Lokomotiv Kuban Krasnodar",
+ "team_id": "TIV",
+ "valuation": null,
+ "valuation_history": []
+}

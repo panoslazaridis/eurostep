@@ -10,6 +10,49 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 25.0,
+   "fg3_pct": 75.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 17.0,
+   "per36": {
+    "ast": 10.6,
+    "blk": 0.0,
+    "pir": 25.4,
+    "pts": 23.3,
+    "reb": 4.2,
+    "stl": 4.2,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "minutes": 2.4,
+    "pir": 1.7,
+    "pts": 1.6,
+    "reb": 0.3,
+    "stl": 0.3,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 11.0,
+    "reb": 2.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
    "fg3_pct": 0.0,
    "ft_pct": 100.0,
    "games": 1,

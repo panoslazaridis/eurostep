@@ -48,10 +48,68 @@
     "stl": 0.0,
     "tov": 1.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.3,
+   "ft_pct": 60.0,
+   "games": 8,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 133.0,
+   "per36": {
+    "ast": 1.1,
+    "blk": 2.4,
+    "pir": 19.5,
+    "pts": 11.1,
+    "reb": 12.7,
+    "stl": 0.8,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 1.1,
+    "minutes": 16.6,
+    "pir": 9.0,
+    "pts": 5.1,
+    "reb": 5.9,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 4.0,
+    "blk": 9.0,
+    "pir": 72.0,
+    "pts": 41.0,
+    "reb": 47.0,
+    "stl": 3.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Olympiacos Piraeus",
- "team_id": "OLY",
- "valuation": null,
- "valuation_history": []
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 713223,
+  "low": 495630,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 604427
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 713223,
+   "low": 495630,
+   "model_version": "1.0",
+   "value_eur": 604427
+  }
+ ]
 }

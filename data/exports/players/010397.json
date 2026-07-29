@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 51.7,
+   "fg3_pct": 18.5,
+   "ft_pct": 83.3,
+   "games": 11,
+   "games_started": 5,
+   "label": "2020-21",
+   "minutes": 230.0,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.5,
+    "pir": 14.1,
+    "pts": 15.2,
+    "reb": 7.2,
+    "stl": 0.9,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.3,
+    "minutes": 20.9,
+    "pir": 8.2,
+    "pts": 8.8,
+    "reb": 4.2,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 7.0,
+    "blk": 3.0,
+    "pir": 90.0,
+    "pts": 97.0,
+    "reb": 46.0,
+    "stl": 6.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 42.2,
    "fg3_pct": 27.6,
    "ft_pct": 86.4,
@@ -40,7 +84,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Midea Thessaloniki",
+   "team": "Aris Thessaloniki Betsson",
    "team_id": "ARI",
    "totals": {
     "ast": 11.0,
@@ -53,7 +97,7 @@
    }
   }
  ],
- "team": "Aris Midea Thessaloniki",
+ "team": "Aris Thessaloniki Betsson",
  "team_id": "ARI",
  "valuation": null,
  "valuation_history": []

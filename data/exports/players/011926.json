@@ -1,0 +1,160 @@
+{
+ "birth_date": "2001-01-17",
+ "country": "France",
+ "height_cm": 211,
+ "id": "011926",
+ "movements": [],
+ "name": "KAMAGATE, ISMAEL",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 76.3,
+   "ft_pct": 80.4,
+   "games": 20,
+   "games_started": 11,
+   "label": "2022-23",
+   "minutes": 459.8,
+   "per36": {
+    "ast": 0.6,
+    "blk": 2.3,
+    "pir": 26.9,
+    "pts": 14.5,
+    "reb": 13.2,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 1.5,
+    "minutes": 23.0,
+    "pir": 17.1,
+    "pts": 9.2,
+    "reb": 8.4,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 8.0,
+    "blk": 30.0,
+    "pir": 343.0,
+    "pts": 185.0,
+    "reb": 169.0,
+    "stl": 8.0,
+    "tov": 21.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "ft_pct": 0.0,
+   "games": 9,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 23.6,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 9.1,
+    "pts": 15.2,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 2.6,
+    "pir": 0.7,
+    "pts": 1.1,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 10.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 74.2,
+   "ft_pct": 65.2,
+   "games": 21,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 279.6,
+   "per36": {
+    "ast": 1.2,
+    "blk": 2.3,
+    "pir": 22.0,
+    "pts": 15.7,
+    "reb": 10.3,
+    "stl": 0.6,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.9,
+    "minutes": 13.3,
+    "pir": 8.1,
+    "pts": 5.8,
+    "reb": 3.8,
+    "stl": 0.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 9.0,
+    "blk": 18.0,
+    "pir": 171.0,
+    "pts": 122.0,
+    "reb": 80.0,
+    "stl": 5.0,
+    "tov": 23.0
+   }
+  }
+ ],
+ "team": "Besiktas GAIN Istanbul",
+ "team_id": "BES",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 704344,
+  "low": 489459,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 596902
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 704344,
+   "low": 489459,
+   "model_version": "1.0",
+   "value_eur": 596902
+  }
+ ]
+}

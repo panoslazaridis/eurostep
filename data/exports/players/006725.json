@@ -1,0 +1,75 @@
+{
+ "birth_date": "2000-02-15",
+ "country": "Cameroon",
+ "height_cm": 203,
+ "id": "006725",
+ "movements": [],
+ "name": "EBOUA, PAUL",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 54.2,
+   "fg3_pct": 40.4,
+   "ft_pct": 65.1,
+   "games": 18,
+   "games_started": 13,
+   "label": "2025-26",
+   "minutes": 337.7,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "pir": 14.4,
+    "pts": 14.6,
+    "reb": 8.2,
+    "stl": 0.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.2,
+    "minutes": 18.8,
+    "pir": 7.5,
+    "pts": 7.6,
+    "reb": 4.3,
+    "stl": 0.1,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 5.0,
+    "blk": 3.0,
+    "pir": 135.0,
+    "pts": 137.0,
+    "reb": 77.0,
+    "stl": 2.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1189857,
+  "low": 826850,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1008354
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1189857,
+   "low": 826850,
+   "model_version": "1.0",
+   "value_eur": 1008354
+  }
+ ]
+}

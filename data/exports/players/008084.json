@@ -10,6 +10,225 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 71.4,
+   "fg3_pct": 20.0,
+   "ft_pct": 33.3,
+   "games": 6,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 64.2,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 6.2,
+    "pts": 9.5,
+    "reb": 3.9,
+    "stl": 1.7,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 10.7,
+    "pir": 1.8,
+    "pts": 2.8,
+    "reb": 1.2,
+    "stl": 0.5,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 11.0,
+    "pts": 17.0,
+    "reb": 7.0,
+    "stl": 3.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "fg3_pct": 60.0,
+   "games": 7,
+   "games_started": 1,
+   "label": "2020-21",
+   "minutes": 106.8,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.3,
+    "pir": 16.9,
+    "pts": 15.8,
+    "reb": 4.7,
+    "stl": 0.7,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 15.3,
+    "pir": 7.1,
+    "pts": 6.7,
+    "reb": 2.0,
+    "stl": 0.3,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 50.0,
+    "pts": 47.0,
+    "reb": 14.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 75.0,
+   "fg3_pct": 36.8,
+   "ft_pct": 33.3,
+   "games": 18,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 168.1,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.2,
+    "pir": 1.5,
+    "pts": 7.3,
+    "reb": 3.9,
+    "stl": 0.2,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 9.3,
+    "pir": 0.4,
+    "pts": 1.9,
+    "reb": 1.0,
+    "stl": 0.1,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 7.0,
+    "pts": 34.0,
+    "reb": 18.0,
+    "stl": 1.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.9,
+   "fg3_pct": 41.9,
+   "ft_pct": 80.0,
+   "games": 21,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 265.0,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 4.6,
+    "pts": 8.8,
+    "reb": 4.8,
+    "stl": 0.3,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 12.6,
+    "pir": 1.6,
+    "pts": 3.1,
+    "reb": 1.7,
+    "stl": 0.1,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 8.0,
+    "blk": 2.0,
+    "pir": 34.0,
+    "pts": 65.0,
+    "reb": 35.0,
+    "stl": 2.0,
+    "tov": 11.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 25.0,
+   "fg3_pct": 66.7,
+   "ft_pct": 33.3,
+   "games": 14,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 102.0,
+   "per36": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "pir": 7.8,
+    "pts": 9.5,
+    "reb": 4.9,
+    "stl": 0.4,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 7.3,
+    "pir": 1.6,
+    "pts": 1.9,
+    "reb": 1.0,
+    "stl": 0.1,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 27.0,
+    "reb": 14.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 33.3,
    "fg3_pct": 55.6,
    "ft_pct": 50.0,
@@ -40,7 +259,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Midea Thessaloniki",
+   "team": "Aris Thessaloniki Betsson",
    "team_id": "ARI",
    "totals": {
     "ast": 1.0,
@@ -53,7 +272,7 @@
    }
   }
  ],
- "team": "Aris Midea Thessaloniki",
+ "team": "Aris Thessaloniki Betsson",
  "team_id": "ARI",
  "valuation": null,
  "valuation_history": []

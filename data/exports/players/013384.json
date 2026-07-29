@@ -40,7 +40,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "EA7 Emporio Armani Milan",
+   "team": "Armani Olimpia Milan",
    "team_id": "MIL",
    "totals": {
     "ast": 25.0,
@@ -51,10 +51,69 @@
     "stl": 16.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.4,
+   "fg3_pct": 41.6,
+   "ft_pct": 82.4,
+   "games": 38,
+   "games_started": 13,
+   "label": "2025-26",
+   "minutes": 856.6,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.4,
+    "pir": 16.8,
+    "pts": 20.8,
+    "reb": 5.6,
+    "stl": 1.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.3,
+    "minutes": 22.5,
+    "pir": 10.5,
+    "pts": 13.1,
+    "reb": 3.5,
+    "stl": 0.6,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 54.0,
+    "blk": 10.0,
+    "pir": 400.0,
+    "pts": 496.0,
+    "reb": 134.0,
+    "stl": 23.0,
+    "tov": 36.0
+   }
   }
  ],
- "team": "EA7 Emporio Armani Milan",
+ "team": "Armani Olimpia Milan",
  "team_id": "MIL",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1377377,
+  "low": 957160,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1167269
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1377377,
+   "low": 957160,
+   "model_version": "1.0",
+   "value_eur": 1167269
+  }
+ ]
 }

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-07-27",
+ "country": "Greece",
+ "height_cm": 2,
+ "id": "012722",
+ "movements": [],
+ "name": "SLAFTSAKIS, DIAMANTIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 80.0,
+   "games": 15,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 152.3,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.7,
+    "pir": 7.6,
+    "pts": 5.7,
+    "reb": 5.2,
+    "stl": 0.9,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 10.2,
+    "pir": 2.1,
+    "pts": 1.6,
+    "reb": 1.5,
+    "stl": 0.3,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Aris Thessaloniki Betsson",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 8.0,
+    "blk": 3.0,
+    "pir": 32.0,
+    "pts": 24.0,
+    "reb": 22.0,
+    "stl": 4.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Aris Thessaloniki Betsson",
+ "team_id": "ARI",
+ "valuation": null,
+ "valuation_history": []
+}

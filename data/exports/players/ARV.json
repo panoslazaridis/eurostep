@@ -1,0 +1,60 @@
+{
+ "birth_date": "1980-08-02",
+ "country": "Turkiye",
+ "height_cm": 208,
+ "id": "ARV",
+ "movements": [],
+ "name": "PEKER, KAYA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 40.6,
+   "fg3_pct": 33.3,
+   "ft_pct": 50.0,
+   "games": 10,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 115.9,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.6,
+    "pir": 5.0,
+    "pts": 11.2,
+    "reb": 8.1,
+    "stl": 1.2,
+    "tov": 5.3
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "minutes": 11.6,
+    "pir": 1.6,
+    "pts": 3.6,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 14.0,
+    "blk": 2.0,
+    "pir": 16.0,
+    "pts": 36.0,
+    "reb": 26.0,
+    "stl": 4.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": null,
+ "valuation_history": []
+}

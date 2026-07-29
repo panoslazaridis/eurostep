@@ -10,6 +10,47 @@
  "seasons": [
   {
    "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 1.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.9,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 16.7,
    "fg3_pct": 50.0,
    "ft_pct": 62.5,
@@ -40,7 +81,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "ratiopharm Ulm",
+   "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
     "ast": 0.0,
@@ -51,10 +92,69 @@
     "stl": 0.0,
     "tov": 3.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 38.1,
+   "fg3_pct": 36.8,
+   "ft_pct": 76.9,
+   "games": 16,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 221.4,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.8,
+    "pir": 7.8,
+    "pts": 9.3,
+    "reb": 4.1,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.3,
+    "minutes": 13.8,
+    "pir": 3.0,
+    "pts": 3.6,
+    "reb": 1.6,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 6.0,
+    "blk": 5.0,
+    "pir": 48.0,
+    "pts": 57.0,
+    "reb": 25.0,
+    "stl": 4.0,
+    "tov": 10.0
+   }
   }
  ],
- "team": "ratiopharm Ulm",
+ "team": "ratiopharm ulm",
  "team_id": "ULM",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 192106,
+  "low": 133497,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 162802
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 192106,
+   "low": 133497,
+   "model_version": "1.0",
+   "value_eur": 162802
+  }
+ ]
 }

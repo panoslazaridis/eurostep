@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 55.6,
+   "fg3_pct": 37.5,
+   "ft_pct": 79.4,
+   "games": 23,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 416.2,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.5,
+    "pir": 20.7,
+    "pts": 17.5,
+    "reb": 7.1,
+    "stl": 2.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 18.1,
+    "pir": 10.4,
+    "pts": 8.8,
+    "reb": 3.6,
+    "stl": 1.0,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 17.0,
+    "blk": 6.0,
+    "pir": 239.0,
+    "pts": 202.0,
+    "reb": 82.0,
+    "stl": 23.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 52.8,
    "fg3_pct": 40.0,
    "ft_pct": 80.4,

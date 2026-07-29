@@ -1,0 +1,104 @@
+{
+ "birth_date": "1982-12-17",
+ "country": "Gabon",
+ "height_cm": 203,
+ "id": "001287",
+ "movements": [],
+ "name": "LASME, STEPHANE",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.3,
+   "fg3_pct": 60.0,
+   "ft_pct": 72.4,
+   "games": 19,
+   "games_started": 17,
+   "label": "2017-18",
+   "minutes": 535.7,
+   "per36": {
+    "ast": 0.8,
+    "blk": 3.2,
+    "pir": 25.0,
+    "pts": 18.7,
+    "reb": 8.1,
+    "stl": 0.9,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 2.5,
+    "minutes": 28.2,
+    "pir": 19.6,
+    "pts": 14.6,
+    "reb": 6.4,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "UNICS Kazan",
+   "team_id": "UNK",
+   "totals": {
+    "ast": 12.0,
+    "blk": 47.0,
+    "pir": 372.0,
+    "pts": 278.0,
+    "reb": 121.0,
+    "stl": 13.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.6,
+   "fg3_pct": 100.0,
+   "ft_pct": 67.9,
+   "games": 18,
+   "games_started": 8,
+   "label": "2018-19",
+   "minutes": 291.3,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.7,
+    "pir": 11.4,
+    "pts": 11.2,
+    "reb": 6.3,
+    "stl": 1.2,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.8,
+    "minutes": 16.2,
+    "pir": 5.1,
+    "pts": 5.1,
+    "reb": 2.8,
+    "stl": 0.6,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 7.0,
+    "blk": 14.0,
+    "pir": 92.0,
+    "pts": 91.0,
+    "reb": 51.0,
+    "stl": 10.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

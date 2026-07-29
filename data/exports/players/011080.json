@@ -1,0 +1,163 @@
+{
+ "birth_date": "1990-11-22",
+ "country": "Greece",
+ "height_cm": 182,
+ "id": "011080",
+ "movements": [],
+ "name": "GKIKAS, NIKOS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 36.4,
+   "fg3_pct": 27.3,
+   "ft_pct": 55.6,
+   "games": 12,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 226.8,
+   "per36": {
+    "ast": 7.9,
+    "blk": 0.2,
+    "pir": 9.7,
+    "pts": 9.0,
+    "reb": 3.5,
+    "stl": 1.6,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 4.2,
+    "blk": 0.1,
+    "minutes": 18.9,
+    "pir": 5.1,
+    "pts": 4.8,
+    "reb": 1.8,
+    "stl": 0.8,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 50.0,
+    "blk": 1.0,
+    "pir": 61.0,
+    "pts": 57.0,
+    "reb": 22.0,
+    "stl": 10.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 37.8,
+   "fg3_pct": 36.4,
+   "ft_pct": 75.0,
+   "games": 18,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 306.3,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.1,
+    "pir": 8.0,
+    "pts": 11.0,
+    "reb": 4.1,
+    "stl": 1.8,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.1,
+    "minutes": 17.0,
+    "pir": 3.8,
+    "pts": 5.2,
+    "reb": 1.9,
+    "stl": 0.8,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 46.0,
+    "blk": 1.0,
+    "pir": 68.0,
+    "pts": 94.0,
+    "reb": 35.0,
+    "stl": 15.0,
+    "tov": 34.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 20.0,
+   "ft_pct": 62.5,
+   "games": 11,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 184.7,
+   "per36": {
+    "ast": 9.2,
+    "blk": 0.2,
+    "pir": 8.2,
+    "pts": 5.5,
+    "reb": 3.7,
+    "stl": 1.2,
+    "tov": 4.7
+   },
+   "per_game": {
+    "ast": 4.3,
+    "blk": 0.1,
+    "minutes": 16.8,
+    "pir": 3.8,
+    "pts": 2.5,
+    "reb": 1.7,
+    "stl": 0.5,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panionios Cosmorama Travel Athens",
+   "team_id": "NIO",
+   "totals": {
+    "ast": 47.0,
+    "blk": 1.0,
+    "pir": 42.0,
+    "pts": 28.0,
+    "reb": 19.0,
+    "stl": 6.0,
+    "tov": 24.0
+   }
+  }
+ ],
+ "team": "Panionios Cosmorama Travel Athens",
+ "team_id": "NIO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 116204,
+  "low": 80751,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 98478
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 116204,
+   "low": 80751,
+   "model_version": "1.0",
+   "value_eur": 98478
+  }
+ ]
+}

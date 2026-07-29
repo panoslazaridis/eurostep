@@ -6,8 +6,51 @@
  "movements": [],
  "name": "SAKO, NEAL",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.8,
+   "ft_pct": 46.2,
+   "games": 14,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 93.0,
+   "per36": {
+    "ast": 0.0,
+    "blk": 1.5,
+    "pir": 10.5,
+    "pts": 7.7,
+    "reb": 10.1,
+    "stl": 2.3,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.3,
+    "minutes": 6.6,
+    "pir": 1.9,
+    "pts": 1.4,
+    "reb": 1.9,
+    "stl": 0.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Boulogne Metropolitans 92",
+   "team_id": "PAI",
+   "totals": {
+    "ast": 0.0,
+    "blk": 4.0,
+    "pir": 27.0,
+    "pts": 20.0,
+    "reb": 26.0,
+    "stl": 6.0,
+    "tov": 7.0
+   }
+  },
   {
    "competition": "E",
    "fg2_pct": 68.1,
@@ -50,10 +93,68 @@
     "stl": 26.0,
     "tov": 30.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 59.2,
+   "ft_pct": 38.0,
+   "games": 42,
+   "games_started": 25,
+   "label": "2025-26",
+   "minutes": 561.6,
+   "per36": {
+    "ast": 1.7,
+    "blk": 1.1,
+    "pir": 16.6,
+    "pts": 12.7,
+    "reb": 10.3,
+    "stl": 0.8,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.4,
+    "minutes": 13.4,
+    "pir": 6.2,
+    "pts": 4.7,
+    "reb": 3.8,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 27.0,
+    "blk": 17.0,
+    "pir": 259.0,
+    "pts": 198.0,
+    "reb": 161.0,
+    "stl": 12.0,
+    "tov": 33.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
- "valuation": null,
- "valuation_history": []
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1457304,
+  "low": 1012703,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1235004
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1457304,
+   "low": 1012703,
+   "model_version": "1.0",
+   "value_eur": 1235004
+  }
+ ]
 }

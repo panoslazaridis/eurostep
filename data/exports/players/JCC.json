@@ -1,0 +1,104 @@
+{
+ "birth_date": "1985-02-10",
+ "country": "Lithuania",
+ "height_cm": 198,
+ "id": "JCC",
+ "movements": [],
+ "name": "MACIULIS, JONAS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 55.8,
+   "fg3_pct": 50.0,
+   "ft_pct": 72.0,
+   "games": 29,
+   "games_started": 27,
+   "label": "2016-17",
+   "minutes": 485.1,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "pir": 15.0,
+    "pts": 13.2,
+    "reb": 4.9,
+    "stl": 1.6,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 16.7,
+    "pir": 7.0,
+    "pts": 6.1,
+    "reb": 2.3,
+    "stl": 0.7,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 22.0,
+    "blk": 2.0,
+    "pir": 202.0,
+    "pts": 178.0,
+    "reb": 66.0,
+    "stl": 21.0,
+    "tov": 10.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 30.2,
+   "ft_pct": 87.5,
+   "games": 22,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 284.4,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 7.5,
+    "pts": 8.4,
+    "reb": 5.1,
+    "stl": 1.4,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 12.9,
+    "pir": 2.7,
+    "pts": 3.0,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 9.0,
+    "blk": 2.0,
+    "pir": 59.0,
+    "pts": 66.0,
+    "reb": 40.0,
+    "stl": 11.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Real Madrid",
+ "team_id": "MAD",
+ "valuation": null,
+ "valuation_history": []
+}

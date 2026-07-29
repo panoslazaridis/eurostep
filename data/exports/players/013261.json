@@ -51,10 +51,69 @@
     "stl": 14.0,
     "tov": 23.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.8,
+   "fg3_pct": 37.5,
+   "ft_pct": 78.9,
+   "games": 21,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 407.4,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.2,
+    "pir": 15.9,
+    "pts": 17.8,
+    "reb": 3.2,
+    "stl": 1.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.1,
+    "minutes": 19.4,
+    "pir": 8.6,
+    "pts": 9.6,
+    "reb": 1.7,
+    "stl": 0.5,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 45.0,
+    "blk": 2.0,
+    "pir": 180.0,
+    "pts": 201.0,
+    "reb": 36.0,
+    "stl": 11.0,
+    "tov": 19.0
+   }
   }
  ],
- "team": "Cedevita Olimpija Ljubljana",
- "team_id": "LJU",
- "valuation": null,
- "valuation_history": []
+ "team": "Besiktas GAIN Istanbul",
+ "team_id": "BES",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 748774,
+  "low": 520335,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 634555
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 748774,
+   "low": 520335,
+   "model_version": "1.0",
+   "value_eur": 634555
+  }
+ ]
 }

@@ -6,8 +6,96 @@
  "movements": [],
  "name": "MONEKE, CHIMA",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 51.3,
+   "fg3_pct": 0.0,
+   "ft_pct": 88.5,
+   "games": 16,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 201.9,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.5,
+    "pir": 13.2,
+    "pts": 11.2,
+    "reb": 8.9,
+    "stl": 0.7,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 12.6,
+    "pir": 4.6,
+    "pts": 3.9,
+    "reb": 3.1,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 8.0,
+    "blk": 3.0,
+    "pir": 74.0,
+    "pts": 63.0,
+    "reb": 50.0,
+    "stl": 4.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.5,
+   "fg3_pct": 35.3,
+   "ft_pct": 76.4,
+   "games": 34,
+   "games_started": 7,
+   "label": "2023-24",
+   "minutes": 841.0,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.8,
+    "pir": 26.7,
+    "pts": 19.7,
+    "reb": 9.5,
+    "stl": 1.7,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.5,
+    "minutes": 24.7,
+    "pir": 18.3,
+    "pts": 13.6,
+    "reb": 6.6,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 46.0,
+    "blk": 18.0,
+    "pir": 623.0,
+    "pts": 461.0,
+    "reb": 223.0,
+    "stl": 39.0,
+    "tov": 67.0
+   }
+  },
   {
    "competition": "E",
    "fg2_pct": 64.5,
@@ -40,7 +128,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Baskonia Vitoria-Gasteiz",
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
     "ast": 76.0,
@@ -51,10 +139,69 @@
     "stl": 29.0,
     "tov": 62.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.4,
+   "fg3_pct": 34.3,
+   "ft_pct": 77.4,
+   "games": 35,
+   "games_started": 35,
+   "label": "2025-26",
+   "minutes": 941.8,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.5,
+    "pir": 24.8,
+    "pts": 18.6,
+    "reb": 8.7,
+    "stl": 1.4,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.4,
+    "minutes": 26.9,
+    "pir": 18.5,
+    "pts": 13.9,
+    "reb": 6.5,
+    "stl": 1.0,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 69.0,
+    "blk": 14.0,
+    "pir": 648.0,
+    "pts": 486.0,
+    "reb": 227.0,
+    "stl": 36.0,
+    "tov": 63.0
+   }
   }
  ],
- "team": "Baskonia Vitoria-Gasteiz",
- "team_id": "BAS",
- "valuation": null,
- "valuation_history": []
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 3979708,
+  "low": 2765559,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 3372634
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 3979708,
+   "low": 2765559,
+   "model_version": "1.0",
+   "value_eur": 3372634
+  }
+ ]
 }

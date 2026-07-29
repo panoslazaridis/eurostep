@@ -10,6 +10,182 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 45.8,
+   "fg3_pct": 45.5,
+   "ft_pct": 100.0,
+   "games": 9,
+   "games_started": 2,
+   "label": "2017-18",
+   "minutes": 131.0,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 13.2,
+    "pts": 11.3,
+    "reb": 4.7,
+    "stl": 1.9,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "minutes": 14.6,
+    "pir": 5.3,
+    "pts": 4.6,
+    "reb": 1.9,
+    "stl": 0.8,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 48.0,
+    "pts": 41.0,
+    "reb": 17.0,
+    "stl": 7.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.9,
+   "fg3_pct": 42.9,
+   "ft_pct": 85.0,
+   "games": 30,
+   "games_started": 22,
+   "label": "2018-19",
+   "minutes": 791.9,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.1,
+    "pir": 11.9,
+    "pts": 13.3,
+    "reb": 3.5,
+    "stl": 0.9,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.1,
+    "minutes": 26.4,
+    "pir": 8.7,
+    "pts": 9.8,
+    "reb": 2.5,
+    "stl": 0.7,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 56.0,
+    "blk": 2.0,
+    "pir": 262.0,
+    "pts": 293.0,
+    "reb": 76.0,
+    "stl": 20.0,
+    "tov": 46.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.0,
+   "fg3_pct": 9.8,
+   "ft_pct": 79.4,
+   "games": 17,
+   "games_started": 11,
+   "label": "2019-20",
+   "minutes": 342.6,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.2,
+    "pir": 6.2,
+    "pts": 10.3,
+    "reb": 2.6,
+    "stl": 0.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "minutes": 20.2,
+    "pir": 3.5,
+    "pts": 5.8,
+    "reb": 1.5,
+    "stl": 0.4,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 27.0,
+    "blk": 2.0,
+    "pir": 59.0,
+    "pts": 98.0,
+    "reb": 25.0,
+    "stl": 6.0,
+    "tov": 21.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.2,
+   "fg3_pct": 35.4,
+   "ft_pct": 81.8,
+   "games": 31,
+   "games_started": 11,
+   "label": "2023-24",
+   "minutes": 478.3,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.1,
+    "pir": 10.9,
+    "pts": 12.3,
+    "reb": 2.6,
+    "stl": 1.0,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 15.4,
+    "pir": 4.7,
+    "pts": 5.3,
+    "reb": 1.1,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 31.0,
+    "blk": 1.0,
+    "pir": 145.0,
+    "pts": 164.0,
+    "reb": 35.0,
+    "stl": 13.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 46.2,
    "fg3_pct": 25.0,
    "ft_pct": 100.0,
@@ -51,10 +227,69 @@
     "stl": 5.0,
     "tov": 12.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.0,
+   "fg3_pct": 41.0,
+   "ft_pct": 66.7,
+   "games": 21,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 330.2,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.1,
+    "pir": 9.8,
+    "pts": 14.9,
+    "reb": 2.4,
+    "stl": 0.1,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.0,
+    "minutes": 15.7,
+    "pir": 4.3,
+    "pts": 6.5,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 27.0,
+    "blk": 1.0,
+    "pir": 90.0,
+    "pts": 137.0,
+    "reb": 22.0,
+    "stl": 1.0,
+    "tov": 20.0
+   }
   }
  ],
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 121478,
+  "low": 84417,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 102948
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 121478,
+   "low": 84417,
+   "model_version": "1.0",
+   "value_eur": 102948
+  }
+ ]
 }

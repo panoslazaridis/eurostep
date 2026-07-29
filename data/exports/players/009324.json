@@ -1,0 +1,60 @@
+{
+ "birth_date": "2004-02-14",
+ "country": "Lithuania",
+ "height_cm": 204,
+ "id": "009324",
+ "movements": [],
+ "name": "MURAUSKAS, PAULIUS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 64.7,
+   "fg3_pct": 23.3,
+   "ft_pct": 77.8,
+   "games": 18,
+   "games_started": 7,
+   "label": "2022-23",
+   "minutes": 253.9,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.6,
+    "pir": 10.2,
+    "pts": 11.2,
+    "reb": 6.4,
+    "stl": 1.1,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.2,
+    "minutes": 14.1,
+    "pir": 4.0,
+    "pts": 4.4,
+    "reb": 2.5,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 8.0,
+    "blk": 4.0,
+    "pir": 72.0,
+    "pts": 79.0,
+    "reb": 45.0,
+    "stl": 8.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

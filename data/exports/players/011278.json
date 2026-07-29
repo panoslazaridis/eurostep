@@ -1,0 +1,60 @@
+{
+ "birth_date": "2000-09-15",
+ "country": "Poland",
+ "height_cm": 199,
+ "id": "011278",
+ "movements": [],
+ "name": "SITNIK, MICHAL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 40.0,
+   "ft_pct": 64.3,
+   "games": 7,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 93.3,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 12.7,
+    "reb": 5.8,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 13.3,
+    "pir": 4.4,
+    "pts": 4.7,
+    "reb": 2.1,
+    "stl": 0.4,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 31.0,
+    "pts": 33.0,
+    "reb": 15.0,
+    "stl": 3.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": null,
+ "valuation_history": []
+}

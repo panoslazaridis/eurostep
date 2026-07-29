@@ -1,0 +1,75 @@
+{
+ "birth_date": "1998-05-06",
+ "country": "United States of America",
+ "height_cm": 180,
+ "id": "013943",
+ "movements": [],
+ "name": "RUSSELL, DARON",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 46.8,
+   "fg3_pct": 33.1,
+   "ft_pct": 78.9,
+   "games": 19,
+   "games_started": 16,
+   "label": "2025-26",
+   "minutes": 524.4,
+   "per36": {
+    "ast": 8.1,
+    "blk": 0.2,
+    "pir": 26.8,
+    "pts": 25.9,
+    "reb": 4.7,
+    "stl": 1.9,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 6.2,
+    "blk": 0.2,
+    "minutes": 27.6,
+    "pir": 20.5,
+    "pts": 19.8,
+    "reb": 3.6,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 118.0,
+    "blk": 3.0,
+    "pir": 390.0,
+    "pts": 377.0,
+    "reb": 68.0,
+    "stl": 27.0,
+    "tov": 50.0
+   }
+  }
+ ],
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2644101,
+  "low": 1837426,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2240764
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2644101,
+   "low": 1837426,
+   "model_version": "1.0",
+   "value_eur": 2240764
+  }
+ ]
+}

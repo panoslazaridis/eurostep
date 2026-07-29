@@ -51,10 +51,68 @@
     "stl": 28.0,
     "tov": 39.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.0,
+   "fg3_pct": 22.7,
+   "games": 13,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 136.9,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "pir": 9.2,
+    "pts": 8.7,
+    "reb": 8.2,
+    "stl": 1.8,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 10.5,
+    "pir": 2.7,
+    "pts": 2.5,
+    "reb": 2.4,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 35.0,
+    "pts": 33.0,
+    "reb": 31.0,
+    "stl": 7.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "Cosea JL Bourg-en-Bresse",
- "team_id": "BOU",
- "valuation": null,
- "valuation_history": []
+ "team": "Paris Basketball",
+ "team_id": "PRS",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 595676,
+  "low": 413945,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 504811
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 595676,
+   "low": 413945,
+   "model_version": "1.0",
+   "value_eur": 504811
+  }
+ ]
 }

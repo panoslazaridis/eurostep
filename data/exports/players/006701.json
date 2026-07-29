@@ -9,6 +9,94 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 58.3,
+   "fg3_pct": 36.4,
+   "ft_pct": 100.0,
+   "games": 9,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 129.0,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.3,
+    "pir": 7.5,
+    "pts": 16.2,
+    "reb": 2.8,
+    "stl": 0.6,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 14.3,
+    "pir": 3.0,
+    "pts": 6.4,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 27.0,
+    "pts": 58.0,
+    "reb": 10.0,
+    "stl": 2.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 38.1,
+   "fg3_pct": 44.7,
+   "ft_pct": 92.3,
+   "games": 18,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 135.8,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.3,
+    "pir": 16.2,
+    "pts": 21.0,
+    "reb": 3.4,
+    "stl": 1.1,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 7.5,
+    "pir": 3.4,
+    "pts": 4.4,
+    "reb": 0.7,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 61.0,
+    "pts": 79.0,
+    "reb": 13.0,
+    "stl": 4.0,
+    "tov": 5.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 55.6,
    "fg3_pct": 50.0,
@@ -40,7 +128,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "EA7 Emporio Armani Milan",
+   "team": "Armani Olimpia Milan",
    "team_id": "MIL",
    "totals": {
     "ast": 3.0,
@@ -53,7 +141,7 @@
    }
   }
  ],
- "team": "EA7 Emporio Armani Milan",
+ "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": null,
  "valuation_history": []

@@ -1,0 +1,75 @@
+{
+ "birth_date": "2006-01-03",
+ "country": "Spain",
+ "height_cm": 188,
+ "id": "013846",
+ "movements": [],
+ "name": "GASPA, MAX",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 34.8,
+   "fg3_pct": 26.7,
+   "ft_pct": 83.3,
+   "games": 13,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 124.2,
+   "per36": {
+    "ast": 5.5,
+    "blk": 0.0,
+    "pir": 6.4,
+    "pts": 11.0,
+    "reb": 4.6,
+    "stl": 1.2,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 9.6,
+    "pir": 1.7,
+    "pts": 2.9,
+    "reb": 1.2,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Kids&Us Manresa ",
+   "team_id": "MAN",
+   "totals": {
+    "ast": 19.0,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 38.0,
+    "reb": 16.0,
+    "stl": 4.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Kids&Us Manresa ",
+ "team_id": "MAN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 166481,
+  "low": 115690,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 141086
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 166481,
+   "low": 115690,
+   "model_version": "1.0",
+   "value_eur": 141086
+  }
+ ]
+}

@@ -9,6 +9,226 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 39.1,
+   "fg3_pct": 27.3,
+   "ft_pct": 33.3,
+   "games": 8,
+   "games_started": 6,
+   "label": "2018-19",
+   "minutes": 181.4,
+   "per36": {
+    "ast": 8.9,
+    "blk": 0.2,
+    "pir": 9.7,
+    "pts": 9.1,
+    "reb": 3.0,
+    "stl": 1.8,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 5.6,
+    "blk": 0.1,
+    "minutes": 22.7,
+    "pir": 6.1,
+    "pts": 5.8,
+    "reb": 1.9,
+    "stl": 1.1,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Zenit St Petersburg",
+   "team_id": "DYR",
+   "totals": {
+    "ast": 45.0,
+    "blk": 1.0,
+    "pir": 49.0,
+    "pts": 46.0,
+    "reb": 15.0,
+    "stl": 9.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 27.6,
+   "ft_pct": 76.2,
+   "games": 10,
+   "games_started": 9,
+   "label": "2019-20",
+   "minutes": 297.5,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.0,
+    "pir": 20.6,
+    "pts": 18.4,
+    "reb": 6.1,
+    "stl": 2.2,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.0,
+    "minutes": 29.7,
+    "pir": 17.0,
+    "pts": 15.2,
+    "reb": 5.0,
+    "stl": 1.8,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 45.0,
+    "blk": 0.0,
+    "pir": 170.0,
+    "pts": 152.0,
+    "reb": 50.0,
+    "stl": 18.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.8,
+   "fg3_pct": 39.5,
+   "ft_pct": 76.9,
+   "games": 12,
+   "games_started": 12,
+   "label": "2020-21",
+   "minutes": 315.9,
+   "per36": {
+    "ast": 6.2,
+    "blk": 0.1,
+    "pir": 20.9,
+    "pts": 17.9,
+    "reb": 5.4,
+    "stl": 2.3,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.1,
+    "minutes": 26.3,
+    "pir": 15.2,
+    "pts": 13.1,
+    "reb": 3.9,
+    "stl": 1.7,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 54.0,
+    "blk": 1.0,
+    "pir": 183.0,
+    "pts": 157.0,
+    "reb": 47.0,
+    "stl": 20.0,
+    "tov": 31.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 52.0,
+   "fg3_pct": 36.1,
+   "ft_pct": 62.3,
+   "games": 21,
+   "games_started": 13,
+   "label": "2021-22",
+   "minutes": 563.2,
+   "per36": {
+    "ast": 9.3,
+    "blk": 0.4,
+    "pir": 21.9,
+    "pts": 18.0,
+    "reb": 4.9,
+    "stl": 1.8,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 6.9,
+    "blk": 0.3,
+    "minutes": 26.8,
+    "pir": 16.3,
+    "pts": 13.4,
+    "reb": 3.6,
+    "stl": 1.3,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "MoraBanc Andorra",
+   "team_id": "ANR",
+   "totals": {
+    "ast": 145.0,
+    "blk": 7.0,
+    "pir": 343.0,
+    "pts": 281.0,
+    "reb": 76.0,
+    "stl": 28.0,
+    "tov": 51.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.5,
+   "fg3_pct": 29.0,
+   "ft_pct": 69.8,
+   "games": 39,
+   "games_started": 36,
+   "label": "2023-24",
+   "minutes": 1150.9,
+   "per36": {
+    "ast": 8.9,
+    "blk": 0.1,
+    "pir": 18.2,
+    "pts": 11.7,
+    "reb": 5.3,
+    "stl": 1.2,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 7.3,
+    "blk": 0.1,
+    "minutes": 29.5,
+    "pir": 14.9,
+    "pts": 9.6,
+    "reb": 4.4,
+    "stl": 0.9,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 284.0,
+    "blk": 3.0,
+    "pir": 582.0,
+    "pts": 373.0,
+    "reb": 170.0,
+    "stl": 37.0,
+    "tov": 100.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 52.5,
    "fg3_pct": 30.5,
@@ -40,7 +260,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team": "Crvena Zvezda mts Belgrade",
    "team_id": "RED",
    "totals": {
     "ast": 160.0,
@@ -51,10 +271,69 @@
     "stl": 22.0,
     "tov": 74.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.2,
+   "fg3_pct": 33.0,
+   "ft_pct": 60.5,
+   "games": 39,
+   "games_started": 39,
+   "label": "2025-26",
+   "minutes": 1206.5,
+   "per36": {
+    "ast": 8.6,
+    "blk": 0.1,
+    "pir": 17.5,
+    "pts": 14.6,
+    "reb": 5.2,
+    "stl": 1.1,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 7.4,
+    "blk": 0.1,
+    "minutes": 30.9,
+    "pir": 15.0,
+    "pts": 12.6,
+    "reb": 4.5,
+    "stl": 1.0,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 289.0,
+    "blk": 2.0,
+    "pir": 585.0,
+    "pts": 490.0,
+    "reb": 174.0,
+    "stl": 38.0,
+    "tov": 109.0
+   }
   }
  ],
- "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team": "Crvena Zvezda mts Belgrade",
  "team_id": "RED",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1974901,
+  "low": 1372388,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1673645
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1974901,
+   "low": 1372388,
+   "model_version": "1.0",
+   "value_eur": 1673645
+  }
+ ]
 }

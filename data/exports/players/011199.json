@@ -10,6 +10,137 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 65.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 67.2,
+   "games": 28,
+   "games_started": 17,
+   "label": "2021-22",
+   "minutes": 632.8,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.3,
+    "pir": 20.3,
+    "pts": 13.9,
+    "reb": 9.9,
+    "stl": 1.0,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.8,
+    "minutes": 22.6,
+    "pir": 12.8,
+    "pts": 8.8,
+    "reb": 6.2,
+    "stl": 0.6,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 15.0,
+    "blk": 23.0,
+    "pir": 357.0,
+    "pts": 245.0,
+    "reb": 174.0,
+    "stl": 18.0,
+    "tov": 34.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 64.8,
+   "ft_pct": 61.3,
+   "games": 39,
+   "games_started": 33,
+   "label": "2022-23",
+   "minutes": 843.8,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.9,
+    "pir": 19.4,
+    "pts": 12.3,
+    "reb": 10.3,
+    "stl": 0.7,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.5,
+    "minutes": 21.6,
+    "pir": 11.7,
+    "pts": 7.4,
+    "reb": 6.2,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 24.0,
+    "blk": 21.0,
+    "pir": 455.0,
+    "pts": 289.0,
+    "reb": 241.0,
+    "stl": 16.0,
+    "tov": 35.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 66.9,
+   "fg3_pct": 0.0,
+   "ft_pct": 71.4,
+   "games": 39,
+   "games_started": 39,
+   "label": "2023-24",
+   "minutes": 925.4,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.4,
+    "pir": 25.3,
+    "pts": 16.9,
+    "reb": 10.7,
+    "stl": 0.9,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.9,
+    "minutes": 23.7,
+    "pir": 16.7,
+    "pts": 11.2,
+    "reb": 7.1,
+    "stl": 0.6,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 24.0,
+    "blk": 35.0,
+    "pir": 651.0,
+    "pts": 435.0,
+    "reb": 276.0,
+    "stl": 23.0,
+    "tov": 36.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 60.9,
    "ft_pct": 50.0,
    "games": 4,
@@ -39,7 +170,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "EA7 Emporio Armani Milan",
+   "team": "Armani Olimpia Milan",
    "team_id": "MIL",
    "totals": {
     "ast": 3.0,
@@ -50,10 +181,69 @@
     "stl": 1.0,
     "tov": 4.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 68.1,
+   "fg3_pct": 0.0,
+   "ft_pct": 66.3,
+   "games": 26,
+   "games_started": 14,
+   "label": "2025-26",
+   "minutes": 560.2,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.4,
+    "pir": 22.9,
+    "pts": 17.0,
+    "reb": 9.1,
+    "stl": 0.4,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.8,
+    "minutes": 21.5,
+    "pir": 13.7,
+    "pts": 10.2,
+    "reb": 5.5,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 14.0,
+    "blk": 22.0,
+    "pir": 357.0,
+    "pts": 265.0,
+    "reb": 142.0,
+    "stl": 7.0,
+    "tov": 28.0
+   }
   }
  ],
- "team": "EA7 Emporio Armani Milan",
+ "team": "Armani Olimpia Milan",
  "team_id": "MIL",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2683231,
+  "low": 1864618,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2273925
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2683231,
+   "low": 1864618,
+   "model_version": "1.0",
+   "value_eur": 2273925
+  }
+ ]
 }

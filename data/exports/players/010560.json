@@ -10,6 +10,182 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 61.4,
+   "fg3_pct": 41.7,
+   "ft_pct": 88.0,
+   "games": 36,
+   "games_started": 6,
+   "label": "2020-21",
+   "minutes": 870.0,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.5,
+    "pir": 17.8,
+    "pts": 13.6,
+    "reb": 5.0,
+    "stl": 0.7,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.4,
+    "minutes": 24.2,
+    "pir": 11.9,
+    "pts": 9.1,
+    "reb": 3.3,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 71.0,
+    "blk": 13.0,
+    "pir": 430.0,
+    "pts": 328.0,
+    "reb": 120.0,
+    "stl": 18.0,
+    "tov": 42.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.2,
+   "fg3_pct": 31.2,
+   "ft_pct": 82.9,
+   "games": 28,
+   "games_started": 26,
+   "label": "2021-22",
+   "minutes": 777.6,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.5,
+    "pir": 14.8,
+    "pts": 10.7,
+    "reb": 5.7,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.4,
+    "minutes": 27.8,
+    "pir": 11.4,
+    "pts": 8.3,
+    "reb": 4.4,
+    "stl": 1.0,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 57.0,
+    "blk": 10.0,
+    "pir": 320.0,
+    "pts": 232.0,
+    "reb": 124.0,
+    "stl": 27.0,
+    "tov": 34.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.9,
+   "fg3_pct": 48.6,
+   "ft_pct": 58.6,
+   "games": 29,
+   "games_started": 22,
+   "label": "2022-23",
+   "minutes": 661.0,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.3,
+    "pir": 14.7,
+    "pts": 11.4,
+    "reb": 5.9,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.2,
+    "minutes": 22.8,
+    "pir": 9.3,
+    "pts": 7.2,
+    "reb": 3.8,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 46.0,
+    "blk": 6.0,
+    "pir": 270.0,
+    "pts": 209.0,
+    "reb": 109.0,
+    "stl": 10.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.1,
+   "fg3_pct": 30.2,
+   "ft_pct": 91.7,
+   "games": 27,
+   "games_started": 24,
+   "label": "2023-24",
+   "minutes": 534.5,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.2,
+    "pir": 14.5,
+    "pts": 10.1,
+    "reb": 7.1,
+    "stl": 1.1,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 19.8,
+    "pir": 8.0,
+    "pts": 5.6,
+    "reb": 3.9,
+    "stl": 0.6,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 27.0,
+    "blk": 3.0,
+    "pir": 216.0,
+    "pts": 150.0,
+    "reb": 105.0,
+    "stl": 16.0,
+    "tov": 10.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 50.0,
    "fg3_pct": 36.7,
    "ft_pct": 94.1,
@@ -40,7 +216,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Beko Istanbul",
+   "team": "Fenerbahce Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 20.0,
@@ -53,7 +229,7 @@
    }
   }
  ],
- "team": "Fenerbahce Beko Istanbul",
+ "team": "Fenerbahce Istanbul",
  "team_id": "ULK",
  "valuation": null,
  "valuation_history": []

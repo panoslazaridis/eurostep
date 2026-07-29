@@ -1,0 +1,75 @@
+{
+ "birth_date": "2000-08-25",
+ "country": "United States of America",
+ "height_cm": 191,
+ "id": "014163",
+ "movements": [],
+ "name": "BUTLER, JARED",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 51.4,
+   "fg3_pct": 36.4,
+   "ft_pct": 81.2,
+   "games": 32,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 640.1,
+   "per36": {
+    "ast": 6.6,
+    "blk": 0.1,
+    "pir": 19.5,
+    "pts": 24.1,
+    "reb": 3.9,
+    "stl": 1.2,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.1,
+    "minutes": 20.0,
+    "pir": 10.8,
+    "pts": 13.4,
+    "reb": 2.2,
+    "stl": 0.7,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 118.0,
+    "blk": 2.0,
+    "pir": 346.0,
+    "pts": 429.0,
+    "reb": 69.0,
+    "stl": 21.0,
+    "tov": 61.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1858733,
+  "low": 1291662,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1575198
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1858733,
+   "low": 1291662,
+   "model_version": "1.0",
+   "value_eur": 1575198
+  }
+ ]
+}

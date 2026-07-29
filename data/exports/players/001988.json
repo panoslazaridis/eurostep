@@ -1,0 +1,104 @@
+{
+ "birth_date": "1986-09-27",
+ "country": "United States of America",
+ "height_cm": 195,
+ "id": "001988",
+ "movements": [],
+ "name": "TAYLOR, BRYCE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.9,
+   "fg3_pct": 30.9,
+   "ft_pct": 87.5,
+   "games": 17,
+   "games_started": 5,
+   "label": "2016-17",
+   "minutes": 365.8,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.0,
+    "pir": 12.1,
+    "pts": 14.3,
+    "reb": 3.6,
+    "stl": 1.6,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 21.5,
+    "pir": 7.2,
+    "pts": 8.5,
+    "reb": 2.2,
+    "stl": 0.9,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 18.0,
+    "blk": 0.0,
+    "pir": 123.0,
+    "pts": 145.0,
+    "reb": 37.0,
+    "stl": 16.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.0,
+   "fg3_pct": 43.3,
+   "ft_pct": 83.3,
+   "games": 10,
+   "games_started": 8,
+   "label": "2017-18",
+   "minutes": 239.1,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 7.5,
+    "pts": 10.2,
+    "reb": 3.2,
+    "stl": 1.1,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.2,
+    "minutes": 23.9,
+    "pir": 5.0,
+    "pts": 6.8,
+    "reb": 2.1,
+    "stl": 0.7,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 7.0,
+    "blk": 2.0,
+    "pir": 50.0,
+    "pts": 68.0,
+    "reb": 21.0,
+    "stl": 7.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Brose Bamberg",
+ "team_id": "BAM",
+ "valuation": null,
+ "valuation_history": []
+}

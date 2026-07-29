@@ -1,0 +1,75 @@
+{
+ "birth_date": "2005-06-28",
+ "country": "Lithuania",
+ "height_cm": 184,
+ "id": "013863",
+ "movements": [],
+ "name": "RADZIUS, NOJUS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 60.0,
+   "ft_pct": 100.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 42.7,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "pir": 14.3,
+    "pts": 10.1,
+    "reb": 0.8,
+    "stl": 4.2,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.0,
+    "minutes": 21.3,
+    "pir": 8.5,
+    "pts": 6.0,
+    "reb": 0.5,
+    "stl": 2.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 17.0,
+    "pts": 12.0,
+    "reb": 1.0,
+    "stl": 5.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 387856,
+  "low": 269527,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 328692
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 387856,
+   "low": 269527,
+   "model_version": "1.0",
+   "value_eur": 328692
+  }
+ ]
+}

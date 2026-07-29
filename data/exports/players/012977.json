@@ -1,0 +1,74 @@
+{
+ "birth_date": "2007-01-29",
+ "country": "Lithuania",
+ "height_cm": 191,
+ "id": "012977",
+ "movements": [],
+ "name": "MIKALAUSKAS, KAJUS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 33.3,
+   "games": 2,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 18.1,
+   "per36": {
+    "ast": 9.9,
+    "blk": 0.0,
+    "pir": 17.9,
+    "pts": 9.9,
+    "reb": 2.0,
+    "stl": 4.0,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.0,
+    "minutes": 9.1,
+    "pir": 4.5,
+    "pts": 2.5,
+    "reb": 0.5,
+    "stl": 1.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 9.0,
+    "pts": 5.0,
+    "reb": 1.0,
+    "stl": 2.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Zalgiris Kaunas",
+ "team_id": "ZAL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 551196,
+  "low": 383035,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 467116
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 551196,
+   "low": 383035,
+   "model_version": "1.0",
+   "value_eur": 467116
+  }
+ ]
+}

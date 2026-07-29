@@ -51,10 +51,68 @@
     "stl": 12.0,
     "tov": 43.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.5,
+   "ft_pct": 80.6,
+   "games": 19,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 240.4,
+   "per36": {
+    "ast": 1.8,
+    "blk": 1.8,
+    "pir": 23.8,
+    "pts": 17.8,
+    "reb": 9.9,
+    "stl": 1.2,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.6,
+    "minutes": 12.7,
+    "pir": 8.4,
+    "pts": 6.3,
+    "reb": 3.5,
+    "stl": 0.4,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 12.0,
+    "blk": 12.0,
+    "pir": 159.0,
+    "pts": 119.0,
+    "reb": 66.0,
+    "stl": 8.0,
+    "tov": 14.0
+   }
   }
  ],
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1453960,
+  "low": 1010379,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1232170
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1453960,
+   "low": 1010379,
+   "model_version": "1.0",
+   "value_eur": 1232170
+  }
+ ]
 }

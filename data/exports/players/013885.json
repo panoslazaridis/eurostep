@@ -1,0 +1,65 @@
+{
+ "birth_date": "2005-06-06",
+ "country": "Lithuania",
+ "height_cm": 191,
+ "id": "013885",
+ "movements": [],
+ "name": "LESCIAUSKAS, KRISTUPAS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 0.8,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.8,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 334401,
+  "low": 232380,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 283391
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 334401,
+   "low": 232380,
+   "model_version": "1.0",
+   "value_eur": 283391
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-01-04",
+ "country": "Poland",
+ "height_cm": 205,
+ "id": "010655",
+ "movements": [],
+ "name": "GIELO, TOMASZ",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 45.5,
+   "fg3_pct": 40.3,
+   "ft_pct": 88.5,
+   "games": 14,
+   "games_started": 1,
+   "label": "2020-21",
+   "minutes": 259.3,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.4,
+    "pir": 15.8,
+    "pts": 17.2,
+    "reb": 5.1,
+    "stl": 0.6,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.2,
+    "minutes": 18.5,
+    "pir": 8.1,
+    "pts": 8.9,
+    "reb": 2.6,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "MoraBanc Andorra",
+   "team_id": "ANR",
+   "totals": {
+    "ast": 13.0,
+    "blk": 3.0,
+    "pir": 114.0,
+    "pts": 124.0,
+    "reb": 37.0,
+    "stl": 4.0,
+    "tov": 6.0
+   }
+  }
+ ],
+ "team": "MoraBanc Andorra",
+ "team_id": "ANR",
+ "valuation": null,
+ "valuation_history": []
+}

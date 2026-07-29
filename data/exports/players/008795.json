@@ -1,0 +1,104 @@
+{
+ "birth_date": "1991-12-03",
+ "country": "Poland",
+ "height_cm": 209,
+ "id": "008795",
+ "movements": [],
+ "name": "WYKA, DARIUSZ",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 45.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 75.0,
+   "games": 10,
+   "games_started": 7,
+   "label": "2018-19",
+   "minutes": 147.9,
+   "per36": {
+    "ast": 1.2,
+    "blk": 1.2,
+    "pir": 6.8,
+    "pts": 7.5,
+    "reb": 7.8,
+    "stl": 0.5,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 14.8,
+    "pir": 2.8,
+    "pts": 3.1,
+    "reb": 3.2,
+    "stl": 0.2,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Asseco Arka Gdynia",
+   "team_id": "SOP",
+   "totals": {
+    "ast": 5.0,
+    "blk": 5.0,
+    "pir": 28.0,
+    "pts": 31.0,
+    "reb": 32.0,
+    "stl": 2.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 26.1,
+   "ft_pct": 50.0,
+   "games": 10,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 125.3,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 4.9,
+    "pts": 7.2,
+    "reb": 7.5,
+    "stl": 0.6,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 12.5,
+    "pir": 1.7,
+    "pts": 2.5,
+    "reb": 2.6,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Asseco Arka Gdynia",
+   "team_id": "SOP",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 17.0,
+    "pts": 25.0,
+    "reb": 26.0,
+    "stl": 2.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "Asseco Arka Gdynia",
+ "team_id": "SOP",
+ "valuation": null,
+ "valuation_history": []
+}

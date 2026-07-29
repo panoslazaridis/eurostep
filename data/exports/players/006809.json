@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-07-20",
+ "country": "Georgia",
+ "height_cm": 212,
+ "id": "006809",
+ "movements": [],
+ "name": "BITADZE, GOGA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 59.7,
+   "fg3_pct": 31.2,
+   "ft_pct": 71.4,
+   "games": 13,
+   "games_started": 4,
+   "label": "2018-19",
+   "minutes": 314.7,
+   "per36": {
+    "ast": 1.7,
+    "blk": 3.4,
+    "pir": 24.3,
+    "pts": 18.0,
+    "reb": 9.5,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 2.3,
+    "minutes": 24.2,
+    "pir": 16.3,
+    "pts": 12.1,
+    "reb": 6.4,
+    "stl": 0.5,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 15.0,
+    "blk": 30.0,
+    "pir": 212.0,
+    "pts": 157.0,
+    "reb": 83.0,
+    "stl": 6.0,
+    "tov": 18.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

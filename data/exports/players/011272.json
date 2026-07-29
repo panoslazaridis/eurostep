@@ -1,0 +1,91 @@
+{
+ "birth_date": "2003-08-23",
+ "country": "Turkiye",
+ "height_cm": 204,
+ "id": "011272",
+ "movements": [],
+ "name": "DOGAN, MELIH",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 0.8,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.8,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 4.6,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 23.5,
+    "pts": 15.7,
+    "reb": 0.0,
+    "stl": 7.8,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.5,
+    "pir": 1.0,
+    "pts": 0.7,
+    "reb": 0.0,
+    "stl": 0.3,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": null,
+ "valuation_history": []
+}

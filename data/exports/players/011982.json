@@ -9,6 +9,94 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 58.9,
+   "fg3_pct": 46.1,
+   "ft_pct": 87.0,
+   "games": 24,
+   "games_started": 21,
+   "label": "2022-23",
+   "minutes": 565.4,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "pir": 16.5,
+    "pts": 16.0,
+    "reb": 5.9,
+    "stl": 0.8,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 23.6,
+    "pir": 10.8,
+    "pts": 10.5,
+    "reb": 3.8,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 15.0,
+    "blk": 3.0,
+    "pir": 259.0,
+    "pts": 251.0,
+    "reb": 92.0,
+    "stl": 13.0,
+    "tov": 19.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.8,
+   "fg3_pct": 47.1,
+   "ft_pct": 86.9,
+   "games": 27,
+   "games_started": 12,
+   "label": "2023-24",
+   "minutes": 599.0,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.4,
+    "pir": 23.1,
+    "pts": 21.6,
+    "reb": 7.2,
+    "stl": 1.3,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.2,
+    "minutes": 22.2,
+    "pir": 14.2,
+    "pts": 13.3,
+    "reb": 4.4,
+    "stl": 0.8,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 11.0,
+    "blk": 6.0,
+    "pir": 384.0,
+    "pts": 360.0,
+    "reb": 120.0,
+    "stl": 21.0,
+    "tov": 41.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 36.2,
    "fg3_pct": 42.7,
@@ -51,10 +139,69 @@
     "stl": 8.0,
     "tov": 26.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.5,
+   "fg3_pct": 35.8,
+   "ft_pct": 75.6,
+   "games": 39,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 894.2,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.6,
+    "pir": 12.3,
+    "pts": 11.4,
+    "reb": 5.6,
+    "stl": 0.8,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.4,
+    "minutes": 22.9,
+    "pir": 7.8,
+    "pts": 7.2,
+    "reb": 3.6,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 31.0,
+    "blk": 15.0,
+    "pir": 306.0,
+    "pts": 282.0,
+    "reb": 139.0,
+    "stl": 19.0,
+    "tov": 27.0
+   }
   }
  ],
- "team": "Valencia Basket",
- "team_id": "PAM",
- "valuation": null,
- "valuation_history": []
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1073414,
+  "low": 745931,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 909673
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1073414,
+   "low": 745931,
+   "model_version": "1.0",
+   "value_eur": 909673
+  }
+ ]
 }

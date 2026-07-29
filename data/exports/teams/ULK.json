@@ -1,7 +1,7 @@
 {
  "id": "ULK",
  "movements": [],
- "name": "Fenerbahce Beko Istanbul",
+ "name": "Fenerbahce Istanbul",
  "roster": [
   {
    "birth_date": "1991-01-26",
@@ -9,7 +9,14 @@
    "id": "002849",
    "name": "MELLI, NICOLO",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 602558,
+    "low": 418727,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 510643
+   }
   },
   {
    "birth_date": "1991-08-05",
@@ -17,7 +24,14 @@
    "id": "002968",
    "name": "SANLI, SERTAC",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 324829,
+    "low": 225728,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 275279
+   }
   },
   {
    "birth_date": "1990-05-12",
@@ -25,63 +39,82 @@
    "id": "002969",
    "name": "MAHMUTOGLU, MELIH",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 197642,
+    "low": 137345,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 167494
+   }
   },
   {
-   "birth_date": "1995-04-06",
-   "country": "Ireland",
-   "id": "003091",
-   "name": "BIRSEN, METECAN",
+   "birth_date": "1990-05-17",
+   "country": "United States of America",
+   "id": "004888",
+   "name": "CLYBURN, WILL",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1173325,
+    "low": 815362,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 994344
+   }
   },
   {
-   "birth_date": "1995-03-08",
-   "country": "Serbia",
-   "id": "004004",
-   "name": "GUDURIC, MARKO",
+   "birth_date": "1999-09-11",
+   "country": "Lithuania",
+   "id": "006896",
+   "name": "SARGIUNAS, IGNAS",
    "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1988-01-22",
+   "birth_date": "1992-10-02",
    "country": "United States of America",
-   "id": "005216",
-   "name": "MCCOLLUM, ERRICK",
+   "id": "007200",
+   "name": "LARKIN, SHANE",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2271920,
+    "low": 1578791,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1925356
+   }
   },
   {
-   "birth_date": "1993-04-05",
-   "country": "United States of America",
-   "id": "006661",
-   "name": "WILBEKIN, SCOTTIE",
+   "birth_date": "1994-06-05",
+   "country": "Denmark",
+   "id": "007831",
+   "name": "SHIELDS, SHAVON",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2038184,
+    "low": 1416365,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1727275
+   }
   },
   {
-   "birth_date": "2001-01-28",
+   "birth_date": "1999-03-31",
    "country": "Turkiye",
-   "id": "006961",
-   "name": "BIBEROVIC, TARIK",
+   "id": "007929",
+   "name": "BITIM, ONURALP",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1992-09-28",
-   "country": "Canada",
-   "id": "007182",
-   "name": "BIRCH, KHEM",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2000-04-21",
-   "country": "Latvia",
-   "id": "008104",
-   "name": "ZAGARS, ARTURS",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 210133,
+    "low": 146024,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 178079
+   }
   },
   {
    "birth_date": "2002-01-02",
@@ -92,73 +125,102 @@
    "valuation": null
   },
   {
-   "birth_date": "1994-12-16",
-   "country": "United States of America",
-   "id": "008962",
-   "name": "HAYES-DAVIS, NIGEL",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1996-01-12",
-   "country": "United States of America",
-   "id": "009783",
-   "name": "COLSON, BONZIE",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
    "birth_date": "1996-03-29",
    "country": "United States of America",
    "id": "009863",
    "name": "BALDWIN IV, WADE",
    "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3040888,
+    "low": 2113159,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2577024
+   }
+  },
+  {
+   "birth_date": "1998-06-12",
+   "country": "United States of America",
+   "id": "013367",
+   "name": "FORREST, TRENT",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2675759,
+    "low": 1859426,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2267593
+   }
+  },
+  {
+   "birth_date": "2000-07-14",
+   "country": "United States of America",
+   "id": "013506",
+   "name": "BINGHAM, MARCUS",
+   "position": "Center",
    "valuation": null
   },
   {
-   "birth_date": "1993-11-17",
-   "country": "Canada",
-   "id": "010560",
-   "name": "PIERRE, DYSHAWN",
+   "birth_date": "2000-11-25",
+   "country": "United States of America",
+   "id": "014124",
+   "name": "HORTON TUCKER, TALEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2984525,
+    "low": 2073992,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2529259
+   }
+  },
+  {
+   "birth_date": "1997-02-14",
+   "country": "United States of America",
+   "id": "014168",
+   "name": "KEY, BRAXTON",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 833693,
+    "low": 579346,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 706520
+   }
   },
   {
-   "birth_date": "1995-07-07",
-   "country": "United States of America",
-   "id": "011205",
-   "name": "HALL, DEVON",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-09-05",
-   "country": "United States of America",
-   "id": "013396",
-   "name": "MAYS, SKYLAR",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-01-06",
-   "country": "Angola",
-   "id": "013696",
-   "name": "BANGO, JILSON",
+   "birth_date": "1996-09-19",
+   "country": "Gabon",
+   "id": "014220",
+   "name": "SILVA, CHRIS",
    "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1988-08-15",
-   "country": "Serbia",
-   "id": "LMG",
-   "name": "MARJANOVIC, BOBAN",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 707913,
+    "low": 491940,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 599927
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
  "short_code": "Fenerbahce"
 }

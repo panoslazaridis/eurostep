@@ -1,0 +1,103 @@
+{
+ "birth_date": "1989-12-07",
+ "country": "France",
+ "height_cm": 208,
+ "id": "001948",
+ "movements": [],
+ "name": "SERAPHIN, KEVIN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 58.4,
+   "fg3_pct": 0.0,
+   "ft_pct": 65.5,
+   "games": 15,
+   "games_started": 14,
+   "label": "2017-18",
+   "minutes": 304.2,
+   "per36": {
+    "ast": 1.7,
+    "blk": 1.7,
+    "pir": 22.1,
+    "pts": 21.5,
+    "reb": 8.6,
+    "stl": 0.5,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.9,
+    "minutes": 20.3,
+    "pir": 12.5,
+    "pts": 12.1,
+    "reb": 4.9,
+    "stl": 0.3,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 14.0,
+    "blk": 14.0,
+    "pir": 187.0,
+    "pts": 182.0,
+    "reb": 73.0,
+    "stl": 4.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.2,
+   "ft_pct": 78.6,
+   "games": 27,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 380.1,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.9,
+    "pir": 19.6,
+    "pts": 21.3,
+    "reb": 9.1,
+    "stl": 0.6,
+    "tov": 4.3
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.4,
+    "minutes": 14.1,
+    "pir": 7.7,
+    "pts": 8.3,
+    "reb": 3.6,
+    "stl": 0.2,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 13.0,
+    "blk": 10.0,
+    "pir": 207.0,
+    "pts": 225.0,
+    "reb": 96.0,
+    "stl": 6.0,
+    "tov": 45.0
+   }
+  }
+ ],
+ "team": "FC Barcelona",
+ "team_id": "BAR",
+ "valuation": null,
+ "valuation_history": []
+}

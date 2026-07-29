@@ -4,12 +4,58 @@
  "name": "Anadolu Efes Istanbul",
  "roster": [
   {
-   "birth_date": "1993-10-17",
-   "country": "France",
-   "id": "004887",
-   "name": "POIRIER, VINCENT",
-   "position": "Center",
+   "birth_date": "1994-04-08",
+   "country": "Croatia",
+   "id": "003112",
+   "name": "SARIC, DARIO",
+   "position": "Forward",
    "valuation": null
+  },
+  {
+   "birth_date": "1994-04-22",
+   "country": "Turkiye",
+   "id": "004093",
+   "name": "YILDIZLI, BURAKCAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-04-28",
+   "country": "Spain",
+   "id": "005368",
+   "name": "YUSTA, SANTI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-07-03",
+   "country": "Greece",
+   "id": "005844",
+   "name": "PAPAGIANNIS, GEORGIOS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1119979,
+    "low": 778290,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 949135
+   }
+  },
+  {
+   "birth_date": "1990-08-18",
+   "country": "United States of America",
+   "id": "005985",
+   "name": "JAMES, MIKE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1994543,
+    "low": 1386038,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1690291
+   }
   },
   {
    "birth_date": "1997-12-03",
@@ -17,79 +63,104 @@
    "id": "006372",
    "name": "YILMAZ, ERKAN",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 307223,
+    "low": 213494,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 260359
+   }
   },
   {
-   "birth_date": "1988-02-24",
+   "birth_date": "2002-08-05",
    "country": "France",
-   "id": "006590",
-   "name": "BEAUBOIS, RODRIGUE",
+   "id": "008099",
+   "name": "STRAZEL, MATTHEW",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1323858,
+    "low": 919969,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1121914
+   }
   },
   {
-   "birth_date": "1996-04-17",
+   "birth_date": "2002-06-14",
    "country": "Turkiye",
-   "id": "006640",
-   "name": "OZDEMIROGLU, DOGUS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-06-25",
-   "country": "Latvia",
-   "id": "007109",
-   "name": "SMITS, ROLANDS",
+   "id": "008176",
+   "name": "MUTAF, DAVID",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 409679,
+    "low": 284692,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 347186
+   }
   },
   {
-   "birth_date": "1992-10-02",
-   "country": "United States of America",
-   "id": "007200",
-   "name": "LARKIN, SHANE",
+   "birth_date": "1996-11-28",
+   "country": "France",
+   "id": "009549",
+   "name": "CORDINIER, ISAIA",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1796350,
+    "low": 1248311,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1522331
+   }
   },
   {
-   "birth_date": "2001-04-21",
-   "country": "Germany",
-   "id": "009513",
-   "name": "HOLLATZ, JUSTUS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-06-21",
+   "birth_date": "1993-07-27",
    "country": "United States of America",
-   "id": "009664",
-   "name": "WILLIS, DEREK",
+   "id": "009754",
+   "name": "LOYD, JORDAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1025831,
+    "low": 712866,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 869349
+   }
+  },
+  {
+   "birth_date": "2003-03-25",
+   "country": "France",
+   "id": "010318",
+   "name": "DESSERT, BRICE",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 739454,
+    "low": 513857,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 626656
+   }
+  },
+  {
+   "birth_date": "1997-07-02",
+   "country": "United States of America",
+   "id": "012609",
+   "name": "MALCOLM, COLLIN",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-04-19",
-   "country": "United States of America",
-   "id": "009846",
-   "name": "BRYANT, ELIJAH",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-02-21",
-   "country": "Turkiye",
-   "id": "010400",
-   "name": "ONCEL, RIDVAN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-05-04",
-   "country": "Italy",
-   "id": "011078",
-   "name": "THOMPSON, DARIUS",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1187380,
+    "low": 825129,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1006255
+   }
   },
   {
    "birth_date": "1998-08-04",
@@ -97,7 +168,14 @@
    "id": "012710",
    "name": "OSMANI, ERCAN",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1272685,
+    "low": 884408,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1078547
+   }
   },
   {
    "birth_date": "1996-10-25",
@@ -105,36 +183,67 @@
    "id": "012742",
    "name": "DOZIER, PJ",
    "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1209531,
+    "low": 840522,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1025027
+   }
+  },
+  {
+   "birth_date": "2008-04-03",
+   "country": "Turkiye",
+   "id": "013422",
+   "name": "FENEMEN, RUZGAR",
+   "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1999-09-20",
-   "country": "United States of America",
-   "id": "012788",
-   "name": "OTURU, DAN",
+   "birth_date": "1998-08-15",
+   "country": "Angola",
+   "id": "013667",
+   "name": "FERNANDO, BRUNO",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1418955,
+    "low": 986054,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1202505
+   }
   },
   {
-   "birth_date": "1998-09-09",
-   "country": "United States of America",
-   "id": "013363",
-   "name": "NWORA, JORDAN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1996-05-29",
-   "country": "United States of America",
-   "id": "013364",
-   "name": "JOHNSON, STANLEY",
-   "position": "Forward",
-   "valuation": null
+   "birth_date": "2001-01-19",
+   "country": "Bahamas",
+   "id": "014102",
+   "name": "JONES, KAI",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1143246,
+    "low": 794459,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 968853
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
  "short_code": "Anadolu Efes"
 }

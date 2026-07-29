@@ -1,0 +1,60 @@
+{
+ "birth_date": "1991-09-26",
+ "country": "United Kingdom",
+ "height_cm": 199,
+ "id": "010454",
+ "movements": [],
+ "name": "SCRUBB, THOMAS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 70.6,
+   "fg3_pct": 44.1,
+   "ft_pct": 91.7,
+   "games": 13,
+   "games_started": 11,
+   "label": "2020-21",
+   "minutes": 318.1,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.1,
+    "pir": 19.7,
+    "pts": 14.5,
+    "reb": 5.8,
+    "stl": 2.5,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.1,
+    "minutes": 24.5,
+    "pir": 13.4,
+    "pts": 9.8,
+    "reb": 3.9,
+    "stl": 1.7,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 19.0,
+    "blk": 1.0,
+    "pir": 174.0,
+    "pts": 128.0,
+    "reb": 51.0,
+    "stl": 22.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": null,
+ "valuation_history": []
+}

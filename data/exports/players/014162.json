@@ -1,0 +1,75 @@
+{
+ "birth_date": "1993-04-06",
+ "country": "United States of America",
+ "height_cm": 196,
+ "id": "014162",
+ "movements": [],
+ "name": "DINWIDDIE, SPENCER",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 30.2,
+   "ft_pct": 81.2,
+   "games": 11,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 253.7,
+   "per36": {
+    "ast": 4.5,
+    "blk": 0.3,
+    "pir": 15.3,
+    "pts": 18.3,
+    "reb": 3.1,
+    "stl": 0.4,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.2,
+    "minutes": 23.1,
+    "pir": 9.8,
+    "pts": 11.7,
+    "reb": 2.0,
+    "stl": 0.3,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 32.0,
+    "blk": 2.0,
+    "pir": 108.0,
+    "pts": 129.0,
+    "reb": 22.0,
+    "stl": 3.0,
+    "tov": 28.0
+   }
+  }
+ ],
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 932117,
+  "low": 647742,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 789930
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 932117,
+   "low": 647742,
+   "model_version": "1.0",
+   "value_eur": 789930
+  }
+ ]
+}

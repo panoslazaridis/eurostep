@@ -10,6 +10,226 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 45.9,
+   "fg3_pct": 28.8,
+   "ft_pct": 82.3,
+   "games": 27,
+   "games_started": 27,
+   "label": "2019-20",
+   "minutes": 681.9,
+   "per36": {
+    "ast": 6.6,
+    "blk": 0.5,
+    "pir": 18.6,
+    "pts": 17.5,
+    "reb": 4.8,
+    "stl": 1.6,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.4,
+    "minutes": 25.3,
+    "pir": 13.0,
+    "pts": 12.3,
+    "reb": 3.3,
+    "stl": 1.1,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 125.0,
+    "blk": 10.0,
+    "pir": 352.0,
+    "pts": 332.0,
+    "reb": 90.0,
+    "stl": 30.0,
+    "tov": 75.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.0,
+   "fg3_pct": 32.7,
+   "ft_pct": 80.4,
+   "games": 37,
+   "games_started": 12,
+   "label": "2020-21",
+   "minutes": 850.7,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.0,
+    "pir": 13.4,
+    "pts": 14.8,
+    "reb": 3.4,
+    "stl": 2.0,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "minutes": 23.0,
+    "pir": 8.6,
+    "pts": 9.5,
+    "reb": 2.2,
+    "stl": 1.3,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 128.0,
+    "blk": 0.0,
+    "pir": 317.0,
+    "pts": 350.0,
+    "reb": 81.0,
+    "stl": 48.0,
+    "tov": 77.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.2,
+   "fg3_pct": 32.2,
+   "ft_pct": 85.7,
+   "games": 24,
+   "games_started": 23,
+   "label": "2021-22",
+   "minutes": 704.7,
+   "per36": {
+    "ast": 7.5,
+    "blk": 0.2,
+    "pir": 21.3,
+    "pts": 16.9,
+    "reb": 4.4,
+    "stl": 1.8,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 6.1,
+    "blk": 0.2,
+    "minutes": 29.4,
+    "pir": 17.3,
+    "pts": 13.8,
+    "reb": 3.6,
+    "stl": 1.5,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "UNICS Kazan",
+   "team_id": "UNK",
+   "totals": {
+    "ast": 146.0,
+    "blk": 4.0,
+    "pir": 416.0,
+    "pts": 330.0,
+    "reb": 87.0,
+    "stl": 36.0,
+    "tov": 69.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 35.3,
+   "ft_pct": 91.1,
+   "games": 35,
+   "games_started": 35,
+   "label": "2022-23",
+   "minutes": 1105.9,
+   "per36": {
+    "ast": 6.2,
+    "blk": 0.1,
+    "pir": 18.4,
+    "pts": 18.7,
+    "reb": 3.5,
+    "stl": 1.2,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 5.5,
+    "blk": 0.1,
+    "minutes": 31.6,
+    "pir": 16.1,
+    "pts": 16.4,
+    "reb": 3.0,
+    "stl": 1.1,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 192.0,
+    "blk": 2.0,
+    "pir": 564.0,
+    "pts": 573.0,
+    "reb": 106.0,
+    "stl": 38.0,
+    "tov": 103.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.4,
+   "fg3_pct": 34.5,
+   "ft_pct": 85.9,
+   "games": 38,
+   "games_started": 38,
+   "label": "2023-24",
+   "minutes": 1113.6,
+   "per36": {
+    "ast": 7.5,
+    "blk": 0.1,
+    "pir": 16.1,
+    "pts": 16.3,
+    "reb": 3.5,
+    "stl": 1.3,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 6.1,
+    "blk": 0.1,
+    "minutes": 29.3,
+    "pir": 13.1,
+    "pts": 13.2,
+    "reb": 2.8,
+    "stl": 1.0,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 231.0,
+    "blk": 4.0,
+    "pir": 499.0,
+    "pts": 503.0,
+    "reb": 107.0,
+    "stl": 39.0,
+    "tov": 99.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 53.4,
    "fg3_pct": 33.3,
    "ft_pct": 80.5,
@@ -51,10 +271,69 @@
     "stl": 29.0,
     "tov": 49.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 35.0,
+   "ft_pct": 100.0,
+   "games": 12,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 173.7,
+   "per36": {
+    "ast": 6.6,
+    "blk": 0.2,
+    "pir": 17.0,
+    "pts": 14.5,
+    "reb": 3.7,
+    "stl": 2.3,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.1,
+    "minutes": 14.5,
+    "pir": 6.8,
+    "pts": 5.8,
+    "reb": 1.5,
+    "stl": 0.9,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 32.0,
+    "blk": 1.0,
+    "pir": 82.0,
+    "pts": 70.0,
+    "reb": 18.0,
+    "stl": 11.0,
+    "tov": 15.0
+   }
   }
  ],
- "team": "Panathinaikos AKTOR Athens",
- "team_id": "PAN",
- "valuation": null,
- "valuation_history": []
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 525665,
+  "low": 365292,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 445479
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 525665,
+   "low": 365292,
+   "model_version": "1.0",
+   "value_eur": 445479
+  }
+ ]
 }

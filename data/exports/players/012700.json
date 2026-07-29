@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 49.1,
+   "fg3_pct": 29.6,
+   "ft_pct": 73.0,
+   "games": 16,
+   "games_started": 14,
+   "label": "2023-24",
+   "minutes": 471.0,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.2,
+    "pir": 13.5,
+    "pts": 15.7,
+    "reb": 4.4,
+    "stl": 1.1,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.2,
+    "minutes": 29.4,
+    "pir": 11.0,
+    "pts": 12.9,
+    "reb": 3.6,
+    "stl": 0.9,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 37.0,
+    "blk": 3.0,
+    "pir": 176.0,
+    "pts": 206.0,
+    "reb": 57.0,
+    "stl": 14.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 53.3,
    "fg3_pct": 15.8,
    "ft_pct": 64.4,
@@ -51,10 +95,69 @@
     "stl": 32.0,
     "tov": 28.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.5,
+   "fg3_pct": 40.9,
+   "ft_pct": 74.6,
+   "games": 19,
+   "games_started": 19,
+   "label": "2025-26",
+   "minutes": 501.1,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.6,
+    "pir": 19.7,
+    "pts": 19.0,
+    "reb": 4.7,
+    "stl": 1.7,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.4,
+    "minutes": 26.4,
+    "pir": 14.4,
+    "pts": 13.9,
+    "reb": 3.4,
+    "stl": 1.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 29.0,
+    "blk": 8.0,
+    "pir": 274.0,
+    "pts": 264.0,
+    "reb": 65.0,
+    "stl": 24.0,
+    "tov": 21.0
+   }
   }
  ],
  "team": "Cedevita Olimpija Ljubljana",
  "team_id": "LJU",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1175224,
+  "low": 816681,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 995953
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1175224,
+   "low": 816681,
+   "model_version": "1.0",
+   "value_eur": 995953
+  }
+ ]
 }

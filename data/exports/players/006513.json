@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-02-09",
+ "country": "Italy",
+ "height_cm": 181,
+ "id": "006513",
+ "movements": [],
+ "name": "RUZZIER, MICHELE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 16.7,
+   "ft_pct": 50.0,
+   "games": 10,
+   "games_started": 1,
+   "label": "2021-22",
+   "minutes": 100.3,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "pir": -0.7,
+    "pts": 3.6,
+    "reb": 1.8,
+    "stl": 0.7,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 10.0,
+    "pir": -0.2,
+    "pts": 1.0,
+    "reb": 0.5,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 10.0,
+    "reb": 5.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Virtus Segafredo Bologna",
+ "team_id": "VIR",
+ "valuation": null,
+ "valuation_history": []
+}

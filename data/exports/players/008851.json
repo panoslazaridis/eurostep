@@ -1,0 +1,102 @@
+{
+ "birth_date": "1995-12-26",
+ "country": "France",
+ "height_cm": 202,
+ "id": "008851",
+ "movements": [],
+ "name": "GALLIOU, CHARLES",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 77.8,
+   "fg3_pct": 0.0,
+   "games": 13,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 107.2,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 2.4,
+    "pts": 4.7,
+    "reb": 2.4,
+    "stl": 1.7,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 8.2,
+    "pir": 0.5,
+    "pts": 1.1,
+    "reb": 0.5,
+    "stl": 0.4,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 14.0,
+    "reb": 7.0,
+    "stl": 5.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 18.2,
+   "games": 18,
+   "games_started": 3,
+   "label": "2019-20",
+   "minutes": 116.0,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.3,
+    "pir": 1.6,
+    "pts": 2.5,
+    "reb": 3.4,
+    "stl": 0.9,
+    "tov": 0.3
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 6.4,
+    "pir": 0.3,
+    "pts": 0.4,
+    "reb": 0.6,
+    "stl": 0.2,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 5.0,
+    "pts": 8.0,
+    "reb": 11.0,
+    "stl": 3.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

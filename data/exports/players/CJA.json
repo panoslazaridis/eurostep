@@ -1,0 +1,104 @@
+{
+ "birth_date": "1984-12-05",
+ "country": "Croatia",
+ "height_cm": 196,
+ "id": "CJA",
+ "movements": [],
+ "name": "UKIC, ROKO",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.0,
+   "fg3_pct": 38.2,
+   "ft_pct": 81.8,
+   "games": 13,
+   "games_started": 11,
+   "label": "2017-18",
+   "minutes": 324.9,
+   "per36": {
+    "ast": 5.7,
+    "blk": 0.0,
+    "pir": 15.1,
+    "pts": 14.2,
+    "reb": 2.8,
+    "stl": 1.6,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "minutes": 25.0,
+    "pir": 10.5,
+    "pts": 9.8,
+    "reb": 1.9,
+    "stl": 1.1,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 51.0,
+    "blk": 0.0,
+    "pir": 136.0,
+    "pts": 128.0,
+    "reb": 25.0,
+    "stl": 14.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 22.7,
+   "ft_pct": 88.9,
+   "games": 8,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 117.7,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.3,
+    "pir": 12.5,
+    "pts": 10.7,
+    "reb": 2.4,
+    "stl": 0.6,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.1,
+    "minutes": 14.7,
+    "pir": 5.1,
+    "pts": 4.4,
+    "reb": 1.0,
+    "stl": 0.2,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 19.0,
+    "blk": 1.0,
+    "pir": 41.0,
+    "pts": 35.0,
+    "reb": 8.0,
+    "stl": 2.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
+ "valuation": null,
+ "valuation_history": []
+}

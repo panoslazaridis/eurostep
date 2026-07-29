@@ -1,0 +1,75 @@
+{
+ "birth_date": "2002-12-15",
+ "country": "Poland",
+ "height_cm": 198,
+ "id": "014032",
+ "movements": [],
+ "name": "CZERNIEWICZ, BLAZEJ",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 39.3,
+   "ft_pct": 76.2,
+   "games": 16,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 167.7,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.4,
+    "pir": 8.2,
+    "pts": 13.5,
+    "reb": 4.9,
+    "stl": 0.9,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 10.5,
+    "pir": 2.4,
+    "pts": 3.9,
+    "reb": 1.4,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 11.0,
+    "blk": 2.0,
+    "pir": 38.0,
+    "pts": 63.0,
+    "reb": 23.0,
+    "stl": 4.0,
+    "tov": 12.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 166264,
+  "low": 115539,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 140902
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 166264,
+   "low": 115539,
+   "model_version": "1.0",
+   "value_eur": 140902
+  }
+ ]
+}

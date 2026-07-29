@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-06-06",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "013889",
+ "movements": [],
+ "name": "SIBANDE, NIKE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.9,
+   "fg3_pct": 26.1,
+   "ft_pct": 83.7,
+   "games": 17,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 399.3,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "pir": 14.7,
+    "pts": 13.9,
+    "reb": 5.1,
+    "stl": 1.0,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 23.5,
+    "pir": 9.6,
+    "pts": 9.1,
+    "reb": 3.4,
+    "stl": 0.6,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "NINERS Chemnitz",
+   "team_id": "NIN",
+   "totals": {
+    "ast": 31.0,
+    "blk": 1.0,
+    "pir": 163.0,
+    "pts": 154.0,
+    "reb": 57.0,
+    "stl": 11.0,
+    "tov": 31.0
+   }
+  }
+ ],
+ "team": "NINERS Chemnitz",
+ "team_id": "NIN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 782279,
+  "low": 543618,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 662949
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 782279,
+   "low": 543618,
+   "model_version": "1.0",
+   "value_eur": 662949
+  }
+ ]
+}

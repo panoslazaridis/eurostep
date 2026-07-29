@@ -9,6 +9,50 @@
  "position": "Center",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 62.5,
+   "fg3_pct": 28.6,
+   "ft_pct": 66.7,
+   "games": 19,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 120.4,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "pir": 9.3,
+    "pts": 7.8,
+    "reb": 9.0,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 6.3,
+    "pir": 1.6,
+    "pts": 1.4,
+    "reb": 1.6,
+    "stl": 0.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 31.0,
+    "pts": 26.0,
+    "reb": 30.0,
+    "stl": 2.0,
+    "tov": 5.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 22.2,
    "fg3_pct": 38.9,
@@ -40,7 +84,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 7.0,
@@ -51,10 +95,69 @@
     "stl": 1.0,
     "tov": 3.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 37.5,
+   "ft_pct": 57.1,
+   "games": 17,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 197.1,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.5,
+    "pir": 3.5,
+    "pts": 10.4,
+    "reb": 4.2,
+    "stl": 0.5,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.2,
+    "minutes": 11.6,
+    "pir": 1.1,
+    "pts": 3.4,
+    "reb": 1.4,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 6.0,
+    "blk": 3.0,
+    "pir": 19.0,
+    "pts": 57.0,
+    "reb": 23.0,
+    "stl": 3.0,
+    "tov": 10.0
+   }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
+ "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 230166,
+  "low": 159945,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 195056
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 230166,
+   "low": 159945,
+   "model_version": "1.0",
+   "value_eur": 195056
+  }
+ ]
 }

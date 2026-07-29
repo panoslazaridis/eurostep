@@ -1,0 +1,60 @@
+{
+ "birth_date": "1986-08-09",
+ "country": "Poland",
+ "height_cm": 195,
+ "id": "KPU",
+ "movements": [],
+ "name": "WOLOSZYN, BARTLOMIEJ",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 43.8,
+   "fg3_pct": 31.7,
+   "ft_pct": 90.9,
+   "games": 10,
+   "games_started": 5,
+   "label": "2019-20",
+   "minutes": 229.2,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 6.4,
+    "pts": 9.9,
+    "reb": 2.5,
+    "stl": 0.9,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.0,
+    "minutes": 22.9,
+    "pir": 4.1,
+    "pts": 6.3,
+    "reb": 1.6,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Asseco Arka Gdynia",
+   "team_id": "SOP",
+   "totals": {
+    "ast": 19.0,
+    "blk": 0.0,
+    "pir": 41.0,
+    "pts": 63.0,
+    "reb": 16.0,
+    "stl": 6.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Asseco Arka Gdynia",
+ "team_id": "SOP",
+ "valuation": null,
+ "valuation_history": []
+}

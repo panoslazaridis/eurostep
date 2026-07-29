@@ -1,0 +1,103 @@
+{
+ "birth_date": "1993-01-12",
+ "country": "Turkiye",
+ "height_cm": 206,
+ "id": "007122",
+ "movements": [],
+ "name": "GEYIK, SAMET",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 55.9,
+   "fg3_pct": 33.3,
+   "ft_pct": 66.7,
+   "games": 15,
+   "games_started": 6,
+   "label": "2021-22",
+   "minutes": 310.8,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.5,
+    "pir": 12.5,
+    "pts": 12.0,
+    "reb": 7.8,
+    "stl": 1.0,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "minutes": 20.7,
+    "pir": 7.2,
+    "pts": 6.9,
+    "reb": 4.5,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 16.0,
+    "blk": 4.0,
+    "pir": 108.0,
+    "pts": 104.0,
+    "reb": 67.0,
+    "stl": 9.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 11.2,
+   "per36": {
+    "ast": 3.2,
+    "blk": 3.2,
+    "pir": 9.7,
+    "pts": 6.4,
+    "reb": 3.2,
+    "stl": 3.2,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "minutes": 11.2,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 3.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Fenerbahce Istanbul",
+ "team_id": "ULK",
+ "valuation": null,
+ "valuation_history": []
+}

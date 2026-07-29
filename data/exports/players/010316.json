@@ -51,10 +51,69 @@
     "stl": 2.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.3,
+   "fg3_pct": 32.7,
+   "ft_pct": 80.0,
+   "games": 31,
+   "games_started": 18,
+   "label": "2025-26",
+   "minutes": 549.3,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.1,
+    "pir": 6.9,
+    "pts": 12.2,
+    "reb": 3.7,
+    "stl": 1.0,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 17.7,
+    "pir": 3.4,
+    "pts": 6.0,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 17.0,
+    "blk": 1.0,
+    "pir": 105.0,
+    "pts": 186.0,
+    "reb": 56.0,
+    "stl": 15.0,
+    "tov": 22.0
+   }
   }
  ],
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 270097,
+  "low": 187694,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 228896
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 270097,
+   "low": 187694,
+   "model_version": "1.0",
+   "value_eur": 228896
+  }
+ ]
 }

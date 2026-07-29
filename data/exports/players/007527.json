@@ -9,6 +9,39 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 0.4,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.4,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 64.8,
    "fg3_pct": 39.8,
@@ -51,10 +84,69 @@
     "stl": 10.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.8,
+   "fg3_pct": 33.6,
+   "ft_pct": 86.3,
+   "games": 40,
+   "games_started": 23,
+   "label": "2025-26",
+   "minutes": 819.8,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.3,
+    "pir": 16.8,
+    "pts": 19.6,
+    "reb": 4.5,
+    "stl": 1.1,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.2,
+    "minutes": 20.5,
+    "pir": 9.6,
+    "pts": 11.2,
+    "reb": 2.6,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 90.0,
+    "blk": 7.0,
+    "pir": 383.0,
+    "pts": 446.0,
+    "reb": 103.0,
+    "stl": 24.0,
+    "tov": 62.0
+   }
   }
  ],
  "team": "Valencia Basket",
  "team_id": "PAM",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1248858,
+  "low": 867851,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1058355
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1248858,
+   "low": 867851,
+   "model_version": "1.0",
+   "value_eur": 1058355
+  }
+ ]
 }

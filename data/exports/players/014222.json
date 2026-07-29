@@ -1,0 +1,75 @@
+{
+ "birth_date": "2000-04-20",
+ "country": "United States of America",
+ "height_cm": 206,
+ "id": "014222",
+ "movements": [],
+ "name": "HURT, MATTHEW",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 28.6,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 158.5,
+   "per36": {
+    "ast": 2.5,
+    "blk": 3.0,
+    "pir": 13.4,
+    "pts": 10.9,
+    "reb": 5.7,
+    "stl": 0.9,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 1.9,
+    "minutes": 22.6,
+    "pir": 8.4,
+    "pts": 6.9,
+    "reb": 3.6,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 11.0,
+    "blk": 13.0,
+    "pir": 59.0,
+    "pts": 48.0,
+    "reb": 25.0,
+    "stl": 4.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 458844,
+  "low": 318857,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 388851
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 458844,
+   "low": 318857,
+   "model_version": "1.0",
+   "value_eur": 388851
+  }
+ ]
+}

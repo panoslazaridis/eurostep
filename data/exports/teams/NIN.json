@@ -1,0 +1,60 @@
+{
+ "id": "NIN",
+ "movements": [],
+ "name": "NINERS Chemnitz",
+ "roster": [
+  {
+   "birth_date": "1999-03-21",
+   "country": "Germany",
+   "id": "006872",
+   "name": "SERIC, MATEO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-03-11",
+   "country": "France",
+   "id": "007481",
+   "name": "CHOUPAS, YOHAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-09-09",
+   "country": "Germany",
+   "id": "010074",
+   "name": "RICHARDSON, ALEXANDER",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-09-17",
+   "country": "United States of America",
+   "id": "011811",
+   "name": "ATKINS, DARION",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-02-03",
+   "country": "United States of America",
+   "id": "014185",
+   "name": "CEASER, NIGHAEL",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 730040,
+    "low": 507315,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 618678
+   }
+  }
+ ],
+ "roster_source": "roster_feed",
+ "season_ids": [
+  "U2025",
+  "U2026"
+ ],
+ "short_code": "Chemnitz"
+}

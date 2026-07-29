@@ -1,0 +1,75 @@
+{
+ "birth_date": "1997-11-12",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "014182",
+ "movements": [],
+ "name": "AGEE, TAJUAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.7,
+   "fg3_pct": 36.4,
+   "ft_pct": 65.4,
+   "games": 15,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 192.2,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.6,
+    "pir": 18.9,
+    "pts": 18.2,
+    "reb": 9.0,
+    "stl": 0.6,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.2,
+    "minutes": 12.8,
+    "pir": 6.7,
+    "pts": 6.5,
+    "reb": 3.2,
+    "stl": 0.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 23.0,
+    "blk": 3.0,
+    "pir": 101.0,
+    "pts": 97.0,
+    "reb": 48.0,
+    "stl": 3.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 370604,
+  "low": 257539,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 314072
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 370604,
+   "low": 257539,
+   "model_version": "1.0",
+   "value_eur": 314072
+  }
+ ]
+}

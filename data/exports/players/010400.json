@@ -9,6 +9,136 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 68.8,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 89.8,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "pir": 8.0,
+    "pts": 9.6,
+    "reb": 3.2,
+    "stl": 1.2,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 12.8,
+    "pir": 2.9,
+    "pts": 3.4,
+    "reb": 1.1,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 20.0,
+    "pts": 24.0,
+    "reb": 8.0,
+    "stl": 3.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 75.0,
+   "games": 21,
+   "games_started": 19,
+   "label": "2022-23",
+   "minutes": 260.4,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.0,
+    "pir": 6.5,
+    "pts": 7.7,
+    "reb": 3.5,
+    "stl": 0.6,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 12.4,
+    "pir": 2.2,
+    "pts": 2.7,
+    "reb": 1.2,
+    "stl": 0.2,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 31.0,
+    "blk": 0.0,
+    "pir": 47.0,
+    "pts": 56.0,
+    "reb": 25.0,
+    "stl": 4.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
+   "ft_pct": 50.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 10.2,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 3.5,
+    "reb": 0.0,
+    "stl": 3.5,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 5.1,
+    "pir": 0.0,
+    "pts": 0.5,
+    "reb": 0.0,
+    "stl": 0.5,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 1.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 100.0,
    "games": 2,

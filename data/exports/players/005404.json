@@ -9,6 +9,49 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 5.7,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 12.7,
+    "pts": 12.7,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 6.3
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.9,
+    "pir": 0.7,
+    "pts": 0.7,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 25.0,
    "fg3_pct": 38.3,

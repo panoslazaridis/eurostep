@@ -9,6 +9,94 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 49.2,
+   "fg3_pct": 39.1,
+   "ft_pct": 88.7,
+   "games": 20,
+   "games_started": 20,
+   "label": "2022-23",
+   "minutes": 521.5,
+   "per36": {
+    "ast": 8.4,
+    "blk": 0.1,
+    "pir": 24.2,
+    "pts": 17.9,
+    "reb": 4.1,
+    "stl": 0.9,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 6.1,
+    "blk": 0.1,
+    "minutes": 26.1,
+    "pir": 17.6,
+    "pts": 13.0,
+    "reb": 3.0,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 122.0,
+    "blk": 1.0,
+    "pir": 351.0,
+    "pts": 260.0,
+    "reb": 59.0,
+    "stl": 13.0,
+    "tov": 42.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.7,
+   "fg3_pct": 40.2,
+   "ft_pct": 80.7,
+   "games": 28,
+   "games_started": 16,
+   "label": "2023-24",
+   "minutes": 554.6,
+   "per36": {
+    "ast": 7.1,
+    "blk": 0.0,
+    "pir": 16.6,
+    "pts": 15.8,
+    "reb": 3.6,
+    "stl": 1.0,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "minutes": 19.8,
+    "pir": 9.1,
+    "pts": 8.7,
+    "reb": 2.0,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 109.0,
+    "blk": 0.0,
+    "pir": 255.0,
+    "pts": 243.0,
+    "reb": 55.0,
+    "stl": 15.0,
+    "tov": 53.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 38.1,
    "fg3_pct": 39.1,
@@ -40,7 +128,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team": "Crvena Zvezda mts Belgrade",
    "team_id": "RED",
    "totals": {
     "ast": 114.0,
@@ -51,10 +139,69 @@
     "stl": 17.0,
     "tov": 42.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 28.6,
+   "fg3_pct": 20.8,
+   "ft_pct": 88.9,
+   "games": 25,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 269.1,
+   "per36": {
+    "ast": 7.5,
+    "blk": 0.0,
+    "pir": 5.1,
+    "pts": 8.7,
+    "reb": 2.7,
+    "stl": 0.8,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "minutes": 10.8,
+    "pir": 1.5,
+    "pts": 2.6,
+    "reb": 0.8,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 56.0,
+    "blk": 0.0,
+    "pir": 38.0,
+    "pts": 65.0,
+    "reb": 20.0,
+    "stl": 6.0,
+    "tov": 30.0
+   }
   }
  ],
- "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team": "Crvena Zvezda mts Belgrade",
  "team_id": "RED",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 554511,
+  "low": 385338,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 469925
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 554511,
+   "low": 385338,
+   "model_version": "1.0",
+   "value_eur": 469925
+  }
+ ]
 }

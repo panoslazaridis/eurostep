@@ -1,0 +1,75 @@
+{
+ "birth_date": "1992-12-31",
+ "country": "United States of America",
+ "height_cm": 198,
+ "id": "014170",
+ "movements": [],
+ "name": "LEMON, STEDMON",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 54.8,
+   "fg3_pct": 25.7,
+   "ft_pct": 69.2,
+   "games": 12,
+   "games_started": 11,
+   "label": "2025-26",
+   "minutes": 309.9,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.6,
+    "pir": 12.8,
+    "pts": 13.5,
+    "reb": 4.6,
+    "stl": 1.0,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.4,
+    "minutes": 25.8,
+    "pir": 9.2,
+    "pts": 9.7,
+    "reb": 3.3,
+    "stl": 0.8,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panionios Cosmorama Travel Athens",
+   "team_id": "NIO",
+   "totals": {
+    "ast": 15.0,
+    "blk": 5.0,
+    "pir": 110.0,
+    "pts": 116.0,
+    "reb": 40.0,
+    "stl": 9.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Panionios Cosmorama Travel Athens",
+ "team_id": "NIO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 459427,
+  "low": 319262,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 389345
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 459427,
+   "low": 319262,
+   "model_version": "1.0",
+   "value_eur": 389345
+  }
+ ]
+}

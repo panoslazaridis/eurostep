@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 51.1,
+   "fg3_pct": 38.1,
+   "ft_pct": 76.7,
+   "games": 38,
+   "games_started": 20,
+   "label": "2023-24",
+   "minutes": 912.1,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.6,
+    "pir": 14.4,
+    "pts": 15.9,
+    "reb": 6.2,
+    "stl": 0.9,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.4,
+    "minutes": 24.0,
+    "pir": 9.6,
+    "pts": 10.6,
+    "reb": 4.2,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 28.0,
+    "blk": 15.0,
+    "pir": 364.0,
+    "pts": 403.0,
+    "reb": 158.0,
+    "stl": 22.0,
+    "tov": 43.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 55.7,
    "fg3_pct": 38.3,
    "ft_pct": 79.4,
@@ -51,10 +95,69 @@
     "stl": 32.0,
     "tov": 60.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.9,
+   "fg3_pct": 29.3,
+   "ft_pct": 94.7,
+   "games": 15,
+   "games_started": 10,
+   "label": "2025-26",
+   "minutes": 288.6,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.1,
+    "pir": 9.5,
+    "pts": 14.5,
+    "reb": 4.7,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 19.2,
+    "pir": 5.1,
+    "pts": 7.7,
+    "reb": 2.5,
+    "stl": 0.3,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 10.0,
+    "blk": 1.0,
+    "pir": 76.0,
+    "pts": 116.0,
+    "reb": 38.0,
+    "stl": 4.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "FC Barcelona",
- "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "team": "Partizan NIS Belgrade",
+ "team_id": "PAR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 993047,
+  "low": 690084,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 841566
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 993047,
+   "low": 690084,
+   "model_version": "1.0",
+   "value_eur": 841566
+  }
+ ]
 }

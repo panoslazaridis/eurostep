@@ -4,137 +4,51 @@
  "name": "U-BT Cluj-Napoca",
  "roster": [
   {
-   "birth_date": "1990-05-14",
-   "country": "Lithuania",
-   "id": "002012",
-   "name": "ORELIK, GEDIMINAS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1991-06-11",
-   "country": "Finland",
-   "id": "002820",
-   "name": "SALIN, SASU",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1989-11-28",
-   "country": "United States of America",
-   "id": "004862",
-   "name": "SEELEY, DENNIS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1991-09-02",
-   "country": "Latvia",
-   "id": "005714",
-   "name": "MEJERIS, MAREKS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1989-10-09",
-   "country": "United States of America",
-   "id": "006618",
-   "name": "STEPHENS, DE'SHAWN",
+   "birth_date": "1998-12-22",
+   "country": "Serbia",
+   "id": "006240",
+   "name": "PLAVSIC, UROS",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 740042,
+    "low": 514267,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 627155
+   }
   },
   {
-   "birth_date": "1996-07-09",
+   "birth_date": "1999-05-25",
+   "country": "Estonia",
+   "id": "007729",
+   "name": "KULLAMAE, KRISTIAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 585495,
+    "low": 406870,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 496183
+   }
+  },
+  {
+   "birth_date": "1996-04-01",
    "country": "United States of America",
-   "id": "010651",
-   "name": "HERVEY, KEVIN",
+   "id": "013300",
+   "name": "BESS, JAVON",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-02-07",
-   "country": "Cuba",
-   "id": "011797",
-   "name": "GUZMAN, KAREL",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-01-25",
-   "country": "Romania",
-   "id": "011801",
-   "name": "RICHARD, PATRICK",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2000-05-25",
-   "country": "Romania",
-   "id": "012620",
-   "name": "MACIUCA, MIHAI",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2007-06-09",
-   "country": "Romania",
-   "id": "012684",
-   "name": "PETRIC, ALEXIS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-07-18",
-   "country": "France",
-   "id": "012698",
-   "name": "MOKOKA, ADAM",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2005-06-15",
-   "country": "Romania",
-   "id": "013301",
-   "name": "SOMACESCU, TUDOR",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-02-11",
-   "country": "United States of America",
-   "id": "013302",
-   "name": "SIMPSON, ZAVIER",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2009-02-05",
-   "country": "Romania",
-   "id": "013303",
-   "name": "MIRON, DARIUS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1996-07-27",
-   "country": "United States of America",
-   "id": "013304",
-   "name": "HANKINS, ZACHARY",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2008-10-09",
-   "country": "Romania",
-   "id": "013399",
-   "name": "CEPOI, ANDREI",
-   "position": "Guard",
    "valuation": null
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
- "short_code": "Cluj"
+ "short_code": "U-BT Cluj"
 }

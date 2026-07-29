@@ -1,0 +1,103 @@
+{
+ "birth_date": "1993-09-26",
+ "country": "Poland",
+ "height_cm": 196,
+ "id": "005848",
+ "movements": [],
+ "name": "KAROLAK, JAKUB",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 26.7,
+   "fg3_pct": 39.8,
+   "ft_pct": 70.0,
+   "games": 18,
+   "games_started": 7,
+   "label": "2021-22",
+   "minutes": 425.7,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.1,
+    "pir": 7.7,
+    "pts": 12.1,
+    "reb": 3.4,
+    "stl": 1.0,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 23.7,
+    "pir": 5.1,
+    "pts": 7.9,
+    "reb": 2.2,
+    "stl": 0.7,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 14.0,
+    "blk": 1.0,
+    "pir": 91.0,
+    "pts": 143.0,
+    "reb": 40.0,
+    "stl": 12.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 33.3,
+   "games": 3,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 30.3,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 7.1,
+    "reb": 3.6,
+    "stl": 2.4,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 10.1,
+    "pir": 0.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 0.7,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 6.0,
+    "reb": 3.0,
+    "stl": 2.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -10,6 +10,358 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 42.0,
+   "ft_pct": 66.7,
+   "games": 26,
+   "games_started": 2,
+   "label": "2016-17",
+   "minutes": 282.9,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.4,
+    "pir": 13.4,
+    "pts": 17.7,
+    "reb": 3.8,
+    "stl": 0.9,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.1,
+    "minutes": 10.9,
+    "pir": 4.0,
+    "pts": 5.3,
+    "reb": 1.2,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 32.0,
+    "blk": 3.0,
+    "pir": 105.0,
+    "pts": 139.0,
+    "reb": 30.0,
+    "stl": 7.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.3,
+   "fg3_pct": 41.4,
+   "ft_pct": 78.6,
+   "games": 30,
+   "games_started": 5,
+   "label": "2017-18",
+   "minutes": 500.4,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.2,
+    "pir": 8.8,
+    "pts": 14.9,
+    "reb": 2.9,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 16.7,
+    "pir": 4.1,
+    "pts": 6.9,
+    "reb": 1.4,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 55.0,
+    "blk": 3.0,
+    "pir": 123.0,
+    "pts": 207.0,
+    "reb": 41.0,
+    "stl": 9.0,
+    "tov": 33.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.6,
+   "fg3_pct": 34.4,
+   "ft_pct": 78.6,
+   "games": 29,
+   "games_started": 13,
+   "label": "2018-19",
+   "minutes": 530.0,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.1,
+    "pir": 11.3,
+    "pts": 13.1,
+    "reb": 2.9,
+    "stl": 1.9,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.1,
+    "minutes": 18.3,
+    "pir": 5.7,
+    "pts": 6.7,
+    "reb": 1.5,
+    "stl": 1.0,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 55.0,
+    "blk": 2.0,
+    "pir": 166.0,
+    "pts": 193.0,
+    "reb": 43.0,
+    "stl": 28.0,
+    "tov": 37.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 39.1,
+   "fg3_pct": 42.6,
+   "ft_pct": 74.2,
+   "games": 28,
+   "games_started": 25,
+   "label": "2019-20",
+   "minutes": 680.4,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.1,
+    "pir": 9.0,
+    "pts": 13.3,
+    "reb": 2.9,
+    "stl": 1.0,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "minutes": 24.3,
+    "pir": 6.1,
+    "pts": 9.0,
+    "reb": 1.9,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 93.0,
+    "blk": 1.0,
+    "pir": 171.0,
+    "pts": 251.0,
+    "reb": 54.0,
+    "stl": 19.0,
+    "tov": 59.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.9,
+   "fg3_pct": 34.6,
+   "ft_pct": 88.6,
+   "games": 27,
+   "games_started": 8,
+   "label": "2020-21",
+   "minutes": 582.4,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 12.7,
+    "pts": 15.9,
+    "reb": 2.1,
+    "stl": 0.9,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "minutes": 21.6,
+    "pir": 7.6,
+    "pts": 9.5,
+    "reb": 1.3,
+    "stl": 0.6,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 83.0,
+    "blk": 0.0,
+    "pir": 206.0,
+    "pts": 257.0,
+    "reb": 34.0,
+    "stl": 15.0,
+    "tov": 56.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 44.4,
+   "ft_pct": 83.5,
+   "games": 33,
+   "games_started": 28,
+   "label": "2021-22",
+   "minutes": 797.6,
+   "per36": {
+    "ast": 5.5,
+    "blk": 0.0,
+    "pir": 22.1,
+    "pts": 19.9,
+    "reb": 3.4,
+    "stl": 1.2,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.0,
+    "minutes": 24.2,
+    "pir": 14.8,
+    "pts": 13.3,
+    "reb": 2.3,
+    "stl": 0.8,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 122.0,
+    "blk": 1.0,
+    "pir": 490.0,
+    "pts": 440.0,
+    "reb": 75.0,
+    "stl": 26.0,
+    "tov": 69.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.3,
+   "fg3_pct": 35.4,
+   "ft_pct": 83.6,
+   "games": 26,
+   "games_started": 19,
+   "label": "2022-23",
+   "minutes": 570.6,
+   "per36": {
+    "ast": 4.7,
+    "blk": 0.0,
+    "pir": 17.4,
+    "pts": 19.0,
+    "reb": 2.8,
+    "stl": 1.0,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "minutes": 21.9,
+    "pir": 10.6,
+    "pts": 11.6,
+    "reb": 1.7,
+    "stl": 0.6,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 75.0,
+    "blk": 0.0,
+    "pir": 276.0,
+    "pts": 301.0,
+    "reb": 44.0,
+    "stl": 16.0,
+    "tov": 43.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.9,
+   "fg3_pct": 40.3,
+   "ft_pct": 76.2,
+   "games": 21,
+   "games_started": 10,
+   "label": "2023-24",
+   "minutes": 405.9,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 14.5,
+    "pts": 14.1,
+    "reb": 3.2,
+    "stl": 0.9,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.0,
+    "minutes": 19.3,
+    "pir": 7.8,
+    "pts": 7.6,
+    "reb": 1.7,
+    "stl": 0.5,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 56.0,
+    "blk": 0.0,
+    "pir": 163.0,
+    "pts": 159.0,
+    "reb": 36.0,
+    "stl": 10.0,
+    "tov": 27.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 57.5,
    "fg3_pct": 33.3,
    "ft_pct": 77.8,
@@ -51,10 +403,69 @@
     "stl": 13.0,
     "tov": 39.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 39.1,
+   "ft_pct": 80.0,
+   "games": 41,
+   "games_started": 5,
+   "label": "2025-26",
+   "minutes": 738.9,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.1,
+    "pir": 14.0,
+    "pts": 14.0,
+    "reb": 3.8,
+    "stl": 1.0,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 18.0,
+    "pir": 7.0,
+    "pts": 7.0,
+    "reb": 1.9,
+    "stl": 0.5,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 100.0,
+    "blk": 2.0,
+    "pir": 288.0,
+    "pts": 287.0,
+    "reb": 79.0,
+    "stl": 20.0,
+    "tov": 54.0
+   }
   }
  ],
- "team": "Paris Basketball",
- "team_id": "PRS",
- "valuation": null,
- "valuation_history": []
+ "team": "Zalgiris Kaunas",
+ "team_id": "ZAL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 657447,
+  "low": 456870,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 557159
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 657447,
+   "low": 456870,
+   "model_version": "1.0",
+   "value_eur": 557159
+  }
+ ]
 }

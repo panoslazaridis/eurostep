@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 51.5,
+   "fg3_pct": 36.8,
+   "ft_pct": 82.7,
+   "games": 27,
+   "games_started": 23,
+   "label": "2021-22",
+   "minutes": 744.0,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.1,
+    "pir": 17.6,
+    "pts": 19.0,
+    "reb": 3.6,
+    "stl": 1.0,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.1,
+    "minutes": 27.6,
+    "pir": 13.5,
+    "pts": 14.5,
+    "reb": 2.8,
+    "stl": 0.7,
+    "tov": 3.1
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 106.0,
+    "blk": 2.0,
+    "pir": 364.0,
+    "pts": 392.0,
+    "reb": 75.0,
+    "stl": 20.0,
+    "tov": 84.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.9,
+   "fg3_pct": 33.5,
+   "ft_pct": 83.8,
+   "games": 41,
+   "games_started": 6,
+   "label": "2022-23",
+   "minutes": 1066.2,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.3,
+    "pir": 16.6,
+    "pts": 17.4,
+    "reb": 3.0,
+    "stl": 1.4,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 3.6,
+    "blk": 0.2,
+    "minutes": 26.0,
+    "pir": 12.0,
+    "pts": 12.6,
+    "reb": 2.1,
+    "stl": 1.0,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 147.0,
+    "blk": 8.0,
+    "pir": 491.0,
+    "pts": 515.0,
+    "reb": 88.0,
+    "stl": 42.0,
+    "tov": 85.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.2,
+   "fg3_pct": 30.1,
+   "ft_pct": 82.8,
+   "games": 37,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 918.8,
+   "per36": {
+    "ast": 4.5,
+    "blk": 0.0,
+    "pir": 14.8,
+    "pts": 15.9,
+    "reb": 3.7,
+    "stl": 1.0,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "minutes": 24.8,
+    "pir": 10.2,
+    "pts": 11.0,
+    "reb": 2.6,
+    "stl": 0.7,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 116.0,
+    "blk": 1.0,
+    "pir": 379.0,
+    "pts": 407.0,
+    "reb": 95.0,
+    "stl": 25.0,
+    "tov": 66.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 49.8,
    "fg3_pct": 38.9,
    "ft_pct": 87.8,
@@ -51,10 +183,69 @@
     "stl": 37.0,
     "tov": 63.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.1,
+   "fg3_pct": 33.8,
+   "ft_pct": 83.7,
+   "games": 42,
+   "games_started": 18,
+   "label": "2025-26",
+   "minutes": 1073.8,
+   "per36": {
+    "ast": 6.8,
+    "blk": 0.1,
+    "pir": 16.5,
+    "pts": 15.8,
+    "reb": 3.4,
+    "stl": 1.3,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 4.9,
+    "blk": 0.1,
+    "minutes": 25.6,
+    "pir": 11.7,
+    "pts": 11.2,
+    "reb": 2.4,
+    "stl": 0.9,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 204.0,
+    "blk": 3.0,
+    "pir": 493.0,
+    "pts": 470.0,
+    "reb": 101.0,
+    "stl": 39.0,
+    "tov": 66.0
+   }
   }
  ],
  "team": "AS Monaco",
  "team_id": "MCO",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2210511,
+  "low": 1536118,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1873315
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2210511,
+   "low": 1536118,
+   "model_version": "1.0",
+   "value_eur": 1873315
+  }
+ ]
 }

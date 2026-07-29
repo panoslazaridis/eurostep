@@ -1,0 +1,75 @@
+{
+ "birth_date": "2004-08-30",
+ "country": "France",
+ "height_cm": 208,
+ "id": "011579",
+ "movements": [],
+ "name": "PERRIN, ZACHARIE",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 63.8,
+   "fg3_pct": 33.3,
+   "ft_pct": 55.7,
+   "games": 17,
+   "games_started": 15,
+   "label": "2025-26",
+   "minutes": 414.3,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.6,
+    "pir": 26.8,
+    "pts": 19.4,
+    "reb": 12.0,
+    "stl": 0.5,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "minutes": 24.4,
+    "pir": 18.2,
+    "pts": 13.1,
+    "reb": 8.1,
+    "stl": 0.4,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "totals": {
+    "ast": 19.0,
+    "blk": 7.0,
+    "pir": 309.0,
+    "pts": 223.0,
+    "reb": 138.0,
+    "stl": 6.0,
+    "tov": 25.0
+   }
+  }
+ ],
+ "team": "Veolia Towers Hamburg",
+ "team_id": "HAM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2422647,
+  "low": 1683534,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2053091
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2422647,
+   "low": 1683534,
+   "model_version": "1.0",
+   "value_eur": 2053091
+  }
+ ]
+}

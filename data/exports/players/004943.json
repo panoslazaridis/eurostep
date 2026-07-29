@@ -1,0 +1,104 @@
+{
+ "birth_date": "1987-07-04",
+ "country": "Russian Federation",
+ "height_cm": 190,
+ "id": "004943",
+ "movements": [],
+ "name": "BABURIN, EVGENY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 55.6,
+   "fg3_pct": 51.4,
+   "ft_pct": 75.0,
+   "games": 18,
+   "games_started": 12,
+   "label": "2016-17",
+   "minutes": 323.3,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.3,
+    "pir": 6.2,
+    "pts": 8.9,
+    "reb": 2.9,
+    "stl": 1.6,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.2,
+    "minutes": 18.0,
+    "pir": 3.1,
+    "pts": 4.4,
+    "reb": 1.4,
+    "stl": 0.8,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 20.0,
+    "blk": 3.0,
+    "pir": 56.0,
+    "pts": 80.0,
+    "reb": 26.0,
+    "stl": 14.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 57.1,
+   "ft_pct": 50.0,
+   "games": 10,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 40.6,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "pir": 5.3,
+    "pts": 12.4,
+    "reb": 2.7,
+    "stl": 1.8,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 4.1,
+    "pir": 0.6,
+    "pts": 1.4,
+    "reb": 0.3,
+    "stl": 0.2,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 14.0,
+    "reb": 3.0,
+    "stl": 2.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Lokomotiv Kuban Krasnodar",
+ "team_id": "TIV",
+ "valuation": null,
+ "valuation_history": []
+}

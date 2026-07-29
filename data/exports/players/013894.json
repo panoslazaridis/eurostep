@@ -1,0 +1,75 @@
+{
+ "birth_date": "2000-03-23",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "013894",
+ "movements": [],
+ "name": "BREWER, TY",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 26.1,
+   "ft_pct": 71.4,
+   "games": 12,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 312.2,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.3,
+    "pir": 10.7,
+    "pts": 11.6,
+    "reb": 5.1,
+    "stl": 2.0,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 26.0,
+    "pir": 7.8,
+    "pts": 8.4,
+    "reb": 3.7,
+    "stl": 1.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "NINERS Chemnitz",
+   "team_id": "NIN",
+   "totals": {
+    "ast": 10.0,
+    "blk": 3.0,
+    "pir": 93.0,
+    "pts": 101.0,
+    "reb": 44.0,
+    "stl": 17.0,
+    "tov": 6.0
+   }
+  }
+ ],
+ "team": "NINERS Chemnitz",
+ "team_id": "NIN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 538796,
+  "low": 374417,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 456607
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 538796,
+   "low": 374417,
+   "model_version": "1.0",
+   "value_eur": 456607
+  }
+ ]
+}

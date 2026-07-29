@@ -1,0 +1,119 @@
+{
+ "birth_date": "1994-10-12",
+ "country": "United States of America",
+ "height_cm": 183,
+ "id": "012621",
+ "movements": [],
+ "name": "JONES, BRYCE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 49.6,
+   "fg3_pct": 25.5,
+   "ft_pct": 88.3,
+   "games": 19,
+   "games_started": 18,
+   "label": "2023-24",
+   "minutes": 486.2,
+   "per36": {
+    "ast": 6.1,
+    "blk": 0.1,
+    "pir": 17.3,
+    "pts": 15.8,
+    "reb": 4.3,
+    "stl": 1.9,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 4.3,
+    "blk": 0.1,
+    "minutes": 25.6,
+    "pir": 12.3,
+    "pts": 11.2,
+    "reb": 3.1,
+    "stl": 1.3,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 82.0,
+    "blk": 2.0,
+    "pir": 234.0,
+    "pts": 213.0,
+    "reb": 58.0,
+    "stl": 25.0,
+    "tov": 53.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 89.8,
+   "games": 18,
+   "games_started": 16,
+   "label": "2025-26",
+   "minutes": 445.9,
+   "per36": {
+    "ast": 7.3,
+    "blk": 0.2,
+    "pir": 28.3,
+    "pts": 25.6,
+    "reb": 5.0,
+    "stl": 1.5,
+    "tov": 4.4
+   },
+   "per_game": {
+    "ast": 5.1,
+    "blk": 0.2,
+    "minutes": 24.8,
+    "pir": 19.4,
+    "pts": 17.6,
+    "reb": 3.4,
+    "stl": 1.1,
+    "tov": 3.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Aris Thessaloniki Betsson",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 91.0,
+    "blk": 3.0,
+    "pir": 350.0,
+    "pts": 317.0,
+    "reb": 62.0,
+    "stl": 19.0,
+    "tov": 55.0
+   }
+  }
+ ],
+ "team": "Aris Thessaloniki Betsson",
+ "team_id": "ARI",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1616854,
+  "low": 1123577,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1370216
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1616854,
+   "low": 1123577,
+   "model_version": "1.0",
+   "value_eur": 1370216
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "birth_date": "2006-02-27",
+ "country": "Germany",
+ "height_cm": 192,
+ "id": "013893",
+ "movements": [],
+ "name": "KELLIG, LUCA",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg3_pct": 0.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 6.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -11.7,
+    "pts": 0.0,
+    "reb": 5.8,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.1,
+    "pir": -0.7,
+    "pts": 0.0,
+    "reb": 0.3,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "NINERS Chemnitz",
+   "team_id": "NIN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "NINERS Chemnitz",
+ "team_id": "NIN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 286268,
+  "low": 198932,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 242600
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 286268,
+   "low": 198932,
+   "model_version": "1.0",
+   "value_eur": 242600
+  }
+ ]
+}

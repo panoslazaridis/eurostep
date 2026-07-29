@@ -1,0 +1,60 @@
+{
+ "birth_date": "1985-07-17",
+ "country": "United States of America",
+ "height_cm": 211,
+ "id": "002501",
+ "movements": [],
+ "name": "JOHNSON, CHRIS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 48.4,
+   "fg3_pct": 12.5,
+   "ft_pct": 100.0,
+   "games": 13,
+   "games_started": 2,
+   "label": "2017-18",
+   "minutes": 132.4,
+   "per36": {
+    "ast": 1.4,
+    "blk": 1.4,
+    "pir": 10.6,
+    "pts": 10.6,
+    "reb": 9.5,
+    "stl": 1.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 10.2,
+    "pir": 3.0,
+    "pts": 3.0,
+    "reb": 2.7,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 5.0,
+    "blk": 5.0,
+    "pir": 39.0,
+    "pts": 39.0,
+    "reb": 35.0,
+    "stl": 5.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Cedevita Zagreb",
+ "team_id": "CED",
+ "valuation": null,
+ "valuation_history": []
+}

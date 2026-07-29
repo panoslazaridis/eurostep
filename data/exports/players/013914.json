@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-02-12",
+ "country": "United States of America",
+ "height_cm": 191,
+ "id": "013914",
+ "movements": [],
+ "name": "HANDS, JAYLEN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 37.5,
+   "fg3_pct": 26.2,
+   "ft_pct": 80.6,
+   "games": 8,
+   "games_started": 5,
+   "label": "2025-26",
+   "minutes": 180.7,
+   "per36": {
+    "ast": 4.4,
+    "blk": 0.0,
+    "pir": 18.3,
+    "pts": 18.3,
+    "reb": 6.4,
+    "stl": 2.0,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "minutes": 22.6,
+    "pir": 11.5,
+    "pts": 11.5,
+    "reb": 4.0,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panionios Cosmorama Travel Athens",
+   "team_id": "NIO",
+   "totals": {
+    "ast": 22.0,
+    "blk": 0.0,
+    "pir": 92.0,
+    "pts": 92.0,
+    "reb": 32.0,
+    "stl": 10.0,
+    "tov": 12.0
+   }
+  }
+ ],
+ "team": "Panionios Cosmorama Travel Athens",
+ "team_id": "NIO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 725363,
+  "low": 504066,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 614715
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 725363,
+   "low": 504066,
+   "model_version": "1.0",
+   "value_eur": 614715
+  }
+ ]
+}

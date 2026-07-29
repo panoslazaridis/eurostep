@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-01-01",
+ "country": "United States of America",
+ "height_cm": 196,
+ "id": "012594",
+ "movements": [],
+ "name": "STEPHENS, MYLES",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 45.0,
+   "fg3_pct": 30.0,
+   "ft_pct": 50.0,
+   "games": 15,
+   "games_started": 9,
+   "label": "2023-24",
+   "minutes": 246.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.7,
+    "pir": 8.0,
+    "pts": 9.1,
+    "reb": 4.7,
+    "stl": 1.2,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 16.4,
+    "pir": 3.7,
+    "pts": 4.1,
+    "reb": 2.1,
+    "stl": 0.5,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 10.0,
+    "blk": 5.0,
+    "pir": 55.0,
+    "pts": 62.0,
+    "reb": 32.0,
+    "stl": 8.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": null,
+ "valuation_history": []
+}

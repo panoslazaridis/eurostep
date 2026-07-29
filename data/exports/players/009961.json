@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-08-12",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "009961",
+ "movements": [],
+ "name": "KELLY, JAMES",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 40.0,
+   "games": 2,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 60.1,
+   "per36": {
+    "ast": 3.6,
+    "blk": 1.2,
+    "pir": 30.5,
+    "pts": 23.3,
+    "reb": 13.2,
+    "stl": 2.4,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "minutes": 30.1,
+    "pir": 25.5,
+    "pts": 19.5,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 3.5
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Maccabi Rishon LeZion",
+   "team_id": "RIS",
+   "totals": {
+    "ast": 6.0,
+    "blk": 2.0,
+    "pir": 51.0,
+    "pts": 39.0,
+    "reb": 22.0,
+    "stl": 4.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Maccabi Rishon LeZion",
+ "team_id": "RIS",
+ "valuation": null,
+ "valuation_history": []
+}

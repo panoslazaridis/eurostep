@@ -7,9 +7,68 @@
  "name": "KEITA, SAYON",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
- "valuation": null,
- "valuation_history": []
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 58.3,
+   "ft_pct": 50.0,
+   "games": 6,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 51.6,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.7,
+    "pir": 10.5,
+    "pts": 10.5,
+    "reb": 6.3,
+    "stl": 2.1,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.2,
+    "minutes": 8.6,
+    "pir": 2.5,
+    "pts": 2.5,
+    "reb": 1.5,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 15.0,
+    "pts": 15.0,
+    "reb": 9.0,
+    "stl": 3.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "FC Barcelona",
+ "team_id": "BAR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 564857,
+  "low": 392528,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 478693
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 564857,
+   "low": 392528,
+   "model_version": "1.0",
+   "value_eur": 478693
+  }
+ ]
 }

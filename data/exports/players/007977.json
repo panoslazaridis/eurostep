@@ -1,0 +1,103 @@
+{
+ "birth_date": "1993-04-05",
+ "country": "Serbia",
+ "height_cm": 204,
+ "id": "007977",
+ "movements": [],
+ "name": "GAVRILOVIC, STRAHINJA",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.8,
+   "fg3_pct": 0.0,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 3,
+   "label": "2017-18",
+   "minutes": 122.8,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.3,
+    "pir": 8.8,
+    "pts": 11.7,
+    "reb": 5.6,
+    "stl": 0.9,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 15.4,
+    "pir": 3.8,
+    "pts": 5.0,
+    "reb": 2.4,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 30.0,
+    "pts": 40.0,
+    "reb": 19.0,
+    "stl": 3.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.5,
+   "ft_pct": 0.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 42.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 11.9,
+    "pts": 13.6,
+    "reb": 7.7,
+    "stl": 1.7,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 8.4,
+    "pir": 2.8,
+    "pts": 3.2,
+    "reb": 1.8,
+    "stl": 0.4,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 14.0,
+    "pts": 16.0,
+    "reb": 9.0,
+    "stl": 2.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Partizan NIS Belgrade",
+ "team_id": "PAR",
+ "valuation": null,
+ "valuation_history": []
+}

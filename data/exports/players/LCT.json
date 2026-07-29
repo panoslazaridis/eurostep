@@ -1,0 +1,104 @@
+{
+ "birth_date": "1989-01-03",
+ "country": "Lithuania",
+ "height_cm": 194,
+ "id": "LCT",
+ "movements": [],
+ "name": "JUSKEVICIUS, ADAS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.3,
+   "fg3_pct": 41.9,
+   "ft_pct": 76.0,
+   "games": 13,
+   "games_started": 10,
+   "label": "2017-18",
+   "minutes": 355.0,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.2,
+    "pir": 15.5,
+    "pts": 15.4,
+    "reb": 4.4,
+    "stl": 0.6,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.2,
+    "minutes": 27.3,
+    "pir": 11.8,
+    "pts": 11.7,
+    "reb": 3.3,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": null,
+   "team_id": "LKB;GAL",
+   "totals": {
+    "ast": 41.0,
+    "blk": 2.0,
+    "pir": 153.0,
+    "pts": 152.0,
+    "reb": 43.0,
+    "stl": 6.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 39.4,
+   "ft_pct": 80.8,
+   "games": 11,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 139.7,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.3,
+    "pir": 16.0,
+    "pts": 18.0,
+    "reb": 3.1,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.1,
+    "minutes": 12.7,
+    "pir": 5.6,
+    "pts": 6.4,
+    "reb": 1.1,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Wolves Twinsbet Vilnius",
+   "team_id": "WOL",
+   "totals": {
+    "ast": 19.0,
+    "blk": 1.0,
+    "pir": 62.0,
+    "pts": 70.0,
+    "reb": 12.0,
+    "stl": 3.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Wolves Twinsbet Vilnius",
+ "team_id": "WOL",
+ "valuation": null,
+ "valuation_history": []
+}

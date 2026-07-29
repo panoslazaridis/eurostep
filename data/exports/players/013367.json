@@ -40,7 +40,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Baskonia Vitoria-Gasteiz",
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
     "ast": 160.0,
@@ -51,10 +51,69 @@
     "stl": 28.0,
     "tov": 66.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.4,
+   "fg3_pct": 28.1,
+   "ft_pct": 86.1,
+   "games": 27,
+   "games_started": 22,
+   "label": "2025-26",
+   "minutes": 644.5,
+   "per36": {
+    "ast": 6.7,
+    "blk": 0.4,
+    "pir": 21.9,
+    "pts": 16.4,
+    "reb": 4.2,
+    "stl": 1.2,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 4.4,
+    "blk": 0.3,
+    "minutes": 23.9,
+    "pir": 14.5,
+    "pts": 10.9,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 120.0,
+    "blk": 8.0,
+    "pir": 392.0,
+    "pts": 293.0,
+    "reb": 75.0,
+    "stl": 21.0,
+    "tov": 37.0
+   }
   }
  ],
- "team": "Baskonia Vitoria-Gasteiz",
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 2675759,
+  "low": 1859426,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2267593
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 2675759,
+   "low": 1859426,
+   "model_version": "1.0",
+   "value_eur": 2267593
+  }
+ ]
 }

@@ -10,6 +10,49 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 25.0,
+   "games": 9,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 78.0,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 7.4,
+    "pts": 3.2,
+    "reb": 4.6,
+    "stl": 2.8,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "minutes": 8.7,
+    "pir": 1.8,
+    "pts": 0.8,
+    "reb": 1.1,
+    "stl": 0.7,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Aris Thessaloniki Betsson",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 16.0,
+    "pts": 7.0,
+    "reb": 10.0,
+    "stl": 6.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 0.0,
    "fg3_pct": 50.0,
    "ft_pct": 75.0,
@@ -40,7 +83,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Midea Thessaloniki",
+   "team": "Aris Thessaloniki Betsson",
    "team_id": "ARI",
    "totals": {
     "ast": 11.0,
@@ -53,7 +96,7 @@
    }
   }
  ],
- "team": "Aris Midea Thessaloniki",
+ "team": "Aris Thessaloniki Betsson",
  "team_id": "ARI",
  "valuation": null,
  "valuation_history": []

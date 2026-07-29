@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-11-03",
+ "country": "United States of America",
+ "height_cm": 198,
+ "id": "012012",
+ "movements": [],
+ "name": "CLARK JR., MARVIN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 42.5,
+   "ft_pct": 91.7,
+   "games": 9,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 167.5,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.4,
+    "pir": 12.0,
+    "pts": 17.6,
+    "reb": 5.2,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 18.6,
+    "pir": 6.2,
+    "pts": 9.1,
+    "reb": 2.7,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "totals": {
+    "ast": 7.0,
+    "blk": 2.0,
+    "pir": 56.0,
+    "pts": 82.0,
+    "reb": 24.0,
+    "stl": 3.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Veolia Towers Hamburg",
+ "team_id": "HAM",
+ "valuation": null,
+ "valuation_history": []
+}

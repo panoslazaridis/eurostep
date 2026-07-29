@@ -7,9 +7,52 @@
  "name": "YUCEORAL, ALI",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 3.4,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -42.4,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 10.6
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 3.4,
+    "pir": -4.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -4.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Bahcesehir College Istanbul",
+ "team_id": "BAH",
  "valuation": null,
  "valuation_history": []
 }

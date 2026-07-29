@@ -1,0 +1,60 @@
+{
+ "birth_date": "1983-12-23",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "000357",
+ "movements": [],
+ "name": "SCHILB, BLAKE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 59.4,
+   "fg3_pct": 31.0,
+   "ft_pct": 87.0,
+   "games": 27,
+   "games_started": 19,
+   "label": "2016-17",
+   "minutes": 689.9,
+   "per36": {
+    "ast": 5.6,
+    "blk": 0.2,
+    "pir": 16.9,
+    "pts": 13.0,
+    "reb": 5.4,
+    "stl": 1.0,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.1,
+    "minutes": 25.6,
+    "pir": 12.0,
+    "pts": 9.3,
+    "reb": 3.9,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Galatasaray Doga Sigorta Istanbul",
+   "team_id": "GAL",
+   "totals": {
+    "ast": 107.0,
+    "blk": 3.0,
+    "pir": 323.0,
+    "pts": 250.0,
+    "reb": 104.0,
+    "stl": 19.0,
+    "tov": 42.0
+   }
+  }
+ ],
+ "team": "Galatasaray Doga Sigorta Istanbul",
+ "team_id": "GAL",
+ "valuation": null,
+ "valuation_history": []
+}

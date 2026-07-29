@@ -1,0 +1,74 @@
+{
+ "birth_date": "2000-04-10",
+ "country": "United States of America",
+ "height_cm": 192,
+ "id": "014224",
+ "movements": [],
+ "name": "HAWKINS , NIGEL",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 0.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 41.0,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "pir": -3.5,
+    "pts": 3.5,
+    "reb": 5.3,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 8.2,
+    "pir": -0.8,
+    "pts": 0.8,
+    "reb": 1.2,
+    "stl": 0.2,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "London Lions",
+   "team_id": "LLI",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": -4.0,
+    "pts": 4.0,
+    "reb": 6.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "London Lions",
+ "team_id": "LLI",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 242177,
+  "low": 168292,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 205235
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 242177,
+   "low": 168292,
+   "model_version": "1.0",
+   "value_eur": 205235
+  }
+ ]
+}

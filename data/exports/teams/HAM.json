@@ -4,12 +4,27 @@
  "name": "Veolia Towers Hamburg",
  "roster": [
   {
+   "birth_date": "1990-02-20",
+   "country": "Germany",
+   "id": "001990",
+   "name": "WOHLFARTH-BOTTERMANN, JONAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "1994-11-16",
    "country": "Germany",
    "id": "003242",
    "name": "OGBE, KENNETH",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 227374,
+    "low": 158005,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 192690
+   }
   },
   {
    "birth_date": "1996-02-11",
@@ -17,7 +32,14 @@
    "id": "005478",
    "name": "WIMBERG, NIKLAS",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 270202,
+    "low": 187767,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 228985
+   }
   },
   {
    "birth_date": "1997-01-27",
@@ -25,7 +47,14 @@
    "id": "006006",
    "name": "TURUDIC, BENEDIKT",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 259789,
+    "low": 180532,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 220161
+   }
   },
   {
    "birth_date": "1992-02-27",
@@ -36,10 +65,57 @@
    "valuation": null
   },
   {
+   "birth_date": "2000-03-21",
+   "country": "Germany",
+   "id": "006996",
+   "name": "DRESCHER, HENDRIK",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-09-15",
+   "country": "Germany",
+   "id": "007955",
+   "name": "PHILIPPS, CHRISTOPH",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-06-12",
+   "country": "United States of America",
+   "id": "008002",
+   "name": "MCCALLUM, RAY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-10-17",
+   "country": "Germany",
+   "id": "008042",
+   "name": "EDIGIN, EDDY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "2002-09-10",
    "country": "Hungary",
    "id": "008103",
    "name": "MARONKA, ZSOMBOR",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 261819,
+    "low": 181942,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 221881
+   }
+  },
+  {
+   "birth_date": "1993-03-24",
+   "country": "United States of America",
+   "id": "009663",
+   "name": "HINRICHS, SETH",
    "position": "Forward",
    "valuation": null
   },
@@ -52,10 +128,214 @@
    "valuation": null
   },
   {
+   "birth_date": "1997-11-06",
+   "country": "Poland",
+   "id": "011168",
+   "name": "DZIEWA, ALEKSANDER",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-09-28",
+   "country": "United States of America",
+   "id": "011185",
+   "name": "BROWN, ZACHARY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-03-12",
+   "country": "Germany",
+   "id": "011186",
+   "name": "DI LEO, MAXIMILIAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-08-08",
+   "country": "Germany",
+   "id": "011187",
+   "name": "MEISNER, LUKAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-09-11",
+   "country": "United States of America",
+   "id": "011240",
+   "name": "BROWN, JAYLON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1998-07-22",
    "country": "Germany",
    "id": "011256",
    "name": "RICH, OSARO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 320276,
+    "low": 222565,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 271421
+   }
+  },
+  {
+   "birth_date": "1997-10-19",
+   "country": "United States of America",
+   "id": "011260",
+   "name": "WALKER, JORDAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-05-05",
+   "country": "United States of America",
+   "id": "011401",
+   "name": "BLUIETT, TREVON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-08-30",
+   "country": "France",
+   "id": "011579",
+   "name": "PERRIN, ZACHARIE",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2422647,
+    "low": 1683534,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2053091
+   }
+  },
+  {
+   "birth_date": "1997-06-21",
+   "country": "Switzerland",
+   "id": "011937",
+   "name": "POLITE, ANTHONY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-09-15",
+   "country": "United States of America",
+   "id": "011989",
+   "name": "TOKOTO, JP",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 147752,
+    "low": 102675,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 125214
+   }
+  },
+  {
+   "birth_date": "1994-01-24",
+   "country": "United States of America",
+   "id": "012009",
+   "name": "WOODARD, JAMES",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-03-17",
+   "country": "Germany",
+   "id": "012011",
+   "name": "ALEGBE-ISSIFOU, AL-FAYED",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-11-03",
+   "country": "United States of America",
+   "id": "012012",
+   "name": "CLARK JR., MARVIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-01-13",
+   "country": "United States of America",
+   "id": "012013",
+   "name": "CHILDS, YOELI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-04-08",
+   "country": "Czech Republic",
+   "id": "012033",
+   "name": "KOZAK, MICHAL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2006-08-31",
+   "country": "Germany",
+   "id": "012271",
+   "name": "MUELLER, JANNE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 132266,
+    "low": 91913,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 112090
+   }
+  },
+  {
+   "birth_date": "1998-02-05",
+   "country": "United States of America",
+   "id": "012578",
+   "name": "GOMEZ, TERRELL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-02-15",
+   "country": "United States of America",
+   "id": "012579",
+   "name": "HUGHES, MARK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-12-08",
+   "country": "United States of America",
+   "id": "012580",
+   "name": "CHRISTMAS, WILLIAM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-01-22",
+   "country": "United States of America",
+   "id": "012581",
+   "name": "KING, VINCENT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-09-30",
+   "country": "United States of America",
+   "id": "012582",
+   "name": "DURHAM, ALJAMI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-11-01",
+   "country": "Germany",
+   "id": "012648",
+   "name": "BRAUNER, NICO",
    "position": "Guard",
    "valuation": null
   },
@@ -68,11 +348,27 @@
    "valuation": null
   },
   {
+   "birth_date": "2002-09-06",
+   "country": "Germany",
+   "id": "012694",
+   "name": "KRAUSE, NIKLAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1999-02-14",
    "country": "United States of America",
    "id": "012695",
    "name": "REECE, CAMRON",
    "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2006-07-24",
+   "country": "Germany",
+   "id": "012696",
+   "name": "BOM, NOE",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -97,7 +393,14 @@
    "id": "013310",
    "name": "GREY, JARED",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 80227,
+    "low": 55750,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 67989
+   }
   },
   {
    "birth_date": "2000-01-17",
@@ -138,11 +441,135 @@
    "name": "GIESSMANN, FABIAN",
    "position": "Forward",
    "valuation": null
+  },
+  {
+   "birth_date": "2003-05-06",
+   "country": "United States of America",
+   "id": "013931",
+   "name": "STEWART, CARLOS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 358080,
+    "low": 248835,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 303458
+   }
+  },
+  {
+   "birth_date": "1999-05-13",
+   "country": "United States of America",
+   "id": "013932",
+   "name": "THORPE, LEONARD",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1170332,
+    "low": 813281,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 991807
+   }
+  },
+  {
+   "birth_date": "1998-02-19",
+   "country": "United States of America",
+   "id": "013933",
+   "name": "EDLER DAVIS, JUSTIN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 322099,
+    "low": 223832,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 272966
+   }
+  },
+  {
+   "birth_date": "2000-02-03",
+   "country": "United States of America",
+   "id": "013934",
+   "name": "REED, ERIC",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 415238,
+    "low": 288555,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 351897
+   }
+  },
+  {
+   "birth_date": "2006-04-25",
+   "country": "Germany",
+   "id": "014019",
+   "name": "MARTIN, NELSON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 269608,
+    "low": 187355,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 228482
+   }
+  },
+  {
+   "birth_date": "1992-02-18",
+   "country": "Germany",
+   "id": "014165",
+   "name": "BREUNIG, MARTIN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 303827,
+    "low": 211134,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 257481
+   }
+  },
+  {
+   "birth_date": "1998-06-18",
+   "country": "United States of America",
+   "id": "014172",
+   "name": "DANIELS IV, DEVON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1845554,
+    "low": 1282503,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1564029
+   }
+  },
+  {
+   "birth_date": "2000-07-17",
+   "country": "United States of America",
+   "id": "014194",
+   "name": "WILLIAMS, ROSS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 969268,
+    "low": 673559,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 821414
+   }
   }
  ],
  "roster_source": "latest_season_stats",
  "season_ids": [
-  "U2024"
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025"
  ],
  "short_code": "Hamburg"
 }

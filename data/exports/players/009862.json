@@ -6,8 +6,228 @@
  "movements": [],
  "name": "PUNTER, KEVIN",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 44.2,
+   "fg3_pct": 35.2,
+   "ft_pct": 83.6,
+   "games": 23,
+   "games_started": 3,
+   "label": "2019-20",
+   "minutes": 467.0,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.2,
+    "pir": 14.9,
+    "pts": 20.5,
+    "reb": 2.6,
+    "stl": 0.9,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.1,
+    "minutes": 20.3,
+    "pir": 8.4,
+    "pts": 11.6,
+    "reb": 1.5,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": null,
+   "team_id": "OLY;RED",
+   "totals": {
+    "ast": 27.0,
+    "blk": 2.0,
+    "pir": 193.0,
+    "pts": 266.0,
+    "reb": 34.0,
+    "stl": 12.0,
+    "tov": 17.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.7,
+   "fg3_pct": 39.2,
+   "ft_pct": 89.4,
+   "games": 36,
+   "games_started": 33,
+   "label": "2020-21",
+   "minutes": 889.4,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.1,
+    "pir": 16.9,
+    "pts": 20.8,
+    "reb": 2.4,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.1,
+    "minutes": 24.7,
+    "pir": 11.6,
+    "pts": 14.3,
+    "reb": 1.6,
+    "stl": 0.8,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 50.0,
+    "blk": 2.0,
+    "pir": 418.0,
+    "pts": 515.0,
+    "reb": 59.0,
+    "stl": 29.0,
+    "tov": 40.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.8,
+   "fg3_pct": 28.9,
+   "ft_pct": 87.5,
+   "games": 17,
+   "games_started": 15,
+   "label": "2021-22",
+   "minutes": 460.3,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.2,
+    "pir": 21.9,
+    "pts": 21.5,
+    "reb": 3.7,
+    "stl": 1.3,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.1,
+    "minutes": 27.1,
+    "pir": 16.5,
+    "pts": 16.2,
+    "reb": 2.8,
+    "stl": 1.0,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 35.0,
+    "blk": 2.0,
+    "pir": 280.0,
+    "pts": 275.0,
+    "reb": 47.0,
+    "stl": 17.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.1,
+   "fg3_pct": 44.3,
+   "ft_pct": 91.7,
+   "games": 37,
+   "games_started": 24,
+   "label": "2022-23",
+   "minutes": 1032.3,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.1,
+    "pir": 19.3,
+    "pts": 20.7,
+    "reb": 2.7,
+    "stl": 1.3,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.1,
+    "minutes": 27.9,
+    "pir": 15.0,
+    "pts": 16.1,
+    "reb": 2.1,
+    "stl": 1.0,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 93.0,
+    "blk": 4.0,
+    "pir": 554.0,
+    "pts": 595.0,
+    "reb": 77.0,
+    "stl": 38.0,
+    "tov": 47.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.1,
+   "fg3_pct": 35.0,
+   "ft_pct": 90.2,
+   "games": 28,
+   "games_started": 24,
+   "label": "2023-24",
+   "minutes": 815.5,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.3,
+    "pir": 17.5,
+    "pts": 18.5,
+    "reb": 3.2,
+    "stl": 1.4,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.2,
+    "minutes": 29.1,
+    "pir": 14.2,
+    "pts": 15.0,
+    "reb": 2.6,
+    "stl": 1.1,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 72.0,
+    "blk": 6.0,
+    "pir": 397.0,
+    "pts": 419.0,
+    "reb": 73.0,
+    "stl": 32.0,
+    "tov": 63.0
+   }
+  },
   {
    "competition": "E",
    "fg2_pct": 53.9,
@@ -51,10 +271,69 @@
     "stl": 47.0,
     "tov": 60.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.1,
+   "fg3_pct": 41.4,
+   "ft_pct": 86.6,
+   "games": 39,
+   "games_started": 39,
+   "label": "2025-26",
+   "minutes": 1059.8,
+   "per36": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "pir": 17.6,
+    "pts": 19.6,
+    "reb": 2.4,
+    "stl": 1.3,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "minutes": 27.2,
+    "pir": 13.3,
+    "pts": 14.8,
+    "reb": 1.8,
+    "stl": 1.0,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 100.0,
+    "blk": 1.0,
+    "pir": 517.0,
+    "pts": 577.0,
+    "reb": 70.0,
+    "stl": 39.0,
+    "tov": 66.0
+   }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1827404,
+  "low": 1269891,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1548648
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1827404,
+   "low": 1269891,
+   "model_version": "1.0",
+   "value_eur": 1548648
+  }
+ ]
 }

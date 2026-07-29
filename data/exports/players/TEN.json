@@ -1,0 +1,117 @@
+{
+ "birth_date": "1988-02-23",
+ "country": "Greece",
+ "height_cm": 206,
+ "id": "TEN",
+ "movements": [],
+ "name": "TSAIRELIS, MICHALIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 81.2,
+   "games": 16,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 198.5,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.4,
+    "pir": 12.0,
+    "pts": 13.8,
+    "reb": 4.2,
+    "stl": 1.8,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 12.4,
+    "pir": 4.1,
+    "pts": 4.8,
+    "reb": 1.4,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Promitheas Patras",
+   "team_id": "PAT",
+   "totals": {
+    "ast": 5.0,
+    "blk": 2.0,
+    "pir": 66.0,
+    "pts": 76.0,
+    "reb": 23.0,
+    "stl": 10.0,
+    "tov": 18.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 3.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -11.7,
+    "pts": 0.0,
+    "reb": 11.7,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.5,
+    "pir": -0.5,
+    "pts": 0.0,
+    "reb": 0.5,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Aris Thessaloniki Betsson",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Aris Thessaloniki Betsson",
+ "team_id": "ARI",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 73981,
+  "low": 51410,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 62696
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 73981,
+   "low": 51410,
+   "model_version": "1.0",
+   "value_eur": 62696
+  }
+ ]
+}

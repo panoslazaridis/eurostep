@@ -9,6 +9,50 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 67.0,
+   "fg3_pct": 36.2,
+   "ft_pct": 86.8,
+   "games": 23,
+   "games_started": 23,
+   "label": "2023-24",
+   "minutes": 574.0,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.3,
+    "pir": 18.3,
+    "pts": 15.9,
+    "reb": 5.9,
+    "stl": 1.7,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.2,
+    "minutes": 25.0,
+    "pir": 12.7,
+    "pts": 11.0,
+    "reb": 4.1,
+    "stl": 1.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 30.0,
+    "blk": 5.0,
+    "pir": 292.0,
+    "pts": 253.0,
+    "reb": 94.0,
+    "stl": 27.0,
+    "tov": 19.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 58.9,
    "fg3_pct": 33.2,
@@ -51,10 +95,69 @@
     "stl": 36.0,
     "tov": 38.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.7,
+   "fg3_pct": 26.4,
+   "ft_pct": 68.4,
+   "games": 35,
+   "games_started": 14,
+   "label": "2025-26",
+   "minutes": 668.1,
+   "per36": {
+    "ast": 4.4,
+    "blk": 0.3,
+    "pir": 14.7,
+    "pts": 13.3,
+    "reb": 5.4,
+    "stl": 1.0,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.1,
+    "minutes": 19.1,
+    "pir": 7.8,
+    "pts": 7.1,
+    "reb": 2.9,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 82.0,
+    "blk": 5.0,
+    "pir": 272.0,
+    "pts": 247.0,
+    "reb": 101.0,
+    "stl": 19.0,
+    "tov": 39.0
+   }
   }
  ],
- "team": "Paris Basketball",
- "team_id": "PRS",
- "valuation": null,
- "valuation_history": []
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1346828,
+  "low": 935931,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1141380
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1346828,
+   "low": 935931,
+   "model_version": "1.0",
+   "value_eur": 1141380
+  }
+ ]
 }

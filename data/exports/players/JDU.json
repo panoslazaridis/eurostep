@@ -1,0 +1,103 @@
+{
+ "birth_date": "1988-01-05",
+ "country": "Serbia",
+ "height_cm": 213,
+ "id": "JDU",
+ "movements": [],
+ "name": "RADULJICA, MIROSLAV",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 52.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 80.6,
+   "games": 29,
+   "games_started": 23,
+   "label": "2016-17",
+   "minutes": 450.8,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.1,
+    "pir": 18.0,
+    "pts": 18.7,
+    "reb": 7.4,
+    "stl": 1.4,
+    "tov": 4.4
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "minutes": 15.5,
+    "pir": 7.8,
+    "pts": 8.1,
+    "reb": 3.2,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 27.0,
+    "blk": 1.0,
+    "pir": 225.0,
+    "pts": 234.0,
+    "reb": 93.0,
+    "stl": 18.0,
+    "tov": 55.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "ft_pct": 60.0,
+   "games": 3,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 13.5,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -18.7,
+    "pts": 8.0,
+    "reb": 0.0,
+    "stl": 2.7,
+    "tov": 8.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 4.5,
+    "pir": -2.3,
+    "pts": 1.0,
+    "reb": 0.0,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -7.0,
+    "pts": 3.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": null,
+ "valuation_history": []
+}

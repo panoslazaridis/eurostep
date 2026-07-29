@@ -9,15 +9,14 @@
    "id": "001926",
    "name": "SLOUKAS, KOSTAS",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1994-04-26",
-   "country": "Lithuania",
-   "id": "002328",
-   "name": "GRIGONIS, MARIUS",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 994701,
+    "low": 691232,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 842967
+   }
   },
   {
    "birth_date": "1995-09-29",
@@ -25,39 +24,82 @@
    "id": "003842",
    "name": "LESSORT, MATHIAS",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3689409,
+    "low": 2563826,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 3126618
+   }
   },
   {
-   "birth_date": "1995-04-08",
-   "country": "Turkiye",
-   "id": "004088",
-   "name": "OSMAN, CEDI",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1994-03-30",
+   "birth_date": "1996-06-15",
    "country": "Greece",
-   "id": "005161",
-   "name": "PAPAPETROU, IOANNIS",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-06-19",
-   "country": "Turkiye",
-   "id": "005353",
-   "name": "YURTSEVEN, OMER",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-02-03",
-   "country": "Greece",
-   "id": "006544",
-   "name": "MORAITIS, DIMITRIS",
+   "id": "004292",
+   "name": "TOLIOPOULOS, VASSILIS",
    "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 667629,
+    "low": 463946,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 565788
+   }
+  },
+  {
+   "birth_date": "1995-04-01",
+   "country": "Greece",
+   "id": "004451",
+   "name": "KOUZELOGLOU, IOANNIS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 405102,
+    "low": 281511,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 343307
+   }
+  },
+  {
+   "birth_date": "1999-01-02",
+   "country": "Greece",
+   "id": "006586",
+   "name": "KALAITZAKIS, GEORGIOS",
+   "position": "Forward",
    "valuation": null
+  },
+  {
+   "birth_date": "1999-11-08",
+   "country": "Germany",
+   "id": "006760",
+   "name": "BONGA, ISAAC",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2024016,
+    "low": 1406519,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1715268
+   }
+  },
+  {
+   "birth_date": "1999-02-17",
+   "country": "Senegal",
+   "id": "007527",
+   "name": "BADIO, BRANCOU",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1248858,
+    "low": 867851,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1058355
+   }
   },
   {
    "birth_date": "1996-06-11",
@@ -65,15 +107,67 @@
    "id": "007866",
    "name": "MITOGLOU, KONSTANTINOS",
    "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 850607,
+    "low": 591100,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 720854
+   }
+  },
+  {
+   "birth_date": "1992-02-23",
+   "country": "France",
+   "id": "008811",
+   "name": "FALL, MOUSTAPHA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 769276,
+    "low": 534581,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 651929
+   }
+  },
+  {
+   "birth_date": "1994-12-16",
+   "country": "United States of America",
+   "id": "008962",
+   "name": "HAYES-DAVIS, NIGEL",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2621578,
+    "low": 1821775,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2221677
+   }
+  },
+  {
+   "birth_date": "1995-12-17",
+   "country": "France",
+   "id": "010357",
+   "name": "YABUSELE, GUERSCHON",
+   "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1990-08-26",
-   "country": "United States of America",
-   "id": "009622",
-   "name": "BROWN, LORENZO",
-   "position": "Guard",
-   "valuation": null
+   "birth_date": "2001-06-27",
+   "country": "Greece",
+   "id": "011085",
+   "name": "ROGKAVOPOULOS, NIKOLAOS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 739258,
+    "low": 513721,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 626490
+   }
   },
   {
    "birth_date": "1992-10-09",
@@ -81,31 +175,14 @@
    "id": "011204",
    "name": "GRANT, JERIAN",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-01-02",
-   "country": "Greece",
-   "id": "011209",
-   "name": "KALAITZAKIS, PANAGIOTIS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-11-20",
-   "country": "Greece",
-   "id": "011221",
-   "name": "ANTETOKOUNMPO, KOSTAS",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2005-04-20",
-   "country": "Greece",
-   "id": "011442",
-   "name": "SAMODUROV, ALEXANDROS",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 973278,
+    "low": 676345,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 824812
+   }
   },
   {
    "birth_date": "1995-09-28",
@@ -113,7 +190,14 @@
    "id": "012712",
    "name": "HERNANGOMEZ, JUANCHO",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1964636,
+    "low": 1365255,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1664946
+   }
   },
   {
    "birth_date": "1995-08-03",
@@ -121,20 +205,29 @@
    "id": "012774",
    "name": "NUNN, KENDRICK",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1989-11-02",
-   "country": "Germany",
-   "id": "LHK",
-   "name": "PLEISS, TIBOR",
-   "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3189377,
+    "low": 2216346,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2702862
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
  "short_code": "Panathinaikos"
 }

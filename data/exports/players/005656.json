@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 75.0,
+   "fg3_pct": 41.2,
+   "ft_pct": 75.0,
+   "games": 10,
+   "games_started": 3,
+   "label": "2017-18",
+   "minutes": 125.7,
+   "per36": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "pir": 15.5,
+    "pts": 13.7,
+    "reb": 8.6,
+    "stl": 1.7,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 12.6,
+    "pir": 5.4,
+    "pts": 4.8,
+    "reb": 3.0,
+    "stl": 0.6,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 54.0,
+    "pts": 48.0,
+    "reb": 30.0,
+    "stl": 6.0,
+    "tov": 4.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 50.0,
+   "games": 8,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 34.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 2.1,
+    "pir": 12.6,
+    "pts": 7.4,
+    "reb": 7.4,
+    "stl": 0.0,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.2,
+    "minutes": 4.3,
+    "pir": 1.5,
+    "pts": 0.9,
+    "reb": 0.9,
+    "stl": 0.0,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 2.0,
+    "pir": 12.0,
+    "pts": 7.0,
+    "reb": 7.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 73.7,
    "fg3_pct": 23.1,
    "ft_pct": 64.3,
@@ -40,7 +128,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 7.0,
@@ -53,7 +141,7 @@
    }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
+ "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": null,
  "valuation_history": []

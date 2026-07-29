@@ -1,0 +1,64 @@
+{
+ "birth_date": "2008-01-22",
+ "country": "Latvia",
+ "height_cm": 200,
+ "id": "013555",
+ "movements": [],
+ "name": "GRINVALDS, GUNARS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 0.8,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.8,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Real Madrid",
+ "team_id": "MAD",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 402656,
+  "low": 279811,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 341234
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 402656,
+   "low": 279811,
+   "model_version": "1.0",
+   "value_eur": 341234
+  }
+ ]
+}

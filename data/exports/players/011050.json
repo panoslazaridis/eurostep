@@ -9,6 +9,135 @@
  "position": "Center",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 63.2,
+   "ft_pct": 60.0,
+   "games": 17,
+   "games_started": 10,
+   "label": "2021-22",
+   "minutes": 274.7,
+   "per36": {
+    "ast": 1.7,
+    "blk": 2.6,
+    "pir": 22.4,
+    "pts": 14.2,
+    "reb": 12.3,
+    "stl": 1.0,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 1.2,
+    "minutes": 16.2,
+    "pir": 10.1,
+    "pts": 6.4,
+    "reb": 5.5,
+    "stl": 0.5,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 13.0,
+    "blk": 20.0,
+    "pir": 171.0,
+    "pts": 108.0,
+    "reb": 94.0,
+    "stl": 8.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "ft_pct": 0.0,
+   "games": 6,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 27.6,
+   "per36": {
+    "ast": 1.3,
+    "blk": 1.3,
+    "pir": 5.2,
+    "pts": 7.8,
+    "reb": 10.4,
+    "stl": 0.0,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.2,
+    "minutes": 4.6,
+    "pir": 0.7,
+    "pts": 1.0,
+    "reb": 1.3,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 4.0,
+    "pts": 6.0,
+    "reb": 8.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 83.3,
+   "ft_pct": 100.0,
+   "games": 14,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 115.7,
+   "per36": {
+    "ast": 1.2,
+    "blk": 2.5,
+    "pir": 16.8,
+    "pts": 14.3,
+    "reb": 7.5,
+    "stl": 0.9,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.6,
+    "minutes": 8.3,
+    "pir": 3.9,
+    "pts": 3.3,
+    "reb": 1.7,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Partizan NIS Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 4.0,
+    "blk": 8.0,
+    "pir": 54.0,
+    "pts": 46.0,
+    "reb": 24.0,
+    "stl": 3.0,
+    "tov": 9.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 60.0,
    "ft_pct": 80.0,
@@ -39,7 +168,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Partizan Mozzart Bet Belgrade",
+   "team": "Partizan NIS Belgrade",
    "team_id": "PAR",
    "totals": {
     "ast": 5.0,
@@ -50,10 +179,69 @@
     "stl": 7.0,
     "tov": 8.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 65.3,
+   "fg3_pct": 0.0,
+   "ft_pct": 61.8,
+   "games": 21,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 279.7,
+   "per36": {
+    "ast": 1.4,
+    "blk": 3.1,
+    "pir": 18.4,
+    "pts": 14.8,
+    "reb": 8.6,
+    "stl": 0.5,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 1.1,
+    "minutes": 13.3,
+    "pir": 6.8,
+    "pts": 5.5,
+    "reb": 3.2,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 11.0,
+    "blk": 24.0,
+    "pir": 143.0,
+    "pts": 115.0,
+    "reb": 67.0,
+    "stl": 4.0,
+    "tov": 14.0
+   }
   }
  ],
- "team": "Partizan Mozzart Bet Belgrade",
- "team_id": "PAR",
- "valuation": null,
- "valuation_history": []
+ "team": "Bahcesehir College Istanbul",
+ "team_id": "BAH",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 608212,
+  "low": 422655,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 515434
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 608212,
+   "low": 422655,
+   "model_version": "1.0",
+   "value_eur": 515434
+  }
+ ]
 }

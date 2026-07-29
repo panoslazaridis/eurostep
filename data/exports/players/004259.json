@@ -1,0 +1,104 @@
+{
+ "birth_date": "1989-03-29",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "004259",
+ "movements": [],
+ "name": "WILLIAMS, LATAVIOUS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 59.9,
+   "fg3_pct": 0.0,
+   "ft_pct": 72.7,
+   "games": 30,
+   "games_started": 1,
+   "label": "2016-17",
+   "minutes": 519.9,
+   "per36": {
+    "ast": 1.1,
+    "blk": 1.0,
+    "pir": 17.2,
+    "pts": 14.4,
+    "reb": 10.5,
+    "stl": 0.7,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 17.3,
+    "pir": 8.3,
+    "pts": 6.9,
+    "reb": 5.1,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "UNICS Kazan",
+   "team_id": "UNK",
+   "totals": {
+    "ast": 16.0,
+    "blk": 14.0,
+    "pir": 248.0,
+    "pts": 208.0,
+    "reb": 152.0,
+    "stl": 10.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 75.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 31.9,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "pir": 10.2,
+    "pts": 14.7,
+    "reb": 5.7,
+    "stl": 0.0,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 8.0,
+    "pir": 2.2,
+    "pts": 3.2,
+    "reb": 1.2,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 9.0,
+    "pts": 13.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": null,
+ "valuation_history": []
+}

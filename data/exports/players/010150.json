@@ -1,0 +1,59 @@
+{
+ "birth_date": "1986-11-02",
+ "country": "Canada",
+ "height_cm": 193,
+ "id": "010150",
+ "movements": [],
+ "name": "RAUTINS, ANDY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 50.0,
+   "games": 9,
+   "games_started": 2,
+   "label": "2019-20",
+   "minutes": 69.4,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 2.1,
+    "pts": 10.4,
+    "reb": 1.6,
+    "stl": 1.6,
+    "tov": 0.5
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 7.7,
+    "pir": 0.4,
+    "pts": 2.2,
+    "reb": 0.3,
+    "stl": 0.3,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 4.0,
+    "pts": 20.0,
+    "reb": 3.0,
+    "stl": 3.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

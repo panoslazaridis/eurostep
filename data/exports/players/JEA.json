@@ -1,0 +1,104 @@
+{
+ "birth_date": "1989-11-16",
+ "country": "Serbia",
+ "height_cm": 205,
+ "id": "JEA",
+ "movements": [],
+ "name": "MACVAN, MILAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 53.4,
+   "fg3_pct": 37.5,
+   "ft_pct": 79.5,
+   "games": 28,
+   "games_started": 24,
+   "label": "2016-17",
+   "minutes": 626.8,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.1,
+    "pir": 16.1,
+    "pts": 13.4,
+    "reb": 7.1,
+    "stl": 0.7,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "minutes": 22.4,
+    "pir": 10.0,
+    "pts": 8.4,
+    "reb": 4.4,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 40.0,
+    "blk": 1.0,
+    "pir": 281.0,
+    "pts": 234.0,
+    "reb": 124.0,
+    "stl": 12.0,
+    "tov": 31.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 57.9,
+   "fg3_pct": 28.9,
+   "ft_pct": 75.0,
+   "games": 13,
+   "games_started": 13,
+   "label": "2017-18",
+   "minutes": 288.0,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.1,
+    "pir": 22.0,
+    "pts": 18.5,
+    "reb": 7.9,
+    "stl": 1.1,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.1,
+    "minutes": 22.2,
+    "pir": 13.5,
+    "pts": 11.4,
+    "reb": 4.8,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 25.0,
+    "blk": 1.0,
+    "pir": 176.0,
+    "pts": 148.0,
+    "reb": 63.0,
+    "stl": 9.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": null,
+ "valuation_history": []
+}

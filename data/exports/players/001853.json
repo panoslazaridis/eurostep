@@ -1,0 +1,146 @@
+{
+ "birth_date": "1991-03-30",
+ "country": "Latvia",
+ "height_cm": 208,
+ "id": "001853",
+ "movements": [],
+ "name": "MEIERS, MARTINS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "ft_pct": 100.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 37.9,
+   "per36": {
+    "ast": 0.9,
+    "blk": 2.8,
+    "pir": 6.6,
+    "pts": 11.4,
+    "reb": 6.6,
+    "stl": 0.0,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.5,
+    "minutes": 6.3,
+    "pir": 1.2,
+    "pts": 2.0,
+    "reb": 1.2,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "UNICS Kazan",
+   "team_id": "UNK",
+   "totals": {
+    "ast": 1.0,
+    "blk": 3.0,
+    "pir": 7.0,
+    "pts": 12.0,
+    "reb": 7.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 62.2,
+   "ft_pct": 77.8,
+   "games": 8,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 84.6,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.4,
+    "pir": 14.5,
+    "pts": 22.5,
+    "reb": 4.7,
+    "stl": 0.9,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 10.6,
+    "pir": 4.2,
+    "pts": 6.6,
+    "reb": 1.4,
+    "stl": 0.2,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 2.0,
+    "blk": 1.0,
+    "pir": 34.0,
+    "pts": 53.0,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 42.5,
+   "fg3_pct": 0.0,
+   "ft_pct": 43.5,
+   "games": 11,
+   "games_started": 5,
+   "label": "2021-22",
+   "minutes": 148.3,
+   "per36": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 10.2,
+    "pts": 10.7,
+    "reb": 9.2,
+    "stl": 1.2,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 13.5,
+    "pir": 3.8,
+    "pts": 4.0,
+    "reb": 3.5,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 4.0,
+    "blk": 4.0,
+    "pir": 42.0,
+    "pts": 44.0,
+    "reb": 38.0,
+    "stl": 5.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": null,
+ "valuation_history": []
+}

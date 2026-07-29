@@ -1,0 +1,59 @@
+{
+ "birth_date": "1987-08-25",
+ "country": "Ukraine",
+ "height_cm": 213,
+ "id": "000139",
+ "movements": [],
+ "name": "KRAVTSOV, VIACHESLAV",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 78.0,
+   "ft_pct": 61.5,
+   "games": 12,
+   "games_started": 6,
+   "label": "2016-17",
+   "minutes": 168.2,
+   "per36": {
+    "ast": 0.6,
+    "blk": 2.8,
+    "pir": 25.9,
+    "pts": 20.1,
+    "reb": 9.8,
+    "stl": 1.1,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 1.1,
+    "minutes": 14.0,
+    "pir": 10.1,
+    "pts": 7.8,
+    "reb": 3.8,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 3.0,
+    "blk": 13.0,
+    "pir": 121.0,
+    "pts": 94.0,
+    "reb": 46.0,
+    "stl": 5.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": null,
+ "valuation_history": []
+}

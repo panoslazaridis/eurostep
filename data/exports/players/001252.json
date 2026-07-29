@@ -1,0 +1,104 @@
+{
+ "birth_date": "1984-10-24",
+ "country": "Germany",
+ "height_cm": null,
+ "id": "001252",
+ "movements": [],
+ "name": "GAVEL, ANTON",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 41.3,
+   "fg3_pct": 28.9,
+   "ft_pct": 68.3,
+   "games": 17,
+   "games_started": 17,
+   "label": "2016-17",
+   "minutes": 398.4,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.2,
+    "pir": 9.6,
+    "pts": 8.9,
+    "reb": 3.8,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.1,
+    "minutes": 23.4,
+    "pir": 6.2,
+    "pts": 5.8,
+    "reb": 2.5,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 44.0,
+    "blk": 2.0,
+    "pir": 106.0,
+    "pts": 99.0,
+    "reb": 42.0,
+    "stl": 9.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 52.2,
+   "fg3_pct": 35.0,
+   "ft_pct": 61.5,
+   "games": 21,
+   "games_started": 10,
+   "label": "2017-18",
+   "minutes": 314.6,
+   "per36": {
+    "ast": 4.6,
+    "blk": 0.1,
+    "pir": 7.6,
+    "pts": 6.1,
+    "reb": 2.4,
+    "stl": 1.4,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.0,
+    "minutes": 15.0,
+    "pir": 3.1,
+    "pts": 2.5,
+    "reb": 1.0,
+    "stl": 0.6,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 40.0,
+    "blk": 1.0,
+    "pir": 66.0,
+    "pts": 53.0,
+    "reb": 21.0,
+    "stl": 12.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": null,
+ "valuation_history": []
+}

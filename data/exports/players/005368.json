@@ -1,0 +1,104 @@
+{
+ "birth_date": "1997-04-28",
+ "country": "Spain",
+ "height_cm": 200,
+ "id": "005368",
+ "movements": [],
+ "name": "YUSTA, SANTI",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.0,
+   "fg3_pct": 27.3,
+   "ft_pct": 71.4,
+   "games": 16,
+   "games_started": 10,
+   "label": "2017-18",
+   "minutes": 108.0,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.3,
+    "pir": 12.3,
+    "pts": 12.7,
+    "reb": 5.0,
+    "stl": 0.7,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 6.7,
+    "pir": 2.3,
+    "pts": 2.4,
+    "reb": 0.9,
+    "stl": 0.1,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 13.0,
+    "blk": 1.0,
+    "pir": 37.0,
+    "pts": 38.0,
+    "reb": 15.0,
+    "stl": 2.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 42.9,
+   "ft_pct": 62.5,
+   "games": 6,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 46.1,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 10.2,
+    "pts": 17.2,
+    "reb": 3.9,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 7.7,
+    "pir": 2.2,
+    "pts": 3.7,
+    "reb": 0.8,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 13.0,
+    "pts": 22.0,
+    "reb": 5.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Real Madrid",
+ "team_id": "MAD",
+ "valuation": null,
+ "valuation_history": []
+}

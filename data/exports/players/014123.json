@@ -1,0 +1,75 @@
+{
+ "birth_date": "1997-05-10",
+ "country": "United States of America",
+ "height_cm": 191,
+ "id": "014123",
+ "movements": [],
+ "name": "DOWTIN JR, JEFFREY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 43.1,
+   "fg3_pct": 40.0,
+   "ft_pct": 71.4,
+   "games": 19,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 325.8,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.1,
+    "pir": 14.6,
+    "pts": 16.9,
+    "reb": 2.2,
+    "stl": 1.2,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.1,
+    "minutes": 17.1,
+    "pir": 6.9,
+    "pts": 8.1,
+    "reb": 1.1,
+    "stl": 0.6,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 46.0,
+    "blk": 1.0,
+    "pir": 132.0,
+    "pts": 153.0,
+    "reb": 20.0,
+    "stl": 11.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 930747,
+  "low": 646790,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 788769
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 930747,
+   "low": 646790,
+   "model_version": "1.0",
+   "value_eur": 788769
+  }
+ ]
+}

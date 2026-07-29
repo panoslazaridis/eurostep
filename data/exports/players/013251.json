@@ -40,7 +40,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Midea Thessaloniki",
+   "team": "Aris Thessaloniki Betsson",
    "team_id": "ARI",
    "totals": {
     "ast": 19.0,
@@ -51,10 +51,69 @@
     "stl": 11.0,
     "tov": 22.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.2,
+   "fg3_pct": 46.9,
+   "ft_pct": 69.2,
+   "games": 20,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 438.4,
+   "per36": {
+    "ast": 4.5,
+    "blk": 0.2,
+    "pir": 15.5,
+    "pts": 16.4,
+    "reb": 3.9,
+    "stl": 1.8,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.1,
+    "minutes": 21.9,
+    "pir": 9.4,
+    "pts": 10.0,
+    "reb": 2.4,
+    "stl": 1.1,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 55.0,
+    "blk": 3.0,
+    "pir": 189.0,
+    "pts": 200.0,
+    "reb": 48.0,
+    "stl": 22.0,
+    "tov": 37.0
+   }
   }
  ],
- "team": "Aris Midea Thessaloniki",
- "team_id": "ARI",
- "valuation": null,
- "valuation_history": []
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 779073,
+  "low": 541390,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 660232
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 779073,
+   "low": 541390,
+   "model_version": "1.0",
+   "value_eur": 660232
+  }
+ ]
 }

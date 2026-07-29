@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 67.9,
+   "fg3_pct": 15.0,
+   "ft_pct": 72.7,
+   "games": 18,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 347.4,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.6,
+    "pir": 14.7,
+    "pts": 10.5,
+    "reb": 6.4,
+    "stl": 1.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.3,
+    "minutes": 19.3,
+    "pir": 7.9,
+    "pts": 5.6,
+    "reb": 3.4,
+    "stl": 0.6,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 28.0,
+    "blk": 6.0,
+    "pir": 142.0,
+    "pts": 101.0,
+    "reb": 62.0,
+    "stl": 10.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 66.7,
    "fg3_pct": 25.0,
    "ft_pct": 75.9,

@@ -10,6 +10,358 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 55.4,
+   "fg3_pct": 42.6,
+   "ft_pct": 95.9,
+   "games": 28,
+   "games_started": 23,
+   "label": "2016-17",
+   "minutes": 757.4,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.1,
+    "pir": 27.7,
+    "pts": 25.4,
+    "reb": 3.9,
+    "stl": 1.3,
+    "tov": 4.3
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.1,
+    "minutes": 27.1,
+    "pir": 20.8,
+    "pts": 19.1,
+    "reb": 2.9,
+    "stl": 1.0,
+    "tov": 3.2
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 110.0,
+    "blk": 2.0,
+    "pir": 583.0,
+    "pts": 534.0,
+    "reb": 81.0,
+    "stl": 28.0,
+    "tov": 91.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.9,
+   "fg3_pct": 49.2,
+   "ft_pct": 95.0,
+   "games": 32,
+   "games_started": 15,
+   "label": "2017-18",
+   "minutes": 825.1,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.1,
+    "pir": 26.4,
+    "pts": 23.3,
+    "reb": 3.1,
+    "stl": 1.7,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 3.7,
+    "blk": 0.1,
+    "minutes": 25.8,
+    "pir": 18.9,
+    "pts": 16.7,
+    "reb": 2.2,
+    "stl": 1.2,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 119.0,
+    "blk": 3.0,
+    "pir": 606.0,
+    "pts": 533.0,
+    "reb": 72.0,
+    "stl": 40.0,
+    "tov": 74.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.2,
+   "fg3_pct": 43.1,
+   "ft_pct": 94.6,
+   "games": 34,
+   "games_started": 24,
+   "label": "2018-19",
+   "minutes": 823.9,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 24.4,
+    "pts": 21.9,
+    "reb": 3.7,
+    "stl": 1.4,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "minutes": 24.2,
+    "pir": 16.4,
+    "pts": 14.7,
+    "reb": 2.5,
+    "stl": 0.9,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 116.0,
+    "blk": 0.0,
+    "pir": 558.0,
+    "pts": 501.0,
+    "reb": 84.0,
+    "stl": 32.0,
+    "tov": 70.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.5,
+   "fg3_pct": 40.0,
+   "ft_pct": 95.6,
+   "games": 24,
+   "games_started": 17,
+   "label": "2019-20",
+   "minutes": 688.6,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.1,
+    "pir": 20.8,
+    "pts": 20.0,
+    "reb": 3.8,
+    "stl": 0.8,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "minutes": 28.7,
+    "pir": 16.5,
+    "pts": 15.9,
+    "reb": 3.0,
+    "stl": 0.6,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 71.0,
+    "blk": 1.0,
+    "pir": 397.0,
+    "pts": 382.0,
+    "reb": 72.0,
+    "stl": 15.0,
+    "tov": 69.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.5,
+   "fg3_pct": 40.3,
+   "ft_pct": 93.6,
+   "games": 32,
+   "games_started": 31,
+   "label": "2020-21",
+   "minutes": 880.2,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 24.6,
+    "pts": 20.7,
+    "reb": 4.2,
+    "stl": 1.9,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "minutes": 27.5,
+    "pir": 18.8,
+    "pts": 15.8,
+    "reb": 3.2,
+    "stl": 1.4,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 125.0,
+    "blk": 1.0,
+    "pir": 602.0,
+    "pts": 507.0,
+    "reb": 102.0,
+    "stl": 46.0,
+    "tov": 97.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.6,
+   "fg3_pct": 31.6,
+   "ft_pct": 87.1,
+   "games": 21,
+   "games_started": 5,
+   "label": "2021-22",
+   "minutes": 464.4,
+   "per36": {
+    "ast": 6.2,
+    "blk": 0.3,
+    "pir": 23.0,
+    "pts": 19.3,
+    "reb": 3.6,
+    "stl": 2.2,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 3.8,
+    "blk": 0.2,
+    "minutes": 22.1,
+    "pir": 14.1,
+    "pts": 11.9,
+    "reb": 2.2,
+    "stl": 1.3,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 80.0,
+    "blk": 4.0,
+    "pir": 297.0,
+    "pts": 249.0,
+    "reb": 47.0,
+    "stl": 28.0,
+    "tov": 53.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.6,
+   "fg3_pct": 41.1,
+   "ft_pct": 91.7,
+   "games": 29,
+   "games_started": 24,
+   "label": "2022-23",
+   "minutes": 688.0,
+   "per36": {
+    "ast": 5.3,
+    "blk": 0.1,
+    "pir": 23.5,
+    "pts": 20.9,
+    "reb": 3.9,
+    "stl": 1.5,
+    "tov": 4.3
+   },
+   "per_game": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "minutes": 23.7,
+    "pir": 15.5,
+    "pts": 13.8,
+    "reb": 2.6,
+    "stl": 1.0,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 101.0,
+    "blk": 1.0,
+    "pir": 450.0,
+    "pts": 400.0,
+    "reb": 75.0,
+    "stl": 29.0,
+    "tov": 82.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.4,
+   "fg3_pct": 38.0,
+   "ft_pct": 87.7,
+   "games": 21,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 459.4,
+   "per36": {
+    "ast": 6.7,
+    "blk": 0.1,
+    "pir": 22.5,
+    "pts": 20.1,
+    "reb": 3.0,
+    "stl": 1.8,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 4.1,
+    "blk": 0.0,
+    "minutes": 21.9,
+    "pir": 13.7,
+    "pts": 12.2,
+    "reb": 1.8,
+    "stl": 1.1,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 86.0,
+    "blk": 1.0,
+    "pir": 287.0,
+    "pts": 256.0,
+    "reb": 38.0,
+    "stl": 23.0,
+    "tov": 45.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 52.8,
    "fg3_pct": 38.5,
    "ft_pct": 94.8,
@@ -51,10 +403,69 @@
     "stl": 24.0,
     "tov": 75.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.4,
+   "fg3_pct": 43.1,
+   "ft_pct": 97.9,
+   "games": 30,
+   "games_started": 8,
+   "label": "2025-26",
+   "minutes": 564.5,
+   "per36": {
+    "ast": 6.4,
+    "blk": 0.1,
+    "pir": 25.5,
+    "pts": 21.9,
+    "reb": 3.3,
+    "stl": 1.1,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "minutes": 18.8,
+    "pir": 13.3,
+    "pts": 11.5,
+    "reb": 1.7,
+    "stl": 0.6,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": null,
+   "team_id": "ASV;ULK",
+   "totals": {
+    "ast": 101.0,
+    "blk": 1.0,
+    "pir": 400.0,
+    "pts": 344.0,
+    "reb": 51.0,
+    "stl": 17.0,
+    "tov": 61.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
- "valuation": null,
- "valuation_history": []
+ "team": null,
+ "team_id": "ASV;ULK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 735680,
+  "low": 511235,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 623458
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 735680,
+   "low": 511235,
+   "model_version": "1.0",
+   "value_eur": 623458
+  }
+ ]
 }

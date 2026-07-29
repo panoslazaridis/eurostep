@@ -23,7 +23,7 @@
     "games": 18,
     "player": "HARPER, JARED",
     "player_id": "011970",
-    "team": "Hapoel Bank Yahav Jerusalem",
+    "team": "Hapoel Midtown Jerusalem",
     "team_id": "JER",
     "value": 5.7
    },
@@ -71,7 +71,7 @@
     "games": 15,
     "player": "KOVLIAR, OLEKSANDR",
     "player_id": "013247",
-    "team": "7Bet-Lietkabelis Panevezys",
+    "team": "Lietkabelis Panevezys",
     "team_id": "LKB",
     "value": 4.7
    },
@@ -89,7 +89,7 @@
     "games": 18,
     "player": "HARPER, JARED",
     "player_id": "011970",
-    "team": "Hapoel Bank Yahav Jerusalem",
+    "team": "Hapoel Midtown Jerusalem",
     "team_id": "JER",
     "value": 27.2
    },
@@ -171,7 +171,7 @@
     "games": 18,
     "player": "HARPER, JARED",
     "player_id": "011970",
-    "team": "Hapoel Bank Yahav Jerusalem",
+    "team": "Hapoel Midtown Jerusalem",
     "team_id": "JER",
     "value": 22.8
    },
@@ -219,7 +219,7 @@
     "games": 16,
     "player": "CARRINGTON, KHADEEN",
     "player_id": "008912",
-    "team": "Hapoel Bank Yahav Jerusalem",
+    "team": "Hapoel Midtown Jerusalem",
     "team_id": "JER",
     "value": 16.0
    },
@@ -235,7 +235,7 @@
     "games": 17,
     "player": "MATHEWS, JONAH",
     "player_id": "011936",
-    "team": "Besiktas Fibabanka Istanbul",
+    "team": "Besiktas GAIN Istanbul",
     "team_id": "BES",
     "value": 15.4
    },
@@ -277,7 +277,7 @@
     "games": 9,
     "player": "PECARSKI, MARKO",
     "player_id": "005656",
-    "team": "7Bet-Lietkabelis Panevezys",
+    "team": "Lietkabelis Panevezys",
     "team_id": "LKB",
     "value": 6.8
    },
@@ -317,7 +317,7 @@
     "games": 7,
     "player": "WILEY, AUSTIN",
     "player_id": "013278",
-    "team": "Hapoel Bank Yahav Jerusalem",
+    "team": "Hapoel Midtown Jerusalem",
     "team_id": "JER",
     "value": 6.3
    },
@@ -332,6 +332,227 @@
   ]
  },
  "season_id": "U2024",
- "standings": [],
- "standings_round": null
+ "standings": [
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 4,
+   "points_against": 1334,
+   "points_for": 1463,
+   "position": 1,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "wins": 14
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 6,
+   "points_against": 1424,
+   "points_for": 1583,
+   "position": 2,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "wins": 12
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 6,
+   "points_against": 1351,
+   "points_for": 1409,
+   "position": 3,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "wins": 12
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 8,
+   "points_against": 1523,
+   "points_for": 1501,
+   "position": 4,
+   "team": "Wolves Twinsbet Vilnius",
+   "team_id": "WOL",
+   "wins": 10
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 8,
+   "points_against": 1504,
+   "points_for": 1526,
+   "position": 5,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "wins": 10
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 9,
+   "points_against": 1498,
+   "points_for": 1520,
+   "position": 6,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "wins": 9
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 9,
+   "points_against": 1563,
+   "points_for": 1543,
+   "position": 7,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "wins": 9
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 11,
+   "points_against": 1505,
+   "points_for": 1422,
+   "position": 8,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "wins": 7
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 12,
+   "points_against": 1510,
+   "points_for": 1413,
+   "position": 9,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "wins": 6
+  },
+  {
+   "games": 18,
+   "group": "A",
+   "losses": 17,
+   "points_against": 1522,
+   "points_for": 1354,
+   "position": 10,
+   "team": "Trefl Sopot",
+   "team_id": "TSO",
+   "wins": 1
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 2,
+   "points_against": 1460,
+   "points_for": 1726,
+   "position": 1,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "wins": 16
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 7,
+   "points_against": 1398,
+   "points_for": 1512,
+   "position": 2,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "wins": 11
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 8,
+   "points_against": 1470,
+   "points_for": 1437,
+   "position": 3,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "wins": 10
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 8,
+   "points_against": 1471,
+   "points_for": 1476,
+   "position": 4,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "wins": 10
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 8,
+   "points_against": 1566,
+   "points_for": 1602,
+   "position": 5,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "wins": 10
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 8,
+   "points_against": 1484,
+   "points_for": 1465,
+   "position": 6,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "wins": 10
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 9,
+   "points_against": 1497,
+   "points_for": 1560,
+   "position": 7,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "wins": 9
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 12,
+   "points_against": 1562,
+   "points_for": 1400,
+   "position": 8,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "wins": 6
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 13,
+   "points_against": 1560,
+   "points_for": 1470,
+   "position": 9,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "wins": 5
+  },
+  {
+   "games": 18,
+   "group": "B",
+   "losses": 15,
+   "points_against": 1521,
+   "points_for": 1341,
+   "position": 10,
+   "team": "Aris Thessaloniki Betsson",
+   "team_id": "ARI",
+   "wins": 3
+  }
+ ],
+ "standings_round": 18
 }

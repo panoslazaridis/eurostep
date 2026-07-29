@@ -1,0 +1,104 @@
+{
+ "birth_date": "1992-08-09",
+ "country": "Serbia",
+ "height_cm": 201,
+ "id": "007044",
+ "movements": [],
+ "name": "DRENOVAC, DORDE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 45.5,
+   "fg3_pct": 10.0,
+   "ft_pct": 100.0,
+   "games": 4,
+   "games_started": 3,
+   "label": "2016-17",
+   "minutes": 96.2,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.4,
+    "pir": 5.6,
+    "pts": 9.7,
+    "reb": 4.5,
+    "stl": 1.9,
+    "tov": 4.5
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.2,
+    "minutes": 24.1,
+    "pir": 3.8,
+    "pts": 6.5,
+    "reb": 3.0,
+    "stl": 1.2,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "MZT Skopje Aerodrom",
+   "team_id": "SKO",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 15.0,
+    "pts": 26.0,
+    "reb": 12.0,
+    "stl": 5.0,
+    "tov": 12.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.5,
+   "fg3_pct": 14.3,
+   "ft_pct": 58.8,
+   "games": 7,
+   "games_started": 6,
+   "label": "2018-19",
+   "minutes": 133.5,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.0,
+    "pir": 12.1,
+    "pts": 13.5,
+    "reb": 3.2,
+    "stl": 2.2,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 19.1,
+    "pir": 6.4,
+    "pts": 7.1,
+    "reb": 1.7,
+    "stl": 1.1,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Mornar Bar",
+   "team_id": "MBA",
+   "totals": {
+    "ast": 14.0,
+    "blk": 0.0,
+    "pir": 45.0,
+    "pts": 50.0,
+    "reb": 12.0,
+    "stl": 8.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Mornar Bar",
+ "team_id": "MBA",
+ "valuation": null,
+ "valuation_history": []
+}

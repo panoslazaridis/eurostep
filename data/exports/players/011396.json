@@ -1,0 +1,152 @@
+{
+ "birth_date": "2000-10-04",
+ "country": "Greece",
+ "height_cm": 204,
+ "id": "011396",
+ "movements": [],
+ "name": "CHOUGKAZ, NIKOS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 33.3,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 25.1,
+   "per36": {
+    "ast": 2.9,
+    "blk": 2.9,
+    "pir": 4.3,
+    "pts": 5.7,
+    "reb": 7.2,
+    "stl": 0.0,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 6.3,
+    "pir": 0.8,
+    "pts": 1.0,
+    "reb": 1.2,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 2.0,
+    "blk": 2.0,
+    "pir": 3.0,
+    "pts": 4.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 0.9,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.9,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 38.1,
+   "fg3_pct": 21.4,
+   "ft_pct": 83.3,
+   "games": 6,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 129.5,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.6,
+    "pir": 14.5,
+    "pts": 11.1,
+    "reb": 9.5,
+    "stl": 1.4,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.3,
+    "minutes": 21.6,
+    "pir": 8.7,
+    "pts": 6.7,
+    "reb": 5.7,
+    "stl": 0.8,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 5.0,
+    "blk": 2.0,
+    "pir": 52.0,
+    "pts": 40.0,
+    "reb": 34.0,
+    "stl": 5.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 420674,
+  "low": 292333,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 356504
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 420674,
+   "low": 292333,
+   "model_version": "1.0",
+   "value_eur": 356504
+  }
+ ]
+}

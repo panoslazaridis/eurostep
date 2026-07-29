@@ -1,0 +1,60 @@
+{
+ "birth_date": "1984-05-05",
+ "country": "Finland",
+ "height_cm": 198,
+ "id": "001141",
+ "movements": [],
+ "name": "HUFF, SHAWN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 48.1,
+   "fg3_pct": 30.8,
+   "ft_pct": 70.6,
+   "games": 15,
+   "games_started": 7,
+   "label": "2018-19",
+   "minutes": 355.0,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.6,
+    "pir": 9.1,
+    "pts": 8.7,
+    "reb": 5.3,
+    "stl": 0.9,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "minutes": 23.7,
+    "pir": 6.0,
+    "pts": 5.7,
+    "reb": 3.5,
+    "stl": 0.6,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 17.0,
+    "blk": 6.0,
+    "pir": 90.0,
+    "pts": 86.0,
+    "reb": 52.0,
+    "stl": 9.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Skyliners Frankfurt",
+ "team_id": "FRA",
+ "valuation": null,
+ "valuation_history": []
+}

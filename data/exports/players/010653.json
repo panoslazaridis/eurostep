@@ -1,0 +1,59 @@
+{
+ "birth_date": "1999-11-17",
+ "country": "Russian Federation",
+ "height_cm": 203,
+ "id": "010653",
+ "movements": [],
+ "name": "SHARAPOV, VLADISLAV",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 58.3,
+   "ft_pct": 100.0,
+   "games": 10,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 78.3,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "pir": 7.4,
+    "pts": 7.4,
+    "reb": 5.1,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 7.8,
+    "pir": 1.6,
+    "pts": 1.6,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Khimki Moscow Region",
+   "team_id": "KHI",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 16.0,
+    "pts": 16.0,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Khimki Moscow Region",
+ "team_id": "KHI",
+ "valuation": null,
+ "valuation_history": []
+}

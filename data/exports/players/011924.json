@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 46.4,
+   "fg3_pct": 33.8,
+   "ft_pct": 73.8,
+   "games": 10,
+   "games_started": 10,
+   "label": "2022-23",
+   "minutes": 307.2,
+   "per36": {
+    "ast": 5.2,
+    "blk": 0.5,
+    "pir": 20.0,
+    "pts": 21.9,
+    "reb": 4.0,
+    "stl": 1.3,
+    "tov": 4.6
+   },
+   "per_game": {
+    "ast": 4.4,
+    "blk": 0.4,
+    "minutes": 30.7,
+    "pir": 17.1,
+    "pts": 18.7,
+    "reb": 3.4,
+    "stl": 1.1,
+    "tov": 3.9
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 44.0,
+    "blk": 4.0,
+    "pir": 171.0,
+    "pts": 187.0,
+    "reb": 34.0,
+    "stl": 11.0,
+    "tov": 39.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 36.9,
+   "fg3_pct": 15.8,
+   "ft_pct": 72.2,
+   "games": 13,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 248.7,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.6,
+    "pir": 6.9,
+    "pts": 15.2,
+    "reb": 1.7,
+    "stl": 0.7,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.3,
+    "minutes": 19.1,
+    "pir": 3.7,
+    "pts": 8.1,
+    "reb": 0.9,
+    "stl": 0.4,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Besiktas GAIN Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 29.0,
+    "blk": 4.0,
+    "pir": 48.0,
+    "pts": 105.0,
+    "reb": 12.0,
+    "stl": 5.0,
+    "tov": 23.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 49.5,
    "fg3_pct": 34.1,
    "ft_pct": 70.1,
@@ -40,7 +128,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Fibabanka Istanbul",
+   "team": "Besiktas GAIN Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 64.0,
@@ -51,10 +139,69 @@
     "stl": 13.0,
     "tov": 43.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 43.9,
+   "fg3_pct": 48.0,
+   "ft_pct": 77.5,
+   "games": 18,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 389.1,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.3,
+    "pir": 26.7,
+    "pts": 23.9,
+    "reb": 4.0,
+    "stl": 0.9,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 3.6,
+    "blk": 0.2,
+    "minutes": 21.6,
+    "pir": 16.1,
+    "pts": 14.3,
+    "reb": 2.4,
+    "stl": 0.6,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 65.0,
+    "blk": 3.0,
+    "pir": 289.0,
+    "pts": 258.0,
+    "reb": 43.0,
+    "stl": 10.0,
+    "tov": 45.0
+   }
   }
  ],
- "team": "Besiktas Fibabanka Istanbul",
- "team_id": "BES",
- "valuation": null,
- "valuation_history": []
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1178132,
+  "low": 818701,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 998417
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1178132,
+   "low": 818701,
+   "model_version": "1.0",
+   "value_eur": 998417
+  }
+ ]
 }

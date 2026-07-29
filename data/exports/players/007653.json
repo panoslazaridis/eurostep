@@ -1,0 +1,75 @@
+{
+ "birth_date": "2000-07-17",
+ "country": "Turkiye",
+ "height_cm": 198,
+ "id": "007653",
+ "movements": [],
+ "name": "GULTEKIN, YAVUZ",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 80.0,
+   "fg3_pct": 16.7,
+   "ft_pct": 50.0,
+   "games": 9,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 67.5,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "pir": 6.9,
+    "pts": 9.6,
+    "reb": 7.5,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 7.5,
+    "pir": 1.4,
+    "pts": 2.0,
+    "reb": 1.6,
+    "stl": 0.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 13.0,
+    "pts": 18.0,
+    "reb": 14.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 195051,
+  "low": 135544,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 165298
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 195051,
+   "low": 135544,
+   "model_version": "1.0",
+   "value_eur": 165298
+  }
+ ]
+}

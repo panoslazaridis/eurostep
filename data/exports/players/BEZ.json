@@ -1,0 +1,60 @@
+{
+ "birth_date": "1981-04-02",
+ "country": "Greece",
+ "height_cm": 209,
+ "id": "BEZ",
+ "movements": [],
+ "name": "FOTSIS, ANTONIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 53.3,
+   "fg3_pct": 32.3,
+   "ft_pct": 80.0,
+   "games": 24,
+   "games_started": 4,
+   "label": "2016-17",
+   "minutes": 294.1,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.2,
+    "pir": 8.7,
+    "pts": 6.1,
+    "reb": 7.0,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 12.3,
+    "pir": 3.0,
+    "pts": 2.1,
+    "reb": 2.4,
+    "stl": 0.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 5.0,
+    "blk": 2.0,
+    "pir": 71.0,
+    "pts": 50.0,
+    "reb": 57.0,
+    "stl": 3.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

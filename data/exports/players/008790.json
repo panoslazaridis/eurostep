@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 45.5,
+   "fg3_pct": 55.6,
+   "ft_pct": 50.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2018-19",
+   "minutes": 77.6,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "pir": 7.9,
+    "pts": 12.1,
+    "reb": 6.0,
+    "stl": 0.9,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 15.5,
+    "pir": 3.4,
+    "pts": 5.2,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Asseco Arka Gdynia",
+   "team_id": "SOP",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 17.0,
+    "pts": 26.0,
+    "reb": 13.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 56.1,
    "fg3_pct": 0.0,
    "ft_pct": 71.4,

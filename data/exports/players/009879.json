@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 31.2,
+   "fg3_pct": 24.0,
+   "ft_pct": 80.0,
+   "games": 10,
+   "games_started": 4,
+   "label": "2019-20",
+   "minutes": 148.7,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.7,
+    "pir": 0.5,
+    "pts": 7.7,
+    "reb": 2.7,
+    "stl": 1.7,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 14.9,
+    "pir": 0.2,
+    "pts": 3.2,
+    "reb": 1.1,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Maccabi Rishon LeZion",
+   "team_id": "RIS",
+   "totals": {
+    "ast": 7.0,
+    "blk": 3.0,
+    "pir": 2.0,
+    "pts": 32.0,
+    "reb": 11.0,
+    "stl": 7.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 31.8,
    "fg3_pct": 21.1,
    "ft_pct": 33.3,
@@ -40,7 +84,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Hapoel Bank Yahav Jerusalem",
+   "team": "Hapoel Midtown Jerusalem",
    "team_id": "JER",
    "totals": {
     "ast": 12.0,
@@ -53,7 +97,7 @@
    }
   }
  ],
- "team": "Hapoel Bank Yahav Jerusalem",
+ "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
  "valuation": null,
  "valuation_history": []

@@ -1,0 +1,74 @@
+{
+ "birth_date": "1998-01-15",
+ "country": "United States of America",
+ "height_cm": 209,
+ "id": "013849",
+ "movements": [],
+ "name": "GOLDEN, GRANT",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.1,
+   "ft_pct": 69.0,
+   "games": 14,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 233.1,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.5,
+    "pir": 23.6,
+    "pts": 18.5,
+    "reb": 8.7,
+    "stl": 0.9,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.2,
+    "minutes": 16.6,
+    "pir": 10.9,
+    "pts": 8.6,
+    "reb": 4.0,
+    "stl": 0.4,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Kids&Us Manresa ",
+   "team_id": "MAN",
+   "totals": {
+    "ast": 38.0,
+    "blk": 3.0,
+    "pir": 153.0,
+    "pts": 120.0,
+    "reb": 56.0,
+    "stl": 6.0,
+    "tov": 19.0
+   }
+  }
+ ],
+ "team": "Kids&Us Manresa ",
+ "team_id": "MAN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 924291,
+  "low": 642304,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 783298
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 924291,
+   "low": 642304,
+   "model_version": "1.0",
+   "value_eur": 783298
+  }
+ ]
+}

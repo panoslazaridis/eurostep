@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 53.0,
+   "fg3_pct": 48.7,
+   "ft_pct": 82.3,
+   "games": 36,
+   "games_started": 36,
+   "label": "2022-23",
+   "minutes": 880.1,
+   "per36": {
+    "ast": 6.3,
+    "blk": 0.1,
+    "pir": 18.6,
+    "pts": 12.4,
+    "reb": 5.6,
+    "stl": 1.0,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 4.3,
+    "blk": 0.1,
+    "minutes": 24.4,
+    "pir": 12.6,
+    "pts": 8.4,
+    "reb": 3.8,
+    "stl": 0.7,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 154.0,
+    "blk": 3.0,
+    "pir": 454.0,
+    "pts": 304.0,
+    "reb": 138.0,
+    "stl": 25.0,
+    "tov": 65.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.8,
+   "fg3_pct": 36.6,
+   "ft_pct": 72.1,
+   "games": 39,
+   "games_started": 36,
+   "label": "2023-24",
+   "minutes": 976.2,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.2,
+    "pir": 16.3,
+    "pts": 10.1,
+    "reb": 6.2,
+    "stl": 1.5,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.1,
+    "minutes": 25.0,
+    "pir": 11.3,
+    "pts": 7.0,
+    "reb": 4.3,
+    "stl": 1.1,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 157.0,
+    "blk": 5.0,
+    "pir": 442.0,
+    "pts": 273.0,
+    "reb": 169.0,
+    "stl": 41.0,
+    "tov": 53.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 50.0,
    "fg3_pct": 34.7,
    "ft_pct": 67.5,
@@ -51,10 +139,69 @@
     "stl": 37.0,
     "tov": 70.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.4,
+   "fg3_pct": 48.9,
+   "ft_pct": 73.3,
+   "games": 37,
+   "games_started": 34,
+   "label": "2025-26",
+   "minutes": 921.7,
+   "per36": {
+    "ast": 6.2,
+    "blk": 0.2,
+    "pir": 15.8,
+    "pts": 10.1,
+    "reb": 4.8,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 4.3,
+    "blk": 0.1,
+    "minutes": 24.9,
+    "pir": 10.9,
+    "pts": 7.0,
+    "reb": 3.4,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 158.0,
+    "blk": 5.0,
+    "pir": 405.0,
+    "pts": 259.0,
+    "reb": 124.0,
+    "stl": 27.0,
+    "tov": 51.0
+   }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 983767,
+  "low": 683634,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 833701
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 983767,
+   "low": 683634,
+   "model_version": "1.0",
+   "value_eur": 833701
+  }
+ ]
 }

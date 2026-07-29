@@ -1,0 +1,74 @@
+{
+ "birth_date": "2001-02-23",
+ "country": "France",
+ "height_cm": 210,
+ "id": "013901",
+ "movements": [],
+ "name": "MBAYA, YVANN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.5,
+   "ft_pct": 66.7,
+   "games": 15,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 126.1,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 13.4,
+    "pts": 11.4,
+    "reb": 9.1,
+    "stl": 1.7,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 8.4,
+    "pir": 3.1,
+    "pts": 2.7,
+    "reb": 2.1,
+    "stl": 0.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 47.0,
+    "pts": 40.0,
+    "reb": 32.0,
+    "stl": 6.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 302042,
+  "low": 209893,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 255968
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 302042,
+   "low": 209893,
+   "model_version": "1.0",
+   "value_eur": 255968
+  }
+ ]
+}

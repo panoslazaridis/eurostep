@@ -1,0 +1,73 @@
+{
+ "birth_date": "2005-06-07",
+ "country": "Spain",
+ "height_cm": 208,
+ "id": "010105",
+ "movements": [],
+ "name": "ALMANSA, IZAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 9.6,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -7.5,
+    "pts": 7.5,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 3.2,
+    "pir": -0.7,
+    "pts": 0.7,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Real Madrid",
+ "team_id": "MAD",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 483812,
+  "low": 336209,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 410011
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 483812,
+   "low": 336209,
+   "model_version": "1.0",
+   "value_eur": 410011
+  }
+ ]
+}

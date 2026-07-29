@@ -40,7 +40,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "ratiopharm Ulm",
+   "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
     "ast": 61.0,
@@ -51,10 +51,69 @@
     "stl": 24.0,
     "tov": 27.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.8,
+   "fg3_pct": 38.0,
+   "ft_pct": 96.8,
+   "games": 37,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 714.9,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.4,
+    "pir": 14.7,
+    "pts": 15.3,
+    "reb": 4.5,
+    "stl": 1.4,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "minutes": 19.3,
+    "pir": 7.9,
+    "pts": 8.2,
+    "reb": 2.4,
+    "stl": 0.8,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 51.0,
+    "blk": 7.0,
+    "pir": 291.0,
+    "pts": 304.0,
+    "reb": 89.0,
+    "stl": 28.0,
+    "tov": 24.0
+   }
   }
  ],
- "team": "ratiopharm Ulm",
- "team_id": "ULM",
- "valuation": null,
- "valuation_history": []
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1204341,
+  "low": 836914,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1020628
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1204341,
+   "low": 836914,
+   "model_version": "1.0",
+   "value_eur": 1020628
+  }
+ ]
 }

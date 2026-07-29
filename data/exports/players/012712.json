@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 26.4,
+   "ft_pct": 75.6,
+   "games": 31,
+   "games_started": 7,
+   "label": "2023-24",
+   "minutes": 508.5,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.7,
+    "pir": 12.7,
+    "pts": 9.5,
+    "reb": 7.8,
+    "stl": 1.3,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "minutes": 16.4,
+    "pir": 5.8,
+    "pts": 4.3,
+    "reb": 3.5,
+    "stl": 0.6,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 16.0,
+    "blk": 10.0,
+    "pir": 180.0,
+    "pts": 134.0,
+    "reb": 110.0,
+    "stl": 18.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 56.9,
    "fg3_pct": 43.0,
    "ft_pct": 63.1,
@@ -51,10 +95,69 @@
     "stl": 37.0,
     "tov": 26.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 65.5,
+   "fg3_pct": 36.2,
+   "ft_pct": 75.0,
+   "games": 44,
+   "games_started": 26,
+   "label": "2025-26",
+   "minutes": 1076.4,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "pir": 18.1,
+    "pts": 11.7,
+    "reb": 9.5,
+    "stl": 1.1,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 24.5,
+    "pir": 12.3,
+    "pts": 8.0,
+    "reb": 6.5,
+    "stl": 0.8,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 32.0,
+    "blk": 12.0,
+    "pir": 542.0,
+    "pts": 350.0,
+    "reb": 285.0,
+    "stl": 33.0,
+    "tov": 24.0
+   }
   }
  ],
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1964636,
+  "low": 1365255,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1664946
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1964636,
+   "low": 1365255,
+   "model_version": "1.0",
+   "value_eur": 1664946
+  }
+ ]
 }

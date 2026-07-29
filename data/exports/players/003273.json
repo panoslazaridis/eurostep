@@ -1,0 +1,104 @@
+{
+ "birth_date": "1995-11-27",
+ "country": "Serbia",
+ "height_cm": 214,
+ "id": "003273",
+ "movements": [],
+ "name": "RISTIC, DUSAN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 46.4,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 13,
+   "games_started": 1,
+   "label": "2018-19",
+   "minutes": 105.2,
+   "per36": {
+    "ast": 0.3,
+    "blk": 0.7,
+    "pir": 14.7,
+    "pts": 10.6,
+    "reb": 12.3,
+    "stl": 0.7,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.2,
+    "minutes": 8.1,
+    "pir": 3.3,
+    "pts": 2.4,
+    "reb": 2.8,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 1.0,
+    "blk": 2.0,
+    "pir": 43.0,
+    "pts": 31.0,
+    "reb": 36.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 55.3,
+   "fg3_pct": 20.0,
+   "ft_pct": 71.4,
+   "games": 10,
+   "games_started": 6,
+   "label": "2020-21",
+   "minutes": 163.6,
+   "per36": {
+    "ast": 1.8,
+    "blk": 1.5,
+    "pir": 21.1,
+    "pts": 21.4,
+    "reb": 10.1,
+    "stl": 0.2,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.7,
+    "minutes": 16.4,
+    "pir": 9.6,
+    "pts": 9.7,
+    "reb": 4.6,
+    "stl": 0.1,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "totals": {
+    "ast": 8.0,
+    "blk": 7.0,
+    "pir": 96.0,
+    "pts": 97.0,
+    "reb": 46.0,
+    "stl": 1.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Germani Brescia",
+ "team_id": "BRE",
+ "valuation": null,
+ "valuation_history": []
+}

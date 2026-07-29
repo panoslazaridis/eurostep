@@ -51,10 +51,69 @@
     "stl": 2.0,
     "tov": 2.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.3,
+   "fg3_pct": 16.1,
+   "ft_pct": 65.9,
+   "games": 18,
+   "games_started": 14,
+   "label": "2025-26",
+   "minutes": 403.6,
+   "per36": {
+    "ast": 0.4,
+    "blk": 1.0,
+    "pir": 13.0,
+    "pts": 12.3,
+    "reb": 7.5,
+    "stl": 1.4,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.6,
+    "minutes": 22.4,
+    "pir": 8.1,
+    "pts": 7.7,
+    "reb": 4.7,
+    "stl": 0.9,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 5.0,
+    "blk": 11.0,
+    "pir": 146.0,
+    "pts": 138.0,
+    "reb": 84.0,
+    "stl": 16.0,
+    "tov": 21.0
+   }
   }
  ],
- "team": "Dreamland Gran Canaria",
- "team_id": "CAN",
- "valuation": null,
- "valuation_history": []
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 425005,
+  "low": 295342,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 360174
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 425005,
+   "low": 295342,
+   "model_version": "1.0",
+   "value_eur": 360174
+  }
+ ]
 }

@@ -9,6 +9,138 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 48.5,
+   "fg3_pct": 29.7,
+   "ft_pct": 87.5,
+   "games": 7,
+   "games_started": 2,
+   "label": "2019-20",
+   "minutes": 158.2,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 19.6,
+    "reb": 1.6,
+    "stl": 1.4,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "minutes": 22.6,
+    "pir": 9.4,
+    "pts": 12.3,
+    "reb": 1.0,
+    "stl": 0.9,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Unicaja Malaga",
+   "team_id": "MAL",
+   "totals": {
+    "ast": 16.0,
+    "blk": 0.0,
+    "pir": 66.0,
+    "pts": 86.0,
+    "reb": 7.0,
+    "stl": 6.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.5,
+   "fg3_pct": 34.4,
+   "ft_pct": 82.6,
+   "games": 14,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 317.2,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.2,
+    "pir": 18.8,
+    "pts": 20.5,
+    "reb": 3.2,
+    "stl": 1.1,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.1,
+    "minutes": 22.7,
+    "pir": 11.9,
+    "pts": 12.9,
+    "reb": 2.0,
+    "stl": 0.7,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Unicaja Malaga",
+   "team_id": "MAL",
+   "totals": {
+    "ast": 45.0,
+    "blk": 2.0,
+    "pir": 166.0,
+    "pts": 181.0,
+    "reb": 28.0,
+    "stl": 10.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.5,
+   "fg3_pct": 32.0,
+   "ft_pct": 72.7,
+   "games": 32,
+   "games_started": 7,
+   "label": "2023-24",
+   "minutes": 441.2,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.2,
+    "pir": 9.7,
+    "pts": 14.8,
+    "reb": 2.5,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "minutes": 13.8,
+    "pir": 3.7,
+    "pts": 5.7,
+    "reb": 1.0,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 51.0,
+    "blk": 2.0,
+    "pir": 119.0,
+    "pts": 182.0,
+    "reb": 31.0,
+    "stl": 9.0,
+    "tov": 26.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 53.3,
    "fg3_pct": 46.0,
@@ -51,10 +183,69 @@
     "stl": 14.0,
     "tov": 47.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 35.1,
+   "ft_pct": 86.7,
+   "games": 38,
+   "games_started": 1,
+   "label": "2025-26",
+   "minutes": 590.6,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "pir": 13.6,
+    "pts": 20.7,
+    "reb": 2.6,
+    "stl": 1.4,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "minutes": 15.5,
+    "pir": 5.9,
+    "pts": 8.9,
+    "reb": 1.1,
+    "stl": 0.6,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 53.0,
+    "blk": 0.0,
+    "pir": 223.0,
+    "pts": 340.0,
+    "reb": 42.0,
+    "stl": 23.0,
+    "tov": 34.0
+   }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 657352,
+  "low": 456803,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 557078
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 657352,
+   "low": 456803,
+   "model_version": "1.0",
+   "value_eur": 557078
+  }
+ ]
 }

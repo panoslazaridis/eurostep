@@ -9,6 +9,50 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 56.0,
+   "fg3_pct": 30.0,
+   "ft_pct": 63.6,
+   "games": 7,
+   "games_started": 2,
+   "label": "2023-24",
+   "minutes": 126.9,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 12.5,
+    "pts": 15.0,
+    "reb": 5.1,
+    "stl": 1.1,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "minutes": 18.1,
+    "pir": 6.3,
+    "pts": 7.6,
+    "reb": 2.6,
+    "stl": 0.6,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 44.0,
+    "pts": 53.0,
+    "reb": 18.0,
+    "stl": 4.0,
+    "tov": 2.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 56.0,
    "fg3_pct": 40.5,

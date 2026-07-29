@@ -9,6 +9,91 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 2.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -16.6,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.1,
+    "pir": -0.5,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 16.5,
+   "per36": {
+    "ast": 4.4,
+    "blk": 2.2,
+    "pir": -4.4,
+    "pts": 0.0,
+    "reb": 4.4,
+    "stl": 0.0,
+    "tov": 6.5
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 1.0,
+    "minutes": 16.5,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 2.0,
+    "blk": 1.0,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 52.9,
    "fg3_pct": 40.0,
@@ -51,10 +136,69 @@
     "stl": 8.0,
     "tov": 25.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.1,
+   "fg3_pct": 39.6,
+   "ft_pct": 72.2,
+   "games": 31,
+   "games_started": 9,
+   "label": "2025-26",
+   "minutes": 345.7,
+   "per36": {
+    "ast": 7.0,
+    "blk": 0.5,
+    "pir": 15.0,
+    "pts": 13.6,
+    "reb": 4.4,
+    "stl": 1.4,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.2,
+    "minutes": 11.2,
+    "pir": 4.6,
+    "pts": 4.2,
+    "reb": 1.4,
+    "stl": 0.4,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 67.0,
+    "blk": 5.0,
+    "pir": 144.0,
+    "pts": 131.0,
+    "reb": 42.0,
+    "stl": 13.0,
+    "tov": 38.0
+   }
   }
  ],
  "team": "Valencia Basket",
  "team_id": "PAM",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 436542,
+  "low": 303359,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 369951
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 436542,
+   "low": 303359,
+   "model_version": "1.0",
+   "value_eur": 369951
+  }
+ ]
 }

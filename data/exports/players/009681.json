@@ -1,0 +1,104 @@
+{
+ "birth_date": "1995-04-29",
+ "country": "Turkiye",
+ "height_cm": 205,
+ "id": "009681",
+ "movements": [],
+ "name": "KANTER, KEREM",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.5,
+   "fg3_pct": 27.3,
+   "ft_pct": 69.2,
+   "games": 13,
+   "games_started": 2,
+   "label": "2019-20",
+   "minutes": 187.1,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "pir": 18.1,
+    "pts": 17.1,
+    "reb": 9.4,
+    "stl": 0.4,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 14.4,
+    "pir": 7.2,
+    "pts": 6.8,
+    "reb": 3.8,
+    "stl": 0.2,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Joventut Badalona",
+   "team_id": "JOV",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 94.0,
+    "pts": 89.0,
+    "reb": 49.0,
+    "stl": 2.0,
+    "tov": 11.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.4,
+   "fg3_pct": 29.2,
+   "ft_pct": 79.3,
+   "games": 17,
+   "games_started": 11,
+   "label": "2021-22",
+   "minutes": 461.6,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.3,
+    "pir": 20.5,
+    "pts": 15.6,
+    "reb": 11.6,
+    "stl": 0.9,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "minutes": 27.2,
+    "pir": 15.5,
+    "pts": 11.8,
+    "reb": 8.8,
+    "stl": 0.6,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 20.0,
+    "blk": 4.0,
+    "pir": 263.0,
+    "pts": 200.0,
+    "reb": 149.0,
+    "stl": 11.0,
+    "tov": 31.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": null,
+ "valuation_history": []
+}

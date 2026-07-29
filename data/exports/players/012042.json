@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 54.2,
+   "fg3_pct": 50.0,
+   "ft_pct": 66.7,
+   "games": 4,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 79.0,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.4,
+    "pir": 17.3,
+    "pts": 16.9,
+    "reb": 10.9,
+    "stl": 0.5,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.8,
+    "minutes": 19.8,
+    "pir": 9.5,
+    "pts": 9.2,
+    "reb": 6.0,
+    "stl": 0.2,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 2.0,
+    "blk": 3.0,
+    "pir": 38.0,
+    "pts": 37.0,
+    "reb": 24.0,
+    "stl": 1.0,
+    "tov": 9.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 53.0,
    "fg3_pct": 27.0,
    "ft_pct": 76.1,

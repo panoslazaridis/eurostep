@@ -1,0 +1,100 @@
+{
+ "birth_date": "1995-10-17",
+ "country": "Germany",
+ "height_cm": 203,
+ "id": "008042",
+ "movements": [],
+ "name": "EDIGIN, EDDY",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 1.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -31.8,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.1,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.1,
+   "ft_pct": 64.3,
+   "games": 17,
+   "games_started": 12,
+   "label": "2021-22",
+   "minutes": 181.6,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "pir": 12.3,
+    "pts": 10.5,
+    "reb": 10.7,
+    "stl": 1.8,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 10.7,
+    "pir": 3.6,
+    "pts": 3.1,
+    "reb": 3.2,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Veolia Towers Hamburg",
+   "team_id": "HAM",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 62.0,
+    "pts": 53.0,
+    "reb": 54.0,
+    "stl": 9.0,
+    "tov": 12.0
+   }
+  }
+ ],
+ "team": "Veolia Towers Hamburg",
+ "team_id": "HAM",
+ "valuation": null,
+ "valuation_history": []
+}

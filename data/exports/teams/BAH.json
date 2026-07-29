@@ -4,12 +4,42 @@
  "name": "Bahcesehir College Istanbul",
  "roster": [
   {
-   "birth_date": "1995-04-14",
+   "birth_date": "1995-05-20",
    "country": "France",
-   "id": "003840",
-   "name": "BOUTEILLE, AXEL",
-   "position": "Forward",
+   "id": "003960",
+   "name": "INGLIS, DAMIEN",
+   "position": "Center",
    "valuation": null
+  },
+  {
+   "birth_date": "1994-10-25",
+   "country": "Serbia",
+   "id": "003983",
+   "name": "AVRAMOVIC, ALEKSA",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1291790,
+    "low": 897685,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1094738
+   }
+  },
+  {
+   "birth_date": "1995-05-22",
+   "country": "Germany",
+   "id": "004056",
+   "name": "AKPINAR, ISMET",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 163158,
+    "low": 113381,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 138270
+   }
   },
   {
    "birth_date": "1993-08-29",
@@ -17,7 +47,14 @@
    "id": "004172",
    "name": "PONITKA, MATEUSZ",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 457999,
+    "low": 318270,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 388135
+   }
   },
   {
    "birth_date": "1995-05-26",
@@ -25,39 +62,14 @@
    "id": "005275",
    "name": "SIPAHI, KENAN",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-01-05",
-   "country": "Turkiye",
-   "id": "005348",
-   "name": "ARNA, EGEHAN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-07-24",
-   "country": "Turkiye",
-   "id": "005763",
-   "name": "KORKMAZ, FURKAN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2001-05-08",
-   "country": "Turkiye",
-   "id": "008278",
-   "name": "BAS, GOKTUG",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2001-01-01",
-   "country": "Turkiye",
-   "id": "008282",
-   "name": "ILYASOGLU, OMERCAN",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 408322,
+    "low": 283749,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 346036
+   }
   },
   {
    "birth_date": "1994-02-09",
@@ -65,39 +77,37 @@
    "id": "009601",
    "name": "CAVANAUGH, TYLER",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 934785,
+    "low": 649596,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 792191
+   }
   },
   {
-   "birth_date": "1994-11-24",
+   "birth_date": "1995-04-21",
    "country": "United States of America",
-   "id": "011192",
-   "name": "SMITH, JALEEN",
+   "id": "010769",
+   "name": "REED, MARCQUISE",
    "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1999-02-15",
-   "country": "Turkiye",
-   "id": "011201",
-   "name": "HAZER, SEHMUS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-04-14",
-   "country": "United States of America",
-   "id": "011821",
-   "name": "MASSINBURG, CJ",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1995-09-21",
-   "country": "United States of America",
-   "id": "011823",
-   "name": "ODIASE, TAI",
-   "position": "Center",
-   "valuation": null
+   "birth_date": "1997-08-11",
+   "country": "Canada",
+   "id": "011836",
+   "name": "MIKE, ISIAHA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1028273,
+    "low": 714562,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 871418
+   }
   },
   {
    "birth_date": "2002-12-02",
@@ -105,28 +115,60 @@
    "id": "012405",
    "name": "HALTALI, FURKAN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 293881,
+    "low": 204222,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 249052
+   }
   },
   {
-   "birth_date": "1999-10-15",
-   "country": "Montenegro",
-   "id": "012711",
-   "name": "SIMONOVIC, MARKO",
+   "birth_date": "2000-09-16",
+   "country": "United States of America",
+   "id": "012604",
+   "name": "WILLIAMS, TREVION",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2112415,
+    "low": 1467950,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1790183
+   }
+  },
+  {
+   "birth_date": "1998-05-09",
+   "country": "United States of America",
+   "id": "013908",
+   "name": "FLYNN, MALACHI",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2243618,
+    "low": 1559125,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1901372
+   }
   },
   {
    "birth_date": "1991-01-09",
    "country": "Turkiye",
    "id": "LQV",
    "name": "MUTAF, MAXIM",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": null
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "U2020",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
  "short_code": "Bahcesehir"
 }

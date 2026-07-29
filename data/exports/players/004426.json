@@ -1,0 +1,59 @@
+{
+ "birth_date": "1995-04-04",
+ "country": "Russian Federation",
+ "height_cm": 210,
+ "id": "004426",
+ "movements": [],
+ "name": "POPOV, ILYA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 43.5,
+   "ft_pct": 64.5,
+   "games": 14,
+   "games_started": 7,
+   "label": "2016-17",
+   "minutes": 203.6,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.9,
+    "pir": 7.6,
+    "pts": 13.1,
+    "reb": 6.5,
+    "stl": 0.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.4,
+    "minutes": 14.5,
+    "pir": 3.1,
+    "pts": 5.3,
+    "reb": 2.6,
+    "stl": 0.1,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Nizhny Novgorod",
+   "team_id": "NOV",
+   "totals": {
+    "ast": 11.0,
+    "blk": 5.0,
+    "pir": 43.0,
+    "pts": 74.0,
+    "reb": 37.0,
+    "stl": 2.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Nizhny Novgorod",
+ "team_id": "NOV",
+ "valuation": null,
+ "valuation_history": []
+}

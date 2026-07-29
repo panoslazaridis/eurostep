@@ -1,0 +1,118 @@
+{
+ "birth_date": "1991-02-21",
+ "country": "United States of America",
+ "height_cm": 188,
+ "id": "011317",
+ "movements": [],
+ "name": "STARKS , MARKEL",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 16.7,
+   "games": 4,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 36.0,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 3.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 9.0,
+    "pir": -0.5,
+    "pts": 0.8,
+    "reb": 0.5,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 3.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 4.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 36.8,
+   "fg3_pct": 28.3,
+   "ft_pct": 85.7,
+   "games": 14,
+   "games_started": 11,
+   "label": "2025-26",
+   "minutes": 354.1,
+   "per36": {
+    "ast": 6.8,
+    "blk": 0.0,
+    "pir": 7.9,
+    "pts": 10.1,
+    "reb": 2.5,
+    "stl": 0.9,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 4.8,
+    "blk": 0.0,
+    "minutes": 25.3,
+    "pir": 5.6,
+    "pts": 7.1,
+    "reb": 1.8,
+    "stl": 0.6,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Panionios Cosmorama Travel Athens",
+   "team_id": "NIO",
+   "totals": {
+    "ast": 67.0,
+    "blk": 0.0,
+    "pir": 78.0,
+    "pts": 99.0,
+    "reb": 25.0,
+    "stl": 9.0,
+    "tov": 41.0
+   }
+  }
+ ],
+ "team": "Panionios Cosmorama Travel Athens",
+ "team_id": "NIO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 144933,
+  "low": 100716,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 122825
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 144933,
+   "low": 100716,
+   "model_version": "1.0",
+   "value_eur": 122825
+  }
+ ]
+}

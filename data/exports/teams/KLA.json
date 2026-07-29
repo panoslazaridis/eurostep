@@ -1,0 +1,68 @@
+{
+ "id": "KLA",
+ "movements": [],
+ "name": "Neptunas Klaipeda",
+ "roster": [
+  {
+   "birth_date": "1996-06-24",
+   "country": "Lithuania",
+   "id": "005516",
+   "name": "ZEMAITIS, KRISTUPAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-07-07",
+   "country": "Lithuania",
+   "id": "005522",
+   "name": "ECHODAS, MARTYNAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-03-17",
+   "country": "Lithuania",
+   "id": "006154",
+   "name": "BERUCKA, ARNAS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 162202,
+    "low": 112717,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 137460
+   }
+  },
+  {
+   "birth_date": "1998-11-04",
+   "country": "Lithuania",
+   "id": "006856",
+   "name": "TUBUTIS, EINARAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-05-21",
+   "country": "Netherlands",
+   "id": "007830",
+   "name": "FRANKE, YANNICK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-04-08",
+   "country": "Lithuania",
+   "id": "009321",
+   "name": "KREISMONTAS, LUKAS",
+   "position": "Forward",
+   "valuation": null
+  }
+ ],
+ "roster_source": "roster_feed",
+ "season_ids": [
+  "U2025",
+  "U2026"
+ ],
+ "short_code": "Neptunas"
+}

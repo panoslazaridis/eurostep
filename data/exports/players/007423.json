@@ -1,0 +1,118 @@
+{
+ "birth_date": "1998-10-17",
+ "country": "Bulgaria",
+ "height_cm": 205,
+ "id": "007423",
+ "movements": [],
+ "name": "MINCHEV, YORDAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 16.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -13.3,
+    "pts": 0.0,
+    "reb": 4.4,
+    "stl": 0.0,
+    "tov": 6.7
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 8.1,
+    "pir": -3.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -6.0,
+    "pts": 0.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 63.4,
+   "fg3_pct": 27.5,
+   "ft_pct": 75.7,
+   "games": 19,
+   "games_started": 11,
+   "label": "2025-26",
+   "minutes": 470.7,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.4,
+    "pir": 14.8,
+    "pts": 11.5,
+    "reb": 7.0,
+    "stl": 1.7,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.3,
+    "minutes": 24.8,
+    "pir": 10.2,
+    "pts": 7.9,
+    "reb": 4.8,
+    "stl": 1.2,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "NINERS Chemnitz",
+   "team_id": "NIN",
+   "totals": {
+    "ast": 35.0,
+    "blk": 5.0,
+    "pir": 193.0,
+    "pts": 151.0,
+    "reb": 92.0,
+    "stl": 22.0,
+    "tov": 27.0
+   }
+  }
+ ],
+ "team": "NINERS Chemnitz",
+ "team_id": "NIN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 830669,
+  "low": 577244,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 703957
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 830669,
+   "low": 577244,
+   "model_version": "1.0",
+   "value_eur": 703957
+  }
+ ]
+}

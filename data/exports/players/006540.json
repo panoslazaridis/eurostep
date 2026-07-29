@@ -6,8 +6,226 @@
  "movements": [],
  "name": "MUSA, DZANAN",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.6,
+   "fg3_pct": 10.5,
+   "ft_pct": 58.3,
+   "games": 10,
+   "games_started": 1,
+   "label": "2016-17",
+   "minutes": 147.5,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.7,
+    "pir": 10.3,
+    "pts": 11.0,
+    "reb": 5.6,
+    "stl": 2.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 14.7,
+    "pir": 4.2,
+    "pts": 4.5,
+    "reb": 2.3,
+    "stl": 0.8,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 7.0,
+    "blk": 3.0,
+    "pir": 42.0,
+    "pts": 45.0,
+    "reb": 23.0,
+    "stl": 8.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.9,
+   "fg3_pct": 36.4,
+   "ft_pct": 75.6,
+   "games": 16,
+   "games_started": 1,
+   "label": "2017-18",
+   "minutes": 322.6,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "pir": 19.2,
+    "pts": 18.7,
+    "reb": 5.7,
+    "stl": 1.2,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.2,
+    "minutes": 20.2,
+    "pir": 10.8,
+    "pts": 10.5,
+    "reb": 3.2,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 14.0,
+    "blk": 4.0,
+    "pir": 172.0,
+    "pts": 168.0,
+    "reb": 51.0,
+    "stl": 11.0,
+    "tov": 22.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg3_pct": 0.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 11.8,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "pir": -6.1,
+    "pts": 0.0,
+    "reb": 6.1,
+    "stl": 3.1,
+    "tov": 6.1
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 2.9,
+    "pir": -0.5,
+    "pts": 0.0,
+    "reb": 0.5,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.6,
+   "fg3_pct": 37.1,
+   "ft_pct": 86.0,
+   "games": 41,
+   "games_started": 31,
+   "label": "2022-23",
+   "minutes": 976.1,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.3,
+    "pir": 24.0,
+    "pts": 22.3,
+    "reb": 4.6,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.2,
+    "minutes": 23.8,
+    "pir": 15.9,
+    "pts": 14.8,
+    "reb": 3.1,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 110.0,
+    "blk": 7.0,
+    "pir": 650.0,
+    "pts": 605.0,
+    "reb": 126.0,
+    "stl": 17.0,
+    "tov": 66.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.0,
+   "fg3_pct": 41.3,
+   "ft_pct": 81.9,
+   "games": 38,
+   "games_started": 29,
+   "label": "2023-24",
+   "minutes": 798.6,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.4,
+    "pir": 24.8,
+    "pts": 23.1,
+    "reb": 4.7,
+    "stl": 0.5,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.2,
+    "minutes": 21.0,
+    "pir": 14.5,
+    "pts": 13.5,
+    "reb": 2.7,
+    "stl": 0.3,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 84.0,
+    "blk": 9.0,
+    "pir": 550.0,
+    "pts": 512.0,
+    "reb": 104.0,
+    "stl": 10.0,
+    "tov": 44.0
+   }
+  },
   {
    "competition": "E",
    "fg2_pct": 53.3,
@@ -51,10 +269,69 @@
     "stl": 15.0,
     "tov": 59.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.5,
+   "fg3_pct": 36.0,
+   "ft_pct": 88.2,
+   "games": 18,
+   "games_started": 10,
+   "label": "2025-26",
+   "minutes": 480.4,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.2,
+    "pir": 21.1,
+    "pts": 19.3,
+    "reb": 4.9,
+    "stl": 0.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.2,
+    "minutes": 26.7,
+    "pir": 15.6,
+    "pts": 14.3,
+    "reb": 3.7,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dubai Basketball",
+   "team_id": "DUB",
+   "totals": {
+    "ast": 57.0,
+    "blk": 3.0,
+    "pir": 281.0,
+    "pts": 258.0,
+    "reb": 66.0,
+    "stl": 10.0,
+    "tov": 29.0
+   }
   }
  ],
- "team": "Real Madrid",
- "team_id": "MAD",
- "valuation": null,
- "valuation_history": []
+ "team": "Dubai Basketball",
+ "team_id": "DUB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 3002725,
+  "low": 2086640,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 2544683
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 3002725,
+   "low": 2086640,
+   "model_version": "1.0",
+   "value_eur": 2544683
+  }
+ ]
 }

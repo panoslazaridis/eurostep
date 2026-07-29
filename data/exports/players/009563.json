@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-01-15",
+ "country": "United States of America",
+ "height_cm": 198,
+ "id": "009563",
+ "movements": [],
+ "name": "KING, GEORGE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 47.4,
+   "fg3_pct": 44.8,
+   "ft_pct": 90.5,
+   "games": 12,
+   "games_started": 7,
+   "label": "2019-20",
+   "minutes": 200.9,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.7,
+    "pir": 13.1,
+    "pts": 13.6,
+    "reb": 6.5,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.3,
+    "minutes": 16.7,
+    "pir": 6.1,
+    "pts": 6.3,
+    "reb": 3.0,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 3.0,
+    "blk": 4.0,
+    "pir": 73.0,
+    "pts": 76.0,
+    "reb": 36.0,
+    "stl": 5.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
+ "valuation": null,
+ "valuation_history": []
+}

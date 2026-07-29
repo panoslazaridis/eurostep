@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 16.7,
+   "ft_pct": 100.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 36.4,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 6.9,
+    "pts": 14.8,
+    "reb": 4.0,
+    "stl": 4.0,
+    "tov": 5.9
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 9.1,
+    "pir": 1.8,
+    "pts": 3.8,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": null,
+   "team_id": "MCO;NTR",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 15.0,
+    "reb": 4.0,
+    "stl": 4.0,
+    "tov": 6.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 44.0,
+   "fg3_pct": 40.5,
+   "ft_pct": 77.1,
+   "games": 19,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 254.6,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.6,
+    "pir": 13.3,
+    "pts": 17.3,
+    "reb": 4.7,
+    "stl": 1.6,
+    "tov": 4.5
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.2,
+    "minutes": 13.4,
+    "pir": 4.9,
+    "pts": 6.4,
+    "reb": 1.7,
+    "stl": 0.6,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 42.0,
+    "blk": 4.0,
+    "pir": 94.0,
+    "pts": 122.0,
+    "reb": 33.0,
+    "stl": 11.0,
+    "tov": 32.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 42.6,
    "fg3_pct": 28.3,
    "ft_pct": 78.8,
@@ -51,10 +139,69 @@
     "stl": 16.0,
     "tov": 21.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 23.3,
+   "fg3_pct": 16.7,
+   "ft_pct": 86.7,
+   "games": 12,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 129.1,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.3,
+    "pir": 0.8,
+    "pts": 10.9,
+    "reb": 3.3,
+    "stl": 2.5,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 10.8,
+    "pir": 0.2,
+    "pts": 3.2,
+    "reb": 1.0,
+    "stl": 0.8,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 8.0,
+    "blk": 1.0,
+    "pir": 3.0,
+    "pts": 39.0,
+    "reb": 12.0,
+    "stl": 9.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": null,
- "team_id": "BOU;CAN",
- "valuation": null,
- "valuation_history": []
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 232496,
+  "low": 161565,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 197031
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 232496,
+   "low": 161565,
+   "model_version": "1.0",
+   "value_eur": 197031
+  }
+ ]
 }

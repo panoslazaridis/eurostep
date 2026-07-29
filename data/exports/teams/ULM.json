@@ -1,124 +1,68 @@
 {
  "id": "ULM",
  "movements": [],
- "name": "ratiopharm Ulm",
+ "name": "ratiopharm ulm",
  "roster": [
   {
-   "birth_date": "1997-04-13",
+   "birth_date": "2001-04-28",
    "country": "Germany",
-   "id": "005422",
-   "name": "JALLOW, KARIM",
+   "id": "009193",
+   "name": "KOROMA, DWAYNE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-10-12",
+   "country": "Germany",
+   "id": "010072",
+   "name": "RATAJ, MICHAEL",
    "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1999-03-25",
-   "country": "Germany",
-   "id": "006245",
-   "name": "WEIDEMANN, NELSON",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-06-29",
-   "country": "Germany",
-   "id": "006997",
-   "name": "HERKENHOFF, PHILIPP",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1999-05-29",
-   "country": "Germany",
-   "id": "007952",
-   "name": "BRETZEL, NICOLAS",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1991-08-04",
-   "country": "Austria",
-   "id": "010582",
-   "name": "KLEPEISZ, THOMAS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2004-05-08",
-   "country": "Denmark",
-   "id": "010726",
-   "name": "JENSEN, TOBIAS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2006-12-18",
+   "birth_date": "2003-01-23",
    "country": "France",
-   "id": "011391",
-   "name": "ESSENGUE, NOA",
+   "id": "010319",
+   "name": "TRAORE, ARMEL",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 708481,
+    "low": 492334,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 600408
+   }
   },
   {
-   "birth_date": "2006-04-14",
-   "country": "Israel",
-   "id": "011437",
-   "name": "SARAF, BEN",
+   "birth_date": "2007-12-06",
+   "country": "France",
+   "id": "012268",
+   "name": "ATAMNA, ADAM",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-09-04",
-   "country": "United States of America",
-   "id": "012077",
-   "name": "PLUMMER, ALFONSO",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2006-08-11",
-   "country": "Germany",
-   "id": "012172",
-   "name": "MUELLER, JORDAN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "2004-10-06",
-   "country": "Germany",
-   "id": "012602",
-   "name": "ANIGBATA , ALEC",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "2002-11-02",
-   "country": "Brazil",
-   "id": "013289",
-   "name": "SANTOS, MARCIO",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-05-23",
-   "country": "United States of America",
-   "id": "013290",
-   "name": "JESSUP, JUSTINIAN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-02-03",
-   "country": "United States of America",
-   "id": "013291",
-   "name": "ROBY , ISAIAH",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 131216,
+    "low": 91184,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 111200
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "U2024"
+  "U2016",
+  "U2017",
+  "U2018",
+  "U2019",
+  "U2020",
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2024",
+  "U2025",
+  "U2026"
  ],
  "short_code": "Ulm"
 }

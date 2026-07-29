@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 53.8,
+   "fg3_pct": 33.8,
+   "ft_pct": 76.3,
+   "games": 17,
+   "games_started": 9,
+   "label": "2020-21",
+   "minutes": 458.2,
+   "per36": {
+    "ast": 1.6,
+    "blk": 1.2,
+    "pir": 18.0,
+    "pts": 16.5,
+    "reb": 9.2,
+    "stl": 2.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.9,
+    "minutes": 27.0,
+    "pir": 13.5,
+    "pts": 12.4,
+    "reb": 6.9,
+    "stl": 1.9,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 20.0,
+    "blk": 15.0,
+    "pir": 229.0,
+    "pts": 210.0,
+    "reb": 117.0,
+    "stl": 33.0,
+    "tov": 28.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.2,
+   "fg3_pct": 21.7,
+   "ft_pct": 74.1,
+   "games": 14,
+   "games_started": 8,
+   "label": "2021-22",
+   "minutes": 274.0,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.7,
+    "pir": 19.7,
+    "pts": 16.8,
+    "reb": 7.1,
+    "stl": 2.2,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "minutes": 19.6,
+    "pir": 10.7,
+    "pts": 9.1,
+    "reb": 3.9,
+    "stl": 1.2,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 29.0,
+    "blk": 5.0,
+    "pir": 150.0,
+    "pts": 128.0,
+    "reb": 54.0,
+    "stl": 17.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 50.0,
    "fg3_pct": 22.9,
    "ft_pct": 100.0,

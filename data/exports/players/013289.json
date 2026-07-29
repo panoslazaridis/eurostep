@@ -40,7 +40,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "ratiopharm Ulm",
+   "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
     "ast": 15.0,
@@ -51,10 +51,69 @@
     "stl": 7.0,
     "tov": 23.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.4,
+   "fg3_pct": 40.0,
+   "ft_pct": 80.4,
+   "games": 37,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 520.4,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.8,
+    "pir": 15.3,
+    "pts": 17.7,
+    "reb": 4.2,
+    "stl": 1.5,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.3,
+    "minutes": 14.1,
+    "pir": 6.0,
+    "pts": 6.9,
+    "reb": 1.6,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 24.0,
+    "blk": 12.0,
+    "pir": 221.0,
+    "pts": 256.0,
+    "reb": 60.0,
+    "stl": 21.0,
+    "tov": 38.0
+   }
   }
  ],
- "team": "ratiopharm Ulm",
- "team_id": "ULM",
- "valuation": null,
- "valuation_history": []
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 682742,
+  "low": 474447,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 578595
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 682742,
+   "low": 474447,
+   "model_version": "1.0",
+   "value_eur": 578595
+  }
+ ]
 }

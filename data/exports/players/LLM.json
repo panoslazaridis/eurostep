@@ -1,0 +1,59 @@
+{
+ "birth_date": "1984-07-21",
+ "country": "Russian Federation",
+ "height_cm": 211,
+ "id": "LLM",
+ "movements": [],
+ "name": "VEREMEENKO, VLADIMIR",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 55.8,
+   "ft_pct": 46.2,
+   "games": 25,
+   "games_started": 7,
+   "label": "2016-17",
+   "minutes": 200.2,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.7,
+    "pir": 5.2,
+    "pts": 9.7,
+    "reb": 6.5,
+    "stl": 0.9,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.2,
+    "minutes": 8.0,
+    "pir": 1.2,
+    "pts": 2.2,
+    "reb": 1.4,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 8.0,
+    "blk": 4.0,
+    "pir": 29.0,
+    "pts": 54.0,
+    "reb": 36.0,
+    "stl": 5.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Brose Bamberg",
+ "team_id": "BAM",
+ "valuation": null,
+ "valuation_history": []
+}

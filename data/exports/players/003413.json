@@ -1,0 +1,104 @@
+{
+ "birth_date": "1986-05-06",
+ "country": "United States of America",
+ "height_cm": 190,
+ "id": "003413",
+ "movements": [],
+ "name": "JACKSON, AARON",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 54.2,
+   "fg3_pct": 47.7,
+   "ft_pct": 73.5,
+   "games": 34,
+   "games_started": 29,
+   "label": "2016-17",
+   "minutes": 736.6,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.1,
+    "pir": 14.6,
+    "pts": 12.7,
+    "reb": 2.4,
+    "stl": 1.2,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 3.6,
+    "blk": 0.1,
+    "minutes": 21.7,
+    "pir": 8.8,
+    "pts": 7.6,
+    "reb": 1.4,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 121.0,
+    "blk": 2.0,
+    "pir": 299.0,
+    "pts": 259.0,
+    "reb": 49.0,
+    "stl": 25.0,
+    "tov": 56.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.8,
+   "fg3_pct": 38.9,
+   "ft_pct": 72.7,
+   "games": 12,
+   "games_started": 2,
+   "label": "2019-20",
+   "minutes": 210.3,
+   "per36": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "pir": 6.5,
+    "pts": 8.7,
+    "reb": 3.3,
+    "stl": 0.5,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "minutes": 17.5,
+    "pir": 3.2,
+    "pts": 4.2,
+    "reb": 1.6,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 20.0,
+    "blk": 0.0,
+    "pir": 38.0,
+    "pts": 51.0,
+    "reb": 19.0,
+    "stl": 3.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

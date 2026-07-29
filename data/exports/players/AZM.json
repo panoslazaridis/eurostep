@@ -1,0 +1,60 @@
+{
+ "birth_date": "1982-04-16",
+ "country": "France",
+ "height_cm": 203,
+ "id": "AZM",
+ "movements": [],
+ "name": "DIAW, BORIS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.2,
+   "fg3_pct": 50.0,
+   "ft_pct": 67.7,
+   "games": 9,
+   "games_started": 9,
+   "label": "2017-18",
+   "minutes": 254.0,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.4,
+    "pir": 23.0,
+    "pts": 14.0,
+    "reb": 9.1,
+    "stl": 0.9,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.3,
+    "minutes": 28.2,
+    "pir": 18.0,
+    "pts": 11.0,
+    "reb": 7.1,
+    "stl": 0.7,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Boulogne Metropolitans 92",
+   "team_id": "PAI",
+   "totals": {
+    "ast": 41.0,
+    "blk": 3.0,
+    "pir": 162.0,
+    "pts": 99.0,
+    "reb": 64.0,
+    "stl": 6.0,
+    "tov": 22.0
+   }
+  }
+ ],
+ "team": "Boulogne Metropolitans 92",
+ "team_id": "PAI",
+ "valuation": null,
+ "valuation_history": []
+}

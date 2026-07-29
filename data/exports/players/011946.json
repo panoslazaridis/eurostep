@@ -1,0 +1,102 @@
+{
+ "birth_date": "1994-08-13",
+ "country": "Ukraine",
+ "height_cm": 204,
+ "id": "011946",
+ "movements": [],
+ "name": "PETROV, VIACHESLAV",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 25.0,
+   "fg3_pct": 30.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2022-23",
+   "minutes": 37.5,
+   "per36": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 9.6,
+    "pts": 10.6,
+    "reb": 9.6,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.1,
+    "minutes": 4.7,
+    "pir": 1.2,
+    "pts": 1.4,
+    "reb": 1.2,
+    "stl": 0.1,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Prometey Slobozhanske",
+   "team_id": "PMT",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 10.0,
+    "pts": 11.0,
+    "reb": 10.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 40.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 14.7,
+   "per36": {
+    "ast": 4.9,
+    "blk": 0.0,
+    "pir": 19.5,
+    "pts": 19.5,
+    "reb": 4.9,
+    "stl": 0.0,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "minutes": 4.9,
+    "pir": 2.7,
+    "pts": 2.7,
+    "reb": 0.7,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Prometey Slobozhanske",
+   "team_id": "PMT",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 8.0,
+    "pts": 8.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Prometey Slobozhanske",
+ "team_id": "PMT",
+ "valuation": null,
+ "valuation_history": []
+}

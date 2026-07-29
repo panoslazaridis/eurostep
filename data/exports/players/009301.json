@@ -1,0 +1,74 @@
+{
+ "birth_date": "2002-05-30",
+ "country": "Lithuania",
+ "height_cm": 210,
+ "id": "009301",
+ "movements": [],
+ "name": "MACIJAUSKAS, MATAS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "ft_pct": 50.0,
+   "games": 9,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 26.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 8.0,
+    "pts": 9.4,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 3.0,
+    "pir": 0.7,
+    "pts": 0.8,
+    "reb": 0.3,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 7.0,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 379064,
+  "low": 263417,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 321241
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 379064,
+   "low": 263417,
+   "model_version": "1.0",
+   "value_eur": 321241
+  }
+ ]
+}

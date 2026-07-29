@@ -6,8 +6,95 @@
  "movements": [],
  "name": "MUTAF, MAXIM",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 41.2,
+   "games": 11,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 71.8,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 10.5,
+    "reb": 5.5,
+    "stl": 2.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 6.5,
+    "pir": 1.1,
+    "pts": 1.9,
+    "reb": 1.0,
+    "stl": 0.4,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 21.0,
+    "reb": 11.0,
+    "stl": 4.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 53.8,
+   "fg3_pct": 36.7,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 6,
+   "label": "2020-21",
+   "minutes": 133.9,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.3,
+    "pir": 8.9,
+    "pts": 13.7,
+    "reb": 4.8,
+    "stl": 1.1,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.1,
+    "minutes": 16.7,
+    "pir": 4.1,
+    "pts": 6.4,
+    "reb": 2.2,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Frutti Extra Bursaspor",
+   "team_id": "BBU",
+   "totals": {
+    "ast": 8.0,
+    "blk": 1.0,
+    "pir": 33.0,
+    "pts": 51.0,
+    "reb": 18.0,
+    "stl": 4.0,
+    "tov": 10.0
+   }
+  },
   {
    "competition": "U",
    "games": 1,

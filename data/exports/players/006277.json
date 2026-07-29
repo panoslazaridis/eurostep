@@ -1,0 +1,74 @@
+{
+ "birth_date": "1997-07-08",
+ "country": "Italy",
+ "height_cm": 212,
+ "id": "006277",
+ "movements": [],
+ "name": "TOTE, LEONARDO",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 80.0,
+   "ft_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 17.2,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.0,
+    "pir": 23.0,
+    "pts": 16.7,
+    "reb": 8.4,
+    "stl": 0.0,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 17.2,
+    "pir": 11.0,
+    "pts": 8.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 11.0,
+    "pts": 8.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1005246,
+  "low": 698561,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 851904
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1005246,
+   "low": 698561,
+   "model_version": "1.0",
+   "value_eur": 851904
+  }
+ ]
+}

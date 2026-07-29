@@ -1,0 +1,147 @@
+{
+ "birth_date": "1999-01-25",
+ "country": "Russian Federation",
+ "height_cm": 192,
+ "id": "006710",
+ "movements": [],
+ "name": "KHOMENKO, ALEXANDER",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 1.5,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 23.7,
+    "pts": 47.5,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.5,
+    "pir": 1.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 1.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.9,
+   "fg3_pct": 14.3,
+   "ft_pct": 84.6,
+   "games": 16,
+   "games_started": 0,
+   "label": "2020-21",
+   "minutes": 99.8,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "pir": 5.4,
+    "pts": 11.5,
+    "reb": 1.4,
+    "stl": 0.0,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 6.2,
+    "pir": 0.9,
+    "pts": 2.0,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 32.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 8.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 25.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 80.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 28.2,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "pir": 8.9,
+    "pts": 7.7,
+    "reb": 7.7,
+    "stl": 3.8,
+    "tov": 3.8
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 5.6,
+    "pir": 1.4,
+    "pts": 1.2,
+    "reb": 1.2,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 6.0,
+    "reb": 6.0,
+    "stl": 3.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "CSKA Moscow",
+ "team_id": "CSK",
+ "valuation": null,
+ "valuation_history": []
+}

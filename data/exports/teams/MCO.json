@@ -4,10 +4,56 @@
  "name": "AS Monaco",
  "roster": [
   {
-   "birth_date": "1989-02-07",
-   "country": "Greece",
-   "id": "001932",
-   "name": "CALATHES, NICK",
+   "birth_date": "1988-09-02",
+   "country": "Bosnia and Herzegovina",
+   "id": "000156",
+   "name": "KIKANOVIC, ELMEDIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-02-11",
+   "country": "Spain",
+   "id": "000796",
+   "name": "MIROTIC, NIKOLA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1891434,
+    "low": 1314387,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1602911
+   }
+  },
+  {
+   "birth_date": "1991-06-16",
+   "country": "Serbia",
+   "id": "000848",
+   "name": "NEDOVIC, NEMANJA",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 471772,
+    "low": 327841,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 399807
+   }
+  },
+  {
+   "birth_date": "1988-08-07",
+   "country": "France",
+   "id": "001833",
+   "name": "MOERMAN, ADRIEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-07-24",
+   "country": "France",
+   "id": "002543",
+   "name": "WESTERMANN, LEO",
    "position": "Guard",
    "valuation": null
   },
@@ -20,12 +66,42 @@
    "valuation": null
   },
   {
+   "birth_date": "1988-07-15",
+   "country": "France",
+   "id": "002744",
+   "name": "TILLIE, KIM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-06-06",
+   "country": "France",
+   "id": "003836",
+   "name": "MICHINEAU, DAVID",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 459606,
+    "low": 319387,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 389497
+   }
+  },
+  {
    "birth_date": "1992-04-04",
    "country": "Germany",
    "id": "004132",
    "name": "THEIS, DANIEL",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1404326,
+    "low": 975887,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1190107
+   }
   },
   {
    "birth_date": "1995-07-26",
@@ -36,11 +112,43 @@
    "valuation": null
   },
   {
-   "birth_date": "1997-07-03",
-   "country": "Greece",
-   "id": "005844",
-   "name": "PAPAGIANNIS, GEORGIOS",
+   "birth_date": "1990-12-19",
+   "country": "France",
+   "id": "004883",
+   "name": "SANE, LANDING",
    "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1982-11-23",
+   "country": "France",
+   "id": "005111",
+   "name": "JOSEPH, GEORGI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1988-10-17",
+   "country": "Ukraine",
+   "id": "005274",
+   "name": "GLADYR, SERGII",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-08-23",
+   "country": "United States of America",
+   "id": "005574",
+   "name": "HUMMER, IAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1986-07-01",
+   "country": "United States of America",
+   "id": "005856",
+   "name": "THOMAS, WILL",
+   "position": "Forward",
    "valuation": null
   },
   {
@@ -48,6 +156,37 @@
    "country": "United States of America",
    "id": "005985",
    "name": "JAMES, MIKE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1994543,
+    "low": 1386038,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1690291
+   }
+  },
+  {
+   "birth_date": "1990-10-16",
+   "country": "Australia",
+   "id": "006599",
+   "name": "MOTUM, BROCK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-03-11",
+   "country": "France",
+   "id": "007481",
+   "name": "CHOUPAS, YOHAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-04-10",
+   "country": "Sweden",
+   "id": "007634",
+   "name": "PANTZAR, MELWIN",
    "position": "Guard",
    "valuation": null
   },
@@ -57,13 +196,138 @@
    "id": "008099",
    "name": "STRAZEL, MATTHEW",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1323858,
+    "low": 919969,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1121914
+   }
   },
   {
    "birth_date": "2002-08-07",
    "country": "France",
    "id": "008161",
    "name": "BEGARIN, JUHANN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 319283,
+    "low": 221874,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 270579
+   }
+  },
+  {
+   "birth_date": "2002-02-26",
+   "country": "France",
+   "id": "008163",
+   "name": "DEMAHIS, RUDY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-02-03",
+   "country": "France",
+   "id": "008934",
+   "name": "CHAM, KEVIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-01-20",
+   "country": "France",
+   "id": "008935",
+   "name": "LOUBAKI, LUC",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-08-27",
+   "country": "France",
+   "id": "008944",
+   "name": "BARRY, REMI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-04-26",
+   "country": "United States of America",
+   "id": "009013",
+   "name": "BUCKNER, ERIC",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-10-16",
+   "country": "France",
+   "id": "009557",
+   "name": "YEGUETE, WILFRIED",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-03-09",
+   "country": "Democratic Republic of the Congo",
+   "id": "009566",
+   "name": "KELIKI, KEVIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-02-22",
+   "country": "Hungary",
+   "id": "009945",
+   "name": "KOVACS, BENEDEK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-03-05",
+   "country": "United States of America",
+   "id": "010390",
+   "name": "HAYES, KEVARRIUS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1266777,
+    "low": 880302,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1073540
+   }
+  },
+  {
+   "birth_date": "1998-03-09",
+   "country": "France",
+   "id": "010396",
+   "name": "NDOYE, ABDOULAYE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-01-10",
+   "country": "Senegal",
+   "id": "010428",
+   "name": "FAYE, IBRAHIMA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-12-16",
+   "country": "France",
+   "id": "010474",
+   "name": "RATTON, JORDAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-07-07",
+   "country": "France",
+   "id": "010777",
+   "name": "CISSOKO, BOUKHARY",
    "position": "Forward",
    "valuation": null
   },
@@ -73,7 +337,14 @@
    "id": "011212",
    "name": "OKOBO, ELIE",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2210511,
+    "low": 1536118,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1873315
+   }
   },
   {
    "birth_date": "1997-06-29",
@@ -81,7 +352,14 @@
    "id": "011226",
    "name": "DIALLO, ALPHA",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2407979,
+    "low": 1673342,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2040661
+   }
   },
   {
    "birth_date": "1993-09-16",
@@ -89,7 +367,29 @@
    "id": "011231",
    "name": "BLOSSOMGAME, JARON",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1054850,
+    "low": 733031,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 893941
+   }
+  },
+  {
+   "birth_date": "2000-08-09",
+   "country": "France",
+   "id": "011935",
+   "name": "MAKOUNDOU, YOAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1174673,
+    "low": 816298,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 995486
+   }
   },
   {
    "birth_date": "1994-03-02",
@@ -97,28 +397,35 @@
    "id": "012515",
    "name": "TARPEY, TERRY",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 270297,
+    "low": 187834,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 229066
+   }
   },
   {
-   "birth_date": "1995-07-13",
+   "birth_date": "1990-05-08",
    "country": "United States of America",
-   "id": "013365",
-   "name": "BROWN, VITTO",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-09-20",
-   "country": "Lithuania",
-   "id": "LCZ",
-   "name": "MOTIEJUNAS, DONATAS",
-   "position": "Center",
+   "id": "012709",
+   "name": "WALKER, KEMBA",
+   "position": "Guard",
    "valuation": null
   }
  ],
  "roster_source": "latest_season_stats",
  "season_ids": [
-  "E2024"
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "U2018",
+  "U2019",
+  "U2020",
+  "U2026"
  ],
  "short_code": "Monaco"
 }

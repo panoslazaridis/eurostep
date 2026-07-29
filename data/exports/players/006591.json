@@ -40,7 +40,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Partizan Mozzart Bet Belgrade",
+   "team": "Partizan NIS Belgrade",
    "team_id": "PAR",
    "totals": {
     "ast": 43.0,
@@ -51,10 +51,69 @@
     "stl": 13.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.0,
+   "fg3_pct": 36.5,
+   "ft_pct": 84.2,
+   "games": 24,
+   "games_started": 6,
+   "label": "2025-26",
+   "minutes": 393.8,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.9,
+    "pir": 5.7,
+    "pts": 10.0,
+    "reb": 2.4,
+    "stl": 1.0,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "minutes": 16.4,
+    "pir": 2.6,
+    "pts": 4.5,
+    "reb": 1.1,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": null,
+   "team_id": "OLY;PAR",
+   "totals": {
+    "ast": 39.0,
+    "blk": 10.0,
+    "pir": 62.0,
+    "pts": 109.0,
+    "reb": 26.0,
+    "stl": 11.0,
+    "tov": 30.0
+   }
   }
  ],
- "team": "Partizan Mozzart Bet Belgrade",
- "team_id": "PAR",
- "valuation": null,
- "valuation_history": []
+ "team": null,
+ "team_id": "OLY;PAR",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 372262,
+  "low": 258691,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 315477
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 372262,
+   "low": 258691,
+   "model_version": "1.0",
+   "value_eur": 315477
+  }
+ ]
 }

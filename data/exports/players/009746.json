@@ -7,9 +7,53 @@
  "name": "CZERLONKO, WOJCIECH",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 50.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 25.5,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "pir": 1.4,
+    "pts": 4.2,
+    "reb": 4.2,
+    "stl": 1.4,
+    "tov": 4.2
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 3.6,
+    "pir": 0.1,
+    "pts": 0.4,
+    "reb": 0.4,
+    "stl": 0.1,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Asseco Arka Gdynia",
+   "team_id": "SOP",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 1.0,
+    "pts": 3.0,
+    "reb": 3.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "Asseco Arka Gdynia",
+ "team_id": "SOP",
  "valuation": null,
  "valuation_history": []
 }

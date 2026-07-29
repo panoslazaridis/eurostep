@@ -1,0 +1,104 @@
+{
+ "birth_date": "1990-04-22",
+ "country": "United States of America",
+ "height_cm": 191,
+ "id": "009902",
+ "movements": [],
+ "name": "MACK, SHELVIN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 37.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 75.0,
+   "games": 11,
+   "games_started": 2,
+   "label": "2019-20",
+   "minutes": 189.7,
+   "per36": {
+    "ast": 3.8,
+    "blk": 0.0,
+    "pir": 6.6,
+    "pts": 10.2,
+    "reb": 3.8,
+    "stl": 0.9,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.0,
+    "minutes": 17.2,
+    "pir": 3.2,
+    "pts": 4.9,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 20.0,
+    "blk": 0.0,
+    "pir": 35.0,
+    "pts": 54.0,
+    "reb": 20.0,
+    "stl": 5.0,
+    "tov": 18.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 40.8,
+   "fg3_pct": 41.7,
+   "ft_pct": 74.2,
+   "games": 26,
+   "games_started": 4,
+   "label": "2020-21",
+   "minutes": 428.4,
+   "per36": {
+    "ast": 6.2,
+    "blk": 0.1,
+    "pir": 10.8,
+    "pts": 13.1,
+    "reb": 2.5,
+    "stl": 1.6,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "minutes": 16.5,
+    "pir": 5.0,
+    "pts": 6.0,
+    "reb": 1.2,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 74.0,
+    "blk": 1.0,
+    "pir": 129.0,
+    "pts": 156.0,
+    "reb": 30.0,
+    "stl": 19.0,
+    "tov": 41.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

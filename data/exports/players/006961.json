@@ -10,6 +10,269 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 12.5,
+   "ft_pct": 50.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 46.9,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "pir": 9.2,
+    "pts": 13.8,
+    "reb": 9.2,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.0,
+    "minutes": 5.9,
+    "pir": 1.5,
+    "pts": 2.2,
+    "reb": 1.5,
+    "stl": 0.1,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 18.0,
+    "reb": 12.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 38.9,
+   "fg3_pct": 0.0,
+   "games": 6,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 64.3,
+   "per36": {
+    "ast": 3.4,
+    "blk": 0.6,
+    "pir": 2.2,
+    "pts": 7.8,
+    "reb": 5.6,
+    "stl": 0.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "minutes": 10.7,
+    "pir": 0.7,
+    "pts": 2.3,
+    "reb": 1.7,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 4.0,
+    "pts": 14.0,
+    "reb": 10.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.5,
+   "fg3_pct": 38.9,
+   "ft_pct": 66.7,
+   "games": 16,
+   "games_started": 2,
+   "label": "2020-21",
+   "minutes": 150.0,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "pir": 8.9,
+    "pts": 11.3,
+    "reb": 5.8,
+    "stl": 0.7,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 9.4,
+    "pir": 2.3,
+    "pts": 2.9,
+    "reb": 1.5,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 37.0,
+    "pts": 47.0,
+    "reb": 24.0,
+    "stl": 3.0,
+    "tov": 11.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 35.3,
+   "fg3_pct": 12.5,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 2,
+   "label": "2021-22",
+   "minutes": 72.4,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.5,
+    "pir": 2.0,
+    "pts": 8.5,
+    "reb": 2.5,
+    "stl": 1.5,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 10.3,
+    "pir": 0.6,
+    "pts": 2.4,
+    "reb": 0.7,
+    "stl": 0.4,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 4.0,
+    "pts": 17.0,
+    "reb": 5.0,
+    "stl": 3.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 37.5,
+   "fg3_pct": 35.0,
+   "ft_pct": 50.0,
+   "games": 12,
+   "games_started": 2,
+   "label": "2022-23",
+   "minutes": 122.3,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "pir": 4.4,
+    "pts": 10.3,
+    "reb": 3.2,
+    "stl": 1.8,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 10.2,
+    "pir": 1.2,
+    "pts": 2.9,
+    "reb": 0.9,
+    "stl": 0.5,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 35.0,
+    "reb": 11.0,
+    "stl": 6.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.8,
+   "fg3_pct": 53.1,
+   "ft_pct": 92.0,
+   "games": 31,
+   "games_started": 6,
+   "label": "2023-24",
+   "minutes": 503.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 12.4,
+    "pts": 15.6,
+    "reb": 4.9,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "minutes": 16.2,
+    "pir": 5.6,
+    "pts": 7.0,
+    "reb": 2.2,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 21.0,
+    "blk": 0.0,
+    "pir": 173.0,
+    "pts": 218.0,
+    "reb": 69.0,
+    "stl": 9.0,
+    "tov": 26.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 51.4,
    "fg3_pct": 43.2,
    "ft_pct": 83.3,
@@ -40,7 +303,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Beko Istanbul",
+   "team": "Fenerbahce Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 52.0,
@@ -51,10 +314,69 @@
     "stl": 19.0,
     "tov": 45.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 52.4,
+   "fg3_pct": 41.9,
+   "ft_pct": 95.2,
+   "games": 41,
+   "games_started": 36,
+   "label": "2025-26",
+   "minutes": 997.8,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.1,
+    "pir": 12.3,
+    "pts": 16.7,
+    "reb": 4.4,
+    "stl": 0.6,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.1,
+    "minutes": 24.3,
+    "pir": 8.3,
+    "pts": 11.3,
+    "reb": 3.0,
+    "stl": 0.4,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Fenerbahce Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 52.0,
+    "blk": 4.0,
+    "pir": 341.0,
+    "pts": 463.0,
+    "reb": 123.0,
+    "stl": 17.0,
+    "tov": 55.0
+   }
   }
  ],
- "team": "Fenerbahce Beko Istanbul",
+ "team": "Fenerbahce Istanbul",
  "team_id": "ULK",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1066394,
+  "low": 741053,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 903724
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1066394,
+   "low": 741053,
+   "model_version": "1.0",
+   "value_eur": 903724
+  }
+ ]
 }

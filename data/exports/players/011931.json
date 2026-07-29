@@ -1,0 +1,119 @@
+{
+ "birth_date": "1992-11-14",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "011931",
+ "movements": [],
+ "name": "MORRIS, JAMEL",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 41.0,
+   "fg3_pct": 37.7,
+   "ft_pct": 85.2,
+   "games": 19,
+   "games_started": 11,
+   "label": "2022-23",
+   "minutes": 508.0,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.1,
+    "pir": 12.2,
+    "pts": 20.3,
+    "reb": 2.5,
+    "stl": 0.9,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.1,
+    "minutes": 26.7,
+    "pir": 9.1,
+    "pts": 15.1,
+    "reb": 1.8,
+    "stl": 0.7,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 46.0,
+    "blk": 1.0,
+    "pir": 172.0,
+    "pts": 286.0,
+    "reb": 35.0,
+    "stl": 13.0,
+    "tov": 47.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 37.8,
+   "fg3_pct": 39.2,
+   "ft_pct": 77.3,
+   "games": 16,
+   "games_started": 7,
+   "label": "2025-26",
+   "minutes": 414.6,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 8.9,
+    "pts": 18.8,
+    "reb": 2.2,
+    "stl": 0.6,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 25.9,
+    "pir": 6.4,
+    "pts": 13.5,
+    "reb": 1.6,
+    "stl": 0.4,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 32.0,
+    "blk": 0.0,
+    "pir": 102.0,
+    "pts": 216.0,
+    "reb": 25.0,
+    "stl": 7.0,
+    "tov": 45.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 256948,
+  "low": 178557,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 217753
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 256948,
+   "low": 178557,
+   "model_version": "1.0",
+   "value_eur": 217753
+  }
+ ]
+}

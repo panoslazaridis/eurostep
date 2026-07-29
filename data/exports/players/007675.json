@@ -1,0 +1,104 @@
+{
+ "birth_date": "2001-01-03",
+ "country": "Israel",
+ "height_cm": 205,
+ "id": "007675",
+ "movements": [],
+ "name": "AVDIJA, DENI",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 41.2,
+   "fg3_pct": 50.0,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 51.3,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "pir": 16.8,
+    "pts": 21.7,
+    "reb": 8.4,
+    "stl": 0.7,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 6.4,
+    "pir": 3.0,
+    "pts": 3.9,
+    "reb": 1.5,
+    "stl": 0.1,
+    "tov": 0.1
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 24.0,
+    "pts": 31.0,
+    "reb": 12.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 59.6,
+   "fg3_pct": 27.7,
+   "ft_pct": 55.6,
+   "games": 26,
+   "games_started": 5,
+   "label": "2019-20",
+   "minutes": 371.4,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.6,
+    "pir": 9.9,
+    "pts": 10.2,
+    "reb": 6.6,
+    "stl": 1.0,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "minutes": 14.3,
+    "pir": 3.9,
+    "pts": 4.0,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 30.0,
+    "blk": 6.0,
+    "pir": 102.0,
+    "pts": 105.0,
+    "reb": 68.0,
+    "stl": 10.0,
+    "tov": 19.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

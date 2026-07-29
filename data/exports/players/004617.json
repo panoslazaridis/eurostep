@@ -1,0 +1,103 @@
+{
+ "birth_date": "1996-01-05",
+ "country": "Germany",
+ "height_cm": 203,
+ "id": "004617",
+ "movements": [],
+ "name": "FERNER, JOSCHKA",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 16.7,
+   "fg3_pct": 25.0,
+   "games": 11,
+   "games_started": 0,
+   "label": "2016-17",
+   "minutes": 78.3,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "pir": -5.1,
+    "pts": 5.1,
+    "reb": 2.3,
+    "stl": 0.9,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 7.1,
+    "pir": -1.0,
+    "pts": 1.0,
+    "reb": 0.5,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": -11.0,
+    "pts": 11.0,
+    "reb": 5.0,
+    "stl": 2.0,
+    "tov": 7.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 66.7,
+   "ft_pct": 83.3,
+   "games": 8,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 73.7,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 13.7,
+    "pts": 15.1,
+    "reb": 2.4,
+    "stl": 0.5,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 9.2,
+    "pir": 3.5,
+    "pts": 3.9,
+    "reb": 0.6,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 28.0,
+    "pts": 31.0,
+    "reb": 5.0,
+    "stl": 1.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
+ "valuation": null,
+ "valuation_history": []
+}

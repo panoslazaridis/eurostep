@@ -6,7 +6,7 @@
  "movements": [],
  "name": "SMITH, JUSTIN",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "U",
@@ -39,7 +39,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Hapoel Bank Yahav Jerusalem",
+   "team": "Hapoel Midtown Jerusalem",
    "team_id": "JER",
    "totals": {
     "ast": 7.0,
@@ -50,10 +50,68 @@
     "stl": 15.0,
     "tov": 25.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.0,
+   "ft_pct": 55.9,
+   "games": 16,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 304.1,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.8,
+    "pir": 21.3,
+    "pts": 21.9,
+    "reb": 7.1,
+    "stl": 1.7,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.9,
+    "minutes": 19.0,
+    "pir": 11.2,
+    "pts": 11.6,
+    "reb": 3.8,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 8.0,
+    "blk": 15.0,
+    "pir": 180.0,
+    "pts": 185.0,
+    "reb": 60.0,
+    "stl": 14.0,
+    "tov": 18.0
+   }
   }
  ],
- "team": "Hapoel Bank Yahav Jerusalem",
+ "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1037323,
+  "low": 720852,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 879088
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1037323,
+   "low": 720852,
+   "model_version": "1.0",
+   "value_eur": 879088
+  }
+ ]
 }

@@ -10,6 +10,138 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 62.1,
+   "fg3_pct": 47.2,
+   "ft_pct": 64.7,
+   "games": 20,
+   "games_started": 10,
+   "label": "2021-22",
+   "minutes": 392.2,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "pir": 16.7,
+    "pts": 13.3,
+    "reb": 6.9,
+    "stl": 1.5,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.0,
+    "minutes": 19.6,
+    "pir": 9.1,
+    "pts": 7.2,
+    "reb": 3.8,
+    "stl": 0.8,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 32.0,
+    "blk": 0.0,
+    "pir": 182.0,
+    "pts": 145.0,
+    "reb": 75.0,
+    "stl": 16.0,
+    "tov": 24.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 69.5,
+   "fg3_pct": 18.6,
+   "ft_pct": 82.1,
+   "games": 22,
+   "games_started": 3,
+   "label": "2022-23",
+   "minutes": 415.0,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.3,
+    "pir": 13.8,
+    "pts": 12.0,
+    "reb": 5.5,
+    "stl": 0.9,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.1,
+    "minutes": 18.9,
+    "pir": 7.2,
+    "pts": 6.3,
+    "reb": 2.9,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 34.0,
+    "blk": 3.0,
+    "pir": 159.0,
+    "pts": 138.0,
+    "reb": 63.0,
+    "stl": 10.0,
+    "tov": 25.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "fg3_pct": 38.9,
+   "ft_pct": 70.3,
+   "games": 19,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 330.7,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.2,
+    "pir": 18.6,
+    "pts": 14.8,
+    "reb": 6.6,
+    "stl": 0.9,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.1,
+    "minutes": 17.4,
+    "pir": 9.0,
+    "pts": 7.2,
+    "reb": 3.2,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Dreamland Gran Canaria",
+   "team_id": "CAN",
+   "totals": {
+    "ast": 27.0,
+    "blk": 2.0,
+    "pir": 171.0,
+    "pts": 136.0,
+    "reb": 61.0,
+    "stl": 8.0,
+    "tov": 20.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 64.3,
    "fg3_pct": 32.4,
    "ft_pct": 81.8,

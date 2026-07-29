@@ -1,0 +1,75 @@
+{
+ "birth_date": "2001-08-21",
+ "country": "Serbia",
+ "height_cm": 193,
+ "id": "014094",
+ "movements": [],
+ "name": "MILJENOVIC, STEFAN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 33.3,
+   "fg3_pct": 30.0,
+   "ft_pct": 82.4,
+   "games": 13,
+   "games_started": 5,
+   "label": "2025-26",
+   "minutes": 89.5,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.4,
+    "pir": 11.3,
+    "pts": 11.7,
+    "reb": 4.0,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 6.9,
+    "pir": 2.2,
+    "pts": 2.2,
+    "reb": 0.8,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 9.0,
+    "blk": 1.0,
+    "pir": 28.0,
+    "pts": 29.0,
+    "reb": 10.0,
+    "stl": 3.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 451003,
+  "low": 313408,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 382206
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 451003,
+   "low": 313408,
+   "model_version": "1.0",
+   "value_eur": 382206
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "birth_date": "2003-05-01",
+ "country": "Poland",
+ "height_cm": 197,
+ "id": "014033",
+ "movements": [],
+ "name": "SIEMBIGA, WOJCIECH",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 2,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 3.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -11.1,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.6,
+    "pir": -0.5,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 250309,
+  "low": 173944,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 212127
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 250309,
+   "low": 173944,
+   "model_version": "1.0",
+   "value_eur": 212127
+  }
+ ]
+}

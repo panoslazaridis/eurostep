@@ -1,0 +1,104 @@
+{
+ "birth_date": "1993-01-22",
+ "country": "United States of America",
+ "height_cm": 183,
+ "id": "010230",
+ "movements": [],
+ "name": "TRICE, TRAVIS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 41.7,
+   "fg3_pct": 36.4,
+   "ft_pct": 70.0,
+   "games": 3,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 64.3,
+   "per36": {
+    "ast": 4.5,
+    "blk": 0.0,
+    "pir": 19.0,
+    "pts": 16.2,
+    "reb": 5.6,
+    "stl": 1.1,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.0,
+    "minutes": 21.4,
+    "pir": 11.3,
+    "pts": 9.7,
+    "reb": 3.3,
+    "stl": 0.7,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Germani Brescia",
+   "team_id": "BRE",
+   "totals": {
+    "ast": 8.0,
+    "blk": 0.0,
+    "pir": 34.0,
+    "pts": 29.0,
+    "reb": 10.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 35.5,
+   "ft_pct": 87.5,
+   "games": 15,
+   "games_started": 13,
+   "label": "2021-22",
+   "minutes": 431.7,
+   "per36": {
+    "ast": 8.3,
+    "blk": 0.0,
+    "pir": 21.5,
+    "pts": 18.1,
+    "reb": 3.4,
+    "stl": 0.8,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 6.6,
+    "blk": 0.0,
+    "minutes": 28.8,
+    "pir": 17.2,
+    "pts": 14.5,
+    "reb": 2.7,
+    "stl": 0.6,
+    "tov": 3.3
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 99.0,
+    "blk": 0.0,
+    "pir": 258.0,
+    "pts": 217.0,
+    "reb": 41.0,
+    "stl": 9.0,
+    "tov": 49.0
+   }
+  }
+ ],
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
+ "valuation": null,
+ "valuation_history": []
+}

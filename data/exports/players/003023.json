@@ -1,0 +1,103 @@
+{
+ "birth_date": "1988-09-16",
+ "country": "United Kingdom",
+ "height_cm": 210,
+ "id": "003023",
+ "movements": [],
+ "name": "CLARK, DANIEL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 60.7,
+   "fg3_pct": 29.7,
+   "ft_pct": 91.7,
+   "games": 7,
+   "games_started": 4,
+   "label": "2016-17",
+   "minutes": 172.9,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.2,
+    "pir": 12.3,
+    "pts": 16.2,
+    "reb": 6.0,
+    "stl": 1.0,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.1,
+    "minutes": 24.7,
+    "pir": 8.4,
+    "pts": 11.1,
+    "reb": 4.1,
+    "stl": 0.7,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "MZT Skopje Aerodrom",
+   "team_id": "SKO",
+   "totals": {
+    "ast": 8.0,
+    "blk": 1.0,
+    "pir": 59.0,
+    "pts": 78.0,
+    "reb": 29.0,
+    "stl": 5.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 20.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 26.1,
+   "per36": {
+    "ast": 4.1,
+    "blk": 1.4,
+    "pir": 1.4,
+    "pts": 6.9,
+    "reb": 4.1,
+    "stl": 0.0,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.5,
+    "minutes": 13.0,
+    "pir": 0.5,
+    "pts": 2.5,
+    "reb": 1.5,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "MoraBanc Andorra",
+   "team_id": "ANR",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 1.0,
+    "pts": 5.0,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "MoraBanc Andorra",
+ "team_id": "ANR",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1988-07-16",
+ "country": "United States of America",
+ "height_cm": 203,
+ "id": "012729",
+ "movements": [],
+ "name": "SCOTT, MIKE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.6,
+   "fg3_pct": 34.3,
+   "ft_pct": 81.6,
+   "games": 29,
+   "games_started": 7,
+   "label": "2023-24",
+   "minutes": 644.6,
+   "per36": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 15.6,
+    "pts": 16.9,
+    "reb": 6.3,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "minutes": 22.2,
+    "pir": 9.7,
+    "pts": 10.4,
+    "reb": 3.9,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 35.0,
+    "blk": 0.0,
+    "pir": 280.0,
+    "pts": 302.0,
+    "reb": 113.0,
+    "stl": 11.0,
+    "tov": 27.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -40,7 +40,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Maccabi Playtika Tel Aviv",
+   "team": "Maccabi Rapyd Tel Aviv",
    "team_id": "TEL",
    "totals": {
     "ast": 58.0,
@@ -51,10 +51,69 @@
     "stl": 20.0,
     "tov": 39.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 33.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 57.1,
+   "games": 12,
+   "games_started": 2,
+   "label": "2025-26",
+   "minutes": 123.1,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "pir": 2.3,
+    "pts": 7.0,
+    "reb": 3.8,
+    "stl": 1.5,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 10.3,
+    "pir": 0.7,
+    "pts": 2.0,
+    "reb": 1.1,
+    "stl": 0.4,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Hapoel Shlomo Tel Aviv",
+   "team_id": "HTA",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 8.0,
+    "pts": 24.0,
+    "reb": 13.0,
+    "stl": 5.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "Maccabi Playtika Tel Aviv",
- "team_id": "TEL",
- "valuation": null,
- "valuation_history": []
+ "team": "Hapoel Shlomo Tel Aviv",
+ "team_id": "HTA",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 513553,
+  "low": 356876,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 435215
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 513553,
+   "low": 356876,
+   "model_version": "1.0",
+   "value_eur": 435215
+  }
+ ]
 }

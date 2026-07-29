@@ -10,6 +10,50 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 100.0,
+   "games": 6,
+   "games_started": 1,
+   "label": "2023-24",
+   "minutes": 26.5,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.0,
+    "pir": -2.7,
+    "pts": 5.4,
+    "reb": 1.4,
+    "stl": 0.0,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 4.4,
+    "pir": -0.3,
+    "pts": 0.7,
+    "reb": 0.2,
+    "stl": 0.0,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 4.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 35.7,
    "fg3_pct": 33.3,
    "ft_pct": 68.8,

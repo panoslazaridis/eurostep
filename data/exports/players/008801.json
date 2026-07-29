@@ -1,0 +1,102 @@
+{
+ "birth_date": "1993-01-05",
+ "country": "Nigeria",
+ "height_cm": 216,
+ "id": "008801",
+ "movements": [],
+ "name": "OJO, MICHAEL",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 70.7,
+   "ft_pct": 64.7,
+   "games": 16,
+   "games_started": 2,
+   "label": "2018-19",
+   "minutes": 242.4,
+   "per36": {
+    "ast": 0.9,
+    "blk": 2.1,
+    "pir": 24.8,
+    "pts": 15.4,
+    "reb": 10.7,
+    "stl": 1.2,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.9,
+    "minutes": 15.2,
+    "pir": 10.4,
+    "pts": 6.5,
+    "reb": 4.5,
+    "stl": 0.5,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 6.0,
+    "blk": 14.0,
+    "pir": 167.0,
+    "pts": 104.0,
+    "reb": 72.0,
+    "stl": 8.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.2,
+   "ft_pct": 76.1,
+   "games": 22,
+   "games_started": 3,
+   "label": "2019-20",
+   "minutes": 251.5,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.6,
+    "pir": 15.7,
+    "pts": 13.0,
+    "reb": 9.4,
+    "stl": 2.4,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.2,
+    "minutes": 11.4,
+    "pir": 5.0,
+    "pts": 4.1,
+    "reb": 3.0,
+    "stl": 0.8,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 6.0,
+    "blk": 4.0,
+    "pir": 110.0,
+    "pts": 91.0,
+    "reb": 66.0,
+    "stl": 17.0,
+    "tov": 28.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": null,
+ "valuation_history": []
+}

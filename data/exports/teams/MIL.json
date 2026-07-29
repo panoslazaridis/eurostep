@@ -1,31 +1,37 @@
 {
  "id": "MIL",
  "movements": [],
- "name": "EA7 Emporio Armani Milan",
+ "name": "Armani Olimpia Milan",
  "roster": [
-  {
-   "birth_date": "1991-02-11",
-   "country": "Spain",
-   "id": "000796",
-   "name": "MIROTIC, NIKOLA",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1987-06-16",
-   "country": "France",
-   "id": "001392",
-   "name": "CAUSEUR, FABIEN",
-   "position": "Guard",
-   "valuation": null
-  },
   {
    "birth_date": "1991-09-27",
    "country": "Italy",
    "id": "001518",
    "name": "RICCI, GIAMPAOLO",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 166299,
+    "low": 115564,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 140932
+   }
+  },
+  {
+   "birth_date": "1995-03-08",
+   "country": "Serbia",
+   "id": "004004",
+   "name": "GUDURIC, MARKO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1650683,
+    "low": 1147084,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1398884
+   }
   },
   {
    "birth_date": "1996-04-05",
@@ -33,15 +39,14 @@
    "id": "005670",
    "name": "FLACCADORI, DIEGO",
    "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-02-23",
-   "country": "North Macedonia",
-   "id": "006085",
-   "name": "DIMITRIJEVIC, NENO",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 368617,
+    "low": 256158,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 312388
+   }
   },
   {
    "birth_date": "1993-11-07",
@@ -49,31 +54,44 @@
    "id": "006509",
    "name": "TONUT, STEFANO",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 358237,
+    "low": 248944,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 303591
+   }
   },
   {
-   "birth_date": "2000-12-02",
-   "country": "Italy",
-   "id": "006701",
-   "name": "BORTOLANI, GIORDANO",
-   "position": "Guard",
-   "valuation": null
+   "birth_date": "1991-02-28",
+   "country": "United States of America",
+   "id": "007056",
+   "name": "BOOKER, DEVIN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1082775,
+    "low": 752436,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 917606
+   }
   },
   {
-   "birth_date": "1999-07-03",
-   "country": "Italy",
-   "id": "006721",
-   "name": "CARUSO, GUGLIELMO",
+   "birth_date": "1995-04-13",
+   "country": "United States of America",
+   "id": "008829",
+   "name": "PETERS, ALEC",
    "position": "Forward",
-   "valuation": null
-  },
-  {
-   "birth_date": "1994-06-05",
-   "country": "Denmark",
-   "id": "007831",
-   "name": "SHIELDS, SHAVON",
-   "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1324310,
+    "low": 920283,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1122297
+   }
   },
   {
    "birth_date": "2000-09-11",
@@ -81,55 +99,74 @@
    "id": "008985",
    "name": "BOLMARO, LEANDRO",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1594983,
+    "low": 1108378,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1351681
+   }
   },
   {
-   "birth_date": "1994-05-30",
+   "birth_date": "1995-05-04",
+   "country": "Italy",
+   "id": "011078",
+   "name": "THOMPSON, DARIUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1497697,
+    "low": 1040772,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1269235
+   }
+  },
+  {
+   "birth_date": "1995-07-07",
    "country": "United States of America",
-   "id": "008987",
-   "name": "LEDAY, ZACH",
+   "id": "011205",
+   "name": "HALL, DEVON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1120289,
+    "low": 778506,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 949398
+   }
+  },
+  {
+   "birth_date": "1995-11-07",
+   "country": "Italy",
+   "id": "011816",
+   "name": "AKELE, NICOLA",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 295915,
+    "low": 205636,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 250776
+   }
   },
   {
-   "birth_date": "2001-03-14",
-   "country": "Italy",
-   "id": "011064",
-   "name": "MANNION, NICCOLO",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-07-17",
-   "country": "Slovenia",
-   "id": "011199",
-   "name": "NEBO, JOSH",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1997-06-14",
+   "birth_date": "1998-12-23",
    "country": "United States of America",
-   "id": "011941",
-   "name": "GILLESPIE, FREDDIE",
+   "id": "012878",
+   "name": "WRIGHT, MOSES",
    "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "2007-01-22",
-   "country": "Italy",
-   "id": "012113",
-   "name": "LONATI, ACHILLE",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-06-05",
-   "country": "United States of America",
-   "id": "013384",
-   "name": "BROOKS, ARMONI",
-   "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2644177,
+    "low": 1837478,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2240828
+   }
   },
   {
    "birth_date": "2000-02-19",
@@ -137,12 +174,44 @@
    "id": "013385",
    "name": "DIOP, OUSMANE",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 777719,
+    "low": 540448,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 659084
+   }
+  },
+  {
+   "birth_date": "1999-08-24",
+   "country": "United States of America",
+   "id": "013929",
+   "name": "COLE, RJ",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1343535,
+    "low": 933642,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1138589
+   }
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
-  "E2024"
+  "E2016",
+  "E2017",
+  "E2018",
+  "E2019",
+  "E2020",
+  "E2021",
+  "E2022",
+  "E2023",
+  "E2024",
+  "E2025",
+  "E2026"
  ],
  "short_code": "Milan"
 }

@@ -9,6 +9,138 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 69.7,
+   "fg3_pct": 33.3,
+   "ft_pct": 80.0,
+   "games": 12,
+   "games_started": 12,
+   "label": "2021-22",
+   "minutes": 358.4,
+   "per36": {
+    "ast": 7.0,
+    "blk": 0.6,
+    "pir": 20.7,
+    "pts": 15.9,
+    "reb": 3.6,
+    "stl": 2.0,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 5.8,
+    "blk": 0.5,
+    "minutes": 29.9,
+    "pir": 17.2,
+    "pts": 13.2,
+    "reb": 3.0,
+    "stl": 1.7,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lokomotiv Kuban Krasnodar",
+   "team_id": "TIV",
+   "totals": {
+    "ast": 70.0,
+    "blk": 6.0,
+    "pir": 206.0,
+    "pts": 158.0,
+    "reb": 36.0,
+    "stl": 20.0,
+    "tov": 31.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.8,
+   "fg3_pct": 38.4,
+   "ft_pct": 75.6,
+   "games": 34,
+   "games_started": 33,
+   "label": "2022-23",
+   "minutes": 916.2,
+   "per36": {
+    "ast": 8.9,
+    "blk": 0.6,
+    "pir": 22.8,
+    "pts": 16.8,
+    "reb": 4.3,
+    "stl": 2.3,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 6.7,
+    "blk": 0.4,
+    "minutes": 26.9,
+    "pir": 17.1,
+    "pts": 12.6,
+    "reb": 3.2,
+    "stl": 1.7,
+    "tov": 2.7
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 227.0,
+    "blk": 15.0,
+    "pir": 581.0,
+    "pts": 427.0,
+    "reb": 110.0,
+    "stl": 58.0,
+    "tov": 91.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.3,
+   "fg3_pct": 32.8,
+   "ft_pct": 83.8,
+   "games": 35,
+   "games_started": 21,
+   "label": "2023-24",
+   "minutes": 909.4,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.8,
+    "pir": 13.3,
+    "pts": 15.1,
+    "reb": 2.8,
+    "stl": 1.4,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.5,
+    "minutes": 26.0,
+    "pir": 9.6,
+    "pts": 10.9,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 98.0,
+    "blk": 19.0,
+    "pir": 337.0,
+    "pts": 381.0,
+    "reb": 70.0,
+    "stl": 35.0,
+    "tov": 56.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 55.6,
    "fg3_pct": 44.1,
@@ -51,10 +183,69 @@
     "stl": 36.0,
     "tov": 47.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 40.2,
+   "ft_pct": 85.4,
+   "games": 44,
+   "games_started": 20,
+   "label": "2025-26",
+   "minutes": 828.6,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.5,
+    "pir": 18.9,
+    "pts": 17.2,
+    "reb": 3.6,
+    "stl": 1.8,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.3,
+    "minutes": 18.8,
+    "pir": 9.9,
+    "pts": 9.0,
+    "reb": 1.9,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 137.0,
+    "blk": 12.0,
+    "pir": 435.0,
+    "pts": 395.0,
+    "reb": 82.0,
+    "stl": 42.0,
+    "tov": 44.0
+   }
   }
  ],
- "team": "Anadolu Efes Istanbul",
- "team_id": "IST",
- "valuation": null,
- "valuation_history": []
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1497697,
+  "low": 1040772,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1269235
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1497697,
+   "low": 1040772,
+   "model_version": "1.0",
+   "value_eur": 1269235
+  }
+ ]
 }

@@ -10,6 +10,358 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 58.7,
+   "fg3_pct": 34.0,
+   "ft_pct": 68.8,
+   "games": 25,
+   "games_started": 1,
+   "label": "2016-17",
+   "minutes": 566.8,
+   "per36": {
+    "ast": 4.8,
+    "blk": 0.1,
+    "pir": 20.8,
+    "pts": 20.8,
+    "reb": 3.5,
+    "stl": 1.5,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 3.0,
+    "blk": 0.1,
+    "minutes": 22.7,
+    "pir": 13.1,
+    "pts": 13.1,
+    "reb": 2.2,
+    "stl": 0.9,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 75.0,
+    "blk": 2.0,
+    "pir": 328.0,
+    "pts": 328.0,
+    "reb": 55.0,
+    "stl": 23.0,
+    "tov": 33.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.2,
+   "fg3_pct": 24.2,
+   "ft_pct": 70.7,
+   "games": 12,
+   "games_started": 11,
+   "label": "2017-18",
+   "minutes": 306.2,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.1,
+    "pir": 22.1,
+    "pts": 22.8,
+    "reb": 3.9,
+    "stl": 1.9,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 4.1,
+    "blk": 0.1,
+    "minutes": 25.5,
+    "pir": 15.7,
+    "pts": 16.2,
+    "reb": 2.8,
+    "stl": 1.3,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 49.0,
+    "blk": 1.0,
+    "pir": 188.0,
+    "pts": 194.0,
+    "reb": 33.0,
+    "stl": 16.0,
+    "tov": 16.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.0,
+   "fg3_pct": 32.6,
+   "ft_pct": 82.6,
+   "games": 30,
+   "games_started": 30,
+   "label": "2018-19",
+   "minutes": 1018.4,
+   "per36": {
+    "ast": 6.8,
+    "blk": 0.0,
+    "pir": 21.5,
+    "pts": 21.0,
+    "reb": 4.0,
+    "stl": 1.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 6.4,
+    "blk": 0.0,
+    "minutes": 33.9,
+    "pir": 20.2,
+    "pts": 19.8,
+    "reb": 3.8,
+    "stl": 1.3,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 191.0,
+    "blk": 1.0,
+    "pir": 607.0,
+    "pts": 595.0,
+    "reb": 114.0,
+    "stl": 39.0,
+    "tov": 77.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.6,
+   "fg3_pct": 42.0,
+   "ft_pct": 83.3,
+   "games": 28,
+   "games_started": 25,
+   "label": "2019-20",
+   "minutes": 801.8,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.1,
+    "pir": 26.2,
+    "pts": 26.5,
+    "reb": 4.2,
+    "stl": 0.9,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 4.3,
+    "blk": 0.1,
+    "minutes": 28.6,
+    "pir": 20.9,
+    "pts": 21.1,
+    "reb": 3.3,
+    "stl": 0.7,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "E2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 120.0,
+    "blk": 3.0,
+    "pir": 584.0,
+    "pts": 590.0,
+    "reb": 93.0,
+    "stl": 19.0,
+    "tov": 83.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.1,
+   "fg3_pct": 35.4,
+   "ft_pct": 81.4,
+   "games": 27,
+   "games_started": 16,
+   "label": "2020-21",
+   "minutes": 841.9,
+   "per36": {
+    "ast": 6.6,
+    "blk": 0.2,
+    "pir": 22.7,
+    "pts": 22.3,
+    "reb": 3.6,
+    "stl": 1.1,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 5.7,
+    "blk": 0.1,
+    "minutes": 31.2,
+    "pir": 19.7,
+    "pts": 19.3,
+    "reb": 3.1,
+    "stl": 1.0,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "CSKA Moscow",
+   "team_id": "CSK",
+   "totals": {
+    "ast": 155.0,
+    "blk": 4.0,
+    "pir": 532.0,
+    "pts": 522.0,
+    "reb": 85.0,
+    "stl": 26.0,
+    "tov": 78.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 49.4,
+   "fg3_pct": 31.3,
+   "ft_pct": 83.3,
+   "games": 38,
+   "games_started": 32,
+   "label": "2021-22",
+   "minutes": 1185.1,
+   "per36": {
+    "ast": 6.7,
+    "blk": 0.1,
+    "pir": 20.8,
+    "pts": 18.9,
+    "reb": 3.7,
+    "stl": 1.4,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 5.8,
+    "blk": 0.1,
+    "minutes": 31.2,
+    "pir": 18.1,
+    "pts": 16.4,
+    "reb": 3.2,
+    "stl": 1.2,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 219.0,
+    "blk": 3.0,
+    "pir": 686.0,
+    "pts": 622.0,
+    "reb": 121.0,
+    "stl": 47.0,
+    "tov": 95.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.9,
+   "fg3_pct": 27.3,
+   "ft_pct": 78.3,
+   "games": 38,
+   "games_started": 38,
+   "label": "2022-23",
+   "minutes": 1153.5,
+   "per36": {
+    "ast": 5.3,
+    "blk": 0.0,
+    "pir": 19.4,
+    "pts": 18.9,
+    "reb": 4.4,
+    "stl": 1.2,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 4.4,
+    "blk": 0.0,
+    "minutes": 30.4,
+    "pir": 16.3,
+    "pts": 15.9,
+    "reb": 3.7,
+    "stl": 1.0,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 169.0,
+    "blk": 1.0,
+    "pir": 621.0,
+    "pts": 605.0,
+    "reb": 142.0,
+    "stl": 37.0,
+    "tov": 84.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.8,
+   "fg3_pct": 37.2,
+   "ft_pct": 77.2,
+   "games": 39,
+   "games_started": 39,
+   "label": "2023-24",
+   "minutes": 1235.2,
+   "per36": {
+    "ast": 5.8,
+    "blk": 0.1,
+    "pir": 22.1,
+    "pts": 20.4,
+    "reb": 4.6,
+    "stl": 1.3,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 5.1,
+    "blk": 0.1,
+    "minutes": 31.7,
+    "pir": 19.4,
+    "pts": 17.9,
+    "reb": 4.1,
+    "stl": 1.2,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 198.0,
+    "blk": 2.0,
+    "pir": 758.0,
+    "pts": 700.0,
+    "reb": 159.0,
+    "stl": 46.0,
+    "tov": 81.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 44.8,
    "fg3_pct": 33.0,
    "ft_pct": 78.9,
@@ -51,10 +403,69 @@
     "stl": 45.0,
     "tov": 77.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.5,
+   "fg3_pct": 32.7,
+   "ft_pct": 86.0,
+   "games": 39,
+   "games_started": 39,
+   "label": "2025-26",
+   "minutes": 1167.5,
+   "per36": {
+    "ast": 7.8,
+    "blk": 0.1,
+    "pir": 22.9,
+    "pts": 19.7,
+    "reb": 4.2,
+    "stl": 1.0,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 6.5,
+    "blk": 0.1,
+    "minutes": 29.9,
+    "pir": 19.1,
+    "pts": 16.4,
+    "reb": 3.5,
+    "stl": 0.9,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 252.0,
+    "blk": 4.0,
+    "pir": 743.0,
+    "pts": 640.0,
+    "reb": 136.0,
+    "stl": 34.0,
+    "tov": 98.0
+   }
   }
  ],
  "team": "AS Monaco",
  "team_id": "MCO",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1994543,
+  "low": 1386038,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1690291
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1994543,
+   "low": 1386038,
+   "model_version": "1.0",
+   "value_eur": 1690291
+  }
+ ]
 }

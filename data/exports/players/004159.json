@@ -1,0 +1,104 @@
+{
+ "birth_date": "1985-09-01",
+ "country": "United States of America",
+ "height_cm": 189,
+ "id": "004159",
+ "movements": [],
+ "name": "HICKMAN, RICKY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 41.9,
+   "fg3_pct": 34.9,
+   "ft_pct": 80.2,
+   "games": 30,
+   "games_started": 20,
+   "label": "2016-17",
+   "minutes": 749.4,
+   "per36": {
+    "ast": 4.8,
+    "blk": 0.1,
+    "pir": 15.0,
+    "pts": 14.6,
+    "reb": 3.7,
+    "stl": 1.2,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 3.3,
+    "blk": 0.1,
+    "minutes": 25.0,
+    "pir": 10.4,
+    "pts": 10.1,
+    "reb": 2.6,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 100.0,
+    "blk": 3.0,
+    "pir": 313.0,
+    "pts": 303.0,
+    "reb": 77.0,
+    "stl": 25.0,
+    "tov": 69.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.4,
+   "fg3_pct": 32.6,
+   "ft_pct": 81.8,
+   "games": 28,
+   "games_started": 21,
+   "label": "2017-18",
+   "minutes": 669.9,
+   "per36": {
+    "ast": 3.4,
+    "blk": 0.2,
+    "pir": 14.6,
+    "pts": 17.6,
+    "reb": 3.5,
+    "stl": 1.7,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.1,
+    "minutes": 23.9,
+    "pir": 9.7,
+    "pts": 11.7,
+    "reb": 2.3,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 63.0,
+    "blk": 3.0,
+    "pir": 271.0,
+    "pts": 327.0,
+    "reb": 65.0,
+    "stl": 31.0,
+    "tov": 56.0
+   }
+  }
+ ],
+ "team": "Brose Bamberg",
+ "team_id": "BAM",
+ "valuation": null,
+ "valuation_history": []
+}

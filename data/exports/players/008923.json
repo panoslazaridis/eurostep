@@ -1,0 +1,204 @@
+{
+ "birth_date": "1992-12-16",
+ "country": "France",
+ "height_cm": 208,
+ "id": "008923",
+ "movements": [],
+ "name": "BOUTSIELE, JERRY",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "ft_pct": 55.6,
+   "games": 16,
+   "games_started": 10,
+   "label": "2018-19",
+   "minutes": 326.7,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.6,
+    "pir": 13.0,
+    "pts": 10.1,
+    "reb": 8.2,
+    "stl": 1.0,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 20.4,
+    "pir": 7.4,
+    "pts": 5.8,
+    "reb": 4.6,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Limoges CSP",
+   "team_id": "LMG",
+   "totals": {
+    "ast": 14.0,
+    "blk": 5.0,
+    "pir": 118.0,
+    "pts": 92.0,
+    "reb": 74.0,
+    "stl": 9.0,
+    "tov": 30.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 59.3,
+   "fg3_pct": 0.0,
+   "ft_pct": 63.6,
+   "games": 10,
+   "games_started": 3,
+   "label": "2019-20",
+   "minutes": 217.3,
+   "per36": {
+    "ast": 3.0,
+    "blk": 1.2,
+    "pir": 20.5,
+    "pts": 12.9,
+    "reb": 8.3,
+    "stl": 1.0,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.7,
+    "minutes": 21.7,
+    "pir": 12.4,
+    "pts": 7.8,
+    "reb": 5.0,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Limoges CSP",
+   "team_id": "LMG",
+   "totals": {
+    "ast": 18.0,
+    "blk": 7.0,
+    "pir": 124.0,
+    "pts": 78.0,
+    "reb": 50.0,
+    "stl": 6.0,
+    "tov": 15.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.2,
+   "ft_pct": 26.7,
+   "games": 16,
+   "games_started": 5,
+   "label": "2021-22",
+   "minutes": 180.2,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "pir": 8.4,
+    "pts": 5.6,
+    "reb": 8.2,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 11.3,
+    "pir": 2.6,
+    "pts": 1.8,
+    "reb": 2.6,
+    "stl": 0.1,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 42.0,
+    "pts": 28.0,
+    "reb": 41.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.1,
+   "ft_pct": 68.8,
+   "games": 19,
+   "games_started": 19,
+   "label": "2025-26",
+   "minutes": 438.3,
+   "per36": {
+    "ast": 1.7,
+    "blk": 1.1,
+    "pir": 16.1,
+    "pts": 10.3,
+    "reb": 6.7,
+    "stl": 0.4,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.7,
+    "minutes": 23.1,
+    "pir": 10.3,
+    "pts": 6.6,
+    "reb": 4.3,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 21.0,
+    "blk": 13.0,
+    "pir": 196.0,
+    "pts": 125.0,
+    "reb": 81.0,
+    "stl": 5.0,
+    "tov": 21.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 627711,
+  "low": 436206,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 531959
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 627711,
+   "low": 436206,
+   "model_version": "1.0",
+   "value_eur": 531959
+  }
+ ]
+}

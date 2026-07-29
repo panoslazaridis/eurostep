@@ -1,0 +1,520 @@
+{
+ "id": "WRO",
+ "movements": [],
+ "name": "Slask Wroclaw",
+ "roster": [
+  {
+   "birth_date": "1991-03-30",
+   "country": "Latvia",
+   "id": "001853",
+   "name": "MEIERS, MARTINS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1987-10-06",
+   "country": "Belarus",
+   "id": "003034",
+   "name": "PARAKHOUSKI, ARTSIOM",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-09-12",
+   "country": "Serbia",
+   "id": "004733",
+   "name": "PUSICA, VASILIJE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-08-09",
+   "country": "Croatia",
+   "id": "004917",
+   "name": "RAMLJAK, IVAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-03-11",
+   "country": "Bosnia and Herzegovina",
+   "id": "005415",
+   "name": "PENAVA, AJDIN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 553504,
+    "low": 384639,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 469072
+   }
+  },
+  {
+   "birth_date": "1996-05-08",
+   "country": "Poland",
+   "id": "005531",
+   "name": "NIZIOL, JAKUB",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1117849,
+    "low": 776810,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 947330
+   }
+  },
+  {
+   "birth_date": "1993-09-26",
+   "country": "Poland",
+   "id": "005848",
+   "name": "KAROLAK, JAKUB",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-12-04",
+   "country": "Serbia",
+   "id": "006977",
+   "name": "DORDEVIC, STEFAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1889845,
+    "low": 1313282,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1601564
+   }
+  },
+  {
+   "birth_date": "2000-10-02",
+   "country": "Poland",
+   "id": "007472",
+   "name": "HLEBOWICKI, OSKAR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-04-29",
+   "country": "Turkiye",
+   "id": "009681",
+   "name": "KANTER, KEREM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-01-22",
+   "country": "United States of America",
+   "id": "010230",
+   "name": "TRICE, TRAVIS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-05-06",
+   "country": "Poland",
+   "id": "010283",
+   "name": "GORDON, KACPER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2006-06-10",
+   "country": "Poland",
+   "id": "010285",
+   "name": "STERNICKI, TYMOTEUSZ",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 150690,
+    "low": 104717,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 127704
+   }
+  },
+  {
+   "birth_date": "1999-07-28",
+   "country": "Poland",
+   "id": "011165",
+   "name": "KOLENDA, LUKASZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-04-03",
+   "country": "United States of America",
+   "id": "011166",
+   "name": "JUSTICE, KODI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-11-11",
+   "country": "Poland",
+   "id": "011167",
+   "name": "WOJCIK, JAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-08-16",
+   "country": "United States of America",
+   "id": "011169",
+   "name": "LANGEVINE, CYRIL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-01-17",
+   "country": "Poland",
+   "id": "011170",
+   "name": "TOMCZAK, SZYMON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-01-14",
+   "country": "United States of America",
+   "id": "011171",
+   "name": "BIBBS, JUSTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-07-24",
+   "country": "Poland",
+   "id": "011173",
+   "name": "MARCHEWKA, KACPER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-09-15",
+   "country": "Poland",
+   "id": "011278",
+   "name": "SITNIK, MICHAL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-05-02",
+   "country": "United States of America",
+   "id": "011320",
+   "name": "TRICE, D'MITRIK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-06-19",
+   "country": "United States of America",
+   "id": "011899",
+   "name": "MARTIN, JEREMIAH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-02-06",
+   "country": "Poland",
+   "id": "011900",
+   "name": "GOLEBIOWSKI, DANIEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-01-13",
+   "country": "Poland",
+   "id": "011901",
+   "name": "WISNIEWSKI, ALEKSANDER",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 139176,
+    "low": 96715,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 117946
+   }
+  },
+  {
+   "birth_date": "2002-02-18",
+   "country": "Poland",
+   "id": "011902",
+   "name": "ADAMCZAK, MIKOLAJ",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-10-30",
+   "country": "Ukraine",
+   "id": "011947",
+   "name": "SANON, ISSUF",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 676295,
+    "low": 469968,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 573132
+   }
+  },
+  {
+   "birth_date": "2001-06-14",
+   "country": "Bosnia and Herzegovina",
+   "id": "012007",
+   "name": "KORMAN, EDIS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-05-31",
+   "country": "United States of America",
+   "id": "012010",
+   "name": "MCCULLUM, KENDALE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-04-17",
+   "country": "Poland",
+   "id": "012052",
+   "name": "MINDOWICZ, MICHAL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-06-11",
+   "country": "Canada",
+   "id": "012094",
+   "name": "KLASSEN, MAREK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-07-18",
+   "country": "Ukraine",
+   "id": "012200",
+   "name": "PAVLOV, SERHII",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-03-12",
+   "country": "Ireland",
+   "id": "012307",
+   "name": "MITCHELL, D.J.",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-09-11",
+   "country": "Poland",
+   "id": "012308",
+   "name": "PISLA, KUBA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-07-16",
+   "country": "United States of America",
+   "id": "012699",
+   "name": "GRAVETT, HASSANI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-07-26",
+   "country": "United States of America",
+   "id": "012735",
+   "name": "EVANS, JAWUN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-05-13",
+   "country": "Poland",
+   "id": "012736",
+   "name": "ZEBSKI, MATEUSZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-03-05",
+   "country": "United States of America",
+   "id": "012749",
+   "name": "BRYANT JR, JAMONDA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-01-12",
+   "country": "Poland",
+   "id": "012777",
+   "name": "URBANIAK, JAKUB",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 425005,
+    "low": 295342,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 360174
+   }
+  },
+  {
+   "birth_date": "2001-01-03",
+   "country": "Poland",
+   "id": "013918",
+   "name": "KULIKOWSKI, BLAZEJ",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 157415,
+    "low": 109390,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 133403
+   }
+  },
+  {
+   "birth_date": "2007-09-25",
+   "country": "Poland",
+   "id": "013919",
+   "name": "LENIEC, MAKSYMILIAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 247287,
+    "low": 171844,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 209566
+   }
+  },
+  {
+   "birth_date": "1999-12-27",
+   "country": "Canada",
+   "id": "013920",
+   "name": "KIRKWOOD, NOAH",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1402865,
+    "low": 974872,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1188869
+   }
+  },
+  {
+   "birth_date": "1997-11-02",
+   "country": "Canada",
+   "id": "013921",
+   "name": "GRAY, KADRE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1681865,
+    "low": 1168754,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1425310
+   }
+  },
+  {
+   "birth_date": "2000-09-13",
+   "country": "United States of America",
+   "id": "013925",
+   "name": "COLEMAN -JONES, JARED",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 224156,
+    "low": 155769,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 189963
+   }
+  },
+  {
+   "birth_date": "2002-12-15",
+   "country": "Poland",
+   "id": "014032",
+   "name": "CZERNIEWICZ, BLAZEJ",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 166264,
+    "low": 115539,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 140902
+   }
+  },
+  {
+   "birth_date": "2003-05-01",
+   "country": "Poland",
+   "id": "014033",
+   "name": "SIEMBIGA, WOJCIECH",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 250309,
+    "low": 173944,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 212127
+   }
+  },
+  {
+   "birth_date": "1998-08-08",
+   "country": "United States of America",
+   "id": "014132",
+   "name": "DAVIS, DEJON",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 254590,
+    "low": 176919,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 215755
+   }
+  },
+  {
+   "birth_date": "1991-10-09",
+   "country": "United States of America",
+   "id": "014174",
+   "name": "NUNEZ, ANGEL",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 179619,
+    "low": 124820,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 152220
+   }
+  },
+  {
+   "birth_date": "1987-02-11",
+   "country": "Poland",
+   "id": "KPS",
+   "name": "GABINSKI, MICHAL",
+   "position": "Forward",
+   "valuation": null
+  }
+ ],
+ "roster_source": "latest_season_stats",
+ "season_ids": [
+  "U2021",
+  "U2022",
+  "U2023",
+  "U2025",
+  "U2026"
+ ],
+ "short_code": "Slask"
+}

@@ -1,0 +1,104 @@
+{
+ "birth_date": "1998-03-24",
+ "country": "Lithuania",
+ "height_cm": 194,
+ "id": "006851",
+ "movements": [],
+ "name": "GIEDRAITIS, KAROLIS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 20.0,
+   "fg3_pct": 33.3,
+   "ft_pct": 50.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2019-20",
+   "minutes": 31.9,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 1.1,
+    "pts": 6.8,
+    "reb": 5.6,
+    "stl": 0.0,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 8.0,
+    "pir": 0.2,
+    "pts": 1.5,
+    "reb": 1.2,
+    "stl": 0.0,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Rytas Vilnius",
+   "team_id": "LIE",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 1.0,
+    "pts": 6.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 21.1,
+   "fg3_pct": 33.3,
+   "ft_pct": 66.7,
+   "games": 13,
+   "games_started": 0,
+   "label": "2021-22",
+   "minutes": 117.5,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": -0.9,
+    "pts": 9.2,
+    "reb": 4.9,
+    "stl": 0.6,
+    "tov": 4.9
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 9.0,
+    "pir": -0.2,
+    "pts": 2.3,
+    "reb": 1.2,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2021",
+   "source": "euroleague",
+   "start_year": 2021,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": -3.0,
+    "pts": 30.0,
+    "reb": 16.0,
+    "stl": 2.0,
+    "tov": 16.0
+   }
+  }
+ ],
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
+ "valuation": null,
+ "valuation_history": []
+}

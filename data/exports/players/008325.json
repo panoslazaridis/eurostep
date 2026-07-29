@@ -10,6 +10,93 @@
  "seasons": [
   {
    "competition": "U",
+   "fg2_pct": 65.7,
+   "fg3_pct": 0.0,
+   "ft_pct": 61.5,
+   "games": 15,
+   "games_started": 1,
+   "label": "2022-23",
+   "minutes": 161.9,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.2,
+    "pir": 17.6,
+    "pts": 12.0,
+    "reb": 10.2,
+    "stl": 1.1,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 10.8,
+    "pir": 5.3,
+    "pts": 3.6,
+    "reb": 3.1,
+    "stl": 0.3,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 7.0,
+    "blk": 1.0,
+    "pir": 79.0,
+    "pts": 54.0,
+    "reb": 46.0,
+    "stl": 5.0,
+    "tov": 11.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 64.7,
+   "ft_pct": 90.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2023-24",
+   "minutes": 111.0,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "pir": 35.4,
+    "pts": 20.1,
+    "reb": 11.4,
+    "stl": 3.6,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 18.5,
+    "pir": 18.2,
+    "pts": 10.3,
+    "reb": 5.8,
+    "stl": 1.8,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 12.0,
+    "blk": 0.0,
+    "pir": 109.0,
+    "pts": 62.0,
+    "reb": 35.0,
+    "stl": 11.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
    "fg2_pct": 56.3,
    "fg3_pct": 66.7,
    "ft_pct": 78.7,
@@ -51,10 +138,69 @@
     "stl": 21.0,
     "tov": 36.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.2,
+   "fg3_pct": 0.0,
+   "ft_pct": 67.6,
+   "games": 28,
+   "games_started": 3,
+   "label": "2025-26",
+   "minutes": 304.1,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "pir": 19.2,
+    "pts": 13.6,
+    "reb": 11.1,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 10.9,
+    "pir": 5.8,
+    "pts": 4.1,
+    "reb": 3.4,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Dubai Basketball",
+   "team_id": "DUB",
+   "totals": {
+    "ast": 15.0,
+    "blk": 1.0,
+    "pir": 162.0,
+    "pts": 115.0,
+    "reb": 94.0,
+    "stl": 9.0,
+    "tov": 17.0
+   }
   }
  ],
- "team": "Buducnost VOLI Podgorica",
- "team_id": "BUD",
- "valuation": null,
- "valuation_history": []
+ "team": "Dubai Basketball",
+ "team_id": "DUB",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1061911,
+  "low": 737938,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 899925
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1061911,
+   "low": 737938,
+   "model_version": "1.0",
+   "value_eur": 899925
+  }
+ ]
 }

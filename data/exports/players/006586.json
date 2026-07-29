@@ -9,6 +9,170 @@
  "position": "Forward",
  "seasons": [
   {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 0.4,
+   "per36": {},
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 0.4,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 2.0,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -54.5,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.0,
+    "pir": -3.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -3.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.5,
+   "fg3_pct": 50.0,
+   "ft_pct": 90.9,
+   "games": 14,
+   "games_started": 3,
+   "label": "2020-21",
+   "minutes": 62.1,
+   "per36": {
+    "ast": 1.2,
+    "blk": 1.2,
+    "pir": 9.3,
+    "pts": 13.3,
+    "reb": 5.2,
+    "stl": 1.7,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.1,
+    "minutes": 4.4,
+    "pir": 1.1,
+    "pts": 1.6,
+    "reb": 0.6,
+    "stl": 0.2,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2020",
+   "source": "euroleague",
+   "start_year": 2020,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 2.0,
+    "blk": 2.0,
+    "pir": 16.0,
+    "pts": 23.0,
+    "reb": 9.0,
+    "stl": 3.0,
+    "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 43.3,
+   "fg3_pct": 21.1,
+   "ft_pct": 63.6,
+   "games": 26,
+   "games_started": 16,
+   "label": "2022-23",
+   "minutes": 256.1,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.4,
+    "pir": 5.3,
+    "pts": 7.3,
+    "reb": 4.1,
+    "stl": 2.1,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 9.9,
+    "pir": 1.5,
+    "pts": 2.0,
+    "reb": 1.1,
+    "stl": 0.6,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 9.0,
+    "blk": 3.0,
+    "pir": 38.0,
+    "pts": 52.0,
+    "reb": 29.0,
+    "stl": 15.0,
+    "tov": 8.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 49.4,
    "fg3_pct": 25.0,
@@ -40,7 +204,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "7Bet-Lietkabelis Panevezys",
+   "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
     "ast": 26.0,
@@ -53,7 +217,7 @@
    }
   }
  ],
- "team": "7Bet-Lietkabelis Panevezys",
+ "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": null,
  "valuation_history": []

@@ -39,7 +39,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team": "Crvena Zvezda mts Belgrade",
    "team_id": "RED",
    "totals": {
     "ast": 3.0,
@@ -83,7 +83,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Fibabanka Istanbul",
+   "team": "Besiktas GAIN Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 8.0,
@@ -94,10 +94,68 @@
     "stl": 2.0,
     "tov": 5.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 28.6,
+   "ft_pct": 50.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 35.5,
+   "per36": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 4.1,
+    "pts": 7.1,
+    "reb": 11.1,
+    "stl": 1.0,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 5.1,
+    "pir": 0.6,
+    "pts": 1.0,
+    "reb": 1.6,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Crvena Zvezda mts Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 4.0,
+    "pts": 7.0,
+    "reb": 11.0,
+    "stl": 1.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "Besiktas Fibabanka Istanbul",
- "team_id": "BES",
- "valuation": null,
- "valuation_history": []
+ "team": "Crvena Zvezda mts Belgrade",
+ "team_id": "RED",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 740042,
+  "low": 514267,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 627155
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 740042,
+   "low": 514267,
+   "model_version": "1.0",
+   "value_eur": 627155
+  }
+ ]
 }

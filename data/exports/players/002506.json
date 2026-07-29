@@ -1,0 +1,103 @@
+{
+ "birth_date": "1988-06-14",
+ "country": "Germany",
+ "height_cm": 196,
+ "id": "002506",
+ "movements": [],
+ "name": "STAIGER, LUCCA",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 50.0,
+   "games": 19,
+   "games_started": 4,
+   "label": "2016-17",
+   "minutes": 124.2,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "pir": 16.8,
+    "pts": 21.4,
+    "reb": 4.9,
+    "stl": 0.9,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 6.5,
+    "pir": 3.1,
+    "pts": 3.9,
+    "reb": 0.9,
+    "stl": 0.2,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2016",
+   "source": "euroleague",
+   "start_year": 2016,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 58.0,
+    "pts": 74.0,
+    "reb": 17.0,
+    "stl": 3.0,
+    "tov": 4.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 16.7,
+   "fg3_pct": 41.2,
+   "ft_pct": 85.7,
+   "games": 28,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 290.4,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "pir": 8.4,
+    "pts": 13.3,
+    "reb": 1.7,
+    "stl": 0.5,
+    "tov": 0.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 10.4,
+    "pir": 2.4,
+    "pts": 3.8,
+    "reb": 0.5,
+    "stl": 0.1,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Brose Bamberg",
+   "team_id": "BAM",
+   "totals": {
+    "ast": 13.0,
+    "blk": 1.0,
+    "pir": 68.0,
+    "pts": 107.0,
+    "reb": 14.0,
+    "stl": 4.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Brose Bamberg",
+ "team_id": "BAM",
+ "valuation": null,
+ "valuation_history": []
+}

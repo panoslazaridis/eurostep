@@ -6,7 +6,7 @@
  "movements": [],
  "name": "RATHAN-MAYES, XAVIER",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
   {
    "competition": "E",
@@ -51,10 +51,69 @@
     "stl": 11.0,
     "tov": 26.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 45.0,
+   "fg3_pct": 25.6,
+   "ft_pct": 70.8,
+   "games": 32,
+   "games_started": 8,
+   "label": "2025-26",
+   "minutes": 487.2,
+   "per36": {
+    "ast": 4.4,
+    "blk": 0.2,
+    "pir": 11.4,
+    "pts": 17.2,
+    "reb": 4.1,
+    "stl": 1.0,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 15.2,
+    "pir": 4.8,
+    "pts": 7.3,
+    "reb": 1.7,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 59.0,
+    "blk": 3.0,
+    "pir": 154.0,
+    "pts": 233.0,
+    "reb": 55.0,
+    "stl": 14.0,
+    "tov": 35.0
+   }
   }
  ],
- "team": "Real Madrid",
- "team_id": "MAD",
- "valuation": null,
- "valuation_history": []
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 343588,
+  "low": 238765,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 291177
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 343588,
+   "low": 238765,
+   "model_version": "1.0",
+   "value_eur": 291177
+  }
+ ]
 }

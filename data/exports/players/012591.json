@@ -9,6 +9,50 @@
  "position": "Guard",
  "seasons": [
   {
+   "competition": "U",
+   "fg2_pct": 59.6,
+   "fg3_pct": 36.4,
+   "ft_pct": 75.0,
+   "games": 17,
+   "games_started": 17,
+   "label": "2023-24",
+   "minutes": 498.7,
+   "per36": {
+    "ast": 2.2,
+    "blk": 0.3,
+    "pir": 19.9,
+    "pts": 18.3,
+    "reb": 4.7,
+    "stl": 0.9,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.2,
+    "minutes": 29.3,
+    "pir": 16.2,
+    "pts": 14.9,
+    "reb": 3.8,
+    "stl": 0.7,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 30.0,
+    "blk": 4.0,
+    "pir": 275.0,
+    "pts": 253.0,
+    "reb": 65.0,
+    "stl": 12.0,
+    "tov": 33.0
+   }
+  },
+  {
    "competition": "E",
    "fg2_pct": 44.4,
    "fg3_pct": 29.6,

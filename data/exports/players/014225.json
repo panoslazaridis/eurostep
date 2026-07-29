@@ -1,0 +1,75 @@
+{
+ "birth_date": "1998-12-04",
+ "country": "United States of America",
+ "height_cm": 198,
+ "id": "014225",
+ "movements": [],
+ "name": "BROWN JR, CHAUNDEE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 63.6,
+   "fg3_pct": 30.8,
+   "ft_pct": 71.4,
+   "games": 5,
+   "games_started": 4,
+   "label": "2025-26",
+   "minutes": 124.8,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "pir": 13.9,
+    "pts": 14.4,
+    "reb": 6.3,
+    "stl": 0.6,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 24.9,
+    "pir": 9.6,
+    "pts": 10.0,
+    "reb": 4.4,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "London Lions",
+   "team_id": "LLI",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 48.0,
+    "pts": 50.0,
+    "reb": 22.0,
+    "stl": 2.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "London Lions",
+ "team_id": "LLI",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 469549,
+  "low": 326296,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 397923
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 469549,
+   "low": 326296,
+   "model_version": "1.0",
+   "value_eur": 397923
+  }
+ ]
+}

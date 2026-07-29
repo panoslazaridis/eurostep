@@ -10,6 +10,94 @@
  "seasons": [
   {
    "competition": "E",
+   "fg2_pct": 71.4,
+   "fg3_pct": 39.5,
+   "ft_pct": 83.3,
+   "games": 33,
+   "games_started": 17,
+   "label": "2022-23",
+   "minutes": 480.2,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.3,
+    "pir": 16.6,
+    "pts": 14.4,
+    "reb": 7.7,
+    "stl": 0.7,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 14.6,
+    "pir": 6.7,
+    "pts": 5.8,
+    "reb": 3.1,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2022",
+   "source": "euroleague",
+   "start_year": 2022,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 15.0,
+    "blk": 4.0,
+    "pir": 221.0,
+    "pts": 192.0,
+    "reb": 103.0,
+    "stl": 10.0,
+    "tov": 13.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.2,
+   "fg3_pct": 33.3,
+   "ft_pct": 45.5,
+   "games": 28,
+   "games_started": 3,
+   "label": "2023-24",
+   "minutes": 277.7,
+   "per36": {
+    "ast": 2.5,
+    "blk": 1.0,
+    "pir": 8.6,
+    "pts": 10.2,
+    "reb": 6.6,
+    "stl": 1.0,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 9.9,
+    "pir": 2.4,
+    "pts": 2.8,
+    "reb": 1.8,
+    "stl": 0.3,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2023",
+   "source": "euroleague",
+   "start_year": 2023,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 19.0,
+    "blk": 8.0,
+    "pir": 66.0,
+    "pts": 79.0,
+    "reb": 51.0,
+    "stl": 8.0,
+    "tov": 14.0
+   }
+  },
+  {
+   "competition": "E",
    "fg2_pct": 78.6,
    "fg3_pct": 25.0,
    "ft_pct": 78.3,

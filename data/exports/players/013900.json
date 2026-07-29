@@ -1,0 +1,75 @@
+{
+ "birth_date": "1999-02-05",
+ "country": "South Sudan",
+ "height_cm": 200,
+ "id": "013900",
+ "movements": [],
+ "name": "GACH, BOTH",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 61.4,
+   "fg3_pct": 41.6,
+   "ft_pct": 78.1,
+   "games": 24,
+   "games_started": 24,
+   "label": "2025-26",
+   "minutes": 662.0,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.2,
+    "pir": 19.0,
+    "pts": 17.7,
+    "reb": 4.6,
+    "stl": 1.1,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.1,
+    "minutes": 27.6,
+    "pir": 14.6,
+    "pts": 13.5,
+    "reb": 3.5,
+    "stl": 0.8,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 46.0,
+    "blk": 3.0,
+    "pir": 350.0,
+    "pts": 325.0,
+    "reb": 84.0,
+    "stl": 20.0,
+    "tov": 46.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 1481539,
+  "low": 1029544,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 1255542
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 1481539,
+   "low": 1029544,
+   "model_version": "1.0",
+   "value_eur": 1255542
+  }
+ ]
+}

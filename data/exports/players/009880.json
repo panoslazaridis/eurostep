@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-10-05",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "009880",
+ "movements": [],
+ "name": "HAMILTON, ALEX",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 54.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 74.1,
+   "games": 10,
+   "games_started": 10,
+   "label": "2019-20",
+   "minutes": 328.0,
+   "per36": {
+    "ast": 5.8,
+    "blk": 1.2,
+    "pir": 23.8,
+    "pts": 17.3,
+    "reb": 4.4,
+    "stl": 2.4,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 5.3,
+    "blk": 1.1,
+    "minutes": 32.8,
+    "pir": 21.7,
+    "pts": 15.8,
+    "reb": 4.0,
+    "stl": 2.2,
+    "tov": 3.6
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Maccabi Rishon LeZion",
+   "team_id": "RIS",
+   "totals": {
+    "ast": 53.0,
+    "blk": 11.0,
+    "pir": 217.0,
+    "pts": 158.0,
+    "reb": 40.0,
+    "stl": 22.0,
+    "tov": 36.0
+   }
+  }
+ ],
+ "team": "Maccabi Rishon LeZion",
+ "team_id": "RIS",
+ "valuation": null,
+ "valuation_history": []
+}

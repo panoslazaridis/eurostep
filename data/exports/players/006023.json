@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-03-14",
+ "country": "Croatia",
+ "height_cm": 206,
+ "id": "006023",
+ "movements": [],
+ "name": "BAJO, DARKO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 50.0,
+   "ft_pct": 83.3,
+   "games": 8,
+   "games_started": 0,
+   "label": "2018-19",
+   "minutes": 79.1,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "pir": 7.7,
+    "pts": 9.1,
+    "reb": 5.0,
+    "stl": 1.4,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.1,
+    "minutes": 9.9,
+    "pir": 2.1,
+    "pts": 2.5,
+    "reb": 1.4,
+    "stl": 0.4,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2018",
+   "source": "euroleague",
+   "start_year": 2018,
+   "team": "Cedevita Zagreb",
+   "team_id": "CED",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 17.0,
+    "pts": 20.0,
+    "reb": 11.0,
+    "stl": 3.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "Cedevita Zagreb",
+ "team_id": "CED",
+ "valuation": null,
+ "valuation_history": []
+}

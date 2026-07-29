@@ -1,0 +1,104 @@
+{
+ "birth_date": "1991-10-26",
+ "country": "Italy",
+ "height_cm": 207,
+ "id": "001501",
+ "movements": [],
+ "name": "BALDI ROSSI, FILIPPO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 20.0,
+   "fg3_pct": 36.4,
+   "ft_pct": 83.3,
+   "games": 6,
+   "games_started": 0,
+   "label": "2017-18",
+   "minutes": 67.6,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "pir": 3.2,
+    "pts": 11.2,
+    "reb": 6.4,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 11.3,
+    "pir": 1.0,
+    "pts": 3.5,
+    "reb": 2.0,
+    "stl": 0.2,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2017",
+   "source": "euroleague",
+   "start_year": 2017,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 21.0,
+    "reb": 12.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.0,
+   "fg3_pct": 42.3,
+   "ft_pct": 85.7,
+   "games": 15,
+   "games_started": 1,
+   "label": "2019-20",
+   "minutes": 211.6,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.2,
+    "pir": 16.8,
+    "pts": 12.4,
+    "reb": 8.0,
+    "stl": 1.2,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.1,
+    "minutes": 14.1,
+    "pir": 6.6,
+    "pts": 4.9,
+    "reb": 3.1,
+    "stl": 0.5,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2019",
+   "source": "euroleague",
+   "start_year": 2019,
+   "team": "Virtus Segafredo Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 16.0,
+    "blk": 1.0,
+    "pir": 99.0,
+    "pts": 73.0,
+    "reb": 47.0,
+    "stl": 7.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "Virtus Segafredo Bologna",
+ "team_id": "VIR",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -48,10 +48,68 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2025-26",
+   "minutes": 5.7,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -25.2,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.4,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2025",
+   "source": "euroleague",
+   "start_year": 2025,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -4.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
   }
  ],
  "team": "U-BT Cluj-Napoca",
  "team_id": "CLU",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-07-29",
+  "high": 238022,
+  "low": 165405,
+  "model_version": "1.0",
+  "provenance": "model",
+  "value_eur": 201714
+ },
+ "valuation_history": [
+  {
+   "date": "2026-07-29",
+   "high": 238022,
+   "low": 165405,
+   "model_version": "1.0",
+   "value_eur": 201714
+  }
+ ]
 }

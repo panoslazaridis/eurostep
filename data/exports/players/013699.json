@@ -1,0 +1,60 @@
+{
+ "birth_date": "2001-04-04",
+ "country": "United States of America",
+ "height_cm": 190,
+ "id": "013699",
+ "movements": [],
+ "name": "CLARK III, JIMMY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 46.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 2,
+   "label": "2024-25",
+   "minutes": 151.7,
+   "per36": {
+    "ast": 7.6,
+    "blk": 0.2,
+    "pir": 16.8,
+    "pts": 19.0,
+    "reb": 4.5,
+    "stl": 2.1,
+    "tov": 4.7
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.1,
+    "minutes": 19.0,
+    "pir": 8.9,
+    "pts": 10.0,
+    "reb": 2.4,
+    "stl": 1.1,
+    "tov": 2.5
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Maccabi Playtika Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 32.0,
+    "blk": 1.0,
+    "pir": 71.0,
+    "pts": 80.0,
+    "reb": 19.0,
+    "stl": 9.0,
+    "tov": 20.0
+   }
+  }
+ ],
+ "team": "Maccabi Playtika Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

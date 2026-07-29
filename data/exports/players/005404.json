@@ -1,0 +1,60 @@
+{
+ "birth_date": "1998-03-25",
+ "country": "Italy",
+ "height_cm": 190,
+ "id": "005404",
+ "movements": [],
+ "name": "MORETTI, DAVIDE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 25.0,
+   "fg3_pct": 38.3,
+   "ft_pct": 84.4,
+   "games": 14,
+   "games_started": 6,
+   "label": "2024-25",
+   "minutes": 324.6,
+   "per36": {
+    "ast": 4.8,
+    "blk": 0.0,
+    "pir": 9.6,
+    "pts": 12.0,
+    "reb": 2.3,
+    "stl": 0.9,
+    "tov": 3.8
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "minutes": 23.2,
+    "pir": 6.2,
+    "pts": 7.7,
+    "reb": 1.5,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 43.0,
+    "blk": 0.0,
+    "pir": 87.0,
+    "pts": 108.0,
+    "reb": 21.0,
+    "stl": 8.0,
+    "tov": 34.0
+   }
+  }
+ ],
+ "team": "Umana Reyer Venice",
+ "team_id": "VNC",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-03-08",
+ "country": "Spain",
+ "height_cm": 202,
+ "id": "006643",
+ "movements": [],
+ "name": "PUERTO, JOSEP",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.2,
+   "fg3_pct": 36.5,
+   "ft_pct": 70.6,
+   "games": 22,
+   "games_started": 6,
+   "label": "2024-25",
+   "minutes": 396.4,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.5,
+    "pir": 15.6,
+    "pts": 15.2,
+    "reb": 6.0,
+    "stl": 1.1,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.3,
+    "minutes": 18.0,
+    "pir": 7.8,
+    "pts": 7.6,
+    "reb": 3.0,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 17.0,
+    "blk": 6.0,
+    "pir": 172.0,
+    "pts": 167.0,
+    "reb": 66.0,
+    "stl": 12.0,
+    "tov": 12.0
+   }
+  }
+ ],
+ "team": "Valencia Basket",
+ "team_id": "PAM",
+ "valuation": null,
+ "valuation_history": []
+}

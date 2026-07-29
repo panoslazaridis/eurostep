@@ -1,0 +1,60 @@
+{
+ "birth_date": "2002-08-05",
+ "country": "France",
+ "height_cm": 184,
+ "id": "008099",
+ "movements": [],
+ "name": "STRAZEL, MATTHEW",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.5,
+   "fg3_pct": 41.0,
+   "ft_pct": 84.3,
+   "games": 41,
+   "games_started": 9,
+   "label": "2024-25",
+   "minutes": 830.2,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "pir": 14.3,
+    "pts": 14.8,
+    "reb": 2.2,
+    "stl": 0.9,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 20.2,
+    "pir": 8.0,
+    "pts": 8.3,
+    "reb": 1.2,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 98.0,
+    "blk": 1.0,
+    "pir": 330.0,
+    "pts": 341.0,
+    "reb": 50.0,
+    "stl": 21.0,
+    "tov": 43.0
+   }
+  }
+ ],
+ "team": "AS Monaco",
+ "team_id": "MCO",
+ "valuation": null,
+ "valuation_history": []
+}

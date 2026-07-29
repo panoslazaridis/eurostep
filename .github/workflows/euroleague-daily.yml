@@ -1,0 +1,56 @@
+name: euroleague-daily
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+# All data-writing workflows share this group so they serialize instead of
+# racing each other's pushes.
+concurrency:
+  group: data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Pull Euroleague data (QA-gated, fail-soft)
+        env:
+          EL_PROXY_URL: ${{ secrets.EL_PROXY_URL }}
+        run: uv run python -m pipelines.euroleague_pull
+
+      - name: Roster snapshot + movement detection (QA-gated, fail-soft)
+        env:
+          EL_PROXY_URL: ${{ secrets.EL_PROXY_URL }}
+        run: uv run python -m pipelines.roster_diff
+
+      - name: Export JSON for site build
+        run: uv run python -m pipelines.export
+
+      - name: Commit if data changed
+        run: |
+          if git diff --quiet -- data/exports; then
+            echo "No data changes; skipping commit."
+            exit 0
+          fi
+          uv run python -m pipelines.lib.health euroleague "$(date -u +%F)"
+          uv run python -m pipelines.lib.health rosters "$(date -u +%F)"
+          git config user.name "eurostep-bot"
+          git config user.email "eurostep-bot@users.noreply.github.com"
+          git pull --rebase origin main
+          git add data HEALTH.md
+          git commit -m "data: euroleague $(date -u +%F)"
+          git push

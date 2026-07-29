@@ -1,0 +1,60 @@
+{
+ "birth_date": "2001-03-14",
+ "country": "Italy",
+ "height_cm": 190,
+ "id": "011064",
+ "movements": [],
+ "name": "MANNION, NICCOLO",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.3,
+   "fg3_pct": 33.0,
+   "ft_pct": 82.0,
+   "games": 27,
+   "games_started": 23,
+   "label": "2024-25",
+   "minutes": 594.7,
+   "per36": {
+    "ast": 6.5,
+    "blk": 0.1,
+    "pir": 12.8,
+    "pts": 13.9,
+    "reb": 2.4,
+    "stl": 1.2,
+    "tov": 3.7
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "minutes": 22.0,
+    "pir": 7.8,
+    "pts": 8.5,
+    "reb": 1.4,
+    "stl": 0.7,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "EA7 Emporio Armani Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 107.0,
+    "blk": 1.0,
+    "pir": 211.0,
+    "pts": 230.0,
+    "reb": 39.0,
+    "stl": 20.0,
+    "tov": 61.0
+   }
+  }
+ ],
+ "team": "EA7 Emporio Armani Milan",
+ "team_id": "MIL",
+ "valuation": null,
+ "valuation_history": []
+}

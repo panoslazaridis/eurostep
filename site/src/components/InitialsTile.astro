@@ -1,0 +1,49 @@
+---
+/** Generated initials tile — stands in for club crests (no licensed imagery).
+    Hue is deterministic from the id so a team keeps its colour forever. */
+interface Props {
+  name: string;
+  id: string;
+  size?: number;
+}
+const { name, id, size = 40 } = Astro.props;
+
+const initials = name
+  .split(/\s+/)
+  .filter((w) => w.length > 2 || w === w.toUpperCase())
+  .slice(0, 2)
+  .map((w) => w[0])
+  .join("")
+  .toUpperCase();
+
+let hash = 0;
+for (const ch of id) hash = (hash * 31 + ch.charCodeAt(0)) % 360;
+const hue = hash;
+---
+
+<span
+  class="tile display"
+  style={`--tile-size:${size}px; --tile-hue:${hue};`}
+  aria-hidden="true">{initials}</span
+>
+
+<style>
+  .tile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: var(--tile-size);
+    height: var(--tile-size);
+    border-radius: calc(var(--tile-size) / 4);
+    background: linear-gradient(
+      135deg,
+      hsl(var(--tile-hue) 45% 28%) 0%,
+      hsl(var(--tile-hue) 55% 18%) 100%
+    );
+    border: 1px solid var(--border-subtle);
+    color: var(--text-primary);
+    font-size: calc(var(--tile-size) * 0.42);
+    letter-spacing: 0;
+  }
+</style>

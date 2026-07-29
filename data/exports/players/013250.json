@@ -1,0 +1,104 @@
+{
+ "birth_date": "1999-08-09",
+ "country": "United States of America",
+ "height_cm": 183,
+ "id": "013250",
+ "movements": [],
+ "name": "DeJULIUS, DAVID",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 42.9,
+   "fg3_pct": 28.9,
+   "ft_pct": 50.0,
+   "games": 15,
+   "games_started": 0,
+   "label": "2024-25",
+   "minutes": 168.6,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 12.8,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 11.2,
+    "pir": 2.2,
+    "pts": 4.0,
+    "reb": 0.8,
+    "stl": 0.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Maccabi Playtika Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 15.0,
+    "blk": 0.0,
+    "pir": 33.0,
+    "pts": 60.0,
+    "reb": 12.0,
+    "stl": 2.0,
+    "tov": 5.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.2,
+   "fg3_pct": 41.7,
+   "ft_pct": 76.0,
+   "games": 6,
+   "games_started": 6,
+   "label": "2024-25",
+   "minutes": 157.3,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.0,
+    "pir": 19.5,
+    "pts": 19.7,
+    "reb": 2.1,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 2.7,
+    "blk": 0.0,
+    "minutes": 26.2,
+    "pir": 14.2,
+    "pts": 14.3,
+    "reb": 1.5,
+    "stl": 0.8,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Aris Midea Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 16.0,
+    "blk": 0.0,
+    "pir": 85.0,
+    "pts": 86.0,
+    "reb": 9.0,
+    "stl": 5.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Aris Midea Thessaloniki",
+ "team_id": "ARI",
+ "valuation": null,
+ "valuation_history": []
+}

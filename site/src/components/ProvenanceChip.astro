@@ -1,0 +1,24 @@
+---
+/** Honest provenance: every data point is labelled by how it was derived. */
+interface Props {
+  kind: "official" | "derived" | "model";
+}
+const { kind } = Astro.props;
+
+const TITLES: Record<string, string> = {
+  official: "From official Euroleague or NBA feeds",
+  derived: "Detected automatically from roster changes — not editorially verified",
+  model: "Estimated by the EUROSTEP value model — see methodology",
+};
+---
+
+<span class="chip provenance" title={TITLES[kind]}>{kind}</span>
+
+<style>
+  .provenance {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+  }
+</style>

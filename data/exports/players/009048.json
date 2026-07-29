@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-06-01",
+ "country": "United States of America",
+ "height_cm": 191,
+ "id": "009048",
+ "movements": [],
+ "name": "MILLER-MCINTYRE, CODI",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 52.5,
+   "fg3_pct": 30.5,
+   "ft_pct": 71.4,
+   "games": 35,
+   "games_started": 34,
+   "label": "2024-25",
+   "minutes": 888.1,
+   "per36": {
+    "ast": 6.5,
+    "blk": 0.0,
+    "pir": 14.1,
+    "pts": 14.6,
+    "reb": 4.5,
+    "stl": 0.9,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "minutes": 25.4,
+    "pir": 10.0,
+    "pts": 10.3,
+    "reb": 3.1,
+    "stl": 0.6,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 160.0,
+    "blk": 0.0,
+    "pir": 349.0,
+    "pts": 359.0,
+    "reb": 110.0,
+    "stl": 22.0,
+    "tov": 74.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team_id": "RED",
+ "valuation": null,
+ "valuation_history": []
+}

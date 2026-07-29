@@ -1,0 +1,60 @@
+{
+ "birth_date": "1991-01-26",
+ "country": "Italy",
+ "height_cm": 205,
+ "id": "002849",
+ "movements": [],
+ "name": "MELLI, NICOLO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 61.9,
+   "fg3_pct": 37.3,
+   "ft_pct": 60.7,
+   "games": 38,
+   "games_started": 1,
+   "label": "2024-25",
+   "minutes": 656.5,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.8,
+    "pir": 14.1,
+    "pts": 10.3,
+    "reb": 8.4,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "minutes": 17.3,
+    "pir": 6.8,
+    "pts": 4.9,
+    "reb": 4.1,
+    "stl": 0.6,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Fenerbahce Beko Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 43.0,
+    "blk": 15.0,
+    "pir": 257.0,
+    "pts": 188.0,
+    "reb": 154.0,
+    "stl": 21.0,
+    "tov": 28.0
+   }
+  }
+ ],
+ "team": "Fenerbahce Beko Istanbul",
+ "team_id": "ULK",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,60 @@
+{
+ "birth_date": "2002-01-15",
+ "country": "Senegal",
+ "height_cm": 208,
+ "id": "008072",
+ "movements": [],
+ "name": "DIOP, KHALIFA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 62.9,
+   "fg3_pct": 0.0,
+   "ft_pct": 52.8,
+   "games": 32,
+   "games_started": 11,
+   "label": "2024-25",
+   "minutes": 462.8,
+   "per36": {
+    "ast": 1.2,
+    "blk": 1.2,
+    "pir": 14.5,
+    "pts": 10.2,
+    "reb": 9.0,
+    "stl": 0.9,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 14.5,
+    "pir": 5.8,
+    "pts": 4.1,
+    "reb": 3.6,
+    "stl": 0.3,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 15.0,
+    "blk": 16.0,
+    "pir": 186.0,
+    "pts": 131.0,
+    "reb": 116.0,
+    "stl": 11.0,
+    "tov": 22.0
+   }
+  }
+ ],
+ "team": "Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Search" description="Search players and teams.">
+  <p class="eyebrow">Search</p>
+  <h1>Players &amp; teams</h1>
+  <div id="search"></div>
+</Base>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script src="/pagefind/pagefind-ui.js" is:inline></script>
+<script is:inline>
+  window.addEventListener("DOMContentLoaded", () => {
+    // @ts-ignore — provided by pagefind-ui.js at runtime
+    new PagefindUI({ element: "#search", showImages: false });
+  });
+</script>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+  /* Map Pagefind UI onto brand tokens */
+  #search {
+    --pagefind-ui-primary: var(--accent);
+    --pagefind-ui-text: var(--text-primary);
+    --pagefind-ui-background: var(--surface-solid);
+    --pagefind-ui-border: var(--border-subtle);
+    --pagefind-ui-tag: var(--surface-raised);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: var(--radius-sm);
+    --pagefind-ui-font: var(--font-body);
+  }
+</style>

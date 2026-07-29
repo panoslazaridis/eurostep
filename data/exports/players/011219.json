@@ -1,0 +1,60 @@
+{
+ "birth_date": "1996-08-11",
+ "country": "Israel",
+ "height_cm": 208,
+ "id": "011219",
+ "movements": [],
+ "name": "SORKIN, ROMAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.7,
+   "fg3_pct": 34.1,
+   "ft_pct": 84.7,
+   "games": 33,
+   "games_started": 23,
+   "label": "2024-25",
+   "minutes": 770.9,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.7,
+    "pir": 18.4,
+    "pts": 19.9,
+    "reb": 6.3,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.5,
+    "minutes": 23.4,
+    "pir": 11.9,
+    "pts": 12.9,
+    "reb": 4.1,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Maccabi Playtika Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 35.0,
+    "blk": 16.0,
+    "pir": 394.0,
+    "pts": 427.0,
+    "reb": 135.0,
+    "stl": 18.0,
+    "tov": 50.0
+   }
+  }
+ ],
+ "team": "Maccabi Playtika Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

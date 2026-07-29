@@ -1,0 +1,60 @@
+{
+ "birth_date": "2001-12-26",
+ "country": "Serbia",
+ "height_cm": 213,
+ "id": "008232",
+ "movements": [],
+ "name": "POKUSEVSKI, ALEKSEJ",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.9,
+   "fg3_pct": 29.5,
+   "ft_pct": 69.2,
+   "games": 27,
+   "games_started": 7,
+   "label": "2024-25",
+   "minutes": 345.2,
+   "per36": {
+    "ast": 3.3,
+    "blk": 2.7,
+    "pir": 13.3,
+    "pts": 10.8,
+    "reb": 6.2,
+    "stl": 1.7,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 1.0,
+    "minutes": 12.8,
+    "pir": 4.7,
+    "pts": 3.9,
+    "reb": 2.2,
+    "stl": 0.6,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 32.0,
+    "blk": 26.0,
+    "pir": 128.0,
+    "pts": 104.0,
+    "reb": 59.0,
+    "stl": 16.0,
+    "tov": 13.0
+   }
+  }
+ ],
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
+ "valuation": null,
+ "valuation_history": []
+}

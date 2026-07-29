@@ -1,0 +1,98 @@
+---
+import { COMPETITION_NAMES, type SeasonStats } from "../lib/data";
+
+/** Career stats: EL/EC and NBA seasons interleaved chronologically,
+    source-labelled. Per-game figures. */
+interface Props {
+  seasons: SeasonStats[];
+}
+const { seasons } = Astro.props;
+const rows = [...seasons].sort(
+  (a, b) => b.start_year - a.start_year || a.competition.localeCompare(b.competition),
+);
+const pg = (s: SeasonStats, k: string) => s.per_game[k]?.toFixed(1) ?? "—";
+---
+
+<div class="scroller">
+  <table class="tabular">
+    <thead>
+      <tr>
+        <th class="left">Season</th>
+        <th class="left">Team</th>
+        <th class="left">Comp</th>
+        <th>GP</th>
+        <th>MIN</th>
+        <th>PTS</th>
+        <th>REB</th>
+        <th>AST</th>
+        <th>PIR</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((s) => (
+        <tr>
+          <td class="left">{s.label}</td>
+          <td class="left team">
+            {s.team_id && s.source === "euroleague" ? (
+              <a href={`/team/${s.team_id}/`}>{s.team}</a>
+            ) : (
+              s.team ?? "—"
+            )}
+          </td>
+          <td class="left">
+            <span class:list={["chip", "comp", s.source]}>
+              {COMPETITION_NAMES[s.competition] ?? s.competition}
+            </span>
+          </td>
+          <td>{s.games ?? "—"}</td>
+          <td>{pg(s, "minutes")}</td>
+          <td>{pg(s, "pts")}</td>
+          <td>{pg(s, "reb")}</td>
+          <td>{pg(s, "ast")}</td>
+          <td>{s.source === "nba" ? "—" : pg(s, "pir")}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .scroller {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+    padding: 8px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  td {
+    padding: 8px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--glass-weak);
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  .left {
+    text-align: left;
+  }
+  .team a:hover {
+    color: var(--accent);
+  }
+  .comp {
+    font-size: 10px;
+  }
+  .comp.nba {
+    border-color: var(--border-strong);
+    color: var(--text-muted);
+  }
+</style>

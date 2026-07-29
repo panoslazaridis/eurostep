@@ -1,0 +1,209 @@
+---
+import Base from "../../../layouts/Base.astro";
+import InitialsTile from "../../../components/InitialsTile.astro";
+import {
+  COMPETITION_NAMES,
+  displayName,
+  getCompetitionSeason,
+  listCompetitionSeasonIds,
+} from "../../../lib/data";
+
+export function getStaticPaths() {
+  return (["E", "U"] as const).flatMap((comp) =>
+    listCompetitionSeasonIds(comp).map((seasonId) => ({
+      params: { comp, season: seasonId },
+    })),
+  );
+}
+
+const { comp, season } = Astro.params;
+const data = getCompetitionSeason(comp, season);
+const compName = COMPETITION_NAMES[comp];
+const seasonIds = listCompetitionSeasonIds(comp);
+const groups = [...new Set(data.standings.map((s) => s.group))];
+
+const LEADER_LABELS: Record<string, string> = {
+  pts: "Points",
+  reb: "Rebounds",
+  ast: "Assists",
+  pir: "PIR",
+};
+---
+
+<Base title={`${compName} ${data.label}`} description={`${compName} ${data.label}: standings and stat leaders.`}>
+  <p class="eyebrow">{compName}</p>
+  <div class="title-row">
+    <h1>{data.label}</h1>
+    <nav class="season-nav" aria-label="Season">
+      {seasonIds.map((sid) => (
+        <a
+          href={`/competition/${comp}/${sid}/`}
+          class:list={["chip", { "chip-gold": sid === season }]}
+        >
+          {sid.slice(1)}-{String(Number(sid.slice(1)) + 1).slice(2)}
+        </a>
+      ))}
+    </nav>
+  </div>
+
+  {data.standings.length > 0 && (
+    <section>
+      <p class="eyebrow">Standings{data.standings_round ? ` · round ${data.standings_round}` : ""}</p>
+      {groups.map((group) => (
+        <div class="card pad">
+          {group && <p class="group display">{group}</p>}
+          <div class="scroller">
+            <table class="tabular">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th class="left">Team</th>
+                  <th>W</th>
+                  <th>L</th>
+                  <th>+/-</th>
+                </tr>
+              </thead>
+              <tbody>
+                {data.standings
+                  .filter((s) => s.group === group)
+                  .map((s) => (
+                    <tr>
+                      <td class="pos">{s.position}</td>
+                      <td class="left">
+                        <a href={`/team/${s.team_id}/`} class="team">
+                          <InitialsTile name={s.team} id={s.team_id} size={22} />
+                          {s.team}
+                        </a>
+                      </td>
+                      <td>{s.wins}</td>
+                      <td>{s.losses}</td>
+                      <td>{s.points_for - s.points_against}</td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </section>
+  )}
+
+  <section>
+    <p class="eyebrow">Stats leaders · per game</p>
+    <div class="leader-grid">
+      {Object.entries(data.leaders).map(([cat, rows]) =>
+        rows.length > 0 && (
+          <div class="card pad">
+            <p class="group display">{LEADER_LABELS[cat] ?? cat}</p>
+            <ol class="tabular">
+              {rows.slice(0, 5).map((r) => (
+                <li>
+                  <a href={`/player/${r.player_id}/`} class="leader">
+                    <span class="lname">{displayName(r.player)}</span>
+                    <span class="lval">{r.value.toFixed(1)}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ),
+      )}
+    </div>
+  </section>
+</Base>
+
+<style>
+  section {
+    margin-bottom: 32px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+  .title-row {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  .season-nav {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .pad {
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .group {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+  }
+  .scroller {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+    padding: 6px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  td {
+    padding: 6px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--glass-weak);
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  .left {
+    text-align: left;
+  }
+  .pos {
+    color: var(--text-muted);
+    width: 32px;
+  }
+  .team {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .team:hover {
+    color: var(--accent);
+  }
+  .leader-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+  }
+  ol {
+    list-style: none;
+  }
+  .leader {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 5px 0;
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .leader:hover .lname {
+    color: var(--accent);
+  }
+  .lval {
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+</style>

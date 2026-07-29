@@ -1,0 +1,60 @@
+{
+ "birth_date": "2006-09-20",
+ "country": "Germany",
+ "height_cm": 198,
+ "id": "012123",
+ "movements": [],
+ "name": "KHARCHENKOV, IVAN",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 59.4,
+   "fg3_pct": 28.6,
+   "ft_pct": 58.8,
+   "games": 23,
+   "games_started": 0,
+   "label": "2024-25",
+   "minutes": 161.4,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.4,
+    "pir": 6.2,
+    "pts": 14.7,
+    "reb": 3.8,
+    "stl": 0.9,
+    "tov": 4.7
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 7.0,
+    "pir": 1.2,
+    "pts": 2.9,
+    "reb": 0.7,
+    "stl": 0.2,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 12.0,
+    "blk": 2.0,
+    "pir": 28.0,
+    "pts": 66.0,
+    "reb": 17.0,
+    "stl": 4.0,
+    "tov": 21.0
+   }
+  }
+ ],
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": null,
+ "valuation_history": []
+}

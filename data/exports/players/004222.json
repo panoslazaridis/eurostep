@@ -1,0 +1,60 @@
+{
+ "birth_date": "1992-05-06",
+ "country": "Slovenia",
+ "height_cm": 216,
+ "id": "004222",
+ "movements": [],
+ "name": "OMIC, ALEN",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.7,
+   "fg3_pct": 0.0,
+   "ft_pct": 52.8,
+   "games": 17,
+   "games_started": 0,
+   "label": "2024-25",
+   "minutes": 242.6,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.6,
+    "pir": 19.0,
+    "pts": 11.7,
+    "reb": 11.0,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 14.3,
+    "pir": 7.5,
+    "pts": 4.6,
+    "reb": 4.4,
+    "stl": 0.2,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 14.0,
+    "blk": 4.0,
+    "pir": 128.0,
+    "pts": 79.0,
+    "reb": 74.0,
+    "stl": 3.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

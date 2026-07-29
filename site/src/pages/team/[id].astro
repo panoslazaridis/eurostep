@@ -1,0 +1,121 @@
+---
+import Base from "../../layouts/Base.astro";
+import InitialsTile from "../../components/InitialsTile.astro";
+import PlayerCard from "../../components/PlayerCard.astro";
+import MovementRow from "../../components/MovementRow.astro";
+import { formatBand, getTeam, getTeamIndex, type PlayerIndexEntry } from "../../lib/data";
+
+export function getStaticPaths() {
+  return getTeamIndex().map((t) => ({ params: { id: t.id } }));
+}
+
+const team = getTeam(Astro.params.id);
+
+const rosterEntries: PlayerIndexEntry[] = team.roster.map((p) => ({
+  id: p.id,
+  name: p.name,
+  team_id: team.id,
+  team: null,
+  position: p.position,
+  country: p.country,
+  valuation: p.valuation,
+}));
+
+const totalValue = team.roster.reduce((sum, p) => sum + (p.valuation?.value_eur ?? 0), 0);
+const totalBand =
+  totalValue > 0
+    ? formatBand({
+        date: "",
+        value_eur: totalValue,
+        low: Math.round(totalValue * 0.85),
+        high: Math.round(totalValue * 1.15),
+        model_version: "",
+      })
+    : null;
+---
+
+<Base title={team.name} description={`${team.name} — depth chart, roster values, ins & outs.`}>
+  <article data-pagefind-body>
+    <p class="eyebrow">Depth chart</p>
+    <header class="card head">
+      <InitialsTile name={team.name} id={team.id} size={64} />
+      <div class="who">
+        <h1>{team.name}</h1>
+        {totalBand && (
+          <p class="total">
+            Estimated roster value <span class="chip chip-gold tabular">{totalBand}</span>
+          </p>
+        )}
+      </div>
+    </header>
+
+    <section>
+      <p class="eyebrow">
+        Roster
+        {team.roster_source === "latest_season_stats" && (
+          <span class="note">from most recent season played</span>
+        )}
+      </p>
+      {rosterEntries.length === 0 ? (
+        <p class="empty card">No roster on record yet.</p>
+      ) : (
+        <div class="stack">
+          {rosterEntries.map((p) => <PlayerCard player={p} />)}
+        </div>
+      )}
+    </section>
+
+    {team.movements.length > 0 && (
+      <section>
+        <p class="eyebrow">Ins &amp; outs</p>
+        <div class="stack">
+          {team.movements.map((m) => <MovementRow movement={m} />)}
+        </div>
+      </section>
+    )}
+  </article>
+</Base>
+
+<style>
+  section {
+    margin-bottom: 32px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+  .note {
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 400;
+    color: var(--text-disabled);
+    margin-left: 8px;
+  }
+  .head {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 34px;
+    margin-bottom: 6px;
+  }
+  .total {
+    font-size: 13px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .empty {
+    padding: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+</style>

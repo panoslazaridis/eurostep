@@ -1,0 +1,60 @@
+{
+ "birth_date": "2004-06-26",
+ "country": "France",
+ "height_cm": 203,
+ "id": "010316",
+ "movements": [],
+ "name": "AJINCA, MELVIN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 42.7,
+   "ft_pct": 90.9,
+   "games": 27,
+   "games_started": 11,
+   "label": "2024-25",
+   "minutes": 389.6,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "pir": 6.7,
+    "pts": 13.6,
+    "reb": 3.0,
+    "stl": 0.2,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 14.4,
+    "pir": 2.7,
+    "pts": 5.4,
+    "reb": 1.2,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 9.0,
+    "blk": 0.0,
+    "pir": 73.0,
+    "pts": 147.0,
+    "reb": 32.0,
+    "stl": 2.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

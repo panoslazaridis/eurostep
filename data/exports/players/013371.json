@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-10-06",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "013371",
+ "movements": [],
+ "name": "HARRISON, SHAQUILLE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 48.3,
+   "fg3_pct": 41.7,
+   "ft_pct": 57.1,
+   "games": 34,
+   "games_started": 12,
+   "label": "2024-25",
+   "minutes": 556.0,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.5,
+    "pir": 9.6,
+    "pts": 11.5,
+    "reb": 3.6,
+    "stl": 2.5,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.2,
+    "minutes": 16.4,
+    "pir": 4.4,
+    "pts": 5.2,
+    "reb": 1.6,
+    "stl": 1.1,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 54.0,
+    "blk": 8.0,
+    "pir": 148.0,
+    "pts": 177.0,
+    "reb": 56.0,
+    "stl": 38.0,
+    "tov": 38.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

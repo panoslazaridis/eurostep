@@ -1,0 +1,110 @@
+---
+import { displayName, type Movement } from "../lib/data";
+import ProvenanceChip from "./ProvenanceChip.astro";
+
+interface Props {
+  movement: Movement;
+  showPlayer?: boolean;
+}
+const { movement: m, showPlayer = true } = Astro.props;
+
+const STATUS_LABELS: Record<string, string> = {
+  confirmed_roster: "confirmed",
+  reported: "reported",
+  rumour: "rumour",
+};
+
+const fee = m.fee_eur ? `€${(m.fee_eur / 1_000_000).toFixed(1)}M fee` : null;
+const contract = m.contract_years ? `${m.contract_years}yr` : null;
+---
+
+<div class="card move">
+  <span class="date tabular">{m.date}</span>
+  <span class="what">
+    {showPlayer && m.player && (
+      <a href={`/player/${m.player_id}/`} class="player">{displayName(m.player)}</a>
+    )}
+    <span class="route">
+      <span class="club">{m.from ?? "—"}</span>
+      <span class="arrow" aria-hidden="true">→</span>
+      <span class="club">{m.to ?? "—"}</span>
+    </span>
+    {(fee || contract) && (
+      <span class="terms">{[fee, contract].filter(Boolean).join(" · ")}</span>
+    )}
+  </span>
+  <span class="chips">
+    <span class:list={["chip", "status", m.status]}>{STATUS_LABELS[m.status]}</span>
+    <ProvenanceChip kind={m.status === "confirmed_roster" ? "derived" : "derived"} />
+  </span>
+</div>
+
+<style>
+  .move {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+  }
+  .date {
+    font-size: 12px;
+    color: var(--text-muted);
+    flex: none;
+    width: 84px;
+  }
+  .what {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    flex: 1;
+  }
+  .player {
+    font-weight: 600;
+  }
+  .player:hover {
+    color: var(--accent);
+  }
+  .route {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    font-size: 14px;
+    color: var(--text-secondary);
+    flex-wrap: wrap;
+  }
+  .arrow {
+    color: var(--accent);
+  }
+  .terms {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .chips {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+  .status.confirmed_roster {
+    border-color: rgba(34, 211, 124, 0.4);
+    color: var(--color-positive);
+  }
+  .status.reported {
+    border-color: var(--border-accent);
+    color: var(--accent);
+  }
+  .status.rumour {
+    color: var(--text-muted);
+    border-style: dashed;
+  }
+
+  @media (max-width: 480px) {
+    .move {
+      flex-wrap: wrap;
+    }
+    .date {
+      width: auto;
+    }
+  }
+</style>

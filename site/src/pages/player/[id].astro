@@ -1,0 +1,142 @@
+---
+import Base from "../../layouts/Base.astro";
+import InitialsTile from "../../components/InitialsTile.astro";
+import StatTable from "../../components/StatTable.astro";
+import MovementRow from "../../components/MovementRow.astro";
+import ValueTrend from "../../components/ValueTrend.astro";
+import ProvenanceChip from "../../components/ProvenanceChip.astro";
+import { age, displayName, formatBand, getPlayer, getPlayerIndex } from "../../lib/data";
+
+export function getStaticPaths() {
+  return getPlayerIndex().map((p) => ({ params: { id: p.id } }));
+}
+
+const player = getPlayer(Astro.params.id);
+const name = displayName(player.name);
+const band = formatBand(player.valuation);
+const years = age(player.birth_date);
+const facts = [
+  player.position,
+  years !== null ? `${years} yrs` : null,
+  player.height_cm ? `${player.height_cm} cm` : null,
+  player.country,
+].filter(Boolean);
+---
+
+<Base title={name} description={`${name} — scouting report: career stats, movements, estimated value.`}>
+  <article data-pagefind-body>
+    <p class="eyebrow">Scouting report</p>
+    <header class="card head">
+      <InitialsTile name={name} id={player.id} size={64} />
+      <div class="who">
+        <h1>{name}</h1>
+        <p class="facts" data-pagefind-meta="team">
+          {player.team && <a href={`/team/${player.team_id}/`} class="chip">{player.team}</a>}
+          {facts.map((f) => <span>{f}</span>)}
+        </p>
+      </div>
+      {band && (
+        <div class="value">
+          <span class="chip chip-gold tabular band">{band}</span>
+          <span class="value-note">
+            estimated value · <ProvenanceChip kind="model" />
+          </span>
+        </div>
+      )}
+    </header>
+
+    {player.valuation_history.length > 1 && (
+      <section>
+        <p class="eyebrow">Value trend</p>
+        <div class="card pad">
+          <ValueTrend history={player.valuation_history} />
+        </div>
+      </section>
+    )}
+
+    <section>
+      <p class="eyebrow">Career <ProvenanceChip kind="official" /></p>
+      <div class="card pad">
+        {player.seasons.length === 0 ? (
+          <p class="empty">No recorded EuroLeague or EuroCup minutes yet.</p>
+        ) : (
+          <StatTable seasons={player.seasons} />
+        )}
+      </div>
+    </section>
+
+    {player.movements.length > 0 && (
+      <section>
+        <p class="eyebrow">Movement history <ProvenanceChip kind="derived" /></p>
+        <div class="stack">
+          {player.movements.map((m) => <MovementRow movement={m} showPlayer={false} />)}
+        </div>
+      </section>
+    )}
+  </article>
+</Base>
+
+<style>
+  section {
+    margin-bottom: 32px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .head {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+  }
+  .who {
+    flex: 1;
+    min-width: 200px;
+  }
+  h1 {
+    font-size: 34px;
+    margin-bottom: 6px;
+  }
+  .facts {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .value {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+  .band {
+    font-size: 16px;
+    padding: 6px 14px;
+  }
+  .value-note {
+    font-size: 11px;
+    color: var(--text-muted);
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .pad {
+    padding: 16px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .empty {
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+</style>

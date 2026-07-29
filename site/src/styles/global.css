@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+html {
+  background: var(--bg-deep);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--grad-app);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-display);
+  line-height: 1.04;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Uppercase eyebrow section labels, e.g. "THE MARKET" */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-overline);
+  color: var(--text-muted);
+}
+
+.card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+a.card {
+  transition: background var(--dur-base) var(--ease-out), border-color var(--dur-base) var(--ease-out);
+}
+
+a.card:hover {
+  background: var(--surface-raised);
+  border-color: var(--border-strong);
+}
+
+/* Primary CTA: outline pill, gold border + gold text (never filled) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 24px;
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-pill);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: background var(--dur-base) var(--ease-out);
+}
+
+.btn-primary:hover {
+  background: var(--glass-gold);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--glass-weak);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.chip-gold {
+  border-color: var(--border-accent);
+  background: var(--glass-gold);
+  color: var(--accent);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}

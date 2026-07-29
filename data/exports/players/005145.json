@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-09-25",
+ "country": "Israel",
+ "height_cm": 210,
+ "id": "005145",
+ "movements": [],
+ "name": "COHEN, JAKE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.1,
+   "fg3_pct": 33.3,
+   "ft_pct": 100.0,
+   "games": 23,
+   "games_started": 0,
+   "label": "2024-25",
+   "minutes": 218.7,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.0,
+    "pir": 9.9,
+    "pts": 10.5,
+    "reb": 5.8,
+    "stl": 0.5,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 9.5,
+    "pir": 2.6,
+    "pts": 2.8,
+    "reb": 1.5,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Maccabi Playtika Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 10.0,
+    "blk": 0.0,
+    "pir": 60.0,
+    "pts": 64.0,
+    "reb": 35.0,
+    "stl": 3.0,
+    "tov": 13.0
+   }
+  }
+ ],
+ "team": "Maccabi Playtika Tel Aviv",
+ "team_id": "TEL",
+ "valuation": null,
+ "valuation_history": []
+}

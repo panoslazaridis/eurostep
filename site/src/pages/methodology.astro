@@ -1,0 +1,124 @@
+---
+import Base from "../layouts/Base.astro";
+import ProvenanceChip from "../components/ProvenanceChip.astro";
+---
+
+<Base title="Methodology" description="How EUROSTEP data and market values are derived.">
+  <article class="prose" data-pagefind-body>
+    <p class="eyebrow">Methodology</p>
+    <h1>How this works</h1>
+
+    <h2>Where the data comes from</h2>
+    <p>
+      Every data point on this site is labelled by how it was derived:
+    </p>
+    <ul>
+      <li>
+        <ProvenanceChip kind="official" /> — stats, results, standings and rosters come
+        from official Euroleague Basketball feeds; NBA career seasons come from NBA.com
+        stats. Pulled daily, published unedited.
+      </li>
+      <li>
+        <ProvenanceChip kind="derived" /> — movements (signings, departures, transfers)
+        are <em>detected</em> by comparing daily roster snapshots. Nobody reviews them
+        editorially. A detected movement means a club's official roster changed, nothing
+        more.
+      </li>
+      <li>
+        <ProvenanceChip kind="model" /> — market values are estimates produced by the
+        model below. They are not reported figures.
+      </li>
+    </ul>
+
+    <h2>The value model</h2>
+    <p>
+      The output is an <strong>estimated annual salary value in euros</strong> — the
+      meaningful "market value" in European basketball, where transfer fees are rare.
+      The formula is deliberately simple:
+    </p>
+    <pre>value = production × age factor × competition weight × reliability × scarcity</pre>
+    <ul>
+      <li>
+        <strong>Production</strong> — PIR per 36 minutes, blended over the last three
+        seasons (50/30/20), scaled by minutes share: role size matters, not just
+        efficiency.
+      </li>
+      <li>
+        <strong>Age factor</strong> — peaks at 26–29, discounts steeply after 33 and
+        moderately before 22; players under 23 get a small upside premium instead.
+      </li>
+      <li>
+        <strong>Competition weight</strong> — EuroLeague 1.0, EuroCup 0.65, NBA seasons
+        1.25 with a capped contribution.
+      </li>
+      <li>
+        <strong>Reliability</strong> — players under 300 season minutes are pulled toward
+        their position mean, so ten-minute wonders don't top the list.
+      </li>
+      <li>
+        <strong>Scarcity</strong> — a small positional multiplier recalibrated yearly from
+        the league distribution.
+      </li>
+    </ul>
+    <p>
+      The final distribution is calibrated against publicly reported EuroLeague salary
+      ranges. Values are shown as <strong>bands, never exact numbers</strong> — the model
+      isn't that good, and neither is anyone else's. Every valuation stores the model
+      version that produced it; when the model changes, history is never rewritten and
+      trend charts annotate the change.
+    </p>
+
+    <h2>Update schedule</h2>
+    <p>
+      Results, stats and rosters refresh daily around 06:00 UTC. Values refresh weekly.
+      If a pull fails, the site keeps serving the last good data — stale beats wrong.
+    </p>
+
+    <h2>What this site does not have</h2>
+    <p>
+      Verified salary or transfer-fee data for European players does not exist as
+      structured public data, so it isn't here. When a value is a model estimate, it says
+      so.
+    </p>
+  </article>
+</Base>
+
+<style>
+  .prose {
+    max-width: 640px;
+  }
+  h1 {
+    font-size: 40px;
+    margin: 4px 0 24px;
+  }
+  h2 {
+    font-size: 24px;
+    margin: 32px 0 12px;
+    color: var(--text-primary);
+  }
+  p,
+  li {
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 10px;
+  }
+  pre {
+    background: var(--surface-solid);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    font-size: 13px;
+    overflow-x: auto;
+    margin: 16px 0;
+    color: var(--text-secondary);
+  }
+  strong {
+    color: var(--text-primary);
+  }
+</style>

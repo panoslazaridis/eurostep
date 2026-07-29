@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-01-15",
+ "country": "Greece",
+ "height_cm": 190,
+ "id": "001926",
+ "movements": [],
+ "name": "SLOUKAS, KOSTAS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 45.4,
+   "fg3_pct": 36.6,
+   "ft_pct": 94.1,
+   "games": 39,
+   "games_started": 2,
+   "label": "2024-25",
+   "minutes": 848.1,
+   "per36": {
+    "ast": 7.9,
+    "blk": 0.1,
+    "pir": 20.2,
+    "pts": 15.1,
+    "reb": 3.3,
+    "stl": 1.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 4.8,
+    "blk": 0.1,
+    "minutes": 21.7,
+    "pir": 12.2,
+    "pts": 9.1,
+    "reb": 2.0,
+    "stl": 0.8,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 187.0,
+    "blk": 3.0,
+    "pir": 476.0,
+    "pts": 356.0,
+    "reb": 77.0,
+    "stl": 32.0,
+    "tov": 64.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

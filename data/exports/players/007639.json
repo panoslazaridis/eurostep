@@ -1,0 +1,60 @@
+{
+ "birth_date": "2000-11-05",
+ "country": "Croatia",
+ "height_cm": 217,
+ "id": "007639",
+ "movements": [],
+ "name": "BRANKOVIC, DANKO",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 67.7,
+   "fg3_pct": 25.0,
+   "ft_pct": 76.7,
+   "games": 26,
+   "games_started": 1,
+   "label": "2024-25",
+   "minutes": 237.4,
+   "per36": {
+    "ast": 0.9,
+    "blk": 2.0,
+    "pir": 18.0,
+    "pts": 17.1,
+    "reb": 8.5,
+    "stl": 1.1,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.5,
+    "minutes": 9.1,
+    "pir": 4.6,
+    "pts": 4.3,
+    "reb": 2.2,
+    "stl": 0.3,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 13.0,
+    "pir": 119.0,
+    "pts": 113.0,
+    "reb": 56.0,
+    "stl": 7.0,
+    "tov": 14.0
+   }
+  }
+ ],
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": null,
+ "valuation_history": []
+}

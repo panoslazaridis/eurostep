@@ -1,0 +1,54 @@
+# EUROSTEP value model calibration — the only knobs.
+# Bump model_version on ANY change here or in valuation.py logic;
+# history is never rewritten, trend charts annotate version changes.
+model_version: "1.0"
+
+# Blend of the last three seasons' production, most recent first.
+blend_weights: [0.5, 0.3, 0.2]
+
+# Production is PIR per 36 minutes × minutes share × competition weight.
+competition_weights:
+  E: 1.0    # EuroLeague
+  U: 0.65   # EuroCup
+  N: 1.25   # NBA (pseudo-PIR from box stats; capped below)
+
+# NBA seasons can't inflate a value past this multiple of the player's
+# best EL/EC season signal (garbage-time minutes shouldn't mint stars).
+nba_signal_cap_vs_best_euro: 1.4
+
+# Age factor: linear interpolation between knots; flat outside the range.
+age_curve:
+  18: 0.75
+  20: 0.85
+  22: 0.95
+  24: 0.98
+  26: 1.00
+  29: 1.00
+  31: 0.90
+  33: 0.75
+  35: 0.60
+  38: 0.45
+
+# Young players carry upside instead of a discount.
+youth_premium_under_23: 1.10
+
+# Reliability shrinkage: seasons under this many minutes are pulled toward
+# the position mean proportionally.
+shrinkage_minutes: 300
+
+# Positional scarcity (recalibrated yearly from league distribution).
+scarcity:
+  Guard: 1.00
+  Forward: 0.98
+  Center: 1.08
+
+# Final mapping: value_eur = scale_eur * signal^gamma, clamped.
+# Calibrated against publicly reported EuroLeague salary ranges
+# (top players ~€4-5M, EuroCup rotation ~€150-400k).
+scale_eur: 42000
+gamma: 1.6
+min_value_eur: 50000
+max_value_eur: 6000000
+
+# Displayed band half-width (values are bands, never points).
+band_pct: 0.18

@@ -1,0 +1,60 @@
+{
+ "birth_date": "2002-06-01",
+ "country": "Italy",
+ "height_cm": 201,
+ "id": "008384",
+ "movements": [],
+ "name": "PROCIDA, GABRIELE",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 61.9,
+   "fg3_pct": 21.9,
+   "ft_pct": 78.6,
+   "games": 26,
+   "games_started": 17,
+   "label": "2024-25",
+   "minutes": 533.3,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.6,
+    "pir": 13.6,
+    "pts": 17.1,
+    "reb": 3.9,
+    "stl": 1.3,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.3,
+    "minutes": 20.5,
+    "pir": 7.7,
+    "pts": 9.7,
+    "reb": 2.2,
+    "stl": 0.7,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "ALBA Berlin",
+   "team_id": "BER",
+   "totals": {
+    "ast": 21.0,
+    "blk": 9.0,
+    "pir": 201.0,
+    "pts": 253.0,
+    "reb": 58.0,
+    "stl": 19.0,
+    "tov": 31.0
+   }
+  }
+ ],
+ "team": "ALBA Berlin",
+ "team_id": "BER",
+ "valuation": null,
+ "valuation_history": []
+}

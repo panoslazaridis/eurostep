@@ -1,0 +1,60 @@
+{
+ "birth_date": "1989-07-06",
+ "country": "Germany",
+ "height_cm": 203,
+ "id": "005460",
+ "movements": [],
+ "name": "HARRIS, ELIAS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 65.0,
+   "fg3_pct": 16.7,
+   "ft_pct": 89.2,
+   "games": 28,
+   "games_started": 5,
+   "label": "2024-25",
+   "minutes": 274.9,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 16.2,
+    "pts": 14.9,
+    "reb": 5.5,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 9.8,
+    "pir": 4.4,
+    "pts": 4.1,
+    "reb": 1.5,
+    "stl": 0.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": 124.0,
+    "pts": 114.0,
+    "reb": 42.0,
+    "stl": 4.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,30 @@
+---
+interface Props {
+  size?: "sm" | "lg";
+}
+const { size = "sm" } = Astro.props;
+---
+
+<a href="/" class:list={["wordmark", size]} aria-label="EUROSTEP home">
+  <span>EURO</span><span class="step">STEP</span>
+</a>
+
+<style>
+  .wordmark {
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-display);
+    color: var(--text-primary);
+    line-height: 1;
+  }
+  .wordmark.sm {
+    font-size: 26px;
+  }
+  .wordmark.lg {
+    font-size: 52px;
+  }
+  .step {
+    color: var(--accent);
+  }
+</style>

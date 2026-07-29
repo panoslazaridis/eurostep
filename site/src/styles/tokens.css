@@ -1,0 +1,92 @@
+/* ============================================================
+   EUROSTEP — brand tokens
+   Ported from the Buzzer Beater design system (sibling product):
+   deep navy court, buzzer-gold accent, glass surfaces.
+   This file is the single place hex values live.
+   ============================================================ */
+@theme {
+  /* ---- Navy / court base scale (dark → light) ---- */
+  --color-navy-950: #070d20;
+  --color-navy-900: #0a1128; /* primary app background */
+  --color-navy-850: #0d1430;
+  --color-navy-800: #111a3d; /* panel base */
+  --color-navy-700: #18224f;
+  --color-navy-600: #212e66;
+  --color-navy-500: #2e3d80;
+
+  /* ---- Gold / amber accent scale ---- */
+  --color-gold-100: #fff1cc;
+  --color-gold-300: #ffd978;
+  --color-gold-400: #ffc94a;
+  --color-gold-500: #ffb627; /* PRIMARY accent */
+  --color-gold-600: #f59e0b;
+  --color-gold-700: #c97c06;
+
+  /* ---- Neutral / text ramp (on dark) ---- */
+  --color-ink-100: #f4f6fc; /* primary text */
+  --color-ink-200: #c7cee3; /* secondary */
+  --color-ink-300: #8e98bd; /* tertiary / captions */
+  --color-ink-400: #5e688f; /* muted / disabled */
+  --color-ink-500: #3a4470; /* faint */
+
+  /* ---- Semantic (value up / down keep the desaturated register) ---- */
+  --color-positive: #22d37c;
+  --color-negative: #ff4d5e;
+  --color-info: #38c6e0;
+
+  /* ---- Fonts ---- */
+  --font-display: "Barlow Condensed", "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  /* ---- Glass surfaces (translucent over navy) ---- */
+  --glass-weak: rgba(255, 255, 255, 0.04);
+  --glass-base: rgba(255, 255, 255, 0.06);
+  --glass-strong: rgba(255, 255, 255, 0.1);
+  --glass-gold: rgba(255, 182, 39, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-border-strong: rgba(255, 255, 255, 0.2);
+  --glass-border-gold: rgba(255, 182, 39, 0.45);
+
+  /* ---- Semantic aliases (components use these, not raw scales) ---- */
+  --bg-app: var(--color-navy-900);
+  --bg-deep: var(--color-navy-950);
+  --surface-card: var(--glass-base);
+  --surface-raised: var(--glass-strong);
+  --surface-solid: var(--color-navy-800);
+
+  --text-primary: var(--color-ink-100);
+  --text-secondary: var(--color-ink-200);
+  --text-muted: var(--color-ink-300);
+  --text-disabled: var(--color-ink-400);
+  --text-on-gold: var(--color-navy-950);
+
+  --accent: var(--color-gold-500);
+  --accent-hover: var(--color-gold-400);
+  --accent-press: var(--color-gold-600);
+
+  --border-subtle: var(--glass-border);
+  --border-strong: var(--glass-border-strong);
+  --border-accent: var(--glass-border-gold);
+
+  /* ---- Radii / layout ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px; /* default card */
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --gutter: 20px;
+  --content-max: 960px;
+
+  /* ---- Typography details ---- */
+  --ls-overline: 0.16em; /* uppercase eyebrow labels */
+  --ls-display: -0.01em;
+
+  /* ---- Effects ---- */
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --glow-gold: 0 0 0 1px var(--glass-border-gold), 0 8px 32px rgba(255, 182, 39, 0.3);
+  --grad-app: radial-gradient(120% 80% at 50% -10%, #14224f 0%, var(--color-navy-900) 45%, var(--color-navy-950) 100%);
+  --grad-gold: linear-gradient(135deg, var(--color-gold-400) 0%, var(--color-gold-600) 100%);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-base: 220ms;
+}

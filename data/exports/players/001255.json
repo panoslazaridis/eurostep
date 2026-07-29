@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-07-31",
+ "country": "Greece",
+ "height_cm": 204,
+ "id": "001255",
+ "movements": [],
+ "name": "PAPANIKOLAOU, KOSTAS",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 57.4,
+   "fg3_pct": 34.0,
+   "ft_pct": 69.2,
+   "games": 38,
+   "games_started": 29,
+   "label": "2024-25",
+   "minutes": 713.2,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.6,
+    "pir": 12.0,
+    "pts": 9.2,
+    "reb": 5.4,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.3,
+    "minutes": 18.8,
+    "pir": 6.2,
+    "pts": 4.8,
+    "reb": 2.8,
+    "stl": 0.6,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 78.0,
+    "blk": 12.0,
+    "pir": 237.0,
+    "pts": 183.0,
+    "reb": 107.0,
+    "stl": 24.0,
+    "tov": 29.0
+   }
+  }
+ ],
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
+ "valuation": null,
+ "valuation_history": []
+}

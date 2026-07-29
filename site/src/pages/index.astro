@@ -1,0 +1,144 @@
+---
+import Base from "../layouts/Base.astro";
+import MovementRow from "../components/MovementRow.astro";
+import PlayerCard from "../components/PlayerCard.astro";
+import InitialsTile from "../components/InitialsTile.astro";
+import {
+  getMovements,
+  getRecentGames,
+  getMarket,
+  listCompetitionSeasonIds,
+  COMPETITION_NAMES,
+} from "../lib/data";
+
+const movements = getMovements().slice(0, 12);
+const games = getRecentGames();
+const market = getMarket();
+const topValues = market.values.slice(0, 5);
+const latestSeasons = (["E", "U"] as const).map((c) => ({
+  comp: c,
+  seasonId: listCompetitionSeasonIds(c)[0],
+}));
+---
+
+<Base title="Home">
+  {games.length > 0 && (
+    <section class="strip-section">
+      <p class="eyebrow">Around the leagues</p>
+      <div class="strip">
+        {games.map((g) => (
+          <div class="card game tabular">
+            <span class="matchup">
+              <InitialsTile name={g.home ?? "?"} id={g.home_team_id ?? "?"} size={22} />
+              <span class="score">{g.played ? g.home_score : ""}</span>
+            </span>
+            <span class="matchup">
+              <InitialsTile name={g.away ?? "?"} id={g.away_team_id ?? "?"} size={22} />
+              <span class="score">{g.played ? g.away_score : ""}</span>
+            </span>
+            <span class="when">
+              {g.played ? "Final" : (g.utc_date ?? "").slice(0, 10)}
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section>
+    <p class="eyebrow">The Market · latest movements detected</p>
+    {movements.length === 0 ? (
+      <p class="empty card">No movements detected yet. The market sleeps; the tracker doesn't.</p>
+    ) : (
+      <div class="stack">
+        {movements.map((m) => <MovementRow movement={m} />)}
+      </div>
+    )}
+    <a href="/market/" class="btn-primary more">Full market feed</a>
+  </section>
+
+  {topValues.length > 0 && (
+    <section>
+      <p class="eyebrow">Heat Check · highest estimated values</p>
+      <div class="stack">
+        {topValues.map((p) => <PlayerCard player={p} />)}
+      </div>
+    </section>
+  )}
+
+  <section>
+    <p class="eyebrow">Competitions</p>
+    <div class="stack">
+      {latestSeasons.map(({ comp, seasonId }) => (
+        <a href={`/competition/${comp}/${seasonId}/`} class="card comp-link">
+          <span class="display comp-name">{COMPETITION_NAMES[comp]}</span>
+          <span class="chev" aria-hidden="true">›</span>
+        </a>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  section {
+    margin-bottom: 40px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .strip {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+  .game {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 14px;
+    min-width: 110px;
+  }
+  .matchup {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .score {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 18px;
+  }
+  .when {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+  .more {
+    margin-top: 16px;
+  }
+  .empty {
+    padding: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .comp-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+  }
+  .comp-name {
+    font-size: 24px;
+  }
+  .chev {
+    color: var(--text-disabled);
+    font-size: 22px;
+  }
+</style>

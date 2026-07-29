@@ -1,0 +1,60 @@
+{
+ "birth_date": "1991-09-27",
+ "country": "Italy",
+ "height_cm": 201,
+ "id": "001518",
+ "movements": [],
+ "name": "RICCI, GIAMPAOLO",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 65.2,
+   "fg3_pct": 44.8,
+   "ft_pct": 100.0,
+   "games": 32,
+   "games_started": 15,
+   "label": "2024-25",
+   "minutes": 483.6,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.5,
+    "pir": 7.7,
+    "pts": 8.5,
+    "reb": 5.9,
+    "stl": 0.9,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.2,
+    "minutes": 15.1,
+    "pir": 3.2,
+    "pts": 3.6,
+    "reb": 2.5,
+    "stl": 0.4,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "EA7 Emporio Armani Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 14.0,
+    "blk": 7.0,
+    "pir": 104.0,
+    "pts": 114.0,
+    "reb": 79.0,
+    "stl": 12.0,
+    "tov": 12.0
+   }
+  }
+ ],
+ "team": "EA7 Emporio Armani Milan",
+ "team_id": "MIL",
+ "valuation": null,
+ "valuation_history": []
+}

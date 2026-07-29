@@ -1,0 +1,60 @@
+{
+ "birth_date": "1993-11-17",
+ "country": "Canada",
+ "height_cm": 198,
+ "id": "010560",
+ "movements": [],
+ "name": "PIERRE, DYSHAWN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 36.7,
+   "ft_pct": 94.1,
+   "games": 25,
+   "games_started": 1,
+   "label": "2024-25",
+   "minutes": 288.8,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.5,
+    "pir": 14.8,
+    "pts": 10.3,
+    "reb": 6.4,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 11.6,
+    "pir": 4.8,
+    "pts": 3.3,
+    "reb": 2.0,
+    "stl": 0.3,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Fenerbahce Beko Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 20.0,
+    "blk": 4.0,
+    "pir": 119.0,
+    "pts": 83.0,
+    "reb": 51.0,
+    "stl": 7.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Fenerbahce Beko Istanbul",
+ "team_id": "ULK",
+ "valuation": null,
+ "valuation_history": []
+}

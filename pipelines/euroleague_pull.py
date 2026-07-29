@@ -1,0 +1,197 @@
+"""Pipeline A — Euroleague pull.
+
+Daily: python -m pipelines.euroleague_pull            (current season, E + U)
+Backfill: python -m pipelines.euroleague_pull --seasons 2016 2017 ... 2025
+
+Writes to a scratch copy of the DB, runs QA gates, and only then promotes
+it to data/eurostep.sqlite. Any exception exits non-zero with the live DB
+untouched.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import sys
+
+from pipelines.lib import db
+from pipelines.lib.euroleague_client import EuroleagueClient, pick
+from pipelines.lib.qa_gates import run_gates
+
+SEASON_FLOOR = 2016
+
+
+def current_season_year(today: dt.date | None = None) -> int:
+    """Seasons run Oct-May; from July onward the 'current' season is the
+    upcoming one (rosters churn all summer)."""
+    today = today or dt.date.today()
+    return today.year if today.month >= 7 else today.year - 1
+
+
+def season_label(year: int) -> str:
+    return f"{year}-{str(year + 1)[2:]}"
+
+
+def _date_part(value: str | None) -> str | None:
+    return value[:10] if value else None
+
+
+def pull_season(client: EuroleagueClient, conn, year: int) -> None:
+    season_id = client.season_id(year)
+    db.upsert(conn, "seasons", ["season_id"], {
+        "season_id": season_id,
+        "competition": client.competition,
+        "start_year": year,
+        "label": season_label(year),
+    })
+
+    clubs = client.get_clubs(year)
+    for club in clubs:
+        db.upsert(conn, "teams", ["team_id"], {
+            "team_id": club["code"],
+            "name": club.get("name") or club["code"],
+            "short_code": club.get("abbreviatedName") or club.get("tvCode"),
+        })
+        db.upsert(conn, "team_seasons", ["season_id", "team_id"], {
+            "season_id": season_id,
+            "team_id": club["code"],
+        })
+
+    games = client.get_games(year)
+    for game in games:
+        local, road = game.get("local") or {}, game.get("road") or {}
+        db.upsert(conn, "games", ["season_id", "gamecode"], {
+            "season_id": season_id,
+            "gamecode": game["gameCode"],
+            "round": game.get("round"),
+            "phase": (game.get("phaseType") or {}).get("name"),
+            "utc_date": game.get("utcDate"),
+            "home_team_id": (local.get("club") or {}).get("code"),
+            "away_team_id": (road.get("club") or {}).get("code"),
+            "home_score": local.get("score") if game.get("played") else None,
+            "away_score": road.get("score") if game.get("played") else None,
+            "played": 1 if game.get("played") else 0,
+        })
+
+    stats = client.get_player_season_stats(year)
+    for row in stats:
+        player_id = pick(row, "player.code")
+        if not player_id:
+            continue
+        db.upsert(conn, "players", ["player_id"], {
+            "player_id": player_id,
+            "full_name": pick(row, "player.name") or player_id,
+        })
+        db.upsert(conn, "player_season_stats", ["player_id", "season_id", "source"], {
+            "player_id": player_id,
+            "season_id": season_id,
+            "team_id": pick(row, "player.team.code"),
+            "source": "euroleague",
+            "games": row.get("gamesPlayed"),
+            "games_started": row.get("gamesStarted"),
+            "minutes": row.get("minutesPlayed"),
+            "pts": row.get("pointsScored"),
+            "fg2m": row.get("twoPointersMade"),
+            "fg2a": row.get("twoPointersAttempted"),
+            "fg3m": row.get("threePointersMade"),
+            "fg3a": row.get("threePointersAttempted"),
+            "ftm": row.get("freeThrowsMade"),
+            "fta": row.get("freeThrowsAttempted"),
+            "orb": row.get("offensiveRebounds"),
+            "drb": row.get("defensiveRebounds"),
+            "reb": row.get("totalRebounds"),
+            "ast": row.get("assists"),
+            "stl": row.get("steals"),
+            "blk": row.get("blocks"),
+            "blka": row.get("blocksAgainst"),
+            "tov": row.get("turnovers"),
+            "pf": row.get("foulsCommited"),
+            "fd": row.get("foulsDrawn"),
+            "pir": row.get("pir"),
+        })
+
+    # People feed: bio fields (birth date, country, position, height) that
+    # season stats do not carry. Players only (type 'J').
+    for club in clubs:
+        for entry in client.get_people(year, club["code"]):
+            if entry.get("type") != "J":
+                continue
+            person = entry.get("person") or {}
+            code = person.get("code")
+            if not code:
+                continue
+            existing = conn.execute(
+                "SELECT full_name FROM players WHERE player_id = ?", (code,)
+            ).fetchone()
+            db.upsert(conn, "players", ["player_id"], {
+                "player_id": code,
+                "full_name": person.get("name") or (existing and existing["full_name"]) or code,
+                "birth_date": _date_part(person.get("birthDate")),
+                "country": (person.get("country") or {}).get("name"),
+                "position": entry.get("positionName"),
+                "height_cm": person.get("height") or None,
+            })
+
+    # Standings only exist for regular-season rounds; playoff rounds 404.
+    last_round = conn.execute(
+        """SELECT MAX(round) FROM games
+           WHERE season_id = ? AND played = 1 AND phase = 'Regular Season'""",
+        (season_id,),
+    ).fetchone()[0]
+    if last_round:
+        for row in client.get_standings(year, last_round):
+            team_id = pick(row, "club.code", "team.code")
+            if not team_id:
+                continue
+            db.upsert(
+                conn, "standings",
+                ["season_id", "round", "group_name", "team_id"],
+                {
+                    "season_id": season_id,
+                    "round": last_round,
+                    "group_name": pick(row, "group.name", "groupName") or "",
+                    "team_id": team_id,
+                    "position": row.get("position"),
+                    "games_played": row.get("gamesPlayed"),
+                    "wins": row.get("gamesWon"),
+                    "losses": row.get("gamesLost"),
+                    "points_for": row.get("pointsFor"),
+                    "points_against": row.get("pointsAgainst"),
+                },
+            )
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--seasons", type=int, nargs="+",
+                        help=f"season start years to pull (default: current; floor {SEASON_FLOOR})")
+    args = parser.parse_args()
+    years = args.seasons or [current_season_year()]
+    if min(years) < SEASON_FLOOR:
+        sys.exit(f"seasons before {SEASON_FLOOR} are out of scope")
+
+    scratch = db.scratch_copy()
+    conn = db.connect(scratch)
+    db.migrate(conn)
+
+    season_ids = []
+    for competition in ("E", "U"):
+        client = EuroleagueClient(competition)
+        for year in years:
+            print(f"pulling {client.season_id(year)} ...", flush=True)
+            pull_season(client, conn, year)
+            season_ids.append(client.season_id(year))
+    conn.commit()
+
+    failures = run_gates(conn, season_ids=season_ids)
+    if failures:
+        for f in failures:
+            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
+        sys.exit(1)
+
+    conn.close()
+    db.promote(scratch)
+    print(f"ok: pulled {', '.join(season_ids)}")
+
+
+if __name__ == "__main__":
+    main()

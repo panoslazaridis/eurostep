@@ -1,0 +1,59 @@
+{
+ "birth_date": "2000-01-20",
+ "country": "Serbia",
+ "height_cm": 199,
+ "id": "007736",
+ "movements": [],
+ "name": "LAKIC, ARIJAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 25.0,
+   "games": 11,
+   "games_started": 1,
+   "label": "2024-25",
+   "minutes": 126.0,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "pir": 5.7,
+    "pts": 4.9,
+    "reb": 5.4,
+    "stl": 0.6,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 11.5,
+    "pir": 1.8,
+    "pts": 1.5,
+    "reb": 1.7,
+    "stl": 0.2,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 17.0,
+    "reb": 19.0,
+    "stl": 2.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
+ "valuation": null,
+ "valuation_history": []
+}

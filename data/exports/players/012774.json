@@ -1,0 +1,60 @@
+{
+ "birth_date": "1995-08-03",
+ "country": "United States of America",
+ "height_cm": 195,
+ "id": "012774",
+ "movements": [],
+ "name": "NUNN, KENDRICK",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 56.3,
+   "fg3_pct": 39.2,
+   "ft_pct": 86.2,
+   "games": 40,
+   "games_started": 39,
+   "label": "2024-25",
+   "minutes": 1233.1,
+   "per36": {
+    "ast": 4.8,
+    "blk": 0.3,
+    "pir": 21.9,
+    "pts": 23.4,
+    "reb": 4.1,
+    "stl": 1.1,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 4.2,
+    "blk": 0.2,
+    "minutes": 30.8,
+    "pir": 18.7,
+    "pts": 20.1,
+    "reb": 3.5,
+    "stl": 1.0,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 166.0,
+    "blk": 9.0,
+    "pir": 749.0,
+    "pts": 802.0,
+    "reb": 141.0,
+    "stl": 39.0,
+    "tov": 113.0
+   }
+  }
+ ],
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
+ "valuation": null,
+ "valuation_history": []
+}

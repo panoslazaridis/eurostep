@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-03-05",
+ "country": "United States of America",
+ "height_cm": 206,
+ "id": "010390",
+ "movements": [],
+ "name": "HAYES, KEVARRIUS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 61.9,
+   "fg3_pct": 0.0,
+   "ft_pct": 78.3,
+   "games": 38,
+   "games_started": 38,
+   "label": "2024-25",
+   "minutes": 768.6,
+   "per36": {
+    "ast": 0.8,
+    "blk": 1.5,
+    "pir": 16.0,
+    "pts": 11.5,
+    "reb": 8.1,
+    "stl": 1.7,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.8,
+    "minutes": 20.2,
+    "pir": 9.0,
+    "pts": 6.5,
+    "reb": 4.6,
+    "stl": 1.0,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 18.0,
+    "blk": 32.0,
+    "pir": 341.0,
+    "pts": 246.0,
+    "reb": 173.0,
+    "stl": 37.0,
+    "tov": 34.0
+   }
+  }
+ ],
+ "team": "Paris Basketball",
+ "team_id": "PRS",
+ "valuation": null,
+ "valuation_history": []
+}

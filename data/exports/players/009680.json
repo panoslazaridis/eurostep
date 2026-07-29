@@ -1,0 +1,60 @@
+{
+ "birth_date": "1994-08-03",
+ "country": "Canada",
+ "height_cm": 206,
+ "id": "009680",
+ "movements": [],
+ "name": "MORGAN, CONOR",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 57.6,
+   "fg3_pct": 32.7,
+   "ft_pct": 85.3,
+   "games": 17,
+   "games_started": 2,
+   "label": "2024-25",
+   "minutes": 320.0,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.7,
+    "pir": 17.4,
+    "pts": 17.0,
+    "reb": 8.6,
+    "stl": 1.2,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.4,
+    "minutes": 18.8,
+    "pir": 9.1,
+    "pts": 8.9,
+    "reb": 4.5,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Besiktas Fibabanka Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 24.0,
+    "blk": 6.0,
+    "pir": 155.0,
+    "pts": 151.0,
+    "reb": 76.0,
+    "stl": 11.0,
+    "tov": 17.0
+   }
+  }
+ ],
+ "team": "Besiktas Fibabanka Istanbul",
+ "team_id": "BES",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-09-20",
+ "country": "Lithuania",
+ "height_cm": 213,
+ "id": "LCZ",
+ "movements": [],
+ "name": "MOTIEJUNAS, DONATAS",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 59.3,
+   "fg3_pct": 47.4,
+   "ft_pct": 54.3,
+   "games": 29,
+   "games_started": 24,
+   "label": "2024-25",
+   "minutes": 427.2,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.7,
+    "pir": 18.4,
+    "pts": 15.7,
+    "reb": 7.7,
+    "stl": 0.8,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 14.7,
+    "pir": 7.5,
+    "pts": 6.4,
+    "reb": 3.1,
+    "stl": 0.3,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 27.0,
+    "blk": 8.0,
+    "pir": 218.0,
+    "pts": 186.0,
+    "reb": 91.0,
+    "stl": 10.0,
+    "tov": 26.0
+   }
+  }
+ ],
+ "team": "AS Monaco",
+ "team_id": "MCO",
+ "valuation": null,
+ "valuation_history": []
+}

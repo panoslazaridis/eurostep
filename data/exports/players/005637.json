@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-10-21",
+ "country": "Serbia",
+ "height_cm": 205,
+ "id": "005637",
+ "movements": [],
+ "name": "TANASKOVIC, NIKOLA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 62.0,
+   "fg3_pct": 23.5,
+   "ft_pct": 61.5,
+   "games": 19,
+   "games_started": 12,
+   "label": "2024-25",
+   "minutes": 378.8,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "pir": 13.0,
+    "pts": 12.7,
+    "reb": 5.8,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 19.9,
+    "pir": 7.2,
+    "pts": 7.1,
+    "reb": 3.2,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 10.0,
+    "blk": 2.0,
+    "pir": 137.0,
+    "pts": 134.0,
+    "reb": 61.0,
+    "stl": 11.0,
+    "tov": 21.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

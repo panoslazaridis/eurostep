@@ -1,0 +1,5 @@
+{
+  "_comment": "Manual identity-resolution fixes: euroleague player_id -> nba_person_id. Set a value of null to block a wrong auto-match. This file is the only manual touchpoint in the system.",
+  "overrides": {},
+  "blocklist": []
+}

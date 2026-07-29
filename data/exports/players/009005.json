@@ -1,0 +1,60 @@
+{
+ "birth_date": "1995-02-08",
+ "country": "Argentina",
+ "height_cm": 198,
+ "id": "009005",
+ "movements": [],
+ "name": "DECK, GABRIEL",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 61.8,
+   "fg3_pct": 41.2,
+   "ft_pct": 65.4,
+   "games": 28,
+   "games_started": 15,
+   "label": "2024-25",
+   "minutes": 654.5,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.3,
+    "pir": 13.2,
+    "pts": 12.3,
+    "reb": 5.0,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.2,
+    "minutes": 23.4,
+    "pir": 8.6,
+    "pts": 8.0,
+    "reb": 3.2,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 39.0,
+    "blk": 5.0,
+    "pir": 240.0,
+    "pts": 223.0,
+    "reb": 90.0,
+    "stl": 13.0,
+    "tov": 29.0
+   }
+  }
+ ],
+ "team": "Real Madrid",
+ "team_id": "MAD",
+ "valuation": null,
+ "valuation_history": []
+}

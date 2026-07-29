@@ -1,0 +1,60 @@
+{
+ "birth_date": "1992-04-04",
+ "country": "Germany",
+ "height_cm": 204,
+ "id": "004132",
+ "movements": [],
+ "name": "THEIS, DANIEL",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 60.3,
+   "fg3_pct": 42.3,
+   "ft_pct": 80.3,
+   "games": 15,
+   "games_started": 14,
+   "label": "2024-25",
+   "minutes": 342.1,
+   "per36": {
+    "ast": 1.2,
+    "blk": 1.2,
+    "pir": 19.9,
+    "pts": 18.5,
+    "reb": 8.6,
+    "stl": 0.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.7,
+    "minutes": 22.8,
+    "pir": 12.6,
+    "pts": 11.7,
+    "reb": 5.5,
+    "stl": 0.3,
+    "tov": 1.7
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "AS Monaco",
+   "team_id": "MCO",
+   "totals": {
+    "ast": 11.0,
+    "blk": 11.0,
+    "pir": 189.0,
+    "pts": 176.0,
+    "reb": 82.0,
+    "stl": 4.0,
+    "tov": 26.0
+   }
+  }
+ ],
+ "team": "AS Monaco",
+ "team_id": "MCO",
+ "valuation": null,
+ "valuation_history": []
+}

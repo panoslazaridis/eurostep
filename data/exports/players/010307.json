@@ -1,0 +1,60 @@
+{
+ "birth_date": "2003-05-15",
+ "country": "Montenegro",
+ "height_cm": 200,
+ "id": "010307",
+ "movements": [],
+ "name": "JOVANOVIC, DORDIJE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "fg3_pct": 58.3,
+   "ft_pct": 25.0,
+   "games": 15,
+   "games_started": 0,
+   "label": "2024-25",
+   "minutes": 174.3,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.4,
+    "pir": 9.7,
+    "pts": 11.4,
+    "reb": 3.5,
+    "stl": 0.8,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 11.6,
+    "pir": 3.1,
+    "pts": 3.7,
+    "reb": 1.1,
+    "stl": 0.3,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 3.0,
+    "blk": 2.0,
+    "pir": 47.0,
+    "pts": 55.0,
+    "reb": 17.0,
+    "stl": 4.0,
+    "tov": 4.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
+ "valuation": null,
+ "valuation_history": []
+}

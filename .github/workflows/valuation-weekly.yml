@@ -1,0 +1,46 @@
+name: valuation-weekly
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"   # after nba-weekly; the shared concurrency group serializes them
+  workflow_dispatch:
+
+concurrency:
+  group: data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  value:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Run valuation model (QA-gated, fail-soft)
+        run: uv run python -m pipelines.valuation
+
+      - name: Export JSON for site build
+        run: uv run python -m pipelines.export
+
+      - name: Commit if data changed
+        run: |
+          if git diff --quiet -- data/exports; then
+            echo "No data changes; skipping commit."
+            exit 0
+          fi
+          uv run python -m pipelines.lib.health valuation "$(date -u +%F)"
+          git config user.name "eurostep-bot"
+          git config user.email "eurostep-bot@users.noreply.github.com"
+          git pull --rebase origin main
+          git add data HEALTH.md
+          git commit -m "data: valuation $(date -u +%F)"
+          git push

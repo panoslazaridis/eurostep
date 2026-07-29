@@ -1,0 +1,60 @@
+{
+ "birth_date": "1990-11-23",
+ "country": "France",
+ "height_cm": 201,
+ "id": "010450",
+ "movements": [],
+ "name": "COURBY, MAXIME",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 68.4,
+   "fg3_pct": 63.2,
+   "ft_pct": 100.0,
+   "games": 13,
+   "games_started": 0,
+   "label": "2024-25",
+   "minutes": 199.4,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 10.1,
+    "pts": 11.9,
+    "reb": 3.6,
+    "stl": 1.1,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 15.3,
+    "pir": 4.3,
+    "pts": 5.1,
+    "reb": 1.5,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": 56.0,
+    "pts": 66.0,
+    "reb": 20.0,
+    "stl": 6.0,
+    "tov": 15.0
+   }
+  }
+ ],
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
+ "valuation": null,
+ "valuation_history": []
+}

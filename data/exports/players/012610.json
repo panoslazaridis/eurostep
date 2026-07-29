@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-07-26",
+ "country": "United States of America",
+ "height_cm": 198,
+ "id": "012610",
+ "movements": [],
+ "name": "WARD, TYSON",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 58.9,
+   "fg3_pct": 33.2,
+   "ft_pct": 75.9,
+   "games": 38,
+   "games_started": 38,
+   "label": "2024-25",
+   "minutes": 1001.2,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.3,
+    "pir": 15.5,
+    "pts": 15.0,
+    "reb": 6.8,
+    "stl": 1.3,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.3,
+    "blk": 0.2,
+    "minutes": 26.3,
+    "pir": 11.3,
+    "pts": 11.0,
+    "reb": 4.9,
+    "stl": 0.9,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 50.0,
+    "blk": 7.0,
+    "pir": 430.0,
+    "pts": 418.0,
+    "reb": 188.0,
+    "stl": 36.0,
+    "tov": 38.0
+   }
+  }
+ ],
+ "team": "Paris Basketball",
+ "team_id": "PRS",
+ "valuation": null,
+ "valuation_history": []
+}

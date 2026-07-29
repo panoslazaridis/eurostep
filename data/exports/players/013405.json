@@ -1,0 +1,60 @@
+{
+ "birth_date": "1991-12-04",
+ "country": "United States of America",
+ "height_cm": 199,
+ "id": "013405",
+ "movements": [],
+ "name": "ROBERSON, ANDRE",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 52.4,
+   "fg3_pct": 35.7,
+   "ft_pct": 61.0,
+   "games": 25,
+   "games_started": 18,
+   "label": "2024-25",
+   "minutes": 646.0,
+   "per36": {
+    "ast": 2.0,
+    "blk": 1.5,
+    "pir": 14.6,
+    "pts": 11.7,
+    "reb": 8.6,
+    "stl": 1.6,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 1.1,
+    "minutes": 25.8,
+    "pir": 10.5,
+    "pts": 8.4,
+    "reb": 6.2,
+    "stl": 1.2,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 36.0,
+    "blk": 27.0,
+    "pir": 262.0,
+    "pts": 210.0,
+    "reb": 155.0,
+    "stl": 29.0,
+    "tov": 41.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

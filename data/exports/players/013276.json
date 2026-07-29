@@ -1,0 +1,59 @@
+{
+ "birth_date": "1999-03-01",
+ "country": "United States of America",
+ "height_cm": 201,
+ "id": "013276",
+ "movements": [],
+ "name": "SMITH, JUSTIN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 59.6,
+   "ft_pct": 53.6,
+   "games": 12,
+   "games_started": 6,
+   "label": "2024-25",
+   "minutes": 266.1,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.4,
+    "pir": 15.8,
+    "pts": 18.8,
+    "reb": 6.9,
+    "stl": 2.0,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.8,
+    "minutes": 22.2,
+    "pir": 9.8,
+    "pts": 11.6,
+    "reb": 4.2,
+    "stl": 1.2,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "Hapoel Bank Yahav Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 7.0,
+    "blk": 10.0,
+    "pir": 117.0,
+    "pts": 139.0,
+    "reb": 51.0,
+    "stl": 15.0,
+    "tov": 25.0
+   }
+  }
+ ],
+ "team": "Hapoel Bank Yahav Jerusalem",
+ "team_id": "JER",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -1,0 +1,103 @@
+---
+import type { Valuation } from "../lib/data";
+
+/** Line chart of valuation history. Chart.js loads lazily (only when the
+    canvas scrolls into view) — no framework island. Model-version changes
+    render as point annotations. */
+interface Props {
+  history: Valuation[];
+}
+const { history } = Astro.props;
+
+const points = history.map((v) => ({
+  x: v.date,
+  y: v.value_eur,
+  low: v.low,
+  high: v.high,
+  version: v.model_version,
+}));
+---
+
+{points.length > 1 && (
+  <div class="trend">
+    <canvas data-points={JSON.stringify(points)} height="180"></canvas>
+  </div>
+)}
+
+<script>
+  const canvases = document.querySelectorAll<HTMLCanvasElement>(".trend canvas");
+
+  async function render(canvas: HTMLCanvasElement) {
+    const { Chart } = await import("chart.js/auto");
+    const styles = getComputedStyle(document.documentElement);
+    const gold = styles.getPropertyValue("--accent").trim();
+    const muted = styles.getPropertyValue("--text-muted").trim();
+    const grid = "rgba(255,255,255,0.06)";
+    const points = JSON.parse(canvas.dataset.points!) as Array<{
+      x: string; y: number; low: number; high: number; version: string;
+    }>;
+    const versionChanges = points.filter((p, i) => i > 0 && p.version !== points[i - 1].version);
+
+    new Chart(canvas, {
+      type: "line",
+      data: {
+        labels: points.map((p) => p.x),
+        datasets: [
+          {
+            data: points.map((p) => p.y),
+            borderColor: gold,
+            backgroundColor: "rgba(255,182,39,0.12)",
+            fill: true,
+            tension: 0.3,
+            pointRadius: points.map((p) =>
+              versionChanges.includes(p) ? 4 : 0,
+            ),
+            pointBackgroundColor: gold,
+          },
+        ],
+      },
+      options: {
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: (ctx) => {
+                const p = points[ctx.dataIndex];
+                const fmt = (n: number) =>
+                  n >= 1e6 ? `€${(n / 1e6).toFixed(1)}M` : `€${Math.round(n / 1e3)}k`;
+                const note = versionChanges.includes(p) ? ` · model ${p.version}` : "";
+                return `${fmt(p.low)}–${fmt(p.high)}${note}`;
+              },
+            },
+          },
+        },
+        scales: {
+          x: { ticks: { color: muted, maxTicksLimit: 6 }, grid: { color: grid } },
+          y: {
+            ticks: {
+              color: muted,
+              callback: (v) => `€${((v as number) / 1e6).toFixed(1)}M`,
+            },
+            grid: { color: grid },
+          },
+        },
+      },
+    });
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        observer.unobserve(entry.target);
+        render(entry.target as HTMLCanvasElement);
+      }
+    }
+  });
+  canvases.forEach((c) => observer.observe(c));
+</script>
+
+<style>
+  .trend {
+    padding: 8px 0;
+  }
+</style>

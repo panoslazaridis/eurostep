@@ -1,0 +1,147 @@
+---
+import Base from "../layouts/Base.astro";
+import MovementRow from "../components/MovementRow.astro";
+import PlayerCard from "../components/PlayerCard.astro";
+import { displayName, getMarket, getMovements } from "../lib/data";
+
+const movements = getMovements();
+const market = getMarket();
+const competitions = [...new Set(movements.map((m) => m.season_id?.[0]).filter(Boolean))];
+const types = ["transfer", "arrival", "departure"];
+---
+
+<Base title="The Market" description="Movement feed and estimated market values for EuroLeague and EuroCup.">
+  <p class="eyebrow">The Market</p>
+  <h1>Movements</h1>
+
+  {movements.length === 0 ? (
+    <p class="empty card">Nothing detected yet. No moves, no noise.</p>
+  ) : (
+    <>
+      <div class="filters" id="filters">
+        <select data-filter="type" aria-label="Movement type">
+          <option value="">All types</option>
+          {types.map((t) => <option value={t}>{t}</option>)}
+        </select>
+        <select data-filter="comp" aria-label="Competition">
+          <option value="">All competitions</option>
+          {competitions.map((c) => (
+            <option value={c}>{c === "E" ? "EuroLeague" : "EuroCup"}</option>
+          ))}
+        </select>
+      </div>
+      <div class="stack" id="movement-list">
+        {movements.map((m) => (
+          <div data-type={m.type} data-comp={m.season_id?.[0] ?? ""}>
+            <MovementRow movement={m} />
+          </div>
+        ))}
+      </div>
+    </>
+  )}
+
+  {(market.risers.length > 0 || market.fallers.length > 0) && (
+    <section class="values">
+      <p class="eyebrow">Heat Check · 90-day movers</p>
+      <div class="movers">
+        {market.risers.slice(0, 5).map((p) => (
+          <a href={`/player/${p.id}/`} class="card mover">
+            <span class="delta up tabular">▲ {p.change_90d_pct}%</span>
+            <span>{displayName(p.name)}</span>
+          </a>
+        ))}
+        {market.fallers.slice(0, 5).map((p) => (
+          <a href={`/player/${p.id}/`} class="card mover">
+            <span class="delta down tabular">▼ {Math.abs(p.change_90d_pct ?? 0)}%</span>
+            <span>{displayName(p.name)}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {market.values.length > 0 && (
+    <section class="values">
+      <p class="eyebrow">Top estimated values</p>
+      <div class="stack">
+        {market.values.slice(0, 25).map((p) => <PlayerCard player={p} />)}
+      </div>
+    </section>
+  )}
+</Base>
+
+<script>
+  const list = document.getElementById("movement-list");
+  const filters = document.querySelectorAll<HTMLSelectElement>("#filters select");
+  const state: Record<string, string> = { type: "", comp: "" };
+
+  filters.forEach((select) =>
+    select.addEventListener("change", () => {
+      state[select.dataset.filter!] = select.value;
+      list?.querySelectorAll<HTMLElement>("[data-type]").forEach((row) => {
+        const show =
+          (!state.type || row.dataset.type === state.type) &&
+          (!state.comp || row.dataset.comp === state.comp);
+        row.style.display = show ? "" : "none";
+      });
+    }),
+  );
+</script>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+  .filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  select {
+    background: var(--surface-solid);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .empty {
+    padding: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .values {
+    margin-top: 40px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+  .movers {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+  }
+  .mover {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  .delta {
+    font-weight: 600;
+    flex: none;
+  }
+  .delta.up {
+    color: var(--color-positive);
+  }
+  .delta.down {
+    color: var(--color-negative);
+  }
+</style>

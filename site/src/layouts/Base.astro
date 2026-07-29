@@ -1,0 +1,193 @@
+---
+import "@fontsource/barlow-condensed/500.css";
+import "@fontsource/barlow-condensed/600.css";
+import "@fontsource/barlow-condensed/700.css";
+import "@fontsource/barlow-condensed/latin-ext-600.css";
+import "@fontsource/barlow-condensed/latin-ext-700.css";
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/latin-ext-400.css";
+import "@fontsource/inter/latin-ext-600.css";
+import "../styles/global.css";
+import Wordmark from "../components/Wordmark.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "European basketball reference: players, stats, movements, market values." } = Astro.props;
+
+const NAV = [
+  { href: "/", label: "Home", icon: "⌂" },
+  { href: "/market/", label: "The Market", icon: "⇄" },
+  { href: "/search/", label: "Search", icon: "⌕" },
+];
+const current = Astro.url.pathname;
+const buildDate = new Date().toISOString().slice(0, 10);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title} · EUROSTEP</title>
+  </head>
+  <body>
+    <header>
+      <div class="inner">
+        <Wordmark />
+        <nav class="top-nav" aria-label="Primary">
+          {NAV.map((item) => (
+            <a
+              href={item.href}
+              class:list={{ active: current === item.href }}
+              aria-current={current === item.href ? "page" : undefined}
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer>
+      <p>
+        Data updated {buildDate} · results &amp; rosters daily · values weekly.
+      </p>
+      <p>
+        Values are estimated, movements are detected automatically —
+        <a href="/methodology/">how this works</a>.
+      </p>
+      <p class="disclaimer">
+        Not affiliated with Euroleague Basketball or the NBA.
+      </p>
+    </footer>
+
+    <nav class="tab-bar" aria-label="Primary">
+      {NAV.map((item) => (
+        <a
+          href={item.href}
+          class:list={{ active: current === item.href }}
+          aria-current={current === item.href ? "page" : undefined}
+        >
+          <span class="icon" aria-hidden="true">{item.icon}</span>
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  </body>
+</html>
+
+<style>
+  header {
+    border-bottom: 1px solid var(--border-subtle);
+    background: rgba(10, 17, 40, 0.85);
+    backdrop-filter: blur(18px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .inner {
+    max-width: var(--content-max);
+    margin: 0 auto;
+    padding: 14px var(--gutter);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .top-nav {
+    display: flex;
+    gap: 24px;
+  }
+  .top-nav a {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+  .top-nav a:hover {
+    color: var(--text-primary);
+  }
+  .top-nav a.active {
+    color: var(--accent);
+  }
+
+  main {
+    max-width: var(--content-max);
+    margin: 0 auto;
+    padding: 24px var(--gutter) 96px;
+  }
+
+  footer {
+    max-width: var(--content-max);
+    margin: 0 auto;
+    padding: 24px var(--gutter) 110px;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  footer p {
+    margin: 4px 0;
+  }
+  footer a {
+    color: var(--text-secondary);
+    text-decoration: underline;
+  }
+  .disclaimer {
+    color: var(--text-disabled);
+  }
+
+  .tab-bar {
+    display: none;
+  }
+
+  @media (max-width: 640px) {
+    .top-nav {
+      display: none;
+    }
+    .tab-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 0 max(8px, env(safe-area-inset-bottom));
+      background: rgba(7, 13, 32, 0.92);
+      backdrop-filter: blur(18px);
+      border-top: 1px solid var(--border-subtle);
+      z-index: 10;
+    }
+    .tab-bar a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+      min-width: 64px;
+      min-height: 44px;
+      justify-content: center;
+    }
+    .tab-bar a.active {
+      color: var(--accent);
+    }
+    .tab-bar .icon {
+      font-size: 18px;
+      line-height: 1;
+    }
+  }
+</style>

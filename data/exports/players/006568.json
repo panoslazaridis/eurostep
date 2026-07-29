@@ -1,0 +1,59 @@
+{
+ "birth_date": "1995-01-12",
+ "country": "France",
+ "height_cm": 221,
+ "id": "006568",
+ "movements": [],
+ "name": "FALL, YOUSSOUPHA",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 70.1,
+   "ft_pct": 66.7,
+   "games": 29,
+   "games_started": 18,
+   "label": "2024-25",
+   "minutes": 302.9,
+   "per36": {
+    "ast": 0.1,
+    "blk": 0.8,
+    "pir": 17.8,
+    "pts": 15.2,
+    "reb": 11.5,
+    "stl": 0.2,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.2,
+    "minutes": 10.4,
+    "pir": 5.2,
+    "pts": 4.4,
+    "reb": 3.3,
+    "stl": 0.1,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 7.0,
+    "pir": 150.0,
+    "pts": 128.0,
+    "reb": 97.0,
+    "stl": 2.0,
+    "tov": 25.0
+   }
+  }
+ ],
+ "team": "FC Barcelona",
+ "team_id": "BAR",
+ "valuation": null,
+ "valuation_history": []
+}

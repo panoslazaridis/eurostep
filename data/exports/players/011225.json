@@ -1,0 +1,60 @@
+{
+ "birth_date": "1995-04-20",
+ "country": "Cameroon",
+ "height_cm": 184,
+ "id": "011225",
+ "movements": [],
+ "name": "LEE, PARIS",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 30.0,
+   "fg3_pct": 34.1,
+   "ft_pct": 84.2,
+   "games": 26,
+   "games_started": 19,
+   "label": "2024-25",
+   "minutes": 572.4,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.1,
+    "pir": 11.5,
+    "pts": 13.5,
+    "reb": 2.4,
+    "stl": 1.3,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "minutes": 22.0,
+    "pir": 7.0,
+    "pts": 8.3,
+    "reb": 1.5,
+    "stl": 0.8,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2024",
+   "source": "euroleague",
+   "start_year": 2024,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 81.0,
+    "blk": 1.0,
+    "pir": 183.0,
+    "pts": 215.0,
+    "reb": 38.0,
+    "stl": 21.0,
+    "tov": 28.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

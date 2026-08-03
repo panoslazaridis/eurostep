@@ -185,11 +185,12 @@ export function displayName(feedName: string): string {
   const title = (s: string) =>
     s
       .split(/\s+/)
-      .map((word) =>
-        word.length <= 3 && !/[AEIOUY]/i.test(word.replace(/\./g, ""))
-          ? word.toUpperCase()
-          : word.toLowerCase().replace(/(^|[\s\-'])\p{L}/gu, (c) => c.toUpperCase()),
-      )
+      .map((word) => {
+        const bare = word.replace(/\./g, "");
+        if (/^(II|III|IV|VII?I?)$/i.test(bare)) return word.toUpperCase();
+        if (word.length <= 3 && !/[AEIOUY]/i.test(bare)) return word.toUpperCase();
+        return word.toLowerCase().replace(/(^|[\s\-'])\p{L}/gu, (c) => c.toUpperCase());
+      })
       .join(" ");
   const [last, first] = feedName.split(", ");
   return first ? `${title(first)} ${title(last)}` : title(feedName);

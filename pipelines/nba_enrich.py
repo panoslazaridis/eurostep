@@ -158,6 +158,9 @@ def main() -> None:
     ).fetchall()
 
     try:
+        # Pass 1 — everything that needs no network: overrides, blocklist,
+        # and static-list misses. Even a total NBA.com block can't stop this.
+        needs_network: list[tuple] = []
         for player in players:
             player_id = player["player_id"]
 
@@ -174,18 +177,15 @@ def main() -> None:
                     conn.execute(
                         "UPDATE players SET nba_match_status='matched', nba_person_id=?"
                         " WHERE player_id=?", (person_id, player_id))
-                    fetch_career(conn, player_id, person_id)
-                    matched += 1
+                    needs_network.append(("fetch_career", player, person_id, None))
                 continue
 
             status = player["nba_match_status"]
             if status == "matched":
                 # refresh only recently-active NBA careers
                 last_year = latest_nba_year(conn, player_id)
-                current = dt.date.today().year
-                if last_year and current - last_year <= REFRESH_IF_ACTIVE_SINCE_YEARS:
-                    fetch_career(conn, player_id, player["nba_person_id"])
-                    refreshed += 1
+                if last_year and dt.date.today().year - last_year <= REFRESH_IF_ACTIVE_SINCE_YEARS:
+                    needs_network.append(("fetch_career", player, player["nba_person_id"], None))
                 continue
             if status != "unattempted":
                 continue  # no_match / ambiguous are final until overridden
@@ -196,9 +196,23 @@ def main() -> None:
                     "UPDATE players SET nba_match_status='no_match' WHERE player_id=?",
                     (player_id,))
                 continue
+            needs_network.append(("resolve", player, None, candidates))
 
-            attempted += 1
+        conn.commit()
+        print(f"pass 1 done: {len(needs_network)} players need NBA.com lookups")
+
+        # Pass 2 — network. Timeouts skip the player (retried next week);
+        # only a sustained failure streak aborts the whole pass.
+        for action, player, person_id, candidates in needs_network:
+            player_id = player["player_id"]
             try:
+                if action == "fetch_career":
+                    fetch_career(conn, player_id, person_id)
+                    refreshed += 1
+                    consecutive_failures = 0
+                    continue
+
+                attempted += 1
                 for c in candidates:
                     c["birth_date"] = fetch_birth_date(c["person_id"])
                 consecutive_failures = 0

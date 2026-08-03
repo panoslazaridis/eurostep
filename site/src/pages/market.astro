@@ -8,6 +8,24 @@ const movements = getMovements();
 const market = getMarket();
 const competitions = [...new Set(movements.map((m) => m.season_id?.[0]).filter(Boolean))];
 const types = ["transfer", "arrival", "departure"];
+const teams = [
+  ...new Map(
+    movements
+      .flatMap((m) => [
+        m.from_team_id && m.from ? [m.from_team_id, m.from] : null,
+        m.to_team_id && m.to ? [m.to_team_id, m.to] : null,
+      ])
+      .filter((t): t is [string, string] => t !== null),
+  ).entries(),
+].sort((a, b) => a[1].localeCompare(b[1]));
+// Cutoffs are baked in at build time; the data is at most a day older.
+const dayMs = 24 * 60 * 60 * 1000;
+const cutoff = (days: number) => new Date(Date.now() - days * dayMs).toISOString().slice(0, 10);
+const dateRanges = [
+  { label: "Last 7 days", value: cutoff(7) },
+  { label: "Last 30 days", value: cutoff(30) },
+  { label: "Last 90 days", value: cutoff(90) },
+];
 ---
 
 <Base title="The Market" description="Movement feed and estimated market values for EuroLeague and EuroCup.">
@@ -29,10 +47,23 @@ const types = ["transfer", "arrival", "departure"];
             <option value={c}>{c === "E" ? "EuroLeague" : "EuroCup"}</option>
           ))}
         </select>
+        <select data-filter="team" aria-label="Team">
+          <option value="">All teams</option>
+          {teams.map(([id, name]) => <option value={id}>{name}</option>)}
+        </select>
+        <select data-filter="since" aria-label="Date range">
+          <option value="">Any time</option>
+          {dateRanges.map((r) => <option value={r.value}>{r.label}</option>)}
+        </select>
       </div>
       <div class="stack" id="movement-list">
         {movements.map((m) => (
-          <div data-type={m.type} data-comp={m.season_id?.[0] ?? ""}>
+          <div
+            data-type={m.type}
+            data-comp={m.season_id?.[0] ?? ""}
+            data-teams={[m.from_team_id, m.to_team_id].filter(Boolean).join(" ")}
+            data-date={m.date}
+          >
             <MovementRow movement={m} />
           </div>
         ))}
@@ -73,7 +104,7 @@ const types = ["transfer", "arrival", "departure"];
 <script>
   const list = document.getElementById("movement-list");
   const filters = document.querySelectorAll<HTMLSelectElement>("#filters select");
-  const state: Record<string, string> = { type: "", comp: "" };
+  const state: Record<string, string> = { type: "", comp: "", team: "", since: "" };
 
   filters.forEach((select) =>
     select.addEventListener("change", () => {
@@ -81,7 +112,9 @@ const types = ["transfer", "arrival", "departure"];
       list?.querySelectorAll<HTMLElement>("[data-type]").forEach((row) => {
         const show =
           (!state.type || row.dataset.type === state.type) &&
-          (!state.comp || row.dataset.comp === state.comp);
+          (!state.comp || row.dataset.comp === state.comp) &&
+          (!state.team || (row.dataset.teams ?? "").split(" ").includes(state.team)) &&
+          (!state.since || (row.dataset.date ?? "") >= state.since);
         row.style.display = show ? "" : "none";
       });
     }),
@@ -95,6 +128,7 @@ const types = ["transfer", "arrival", "departure"];
   }
   .filters {
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
     margin-bottom: 16px;
   }

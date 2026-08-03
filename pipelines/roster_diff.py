@@ -283,7 +283,7 @@ def main() -> None:
         print(f"{season_id}: {len(curr_rows)} roster rows, {len(movements)} movements")
 
     conn.commit()
-    failures = run_gates(conn, movement_date=today)
+    failures = run_gates(conn, movement_date=today, baseline_path=db.DB_PATH)
     if failures:
         for f in failures:
             print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)

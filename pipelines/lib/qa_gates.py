@@ -8,10 +8,18 @@ from __future__ import annotations
 
 import sqlite3
 from dataclasses import dataclass
+from pathlib import Path
 
 CLUB_COUNT_RANGES = {"E": (16, 24), "U": (16, 36)}
 MAX_MINUTES_PER_GAME = 48.0
 MAX_MOVEMENTS_PER_DAY = 50
+
+# Pipelines only ever upsert, so a shrinking table means feed truncation or
+# a corrupted scratch copy — never legitimate data.
+MONOTONIC_TABLES = (
+    "players", "teams", "seasons", "team_seasons",
+    "player_season_stats", "games", "roster_snapshots", "movements",
+)
 
 
 @dataclass
@@ -65,10 +73,40 @@ def gate_movement_explosion(conn: sqlite3.Connection, date_detected: str) -> lis
     return []
 
 
+def gate_row_counts_nondecreasing(
+    conn: sqlite3.Connection, baseline_path: Path
+) -> list[GateFailure]:
+    """Compare the scratch DB against the live (last promoted) DB: no core
+    table may lose rows. Skipped on first run when no baseline exists."""
+    if not baseline_path.exists():
+        return []
+    failures = []
+    baseline = sqlite3.connect(f"file:{baseline_path}?mode=ro", uri=True)
+    try:
+        for table in MONOTONIC_TABLES:
+            try:
+                before = baseline.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+            except sqlite3.OperationalError:
+                continue  # table not in the baseline yet (schema addition)
+            after = conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+            if after < before:
+                failures.append(
+                    GateFailure(
+                        "row_counts",
+                        f"{table} shrank from {before} to {after} rows — "
+                        "likely feed truncation, refusing to publish",
+                    )
+                )
+    finally:
+        baseline.close()
+    return failures
+
+
 def run_gates(
     conn: sqlite3.Connection,
     season_ids: list[str] | None = None,
     movement_date: str | None = None,
+    baseline_path: Path | None = None,
 ) -> list[GateFailure]:
     failures: list[GateFailure] = []
     if season_ids:
@@ -76,4 +114,6 @@ def run_gates(
     failures += gate_minutes(conn)
     if movement_date:
         failures += gate_movement_explosion(conn, movement_date)
+    if baseline_path is not None:
+        failures += gate_row_counts_nondecreasing(conn, baseline_path)
     return failures

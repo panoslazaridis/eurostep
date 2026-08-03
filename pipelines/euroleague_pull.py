@@ -198,7 +198,7 @@ def main() -> None:
             season_ids.append(client.season_id(year))
     conn.commit()
 
-    failures = run_gates(conn, season_ids=season_ids)
+    failures = run_gates(conn, season_ids=season_ids, baseline_path=db.DB_PATH)
     if failures:
         for f in failures:
             print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)

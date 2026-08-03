@@ -276,7 +276,7 @@ def main() -> None:
         written += 1
 
     conn.commit()
-    failures = run_gates(conn)
+    failures = run_gates(conn, baseline_path=db.DB_PATH)
     if failures:
         for f in failures:
             print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)

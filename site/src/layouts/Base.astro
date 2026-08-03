@@ -38,6 +38,17 @@ const buildDate = new Date().toISOString().slice(0, 10);
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title} · EUROSTEP</title>
+    {
+      /* Cloudflare Web Analytics (cookieless). Activates when the Pages
+         project sets PUBLIC_CF_BEACON_TOKEN; absent locally. */
+      import.meta.env.PUBLIC_CF_BEACON_TOKEN && (
+        <script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: import.meta.env.PUBLIC_CF_BEACON_TOKEN })}
+        />
+      )
+    }
   </head>
   <body>
     <header>

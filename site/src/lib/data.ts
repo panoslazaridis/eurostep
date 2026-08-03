@@ -168,6 +168,20 @@ export function formatBand(v: Valuation | null): string | null {
   return `€${fmt(v.low)}–${fmt(v.high)}`;
 }
 
+/** % change of the latest value vs the closest valuation at least 90 days
+ * older (same rule as the export's risers/fallers). Null until enough
+ * history exists. */
+export function trend90(history: Valuation[]): number | null {
+  if (history.length < 2) return null;
+  const latest = history[history.length - 1]!;
+  const cutoff = new Date(new Date(latest.date).getTime() - 90 * 24 * 60 * 60 * 1000)
+    .toISOString()
+    .slice(0, 10);
+  const past = [...history].reverse().find((v) => v.date <= cutoff);
+  if (!past || past.value_eur <= 0) return null;
+  return Math.round(((latest.value_eur - past.value_eur) / past.value_eur) * 1000) / 10;
+}
+
 export function age(birthDate: string | null): number | null {
   if (!birthDate) return null;
   const born = new Date(birthDate);

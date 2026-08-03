@@ -63,3 +63,33 @@ def test_movement_explosion_fails(conn):
         )
     failures = run_gates(conn, movement_date="2026-07-29")
     assert [f.gate for f in failures] == ["movement_explosion"]
+
+
+def _db_file(tmp_path, n_players):
+    path = tmp_path / "baseline.sqlite"
+    conn = sqlite3.connect(path)
+    conn.row_factory = sqlite3.Row
+    db.migrate(conn)
+    for i in range(n_players):
+        db.upsert(conn, "players", ["player_id"], {"player_id": f"P{i}", "full_name": f"P{i}"})
+    conn.commit()
+    conn.close()
+    return path
+
+
+def test_shrinking_table_fails(conn, tmp_path):
+    baseline = _db_file(tmp_path, 5)
+    db.upsert(conn, "players", ["player_id"], {"player_id": "P0", "full_name": "Only One"})
+    failures = run_gates(conn, baseline_path=baseline)
+    assert any(f.gate == "row_counts" and "players" in f.detail for f in failures)
+
+
+def test_growing_or_equal_tables_pass(conn, tmp_path):
+    baseline = _db_file(tmp_path, 2)
+    for i in range(3):
+        db.upsert(conn, "players", ["player_id"], {"player_id": f"P{i}", "full_name": f"P{i}"})
+    assert run_gates(conn, baseline_path=baseline) == []
+
+
+def test_missing_baseline_is_skipped(conn, tmp_path):
+    assert run_gates(conn, baseline_path=tmp_path / "does-not-exist.sqlite") == []

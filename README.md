@@ -69,3 +69,7 @@ uv run python -m pipelines.euroleague_pull --seasons 2016 2017 2018 2019 2020 20
   (build: `cd site && npm ci && npm run build`, output `site/dist`), then
   run the `euroleague-daily` workflow once via workflow_dispatch and
   confirm runner IPs can reach the feeds.
+- **Analytics:** enable Web Analytics on the Pages project, copy the beacon
+  token, and set it as the `PUBLIC_CF_BEACON_TOKEN` build environment
+  variable — the site includes the (cookieless) beacon only when that
+  variable is present.

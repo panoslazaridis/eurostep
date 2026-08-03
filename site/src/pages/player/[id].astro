@@ -5,7 +5,7 @@ import StatTable from "../../components/StatTable.astro";
 import MovementRow from "../../components/MovementRow.astro";
 import ValueTrend from "../../components/ValueTrend.astro";
 import ProvenanceChip from "../../components/ProvenanceChip.astro";
-import { age, displayName, formatBand, getPlayer, getPlayerIndex } from "../../lib/data";
+import { age, displayName, formatBand, getPlayer, getPlayerIndex, trend90 } from "../../lib/data";
 
 export function getStaticPaths() {
   return getPlayerIndex().map((p) => ({ params: { id: p.id } }));
@@ -14,6 +14,7 @@ export function getStaticPaths() {
 const player = getPlayer(Astro.params.id);
 const name = displayName(player.name);
 const band = formatBand(player.valuation);
+const change = trend90(player.valuation_history);
 const years = age(player.birth_date);
 const facts = [
   player.position,
@@ -38,6 +39,14 @@ const facts = [
       {band && (
         <div class="value">
           <span class="chip chip-gold tabular band">{band}</span>
+          {change !== null && change !== 0 && (
+            <span
+              class:list={["trend", "tabular", change > 0 ? "up" : "down"]}
+              title="vs 90 days ago"
+            >
+              {change > 0 ? "▲" : "▼"} {Math.abs(change)}%
+            </span>
+          )}
           <span class="value-note">
             estimated value · <ProvenanceChip kind="model" />
           </span>
@@ -119,6 +128,16 @@ const facts = [
   .band {
     font-size: 16px;
     padding: 6px 14px;
+  }
+  .trend {
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .trend.up {
+    color: var(--color-positive);
+  }
+  .trend.down {
+    color: var(--color-negative);
   }
   .value-note {
     font-size: 11px;

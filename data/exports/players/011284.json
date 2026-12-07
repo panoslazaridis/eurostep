@@ -95,10 +95,54 @@
     "stl": 12.0,
     "tov": 32.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.7,
+   "fg3_pct": 14.3,
+   "ft_pct": 65.5,
+   "games": 11,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 241.8,
+   "per36": {
+    "ast": 1.6,
+    "blk": 1.9,
+    "pir": 22.6,
+    "pts": 14.3,
+    "reb": 11.3,
+    "stl": 1.2,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 1.2,
+    "minutes": 22.0,
+    "pir": 13.8,
+    "pts": 8.7,
+    "reb": 6.9,
+    "stl": 0.7,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 11.0,
+    "blk": 13.0,
+    "pir": 152.0,
+    "pts": 96.0,
+    "reb": 76.0,
+    "stl": 8.0,
+    "tov": 18.0
+   }
   }
  ],
- "team": "Panathinaikos AKTOR Athens",
- "team_id": "PAN",
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
  "valuation": {
   "date": "2026-07-29",
   "high": 461354,

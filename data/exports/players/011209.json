@@ -6,7 +6,7 @@
  "movements": [],
  "name": "KALAITZAKIS, PANAGIOTIS",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
   {
    "competition": "U",
@@ -226,6 +226,50 @@
     "reb": 16.0,
     "stl": 7.0,
     "tov": 3.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 14.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 50.0,
+   "games": 9,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 97.7,
+   "per36": {
+    "ast": 5.9,
+    "blk": 0.0,
+    "pir": 5.5,
+    "pts": 5.5,
+    "reb": 2.9,
+    "stl": 1.8,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.0,
+    "minutes": 10.9,
+    "pir": 1.7,
+    "pts": 1.7,
+    "reb": 0.9,
+    "stl": 0.6,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 16.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 15.0,
+    "reb": 8.0,
+    "stl": 5.0,
+    "tov": 4.0
    }
   }
  ],

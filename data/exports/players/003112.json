@@ -7,9 +7,54 @@
  "name": "SARIC, DARIO",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 30.8,
+   "ft_pct": 87.3,
+   "games": 14,
+   "games_started": 14,
+   "label": "2026-27",
+   "minutes": 352.9,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "pir": 21.4,
+    "pts": 16.7,
+    "reb": 9.2,
+    "stl": 0.7,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 2.2,
+    "blk": 0.0,
+    "minutes": 25.2,
+    "pir": 15.0,
+    "pts": 11.7,
+    "reb": 6.4,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 31.0,
+    "blk": 0.0,
+    "pir": 210.0,
+    "pts": 164.0,
+    "reb": 90.0,
+    "stl": 7.0,
+    "tov": 23.0
+   }
+  }
+ ],
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
  "valuation": null,
  "valuation_history": []
 }

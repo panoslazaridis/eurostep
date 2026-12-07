@@ -1,7 +1,7 @@
 {
  "id": "ULK",
  "movements": [],
- "name": "Fenerbahce Istanbul",
+ "name": "Fenerbahce Tarfin Istanbul",
  "roster": [
   {
    "birth_date": "1991-01-26",
@@ -117,14 +117,6 @@
    }
   },
   {
-   "birth_date": "2002-01-02",
-   "country": "Turkiye",
-   "id": "008174",
-   "name": "EKSIOGLU, MERT",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
    "birth_date": "1996-03-29",
    "country": "United States of America",
    "id": "009863",
@@ -193,19 +185,20 @@
    }
   },
   {
-   "birth_date": "1996-09-19",
-   "country": "Gabon",
-   "id": "014220",
-   "name": "SILVA, CHRIS",
+   "birth_date": "2001-03-17",
+   "country": "United States of America",
+   "id": "014733",
+   "name": "JUZANG, JOHNNY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-07-20",
+   "country": "Canada",
+   "id": "015405",
+   "name": "POWELL, DWIGHT",
    "position": "Center",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 707913,
-    "low": 491940,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 599927
-   }
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

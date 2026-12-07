@@ -226,10 +226,54 @@
     "stl": 22.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 48.9,
+   "fg3_pct": 33.3,
+   "ft_pct": 63.6,
+   "games": 14,
+   "games_started": 11,
+   "label": "2026-27",
+   "minutes": 333.4,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.6,
+    "pir": 15.2,
+    "pts": 12.7,
+    "reb": 7.6,
+    "stl": 1.0,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "minutes": 23.8,
+    "pir": 10.1,
+    "pts": 8.4,
+    "reb": 5.0,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 16.0,
+    "blk": 6.0,
+    "pir": 141.0,
+    "pts": 118.0,
+    "reb": 70.0,
+    "stl": 9.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Real Madrid",
- "team_id": "MAD",
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
  "valuation": null,
  "valuation_history": []
 }

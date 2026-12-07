@@ -4,7 +4,7 @@
  "height_cm": 193,
  "id": "011965",
  "movements": [],
- "name": "MITROU-LONG, NAZ",
+ "name": "MITROU LONG, NAZ",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
@@ -136,10 +136,54 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 42.9,
+   "ft_pct": 75.0,
+   "games": 7,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 104.6,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.3,
+    "pir": 9.0,
+    "pts": 15.1,
+    "reb": 2.4,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 14.9,
+    "pir": 3.7,
+    "pts": 6.3,
+    "reb": 1.0,
+    "stl": 0.3,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "PAOK Thessaloniki",
+   "team_id": "PAO",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 26.0,
+    "pts": 44.0,
+    "reb": 7.0,
+    "stl": 2.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "Olympiacos Piraeus",
- "team_id": "OLY",
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

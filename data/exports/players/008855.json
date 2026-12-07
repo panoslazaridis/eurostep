@@ -1,6 +1,6 @@
 {
  "birth_date": "1992-12-30",
- "country": "Greece",
+ "country": "United States of America",
  "height_cm": 193,
  "id": "008855",
  "movements": [],
@@ -359,10 +359,54 @@
     "stl": 33.0,
     "tov": 55.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 28.6,
+   "fg3_pct": 31.2,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 110.7,
+   "per36": {
+    "ast": 7.2,
+    "blk": 0.0,
+    "pir": 8.5,
+    "pts": 6.8,
+    "reb": 5.2,
+    "stl": 1.3,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "minutes": 13.8,
+    "pir": 3.2,
+    "pts": 2.6,
+    "reb": 2.0,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Dubai Basketball",
+   "team_id": "DUB",
+   "totals": {
+    "ast": 22.0,
+    "blk": 0.0,
+    "pir": 26.0,
+    "pts": 21.0,
+    "reb": 16.0,
+    "stl": 4.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "Olympiacos Piraeus",
- "team_id": "OLY",
+ "team": "Dubai Basketball",
+ "team_id": "DUB",
  "valuation": {
   "date": "2026-07-29",
   "high": 858113,

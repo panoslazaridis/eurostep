@@ -1,15 +1,59 @@
 {
  "birth_date": "2002-11-06",
  "country": "Germany",
- "height_cm": 212,
+ "height_cm": 214,
  "id": "009197",
  "movements": [],
  "name": "LEUCHTEN, BENT",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 55.0,
+   "ft_pct": 64.0,
+   "games": 7,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 127.9,
+   "per36": {
+    "ast": 1.1,
+    "blk": 1.1,
+    "pir": 18.0,
+    "pts": 10.7,
+    "reb": 8.7,
+    "stl": 1.1,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.6,
+    "minutes": 18.3,
+    "pir": 9.1,
+    "pts": 5.4,
+    "reb": 4.4,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Rostock Seawolves",
+   "team_id": "RTK",
+   "totals": {
+    "ast": 4.0,
+    "blk": 4.0,
+    "pir": 64.0,
+    "pts": 38.0,
+    "reb": 31.0,
+    "stl": 4.0,
+    "tov": 8.0
+   }
+  }
+ ],
+ "team": "Rostock Seawolves",
+ "team_id": "RTK",
  "valuation": null,
  "valuation_history": []
 }

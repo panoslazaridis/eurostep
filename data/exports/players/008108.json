@@ -48,10 +48,53 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.5,
+   "ft_pct": 56.5,
+   "games": 7,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 79.8,
+   "per36": {
+    "ast": 0.9,
+    "blk": 1.8,
+    "pir": 20.8,
+    "pts": 16.7,
+    "reb": 12.6,
+    "stl": 0.9,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.6,
+    "minutes": 11.4,
+    "pir": 6.6,
+    "pts": 5.3,
+    "reb": 4.0,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Maxima Roma",
+   "team_id": "MRO",
+   "totals": {
+    "ast": 2.0,
+    "blk": 4.0,
+    "pir": 46.0,
+    "pts": 37.0,
+    "reb": 28.0,
+    "stl": 2.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Virtus Bologna",
- "team_id": "VIR",
+ "team": "Maxima Roma",
+ "team_id": "MRO",
  "valuation": null,
  "valuation_history": []
 }

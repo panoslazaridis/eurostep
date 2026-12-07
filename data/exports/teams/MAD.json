@@ -4,21 +4,6 @@
  "name": "Real Madrid",
  "roster": [
   {
-   "birth_date": "1995-02-25",
-   "country": "Croatia",
-   "id": "003108",
-   "name": "HEZONJA, MARIO",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 2109250,
-    "low": 1465750,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 1787500
-   }
-  },
-  {
    "birth_date": "1995-12-15",
    "country": "Spain",
    "id": "003733",
@@ -62,6 +47,14 @@
     "provenance": "model",
     "value_eur": 1299034
    }
+  },
+  {
+   "birth_date": "1999-02-20",
+   "country": "France",
+   "id": "006833",
+   "name": "SARR, OLIVIER",
+   "position": "Center",
+   "valuation": null
   },
   {
    "birth_date": "2001-06-12",
@@ -110,7 +103,7 @@
   },
   {
    "birth_date": "1995-02-08",
-   "country": "Argentina",
+   "country": "Spain",
    "id": "009005",
    "name": "DECK, GABRIEL",
    "position": "Forward",
@@ -124,19 +117,12 @@
    }
   },
   {
-   "birth_date": "2005-06-07",
+   "birth_date": "2004-06-26",
    "country": "Spain",
-   "id": "010105",
-   "name": "ALMANSA, IZAN",
+   "id": "009213",
+   "name": "NDIAYE, ELI",
    "position": "Forward",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 483812,
-    "low": 336209,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 410011
-   }
+   "valuation": null
   },
   {
    "birth_date": "2001-01-03",
@@ -199,6 +185,14 @@
    }
   },
   {
+   "birth_date": "2009-03-25",
+   "country": "Spain",
+   "id": "013553",
+   "name": "KAYSER, FABIAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "1998-08-18",
    "country": "United States of America",
    "id": "014006",
@@ -212,6 +206,70 @@
     "provenance": "model",
     "value_eur": 1107662
    }
+  },
+  {
+   "birth_date": "2009-11-02",
+   "country": "Mali",
+   "id": "014244",
+   "name": "DOLO, SEYDOU",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-01-20",
+   "country": "Spain",
+   "id": "014379",
+   "name": "ROBINSON, RHYS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-03-27",
+   "country": "Turkiye",
+   "id": "014380",
+   "name": "KUTLUAY, OMER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-02-22",
+   "country": "Spain",
+   "id": "014384",
+   "name": "MERA, PABLO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-10-18",
+   "country": "Senegal",
+   "id": "014635",
+   "name": "SARR, SERIGNE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-06-25",
+   "country": "Ukraine",
+   "id": "015102",
+   "name": "SHULGA, MAKSYM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-06-30",
+   "country": "United States of America",
+   "id": "015103",
+   "name": "JONES, DAMIAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-04-18",
+   "country": "United States of America",
+   "id": "015244",
+   "name": "SMITH JR, NICK",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "birth_date": "1987-11-15",

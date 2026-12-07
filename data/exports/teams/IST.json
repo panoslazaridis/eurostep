@@ -12,14 +12,6 @@
    "valuation": null
   },
   {
-   "birth_date": "1994-04-22",
-   "country": "Turkiye",
-   "id": "004093",
-   "name": "YILDIZLI, BURAKCAN",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
    "birth_date": "1997-04-28",
    "country": "Spain",
    "id": "005368",
@@ -133,21 +125,6 @@
    }
   },
   {
-   "birth_date": "2003-03-25",
-   "country": "France",
-   "id": "010318",
-   "name": "DESSERT, BRICE",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 739454,
-    "low": 513857,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 626656
-   }
-  },
-  {
    "birth_date": "1997-07-02",
    "country": "United States of America",
    "id": "012609",
@@ -201,6 +178,14 @@
    "valuation": null
   },
   {
+   "birth_date": "2009-03-30",
+   "country": "Turkiye",
+   "id": "013431",
+   "name": "KARUTASU, DARIUS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "1998-08-15",
    "country": "Angola",
    "id": "013667",
@@ -228,6 +213,21 @@
     "model_version": "1.0",
     "provenance": "model",
     "value_eur": 968853
+   }
+  },
+  {
+   "birth_date": "1994-08-08",
+   "country": "United States of America",
+   "id": "014213",
+   "name": "PAYNE, CAMERON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1344790,
+    "low": 934515,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1139653
    }
   }
  ],

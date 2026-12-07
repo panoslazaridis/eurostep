@@ -6,7 +6,7 @@
  "movements": [],
  "name": "MARINKOVIC, VANJA",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "U",
@@ -402,6 +402,50 @@
     "reb": 31.0,
     "stl": 10.0,
     "tov": 11.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 55.6,
+   "fg3_pct": 26.1,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 96.7,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "pir": 8.2,
+    "pts": 11.9,
+    "reb": 3.3,
+    "stl": 1.1,
+    "tov": 0.4
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 19.3,
+    "pir": 4.4,
+    "pts": 6.4,
+    "reb": 1.8,
+    "stl": 0.6,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 32.0,
+    "reb": 9.0,
+    "stl": 3.0,
+    "tov": 1.0
    }
   }
  ],

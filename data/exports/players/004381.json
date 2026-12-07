@@ -139,10 +139,54 @@
     "stl": 19.0,
     "tov": 29.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 52.2,
+   "ft_pct": 91.7,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 179.9,
+   "per36": {
+    "ast": 10.8,
+    "blk": 0.0,
+    "pir": 21.4,
+    "pts": 11.0,
+    "reb": 4.4,
+    "stl": 1.2,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 6.8,
+    "blk": 0.0,
+    "minutes": 22.5,
+    "pir": 13.4,
+    "pts": 6.9,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 54.0,
+    "blk": 0.0,
+    "pir": 107.0,
+    "pts": 55.0,
+    "reb": 22.0,
+    "stl": 6.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "Umana Reyer Venice",
- "team_id": "VNC",
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": null,
  "valuation_history": []
 }

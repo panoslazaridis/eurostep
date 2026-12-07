@@ -7,9 +7,51 @@
  "name": "BARRA, ANTONIO",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 2.4,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -15.2,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 2.4,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Dolomiti Energia Trento",
+   "team_id": "TRN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
  "valuation": null,
  "valuation_history": []
 }

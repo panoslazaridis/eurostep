@@ -180,10 +180,54 @@
     "stl": 22.0,
     "tov": 26.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 72.2,
+   "fg3_pct": 50.0,
+   "ft_pct": 66.7,
+   "games": 11,
+   "games_started": 4,
+   "label": "2026-27",
+   "minutes": 123.2,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.3,
+    "pir": 13.2,
+    "pts": 12.6,
+    "reb": 9.1,
+    "stl": 0.3,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 11.2,
+    "pir": 4.1,
+    "pts": 3.9,
+    "reb": 2.8,
+    "stl": 0.1,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Virtus Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 2.0,
+    "blk": 1.0,
+    "pir": 45.0,
+    "pts": 43.0,
+    "reb": 31.0,
+    "stl": 1.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Cosea JL Bourg-en-Bresse",
- "team_id": "BOU",
+ "team": "Virtus Bologna",
+ "team_id": "VIR",
  "valuation": {
   "date": "2026-07-29",
   "high": 902861,

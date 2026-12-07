@@ -6,7 +6,7 @@
  "movements": [],
  "name": "NDIAYE, ELI",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -180,6 +180,48 @@
     "reb": 61.0,
     "stl": 15.0,
     "tov": 6.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg3_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 11.1,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "pir": 3.2,
+    "pts": 9.7,
+    "reb": 0.0,
+    "stl": 3.2,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 11.1,
+    "pir": 1.0,
+    "pts": 3.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 1.0,
+    "pts": 3.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
    }
   }
  ],

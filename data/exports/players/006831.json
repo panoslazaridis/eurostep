@@ -95,10 +95,54 @@
     "stl": 9.0,
     "tov": 16.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 68.0,
+   "fg3_pct": 33.3,
+   "ft_pct": 91.7,
+   "games": 5,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 114.8,
+   "per36": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "pir": 18.2,
+    "pts": 20.7,
+    "reb": 7.2,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 23.0,
+    "pir": 11.6,
+    "pts": 13.2,
+    "reb": 4.6,
+    "stl": 0.4,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 58.0,
+    "pts": 66.0,
+    "reb": 23.0,
+    "stl": 2.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Nanterre 92",
- "team_id": "NTR",
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
  "valuation": null,
  "valuation_history": []
 }

@@ -1,10 +1,10 @@
 {
  "birth_date": "1999-08-09",
- "country": "United States of America",
+ "country": "Slovakia",
  "height_cm": 183,
  "id": "013250",
  "movements": [],
- "name": "DeJULIUS, DAVID",
+ "name": "DEJULIUS, DAVID",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
@@ -84,7 +84,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 16.0,
@@ -95,10 +95,54 @@
     "stl": 5.0,
     "tov": 7.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 51.3,
+   "fg3_pct": 38.1,
+   "ft_pct": 90.0,
+   "games": 11,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 184.1,
+   "per36": {
+    "ast": 5.3,
+    "blk": 0.0,
+    "pir": 13.1,
+    "pts": 14.3,
+    "reb": 2.0,
+    "stl": 0.8,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 2.5,
+    "blk": 0.0,
+    "minutes": 16.7,
+    "pir": 6.1,
+    "pts": 6.6,
+    "reb": 0.9,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 27.0,
+    "blk": 0.0,
+    "pir": 67.0,
+    "pts": 73.0,
+    "reb": 10.0,
+    "stl": 4.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
- "team_id": "ARI",
+ "team": "Besiktas Fuzul Istanbul",
+ "team_id": "BES",
  "valuation": null,
  "valuation_history": []
 }

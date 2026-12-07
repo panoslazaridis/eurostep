@@ -1,5 +1,5 @@
 {
- "birth_date": "1998-01-20",
+ "birth_date": "1998-06-20",
  "country": "Canada",
  "height_cm": 201,
  "id": "014127",
@@ -50,6 +50,50 @@
     "reb": 184.0,
     "stl": 32.0,
     "tov": 32.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.1,
+   "fg3_pct": 35.1,
+   "ft_pct": 73.2,
+   "games": 14,
+   "games_started": 10,
+   "label": "2026-27",
+   "minutes": 329.1,
+   "per36": {
+    "ast": 1.4,
+    "blk": 1.1,
+    "pir": 16.3,
+    "pts": 11.5,
+    "reb": 7.2,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.7,
+    "minutes": 23.5,
+    "pir": 10.6,
+    "pts": 7.5,
+    "reb": 4.7,
+    "stl": 0.8,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 13.0,
+    "blk": 10.0,
+    "pir": 149.0,
+    "pts": 105.0,
+    "reb": 66.0,
+    "stl": 11.0,
+    "tov": 14.0
    }
   }
  ],

@@ -38,7 +38,7 @@
    "country": "Italy",
    "id": "010597",
    "name": "BERTINI, ALESSANDRO",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": null
   },
   {
@@ -54,21 +54,6 @@
     "model_version": "1.0",
     "provenance": "model",
     "value_eur": 109699
-   }
-  },
-  {
-   "birth_date": "2006-03-22",
-   "country": "Italy",
-   "id": "012289",
-   "name": "AIRHIENBUWA, THEO",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 187769,
-    "low": 130484,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 159127
    }
   },
   {
@@ -95,8 +80,16 @@
    }
   },
   {
+   "birth_date": "2008-08-03",
+   "country": "Italy",
+   "id": "013523",
+   "name": "TRIGGIANI, VITTORIO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "2008-09-16",
-   "country": "Senegal",
+   "country": "Italy",
    "id": "013756",
    "name": "NIANG, CHEICKH",
    "position": "Guard",
@@ -108,6 +101,94 @@
     "provenance": "model",
     "value_eur": 68353
    }
+  },
+  {
+   "birth_date": "2007-12-24",
+   "country": "Senegal",
+   "id": "013760",
+   "name": "FALL, OUMAR",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-05-01",
+   "country": "Cuba",
+   "id": "013862",
+   "name": "MEDINA BOUZA, JOSE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-04-08",
+   "country": "Italy",
+   "id": "014226",
+   "name": "VERGNAGHI, GIULIO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-06-04",
+   "country": "Italy",
+   "id": "014228",
+   "name": "BARRA, ANTONIO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-02-17",
+   "country": "Latvia",
+   "id": "014434",
+   "name": "JAHOVICS, MARKUSS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-02-08",
+   "country": "Gambia",
+   "id": "014436",
+   "name": "BAYO, MANSOUR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-07-28",
+   "country": "United States of America",
+   "id": "014853",
+   "name": "BROWN II, DARIUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-02-02",
+   "country": "United States of America",
+   "id": "014854",
+   "name": "BROWN JR, CHARLIE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-05-27",
+   "country": "United States of America",
+   "id": "014855",
+   "name": "OLIVARI, QUINCY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-01-01",
+   "country": "Italy",
+   "id": "014856",
+   "name": "FLAUTO, COSIMO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-01-05",
+   "country": "United States of America",
+   "id": "014857",
+   "name": "BIGELOW, ISAIAH",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

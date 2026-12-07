@@ -139,10 +139,54 @@
     "stl": 14.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 31.2,
+   "ft_pct": 75.0,
+   "games": 10,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 163.7,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.7,
+    "pir": 11.4,
+    "pts": 5.7,
+    "reb": 5.7,
+    "stl": 2.2,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.3,
+    "minutes": 16.4,
+    "pir": 5.2,
+    "pts": 2.6,
+    "reb": 2.6,
+    "stl": 1.0,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 18.0,
+    "blk": 3.0,
+    "pir": 52.0,
+    "pts": 26.0,
+    "reb": 26.0,
+    "stl": 10.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "AS Monaco",
- "team_id": "MCO",
+ "team": "Paris Basketball",
+ "team_id": "PRS",
  "valuation": {
   "date": "2026-07-29",
   "high": 270297,

@@ -19,6 +19,21 @@
    }
   },
   {
+   "birth_date": "1986-05-28",
+   "country": "United States of America",
+   "id": "003048",
+   "name": "DUNSTON, BRYANT",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 209985,
+    "low": 145922,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 177954
+   }
+  },
+  {
    "birth_date": "1995-08-06",
    "country": "Greece",
    "id": "003469",
@@ -49,23 +64,8 @@
    }
   },
   {
-   "birth_date": "1992-12-30",
-   "country": "Greece",
-   "id": "008855",
-   "name": "WALKUP, THOMAS",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 858113,
-    "low": 596316,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 727215
-   }
-  },
-  {
    "birth_date": "1994-06-01",
-   "country": "United States of America",
+   "country": "Bulgaria",
    "id": "009048",
    "name": "MILLER-MCINTYRE, CODI",
    "position": "Guard",
@@ -80,7 +80,7 @@
   },
   {
    "birth_date": "1996-02-18",
-   "country": "United States of America",
+   "country": "Greece",
    "id": "009849",
    "name": "DORSEY, TYLER",
    "position": "Guard",
@@ -109,19 +109,12 @@
    }
   },
   {
-   "birth_date": "1993-09-22",
+   "birth_date": "2004-06-12",
    "country": "Greece",
-   "id": "010392",
-   "name": "LARENTZAKIS, GIANNOULIS",
+   "id": "010091",
+   "name": "PLOTAS, NIKOLAOS",
    "position": "Guard",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 376526,
-    "low": 261653,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 319090
-   }
+   "valuation": null
   },
   {
    "birth_date": "1997-08-07",
@@ -169,6 +162,29 @@
    }
   },
   {
+   "birth_date": "1999-01-04",
+   "country": "Senegal",
+   "id": "012731",
+   "name": "NDIAYE, MBAYE",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1461474,
+    "low": 1015601,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1238538
+   }
+  },
+  {
+   "birth_date": "2007-03-04",
+   "country": "Greece",
+   "id": "013141",
+   "name": "BOURNELES, GEORGIOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1992-10-29",
    "country": "France",
    "id": "013380",
@@ -197,6 +213,29 @@
     "provenance": "model",
     "value_eur": 460798
    }
+  },
+  {
+   "birth_date": "1991-08-20",
+   "country": "Canada",
+   "id": "014316",
+   "name": "JOSEPH, CORY",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 457854,
+    "low": 318169,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 388012
+   }
+  },
+  {
+   "birth_date": "2002-04-13",
+   "country": "Greece",
+   "id": "015126",
+   "name": "KARAGIANNIDIS, ANTONIS",
+   "position": "Center",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

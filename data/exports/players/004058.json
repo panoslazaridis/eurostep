@@ -315,10 +315,54 @@
     "stl": 2.0,
     "tov": 1.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 36.6,
+   "fg3_pct": 23.3,
+   "ft_pct": 55.6,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 200.1,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.2,
+    "pir": 7.9,
+    "pts": 11.0,
+    "reb": 4.7,
+    "stl": 2.3,
+    "tov": 3.8
+   },
+   "per_game": {
+    "ast": 3.0,
+    "blk": 0.1,
+    "minutes": 25.0,
+    "pir": 5.5,
+    "pts": 7.6,
+    "reb": 3.2,
+    "stl": 1.6,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Lietkabelis Panevezys",
+   "team_id": "LKB",
+   "totals": {
+    "ast": 24.0,
+    "blk": 1.0,
+    "pir": 44.0,
+    "pts": 61.0,
+    "reb": 26.0,
+    "stl": 13.0,
+    "tov": 21.0
+   }
   }
  ],
- "team": "Cedevita Olimpija Ljubljana",
- "team_id": "LJU",
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
  "valuation": {
   "date": "2026-07-29",
   "high": 226621,

@@ -138,10 +138,54 @@
     "stl": 2.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 25.0,
+   "fg3_pct": 50.0,
+   "ft_pct": 62.5,
+   "games": 5,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 38.4,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 5.6,
+    "pts": 9.4,
+    "reb": 2.8,
+    "stl": 3.8,
+    "tov": 5.6
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 7.7,
+    "pir": 1.2,
+    "pts": 2.0,
+    "reb": 0.6,
+    "stl": 0.8,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "PAOK Thessaloniki",
+   "team_id": "PAO",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 10.0,
+    "reb": 3.0,
+    "stl": 4.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Promitheas Patras",
- "team_id": "PAT",
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

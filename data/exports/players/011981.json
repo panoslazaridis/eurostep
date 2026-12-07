@@ -180,10 +180,54 @@
     "stl": 37.0,
     "tov": 43.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 66.7,
+   "fg3_pct": 100.0,
+   "ft_pct": 77.8,
+   "games": 14,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 197.7,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "pir": 21.3,
+    "pts": 18.4,
+    "reb": 8.7,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 14.1,
+    "pir": 8.4,
+    "pts": 7.2,
+    "reb": 3.4,
+    "stl": 0.4,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 16.0,
+    "blk": 0.0,
+    "pir": 117.0,
+    "pts": 101.0,
+    "reb": 48.0,
+    "stl": 6.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": null,
- "team_id": "OLY;PAR",
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
  "valuation": {
   "date": "2026-07-29",
   "high": 2966826,

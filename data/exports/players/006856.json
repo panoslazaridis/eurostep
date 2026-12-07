@@ -7,9 +7,54 @@
  "name": "TUBUTIS, EINARAS",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 62.5,
+   "fg3_pct": 36.8,
+   "ft_pct": 84.6,
+   "games": 8,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 177.7,
+   "per36": {
+    "ast": 1.8,
+    "blk": 2.2,
+    "pir": 19.4,
+    "pts": 12.6,
+    "reb": 10.3,
+    "stl": 1.6,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 1.4,
+    "minutes": 22.2,
+    "pir": 12.0,
+    "pts": 7.8,
+    "reb": 6.4,
+    "stl": 1.0,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 9.0,
+    "blk": 11.0,
+    "pir": 96.0,
+    "pts": 62.0,
+    "reb": 51.0,
+    "stl": 8.0,
+    "tov": 9.0
+   }
+  }
+ ],
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
  "valuation": null,
  "valuation_history": []
 }

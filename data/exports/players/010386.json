@@ -95,10 +95,54 @@
     "stl": 8.0,
     "tov": 35.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 65.9,
+   "fg3_pct": 30.3,
+   "ft_pct": 66.7,
+   "games": 7,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 158.7,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.5,
+    "pir": 20.6,
+    "pts": 23.1,
+    "reb": 5.4,
+    "stl": 1.8,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.3,
+    "minutes": 22.7,
+    "pir": 13.0,
+    "pts": 14.6,
+    "reb": 3.4,
+    "stl": 1.1,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "PAOK Thessaloniki",
+   "team_id": "PAO",
+   "totals": {
+    "ast": 13.0,
+    "blk": 2.0,
+    "pir": 91.0,
+    "pts": 102.0,
+    "reb": 24.0,
+    "stl": 8.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "Hapoel IBI Tel Aviv",
- "team_id": "HTA",
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

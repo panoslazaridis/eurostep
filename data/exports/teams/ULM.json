@@ -4,11 +4,19 @@
  "name": "ratiopharm ulm",
  "roster": [
   {
+   "birth_date": "1998-01-14",
+   "country": "Germany",
+   "id": "007005",
+   "name": "STANIC, FILIP",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "2001-04-28",
    "country": "Germany",
    "id": "009193",
    "name": "KOROMA, DWAYNE",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": null
   },
   {
@@ -16,6 +24,14 @@
    "country": "Germany",
    "id": "010072",
    "name": "RATAJ, MICHAEL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-02-08",
+   "country": "Germany",
+   "id": "010079",
+   "name": "LIEDTKE, LENNY",
    "position": "Forward",
    "valuation": null
   },
@@ -48,6 +64,123 @@
     "provenance": "model",
     "value_eur": 111200
    }
+  },
+  {
+   "birth_date": "2007-12-29",
+   "country": "France",
+   "id": "013064",
+   "name": "FAYE, MEISSA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 153939,
+    "low": 106974,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 130457
+   }
+  },
+  {
+   "birth_date": "2008-05-23",
+   "country": "Germany",
+   "id": "013624",
+   "name": "MILICIC, TEO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 149035,
+    "low": 103566,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 126301
+   }
+  },
+  {
+   "birth_date": "2006-07-23",
+   "country": "Germany",
+   "id": "014080",
+   "name": "OMOG, NAMORI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-11-08",
+   "country": "Spain",
+   "id": "014105",
+   "name": "BOL, JUOM MAKER",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 695302,
+    "low": 483175,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 589239
+   }
+  },
+  {
+   "birth_date": "1998-01-06",
+   "country": "United States of America",
+   "id": "014915",
+   "name": "WATSON, IBI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-11-24",
+   "country": "Germany",
+   "id": "014916",
+   "name": "SCHMIDT, DEVIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-12-11",
+   "country": "United States of America",
+   "id": "014917",
+   "name": "SIMS, JAYLEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-08-01",
+   "country": "France",
+   "id": "014918",
+   "name": "FISCHER, LUCAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-11-07",
+   "country": "Canada",
+   "id": "014919",
+   "name": "SHITTU, SIMISOLA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-02-16",
+   "country": "United States of America",
+   "id": "015219",
+   "name": "ANTHONY JR., CJ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-05-10",
+   "country": "Germany",
+   "id": "015230",
+   "name": "HECKEL, MARVIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2005-10-25",
+   "country": "Germany",
+   "id": "015234",
+   "name": "FAILENSCHMID, NIL",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

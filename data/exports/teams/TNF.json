@@ -4,6 +4,22 @@
  "name": "La Laguna Tenerife",
  "roster": [
   {
+   "birth_date": "1989-04-02",
+   "country": "Georgia",
+   "id": "001386",
+   "name": "SHERMADINI, GIORGI",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-06-04",
+   "country": "Spain",
+   "id": "002364",
+   "name": "FERNANDEZ, JAIME",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "1985-12-05",
    "country": "Netherlands",
    "id": "002763",
@@ -12,11 +28,19 @@
    "valuation": null
   },
   {
+   "birth_date": "1989-09-17",
+   "country": "United States of America",
+   "id": "005199",
+   "name": "ABROMAITIS, TIM",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "1997-05-19",
    "country": "Spain",
    "id": "005356",
    "name": "LOPEZ-AROSTEGUI, XABI",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": {
     "date": "2026-07-29",
     "high": 711305,
@@ -25,6 +49,22 @@
     "provenance": "model",
     "value_eur": 602801
    }
+  },
+  {
+   "birth_date": "1994-08-05",
+   "country": "United States of America",
+   "id": "007018",
+   "name": "HUNTER, VINCE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-01-19",
+   "country": "Latvia",
+   "id": "007265",
+   "name": "KURUCS, ARTURS",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "birth_date": "1991-08-02",
@@ -55,15 +95,47 @@
    "country": "United States of America",
    "id": "011826",
    "name": "GUY, KYLE",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1983-05-25",
-   "country": "Italy",
-   "id": "JUJ",
-   "name": "HUERTAS, MARCELINHO",
-   "position": "Guard",
+   "birth_date": "2008-02-16",
+   "country": "Lithuania",
+   "id": "012975",
+   "name": "PREKEVICIUS, EMILIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-01-06",
+   "country": "Senegal",
+   "id": "014863",
+   "name": "TJ , BAMBA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-01-22",
+   "country": "Azerbaijan",
+   "id": "014864",
+   "name": "VAN BECK , WESLEY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-04-16",
+   "country": "Spain",
+   "id": "015410",
+   "name": "SEGUI, JAUME",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-04-07",
+   "country": "Mali",
+   "id": "015411",
+   "name": "SANGARE , MOHAMED",
+   "position": "Forward",
    "valuation": null
   }
  ],

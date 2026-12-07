@@ -1,7 +1,7 @@
 {
  "birth_date": "2001-09-01",
  "country": "Lithuania",
- "height_cm": 209,
+ "height_cm": 211,
  "id": "008186",
  "movements": [],
  "name": "BLAZEVIC, MAREK",
@@ -223,10 +223,53 @@
     "stl": 10.0,
     "tov": 30.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 35.7,
+   "ft_pct": 75.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 48.8,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 6.6,
+    "pts": 9.6,
+    "reb": 9.6,
+    "stl": 2.2,
+    "tov": 5.2
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.0,
+    "minutes": 8.1,
+    "pir": 1.5,
+    "pts": 2.2,
+    "reb": 2.2,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 9.0,
+    "pts": 13.0,
+    "reb": 13.0,
+    "stl": 3.0,
+    "tov": 7.0
+   }
   }
  ],
- "team": "Wolves Twinsbet Vilnius",
- "team_id": "WOL",
+ "team": "Zalgiris Kaunas",
+ "team_id": "ZAL",
  "valuation": null,
  "valuation_history": []
 }

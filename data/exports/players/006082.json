@@ -7,9 +7,54 @@
  "name": "VILA, ERIC",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 70.0,
+   "fg3_pct": 31.2,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 4,
+   "label": "2026-27",
+   "minutes": 125.3,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 10.1,
+    "pts": 8.9,
+    "reb": 5.5,
+    "stl": 1.1,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "minutes": 17.9,
+    "pir": 5.0,
+    "pts": 4.4,
+    "reb": 2.7,
+    "stl": 0.6,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Kids&Us Manresa",
+   "team_id": "MAN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 35.0,
+    "pts": 31.0,
+    "reb": 19.0,
+    "stl": 4.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Kids&Us Manresa",
+ "team_id": "MAN",
  "valuation": null,
  "valuation_history": []
 }

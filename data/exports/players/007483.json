@@ -6,7 +6,7 @@
  "movements": [],
  "name": "DOSSOU-YOVO, MATHIS",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "E",
@@ -49,10 +49,53 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 65.0,
+   "ft_pct": 61.5,
+   "games": 4,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 62.2,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 21.4,
+    "pts": 19.7,
+    "reb": 7.5,
+    "stl": 0.6,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 15.6,
+    "pir": 9.2,
+    "pts": 8.5,
+    "reb": 3.2,
+    "stl": 0.2,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 37.0,
+    "pts": 34.0,
+    "reb": 13.0,
+    "stl": 1.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "Paris Basketball",
- "team_id": "PRS",
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
  "valuation": null,
  "valuation_history": []
 }

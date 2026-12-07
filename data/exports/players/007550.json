@@ -139,10 +139,54 @@
     "stl": 10.0,
     "tov": 32.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 38.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 104.2,
+   "per36": {
+    "ast": 7.9,
+    "blk": 0.0,
+    "pir": 8.3,
+    "pts": 6.2,
+    "reb": 4.5,
+    "stl": 0.7,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "minutes": 20.8,
+    "pir": 4.8,
+    "pts": 3.6,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Recoletas Salud San Pablo Burgos",
+   "team_id": "BGS",
+   "totals": {
+    "ast": 23.0,
+    "blk": 0.0,
+    "pir": 24.0,
+    "pts": 18.0,
+    "reb": 13.0,
+    "stl": 2.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "ALBA Berlin",
- "team_id": "BER",
+ "team": "Recoletas Salud San Pablo Burgos",
+ "team_id": "BGS",
  "valuation": null,
  "valuation_history": []
 }

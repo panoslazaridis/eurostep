@@ -95,10 +95,53 @@
     "stl": 22.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "ft_pct": 31.2,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 65.2,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.0,
+    "pir": 6.6,
+    "pts": 7.2,
+    "reb": 6.6,
+    "stl": 3.9,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 8.2,
+    "pir": 1.5,
+    "pts": 1.6,
+    "reb": 1.5,
+    "stl": 0.9,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Aris Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 13.0,
+    "reb": 12.0,
+    "stl": 7.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Panathinaikos AKTOR Athens",
- "team_id": "PAN",
+ "team": "Aris Thessaloniki",
+ "team_id": "ARI",
  "valuation": null,
  "valuation_history": []
 }

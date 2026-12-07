@@ -1,0 +1,60 @@
+{
+ "birth_date": "2001-11-15",
+ "country": "United States of America",
+ "height_cm": 189,
+ "id": "015162",
+ "movements": [],
+ "name": "WASHINGTON JR, TYTY",
+ "nba_person_id": null,
+ "position": "Guard",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 58.3,
+   "fg3_pct": 45.5,
+   "ft_pct": 81.2,
+   "games": 10,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 205.1,
+   "per36": {
+    "ast": 5.6,
+    "blk": 0.5,
+    "pir": 19.0,
+    "pts": 17.4,
+    "reb": 4.9,
+    "stl": 0.7,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.3,
+    "minutes": 20.5,
+    "pir": 10.8,
+    "pts": 9.9,
+    "reb": 2.8,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 32.0,
+    "blk": 3.0,
+    "pir": 108.0,
+    "pts": 99.0,
+    "reb": 28.0,
+    "stl": 4.0,
+    "tov": 16.0
+   }
+  }
+ ],
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
+ "valuation": null,
+ "valuation_history": []
+}

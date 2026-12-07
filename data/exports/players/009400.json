@@ -182,10 +182,52 @@
     "stl": 9.0,
     "tov": 37.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 5.4,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 13.3,
+    "pts": 13.3,
+    "reb": 6.7,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 5.4,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Virtus Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "Umana Reyer Venice",
- "team_id": "VNC",
+ "team": "Virtus Bologna",
+ "team_id": "VIR",
  "valuation": null,
  "valuation_history": []
 }

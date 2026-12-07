@@ -50,10 +50,54 @@
     "stl": 1.0,
     "tov": 1.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 60.0,
+   "games": 5,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 139.0,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.8,
+    "pir": 14.5,
+    "pts": 10.9,
+    "reb": 8.5,
+    "stl": 0.8,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.6,
+    "minutes": 27.8,
+    "pir": 11.2,
+    "pts": 8.4,
+    "reb": 6.6,
+    "stl": 0.6,
+    "tov": 2.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Balkan Botevgrad",
+   "team_id": "BLK",
+   "totals": {
+    "ast": 12.0,
+    "blk": 3.0,
+    "pir": 56.0,
+    "pts": 42.0,
+    "reb": 33.0,
+    "stl": 3.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "FC Barcelona",
- "team_id": "BAR",
+ "team": "Balkan Botevgrad",
+ "team_id": "BLK",
  "valuation": null,
  "valuation_history": []
 }

@@ -7,9 +7,54 @@
  "name": "SAINT-SUPERY, MARIO",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 37.5,
+   "fg3_pct": 26.3,
+   "ft_pct": 100.0,
+   "games": 11,
+   "games_started": 9,
+   "label": "2026-27",
+   "minutes": 149.4,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.0,
+    "pir": 5.8,
+    "pts": 8.7,
+    "reb": 3.6,
+    "stl": 1.4,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 13.6,
+    "pir": 2.2,
+    "pts": 3.3,
+    "reb": 1.4,
+    "stl": 0.5,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 24.0,
+    "pts": 36.0,
+    "reb": 15.0,
+    "stl": 6.0,
+    "tov": 10.0
+   }
+  }
+ ],
+ "team": "Valencia Basket",
+ "team_id": "PAM",
  "valuation": null,
  "valuation_history": []
 }

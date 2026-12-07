@@ -95,10 +95,54 @@
     "stl": 6.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 74.4,
+   "fg3_pct": 17.2,
+   "ft_pct": 70.0,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 182.0,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.6,
+    "pir": 20.0,
+    "pts": 17.0,
+    "reb": 7.7,
+    "stl": 2.0,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.4,
+    "minutes": 22.7,
+    "pir": 12.6,
+    "pts": 10.8,
+    "reb": 4.9,
+    "stl": 1.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Tofas Bursa",
+   "team_id": "BUR",
+   "totals": {
+    "ast": 13.0,
+    "blk": 3.0,
+    "pir": 101.0,
+    "pts": 86.0,
+    "reb": 39.0,
+    "stl": 10.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "Wolves Twinsbet Vilnius",
- "team_id": "WOL",
+ "team": "Tofas Bursa",
+ "team_id": "BUR",
  "valuation": null,
  "valuation_history": []
 }

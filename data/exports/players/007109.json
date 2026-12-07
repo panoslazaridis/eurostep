@@ -6,7 +6,7 @@
  "movements": [],
  "name": "SMITS, ROLANDS",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "U",
@@ -403,10 +403,54 @@
     "stl": 12.0,
     "tov": 28.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 80.0,
+   "fg3_pct": 50.0,
+   "ft_pct": 33.3,
+   "games": 2,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 44.5,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.0,
+    "pir": 15.4,
+    "pts": 15.4,
+    "reb": 6.5,
+    "stl": 1.6,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 22.3,
+    "pir": 9.5,
+    "pts": 9.5,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 19.0,
+    "pts": 19.0,
+    "reb": 8.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Anadolu Efes Istanbul",
- "team_id": "IST",
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
  "valuation": {
   "date": "2026-07-29",
   "high": 789101,

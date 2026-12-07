@@ -6,7 +6,7 @@
  "movements": [],
  "name": "STEWART, DJ",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "U",
@@ -139,10 +139,54 @@
     "stl": 24.0,
     "tov": 21.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 58.3,
+   "fg3_pct": 20.0,
+   "ft_pct": 85.7,
+   "games": 14,
+   "games_started": 12,
+   "label": "2026-27",
+   "minutes": 329.6,
+   "per36": {
+    "ast": 1.7,
+    "blk": 0.2,
+    "pir": 13.8,
+    "pts": 14.4,
+    "reb": 3.9,
+    "stl": 2.0,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.1,
+    "minutes": 23.5,
+    "pir": 9.0,
+    "pts": 9.4,
+    "reb": 2.6,
+    "stl": 1.3,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Kosner Baskonia Vitoria-Gasteiz",
+   "team_id": "BAS",
+   "totals": {
+    "ast": 16.0,
+    "blk": 2.0,
+    "pir": 126.0,
+    "pts": 132.0,
+    "reb": 36.0,
+    "stl": 18.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "Cedevita Olimpija Ljubljana",
- "team_id": "LJU",
+ "team": "Kosner Baskonia Vitoria-Gasteiz",
+ "team_id": "BAS",
  "valuation": {
   "date": "2026-07-29",
   "high": 1175224,

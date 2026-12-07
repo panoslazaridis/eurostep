@@ -19,6 +19,21 @@
    }
   },
   {
+   "birth_date": "1995-06-25",
+   "country": "Latvia",
+   "id": "007109",
+   "name": "SMITS, ROLANDS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 789101,
+    "low": 548358,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 668730
+   }
+  },
+  {
    "birth_date": "1998-01-17",
    "country": "Lithuania",
    "id": "007230",
@@ -31,21 +46,6 @@
     "model_version": "1.0",
     "provenance": "model",
     "value_eur": 1683759
-   }
-  },
-  {
-   "birth_date": "2002-01-15",
-   "country": "Senegal",
-   "id": "008072",
-   "name": "DIOP, KHALIFA",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 756652,
-    "low": 525809,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 641231
    }
   },
   {
@@ -64,18 +64,48 @@
    }
   },
   {
-   "birth_date": "1999-03-03",
-   "country": "United States of America",
-   "id": "011948",
-   "name": "HOWARD, MARKUS",
-   "position": "Guard",
+   "birth_date": "2000-01-17",
+   "country": "Bosnia and Herzegovina",
+   "id": "008325",
+   "name": "KAMENJAS, KENAN",
+   "position": "Center",
    "valuation": {
     "date": "2026-07-29",
-    "high": 1053917,
-    "low": 732383,
+    "high": 1061911,
+    "low": 737938,
     "model_version": "1.0",
     "provenance": "model",
-    "value_eur": 893150
+    "value_eur": 899925
+   }
+  },
+  {
+   "birth_date": "1989-11-19",
+   "country": "United States of America",
+   "id": "011284",
+   "name": "FARIED, KENNETH",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 461354,
+    "low": 320601,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 390978
+   }
+  },
+  {
+   "birth_date": "2004-08-30",
+   "country": "France",
+   "id": "011579",
+   "name": "PERRIN, ZACHARIE",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 2422647,
+    "low": 1683534,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 2053091
    }
   },
   {
@@ -83,7 +113,7 @@
    "country": "United States of America",
    "id": "012700",
    "name": "STEWART, DJ",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": {
     "date": "2026-07-29",
     "high": 1175224,
@@ -91,6 +121,21 @@
     "model_version": "1.0",
     "provenance": "model",
     "value_eur": 995953
+   }
+  },
+  {
+   "birth_date": "2002-11-02",
+   "country": "Brazil",
+   "id": "013289",
+   "name": "SANTOS, MARCIO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 682742,
+    "low": 474447,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 578595
    }
   },
   {
@@ -107,6 +152,14 @@
     "provenance": "model",
     "value_eur": 414383
    }
+  },
+  {
+   "birth_date": "2008-12-04",
+   "country": "Brazil",
+   "id": "014103",
+   "name": "SOUZA, PEDRO",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "birth_date": "2008-11-16",
@@ -137,6 +190,38 @@
     "provenance": "model",
     "value_eur": 1606946
    }
+  },
+  {
+   "birth_date": "2008-01-24",
+   "country": "Brazil",
+   "id": "014506",
+   "name": "ALVES DE SOUZA, THIERRY HENRY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-07-15",
+   "country": "United States of America",
+   "id": "014734",
+   "name": "LAWSON, A.J.",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-06-13",
+   "country": "Dominican Republic",
+   "id": "014735",
+   "name": "DUARTE, CHRIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-08-03",
+   "country": "United States of America",
+   "id": "014736",
+   "name": "BAUGH, DAMION",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

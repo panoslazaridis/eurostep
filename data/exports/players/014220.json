@@ -1,7 +1,7 @@
 {
  "birth_date": "1996-09-19",
  "country": "Gabon",
- "height_cm": 203,
+ "height_cm": 206,
  "id": "014220",
  "movements": [],
  "name": "SILVA, CHRIS",
@@ -39,7 +39,7 @@
    "season_id": "E2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 6.0,
@@ -50,10 +50,53 @@
     "stl": 5.0,
     "tov": 15.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 33.3,
+   "ft_pct": 50.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 28.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 1.2,
+    "pir": -11.2,
+    "pts": 8.7,
+    "reb": 7.5,
+    "stl": 1.2,
+    "tov": 7.5
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.2,
+    "minutes": 4.8,
+    "pir": -1.5,
+    "pts": 1.2,
+    "reb": 1.0,
+    "stl": 0.2,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": null,
+   "team_id": "ULK;PAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "pir": -9.0,
+    "pts": 7.0,
+    "reb": 6.0,
+    "stl": 1.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Fenerbahce Istanbul",
- "team_id": "ULK",
+ "team": null,
+ "team_id": "ULK;PAR",
  "valuation": {
   "date": "2026-07-29",
   "high": 707913,

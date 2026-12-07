@@ -139,10 +139,54 @@
     "stl": 3.0,
     "tov": 13.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 28.6,
+   "ft_pct": 50.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 67.4,
+   "per36": {
+    "ast": 1.6,
+    "blk": 0.0,
+    "pir": 2.7,
+    "pts": 4.8,
+    "reb": 6.9,
+    "stl": 0.5,
+    "tov": 0.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.0,
+    "minutes": 11.2,
+    "pir": 0.8,
+    "pts": 1.5,
+    "reb": 2.2,
+    "stl": 0.2,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "La Laguna Tenerife",
+   "team_id": "TNF",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 5.0,
+    "pts": 9.0,
+    "reb": 13.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
   }
  ],
- "team": "Kosner Baskonia Vitoria-Gasteiz",
- "team_id": "BAS",
+ "team": "La Laguna Tenerife",
+ "team_id": "TNF",
  "valuation": null,
  "valuation_history": []
 }

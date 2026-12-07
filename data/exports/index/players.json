@@ -343,9 +343,9 @@
   "country": "Spain",
   "id": "000796",
   "name": "MIROTIC, NIKOLA",
-  "position": "Center",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "position": "Forward",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
   "valuation": {
    "date": "2026-07-29",
    "high": 1891434,
@@ -430,8 +430,8 @@
   "id": "000898",
   "name": "VALANCIUNAS, JONAS",
   "position": "Center",
-  "team": null,
-  "team_id": null,
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": null
  },
  {
@@ -455,7 +455,7 @@
   "id": "000956",
   "name": "ANDJUSIC, DANILO",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -480,7 +480,7 @@
   "id": "000981",
   "name": "CANDAN, BERKAY",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -507,7 +507,7 @@
   "id": "001057",
   "name": "PEREZ, DANI",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -567,9 +567,9 @@
   "country": "Georgia",
   "id": "001133",
   "name": "SHENGELIA, TORNIKE",
-  "position": "Center",
-  "team": "FC Barcelona",
-  "team_id": "BAR",
+  "position": "Forward",
+  "team": "Dubai Basketball",
+  "team_id": "DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 1899940,
@@ -733,7 +733,7 @@
   "id": "001324",
   "name": "MUHAMMED, ALI",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -760,8 +760,8 @@
   "id": "001386",
   "name": "SHERMADINI, GIORGI",
   "position": "Center",
-  "team": "Unicaja Malaga",
-  "team_id": "MAL",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -796,7 +796,7 @@
   "id": "001413",
   "name": "BJELICA, NEMANJA",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -841,8 +841,8 @@
   "id": "001487",
   "name": "JOGELA, TAURAS",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
   "valuation": null
  },
  {
@@ -868,8 +868,8 @@
   "id": "001506",
   "name": "GAZZOTTI, GIULIO",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -954,7 +954,7 @@
   "id": "001607",
   "name": "BASSAS, FERRAN",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -999,6 +999,15 @@
   "position": "Forward",
   "team": "Prometey Slobozhanske",
   "team_id": "PMT",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "001692",
+  "name": "IVANOV, PAVLIN",
+  "position": "Guard",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
   "valuation": null
  },
  {
@@ -1189,8 +1198,8 @@
   "id": "001932",
   "name": "CALATHES, NICK",
   "position": "Guard",
-  "team": null,
-  "team_id": "MCO;PAR",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": {
    "date": "2026-07-29",
    "high": 280332,
@@ -1464,8 +1473,8 @@
   "id": "002328",
   "name": "GRIGONIS, MARIUS",
   "position": "Guard",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": {
    "date": "2026-07-29",
    "high": 398042,
@@ -1530,8 +1539,8 @@
   "id": "002364",
   "name": "FERNANDEZ, JAIME",
   "position": "Guard",
-  "team": "Unicaja Malaga",
-  "team_id": "MAL",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -1655,9 +1664,9 @@
   "country": "Serbia",
   "id": "002553",
   "name": "MITROVIC, LUKA",
-  "position": "Forward",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "position": "Center",
+  "team": "Bahcesehir College Istanbul",
+  "team_id": "BAH",
   "valuation": null
  },
  {
@@ -1893,8 +1902,8 @@
   "id": "002763",
   "name": "DOORNEKAMP, AARON",
   "position": "Forward",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -1902,8 +1911,8 @@
   "id": "002810",
   "name": "ALMAZAN, PABLO",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": null
  },
  {
@@ -1929,7 +1938,7 @@
   "id": "002821",
   "name": "BOGDANOVIC, BOGDAN",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -1974,7 +1983,7 @@
   "id": "002849",
   "name": "MELLI, NICOLO",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -2008,7 +2017,7 @@
   "id": "002867",
   "name": "KATSIVELIS, DIMITRIS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -2123,8 +2132,8 @@
   "id": "002939",
   "name": "SATORANSKY, TOMAS",
   "position": "Guard",
-  "team": "FC Barcelona",
-  "team_id": "BAR",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
   "valuation": {
    "date": "2026-07-29",
    "high": 983767,
@@ -2157,8 +2166,8 @@
   "id": "002968",
   "name": "SANLI, SERTAC",
   "position": "Center",
-  "team": "Besiktas Istanbul",
-  "team_id": "BES",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
    "high": 324829,
@@ -2173,7 +2182,7 @@
   "id": "002969",
   "name": "MAHMUTOGLU, MELIH",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -2261,8 +2270,8 @@
   "id": "003048",
   "name": "DUNSTON, BRYANT",
   "position": "Center",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
   "valuation": {
    "date": "2026-07-29",
    "high": 209985,
@@ -2285,9 +2294,9 @@
   "country": "Ireland",
   "id": "003091",
   "name": "BIRSEN, METECAN",
-  "position": "Forward",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "position": "Center",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
    "high": 281461,
@@ -2318,8 +2327,8 @@
   "id": "003112",
   "name": "SARIC, DARIO",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": null
  },
  {
@@ -2379,8 +2388,8 @@
   "id": "003198",
   "name": "DIEZ, DANIEL",
   "position": "Forward",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": null
  },
  {
@@ -2449,7 +2458,7 @@
   "id": "003240",
   "name": "BOCHORIDIS, ELEFTHERIOS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -2591,6 +2600,15 @@
   "position": "Guard",
   "team": "MoraBanc Andorra",
   "team_id": "ANR",
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "003398",
+  "name": "BERZINS, JANIS",
+  "position": "Forward",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
   "valuation": null
  },
  {
@@ -2754,7 +2772,7 @@
   "id": "003490",
   "name": "BARTHEL, DANILO",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -2824,8 +2842,8 @@
   "id": "003527",
   "name": "ABASS, AWUDU",
   "position": "Forward",
-  "team": "Dubai Basketball",
-  "team_id": "DUB",
+  "team": null,
+  "team_id": "VIR;DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 133054,
@@ -2929,9 +2947,9 @@
   "country": "Croatia",
   "id": "003622",
   "name": "BILAN, MIRO",
-  "position": "Forward",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "position": "Center",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": null
  },
  {
@@ -2985,6 +3003,15 @@
    "provenance": "model",
    "value_eur": 1102132
   }
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "id": "003704",
+  "name": "VRABAC, ADIN",
+  "position": "Guard",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
  },
  {
   "country": "Serbia",
@@ -3050,7 +3077,7 @@
   "id": "003783",
   "name": "UGURLU, BERK",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -3220,8 +3247,8 @@
   "id": "003958",
   "name": "THIEMANN, JOHANNES",
   "position": "Center",
-  "team": "ALBA Berlin",
-  "team_id": "BER",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
   "valuation": null
  },
  {
@@ -3229,8 +3256,8 @@
   "id": "003960",
   "name": "INGLIS, DAMIEN",
   "position": "Center",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "Bahcesehir College Istanbul",
+  "team_id": "BAH",
   "valuation": null
  },
  {
@@ -3247,8 +3274,8 @@
   "id": "003983",
   "name": "AVRAMOVIC, ALEKSA",
   "position": "Guard",
-  "team": "Dubai Basketball",
-  "team_id": "DUB",
+  "team": "Bahcesehir College Istanbul",
+  "team_id": "BAH",
   "valuation": {
    "date": "2026-07-29",
    "high": 1291790,
@@ -3347,8 +3374,8 @@
   "id": "004058",
   "name": "JARAMAZ, OGNJEN",
   "position": "Guard",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
   "valuation": {
    "date": "2026-07-29",
    "high": 226621,
@@ -3363,8 +3390,8 @@
   "id": "004088",
   "name": "OSMAN, CEDI",
   "position": "Forward",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": {
    "date": "2026-07-29",
    "high": 1620873,
@@ -3458,8 +3485,8 @@
   "id": "004132",
   "name": "THEIS, DANIEL",
   "position": "Center",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Maccabi Rapyd Tel Aviv",
+  "team_id": "TEL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1404326,
@@ -3623,8 +3650,8 @@
   "id": "004194",
   "name": "LAUVERGNE, JOFFREY",
   "position": "Center",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": null
  },
  {
@@ -3684,8 +3711,8 @@
   "id": "004218",
   "name": "CHARALAMPOPOULOS, VASILIS",
   "position": "Forward",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": null
  },
  {
@@ -3837,8 +3864,8 @@
   "id": "004292",
   "name": "TOLIOPOULOS, VASSILIS",
   "position": "Guard",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
    "high": 667629,
@@ -3934,8 +3961,8 @@
   "id": "004381",
   "name": "SPISSU, MARCO",
   "position": "Guard",
-  "team": "Umana Reyer Venice",
-  "team_id": "VNC",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": null
  },
  {
@@ -4045,12 +4072,12 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Bosnia and Herzegovina",
   "id": "004469",
   "name": "ALIBEGOVIC, AMAR",
-  "position": "Center",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "position": "Forward",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -4083,8 +4110,8 @@
   "id": "004487",
   "name": "GUERRERO, RUBEN",
   "position": "Center",
-  "team": "Unicaja Malaga",
-  "team_id": "MAL",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": null
  },
  {
@@ -4187,7 +4214,7 @@
   "id": "004554",
   "name": "ZIZIC, ANTE",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -4354,8 +4381,8 @@
   "id": "004655",
   "name": "BAKO, ISMAEL",
   "position": "Center",
-  "team": "Paris Basketball",
-  "team_id": "PRS",
+  "team": "Turk Telekom Ankara",
+  "team_id": "TTK",
   "valuation": {
    "date": "2026-07-29",
    "high": 623709,
@@ -4384,6 +4411,15 @@
   "valuation": null
  },
  {
+  "country": "Latvia",
+  "id": "004678",
+  "name": "CAVARS, KLAVS",
+  "position": "Center",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
   "country": "Russian Federation",
   "id": "004685",
   "name": "KOSHCHEEV, ANDREY",
@@ -4405,9 +4441,9 @@
   "country": "Bosnia and Herzegovina",
   "id": "004716",
   "name": "ATIC, EDIN",
-  "position": "Forward",
-  "team": "Buducnost VOLI Podgorica",
-  "team_id": "BUD",
+  "position": "Guard",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
   "valuation": null
  },
  {
@@ -4475,7 +4511,7 @@
   "country": "Serbia",
   "id": "004761",
   "name": "MARINKOVIC, VANJA",
-  "position": "Guard",
+  "position": "Forward",
   "team": "Partizan Mozzart Bet Belgrade",
   "team_id": "PAR",
   "valuation": {
@@ -4573,8 +4609,8 @@
   "id": "004811",
   "name": "LOCKHART, DOMINIC",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -4643,8 +4679,8 @@
   "id": "004863",
   "name": "JOVIC, STEFAN",
   "position": "Guard",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
    "high": 410186,
@@ -4727,8 +4763,8 @@
   "id": "004888",
   "name": "CLYBURN, WILL",
   "position": "Forward",
-  "team": "FC Barcelona",
-  "team_id": "BAR",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
    "high": 1173325,
@@ -5092,8 +5128,8 @@
   "id": "005159",
   "name": "GREEN, ERICK",
   "position": "Guard",
-  "team": "Buducnost VOLI Podgorica",
-  "team_id": "BUD",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
   "valuation": null
  },
  {
@@ -5163,9 +5199,9 @@
   "country": "United States of America",
   "id": "005199",
   "name": "ABROMAITIS, TIM",
-  "position": "Forward",
-  "team": "Unicaja Malaga",
-  "team_id": "MAL",
+  "position": "Center",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -5182,7 +5218,7 @@
   "id": "005216",
   "name": "MCCOLLUM, ERRICK",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -5373,7 +5409,7 @@
   "country": "Spain",
   "id": "005356",
   "name": "LOPEZ-AROSTEGUI, XABI",
-  "position": "Guard",
+  "position": "Forward",
   "team": "Valencia Basket",
   "team_id": "PAM",
   "valuation": {
@@ -5415,8 +5451,8 @@
   "id": "005368",
   "name": "YUSTA, SANTI",
   "position": "Forward",
-  "team": "Real Madrid",
-  "team_id": "MAD",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": null
  },
  {
@@ -5451,8 +5487,8 @@
   "id": "005379",
   "name": "CANCAR, VLATKO",
   "position": "Forward",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": {
    "date": "2026-07-29",
    "high": 460620,
@@ -5535,8 +5571,8 @@
   "id": "005422",
   "name": "JALLOW, KARIM",
   "position": "Forward",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": {
    "date": "2026-07-29",
    "high": 783922,
@@ -5578,8 +5614,8 @@
   "id": "005438",
   "name": "PECCHIA, ANDREA",
   "position": "Guard",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -5682,8 +5718,8 @@
   "id": "005516",
   "name": "ZEMAITIS, KRISTUPAS",
   "position": "Guard",
-  "team": "Wolves Twinsbet Vilnius",
-  "team_id": "WOL",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
   "valuation": null
  },
  {
@@ -5699,25 +5735,25 @@
   "country": "Lithuania",
   "id": "005521",
   "name": "VARNAS, MARTYNAS",
-  "position": "Guard",
-  "team": "Lietkabelis Panevezys",
-  "team_id": "LKB",
+  "position": "Forward",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
   "valuation": null
  },
  {
   "country": "Lithuania",
   "id": "005522",
   "name": "ECHODAS, MARTYNAS",
-  "position": "Forward",
-  "team": "Umana Reyer Venice",
-  "team_id": "VNC",
+  "position": "Center",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
   "valuation": null
  },
  {
   "country": "Poland",
   "id": "005531",
   "name": "NIZIOL, JAKUB",
-  "position": "Guard",
+  "position": "Forward",
   "team": "Slask Wroclaw",
   "team_id": "WRO",
   "valuation": {
@@ -5743,8 +5779,8 @@
   "id": "005542",
   "name": "OLEJNICZAK, DOMINIK",
   "position": "Center",
-  "team": null,
-  "team_id": null,
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -5752,8 +5788,8 @@
   "id": "005553",
   "name": "LOMAZS, RIHARDS",
   "position": "Guard",
-  "team": "Neptunas Klaipeda",
-  "team_id": "KLA",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
   "valuation": {
    "date": "2026-07-29",
    "high": 1329293,
@@ -5854,8 +5890,8 @@
   "id": "005637",
   "name": "TANASKOVIC, NIKOLA",
   "position": "Center",
-  "team": "Buducnost VOLI Podgorica",
-  "team_id": "BUD",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1108602,
@@ -6071,8 +6107,8 @@
   "id": "005763",
   "name": "KORKMAZ, FURKAN",
   "position": "Forward",
-  "team": "Bahcesehir College Istanbul",
-  "team_id": "BAH",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": null
  },
  {
@@ -6150,8 +6186,8 @@
   "id": "005793",
   "name": "SY, BANDJA",
   "position": "Forward",
-  "team": "Paris Basketball",
-  "team_id": "PRS",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
   "valuation": null
  },
  {
@@ -6213,7 +6249,7 @@
   "id": "005838",
   "name": "WANAMAKER, BRAD",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -6398,7 +6434,7 @@
   "id": "005917",
   "name": "ORIOLA, PIERRE",
   "position": "Center",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -6572,8 +6608,8 @@
   "id": "005985",
   "name": "JAMES, MIKE",
   "position": "Guard",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": {
    "date": "2026-07-29",
    "high": 1994543,
@@ -6674,7 +6710,7 @@
   "id": "006068",
   "name": "NOUA, AMINE",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -6699,8 +6735,8 @@
   "id": "006082",
   "name": "VILA, ERIC",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": null
  },
  {
@@ -6726,8 +6762,8 @@
   "id": "006085",
   "name": "DIMITRIJEVIC, NENO",
   "position": "Guard",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
    "high": 1985611,
@@ -6811,9 +6847,9 @@
   "country": "Lithuania",
   "id": "006158",
   "name": "LUKOSIUNAS, KAROLIS",
-  "position": "Forward",
-  "team": "London Lions",
-  "team_id": "LLI",
+  "position": "Guard",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
   "valuation": {
    "date": "2026-07-29",
    "high": 292257,
@@ -6828,7 +6864,7 @@
   "id": "006180",
   "name": "KULBOKA, ARNOLDAS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -6903,12 +6939,12 @@
   "valuation": null
  },
  {
-  "country": "Serbia",
+  "country": "Bosnia and Herzegovina",
   "id": "006230",
   "name": "POPOVIC, NIKOLA",
   "position": "Center",
-  "team": "Lietkabelis Panevezys",
-  "team_id": "LKB",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
   "valuation": null
  },
  {
@@ -6916,8 +6952,8 @@
   "id": "006240",
   "name": "PLAVSIC, UROS",
   "position": "Center",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
   "valuation": {
    "date": "2026-07-29",
    "high": 740042,
@@ -6957,8 +6993,17 @@
   "id": "006251",
   "name": "SCHNEIDER, TIM",
   "position": "Forward",
-  "team": "ALBA Berlin",
-  "team_id": "BER",
+  "team": "Turk Telekom Ankara",
+  "team_id": "TTK",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "006254",
+  "name": "POELKING, MOSES",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
   "valuation": null
  },
  {
@@ -6975,8 +7020,8 @@
   "id": "006277",
   "name": "TOTE, LEONARDO",
   "position": "Center",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": {
    "date": "2026-07-29",
    "high": 1005246,
@@ -7384,8 +7429,8 @@
   "id": "006482",
   "name": "KRAMER, DAVID",
   "position": "Guard",
-  "team": "Real Madrid",
-  "team_id": "MAD",
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
   "valuation": {
    "date": "2026-07-29",
    "high": 256077,
@@ -7445,7 +7490,7 @@
   "id": "006503",
   "name": "UDOH, EKPE",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -7744,8 +7789,8 @@
   "id": "006591",
   "name": "NTILIKINA, FRANK",
   "position": "Guard",
-  "team": null,
-  "team_id": "OLY;PAR",
+  "team": "Paris Basketball",
+  "team_id": "PRS",
   "valuation": {
    "date": "2026-07-29",
    "high": 372262,
@@ -7816,6 +7861,15 @@
   "position": "Forward",
   "team": "Dreamland Gran Canaria",
   "team_id": "CAN",
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "006609",
+  "name": "STRAUTINS, ARTURS",
+  "position": "Forward",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
   "valuation": null
  },
  {
@@ -7959,8 +8013,8 @@
   "id": "006661",
   "name": "WILBEKIN, SCOTTIE",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
    "high": 611989,
@@ -8020,8 +8074,8 @@
   "id": "006693",
   "name": "SAYBIR, YIGITCAN",
   "position": "Forward",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
   "valuation": null
  },
  {
@@ -8029,8 +8083,8 @@
   "id": "006701",
   "name": "BORTOLANI, GIORDANO",
   "position": "Guard",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -8056,8 +8110,8 @@
   "id": "006707",
   "name": "BALDASSO, TOMMASO",
   "position": "Guard",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
   "valuation": null
  },
  {
@@ -8091,9 +8145,9 @@
   "country": "Italy",
   "id": "006721",
   "name": "CARUSO, GUGLIELMO",
-  "position": "Forward",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "position": "Center",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": null
  },
  {
@@ -8117,8 +8171,8 @@
   "id": "006725",
   "name": "EBOUA, PAUL",
   "position": "Center",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": {
    "date": "2026-07-29",
    "high": 1189857,
@@ -8151,8 +8205,8 @@
   "id": "006739",
   "name": "PAJOLA, ALESSANDRO",
   "position": "Guard",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 851154,
@@ -8194,8 +8248,8 @@
   "id": "006760",
   "name": "BONGA, ISAAC",
   "position": "Forward",
-  "team": "Partizan Mozzart Bet Belgrade",
-  "team_id": "PAR",
+  "team": "Panathinaikos AKTOR Athens",
+  "team_id": "PAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 2024016,
@@ -8309,8 +8363,8 @@
   "id": "006831",
   "name": "FEVRIER, IVAN",
   "position": "Forward",
-  "team": "Nanterre 92",
-  "team_id": "NTR",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
   "valuation": null
  },
  {
@@ -8324,11 +8378,20 @@
  },
  {
   "country": "France",
+  "id": "006833",
+  "name": "SARR, OLIVIER",
+  "position": "Center",
+  "team": "Real Madrid",
+  "team_id": "MAD",
+  "valuation": null
+ },
+ {
+  "country": "France",
   "id": "006834",
   "name": "DOUMBOUYA, SEKOU",
-  "position": "Forward",
-  "team": "Limoges CSP",
-  "team_id": "LMG",
+  "position": "Center",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": null
  },
  {
@@ -8386,8 +8449,8 @@
   "id": "006856",
   "name": "TUBUTIS, EINARAS",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
   "valuation": null
  },
  {
@@ -8420,8 +8483,8 @@
   "id": "006872",
   "name": "SERIC, MATEO",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
   "valuation": null
  },
  {
@@ -8456,8 +8519,8 @@
   "id": "006896",
   "name": "SARGIUNAS, IGNAS",
   "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": null
  },
  {
@@ -8542,8 +8605,8 @@
   "id": "006919",
   "name": "OLINDE, LOUIS",
   "position": "Forward",
-  "team": "Kids&Us Manresa ",
-  "team_id": "MAN",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
   "valuation": {
    "date": "2026-07-29",
    "high": 975939,
@@ -8576,7 +8639,7 @@
   "id": "006961",
   "name": "BIBEROVIC, TARIK",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -8601,8 +8664,8 @@
   "id": "006977",
   "name": "DORDEVIC, STEFAN",
   "position": "Center",
-  "team": "Slask Wroclaw",
-  "team_id": "WRO",
+  "team": "Buducnost VOLI Podgorica",
+  "team_id": "BUD",
   "valuation": {
    "date": "2026-07-29",
    "high": 1889845,
@@ -8658,6 +8721,15 @@
   "valuation": null
  },
  {
+  "country": "Germany",
+  "id": "007005",
+  "name": "STANIC, FILIP",
+  "position": "Center",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
   "country": "Serbia",
   "id": "007011",
   "name": "TADIC, TADIJA",
@@ -8671,8 +8743,8 @@
   "id": "007018",
   "name": "HUNTER, VINCE",
   "position": "Center",
-  "team": "Boulogne Metropolitans 92",
-  "team_id": "PAI",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -8878,9 +8950,9 @@
   "country": "Latvia",
   "id": "007109",
   "name": "SMITS, ROLANDS",
-  "position": "Forward",
-  "team": "Anadolu Efes Istanbul",
-  "team_id": "IST",
+  "position": "Center",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
   "valuation": {
    "date": "2026-07-29",
    "high": 789101,
@@ -8922,7 +8994,7 @@
   "id": "007122",
   "name": "GEYIK, SAMET",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -9046,8 +9118,8 @@
   "id": "007182",
   "name": "BIRCH, KHEM",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
    "high": 393846,
@@ -9089,8 +9161,8 @@
   "id": "007200",
   "name": "LARKIN, SHANE",
   "position": "Guard",
-  "team": "Anadolu Efes Istanbul",
-  "team_id": "IST",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
    "high": 2271920,
@@ -9164,8 +9236,8 @@
   "id": "007265",
   "name": "KURUCS, ARTURS",
   "position": "Guard",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -9272,8 +9344,8 @@
   "id": "007306",
   "name": "PAPE, TILL",
   "position": "Forward",
-  "team": "ratiopharm ulm",
-  "team_id": "ULM",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
   "valuation": null
  },
  {
@@ -9533,8 +9605,8 @@
   "id": "007423",
   "name": "MINCHEV, YORDAN",
   "position": "Forward",
-  "team": "NINERS Chemnitz",
-  "team_id": "NIN",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 830669,
@@ -9549,8 +9621,8 @@
   "id": "007424",
   "name": "BROWN, MARKEL",
   "position": "Guard",
-  "team": "Darussafaka Tekfen Istanbul",
-  "team_id": "DAR",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": null
  },
  {
@@ -9689,8 +9761,8 @@
   "id": "007478",
   "name": "KLASSEN, OWEN",
   "position": "Center",
-  "team": "Buducnost VOLI Podgorica",
-  "team_id": "BUD",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -9703,7 +9775,7 @@
   "valuation": null
  },
  {
-  "country": "France",
+  "country": "Germany",
   "id": "007481",
   "name": "CHOUPAS, YOHAN",
   "position": "Guard",
@@ -9715,9 +9787,9 @@
   "country": "France",
   "id": "007483",
   "name": "DOSSOU-YOVO, MATHIS",
-  "position": "Forward",
-  "team": "Paris Basketball",
-  "team_id": "PRS",
+  "position": "Center",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
   "valuation": null
  },
  {
@@ -9761,7 +9833,7 @@
   "id": "007497",
   "name": "TIRPANCI, ERGI",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -9804,8 +9876,8 @@
   "id": "007519",
   "name": "JOKUBAITIS, ROKAS",
   "position": "Guard",
-  "team": "Maccabi Rapyd Tel Aviv",
-  "team_id": "TEL",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
   "valuation": null
  },
  {
@@ -9821,9 +9893,9 @@
   "country": "Lithuania",
   "id": "007524",
   "name": "VENSKUS, ERIKAS",
-  "position": "Center",
-  "team": "Lietkabelis Panevezys",
-  "team_id": "LKB",
+  "position": "Forward",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
   "valuation": null
  },
  {
@@ -9831,8 +9903,8 @@
   "id": "007527",
   "name": "BADIO, BRANCOU",
   "position": "Guard",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "Panathinaikos AKTOR Athens",
+  "team_id": "PAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 1248858,
@@ -9874,17 +9946,17 @@
   "id": "007550",
   "name": "SAMAR, ZIGA",
   "position": "Guard",
-  "team": "ALBA Berlin",
-  "team_id": "BER",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": null
  },
  {
   "country": "Poland",
   "id": "007553",
-  "name": "BALCEROWSKI, ALEKSANDER",
+  "name": "BALCEROWSKI, OLEK",
   "position": "Center",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
   "valuation": null
  },
  {
@@ -9980,8 +10052,8 @@
   "id": "007595",
   "name": "FITIPALDO , BRUNO",
   "position": "Guard",
-  "team": "Galatasaray Doga Sigorta Istanbul",
-  "team_id": "GAL",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -10012,11 +10084,20 @@
   "valuation": null
  },
  {
+  "country": "Lithuania",
+  "id": "007604",
+  "name": "JARUMBAUSKAS, SIMAS",
+  "position": "Forward",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
   "country": "Canada",
   "id": "007615",
   "name": "BENNETT, ANTHONY",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -10188,10 +10269,10 @@
  {
   "country": "Turkiye",
   "id": "007666",
-  "name": "APAYDIN, HARUN",
-  "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "name": "APAYDIN, LEON",
+  "position": "Forward",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
   "valuation": null
  },
  {
@@ -10269,8 +10350,8 @@
   "id": "007723",
   "name": "ALDERETE, HECTOR",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -10278,8 +10359,8 @@
   "id": "007729",
   "name": "KULLAMAE, KRISTIAN",
   "position": "Guard",
-  "team": "Lietkabelis Panevezys",
-  "team_id": "LKB",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
   "valuation": {
    "date": "2026-07-29",
    "high": 585495,
@@ -10460,9 +10541,9 @@
   "country": "Netherlands",
   "id": "007830",
   "name": "FRANKE, YANNICK",
-  "position": "Forward",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "position": "Guard",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
   "valuation": null
  },
  {
@@ -10470,8 +10551,8 @@
   "id": "007831",
   "name": "SHIELDS, SHAVON",
   "position": "Forward",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
    "high": 2038184,
@@ -10557,9 +10638,9 @@
   "country": "United States of America",
   "id": "007853",
   "name": "MCKISSIC, SHAQUIELLE",
-  "position": "Forward",
-  "team": "Olympiacos Piraeus",
-  "team_id": "OLY",
+  "position": "Guard",
+  "team": "Turk Telekom Ankara",
+  "team_id": "TTK",
   "valuation": {
    "date": "2026-07-29",
    "high": 317569,
@@ -10601,8 +10682,8 @@
   "id": "007865",
   "name": "ANTETOKOUNMPO, THANASIS",
   "position": "Forward",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": null
  },
  {
@@ -10788,7 +10869,7 @@
   "id": "007914",
   "name": "ARSLAN, YIGIT",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -10908,7 +10989,7 @@
   "id": "007929",
   "name": "BITIM, ONURALP",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -10996,8 +11077,8 @@
   "id": "007947",
   "name": "VILDOZA, LUCA",
   "position": "Guard",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 957926,
@@ -11154,8 +11235,8 @@
   "id": "007975",
   "name": "FRANCISCO, SYLVAIN",
   "position": "Guard",
-  "team": "Zalgiris Kaunas",
-  "team_id": "ZAL",
+  "team": "Panathinaikos AKTOR Athens",
+  "team_id": "PAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 3681482,
@@ -11326,7 +11407,7 @@
   "id": "007998",
   "name": "THOMPSON, JASON",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -11380,8 +11461,8 @@
   "id": "008004",
   "name": "TARCZEWSKI, KALEB",
   "position": "Center",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": null
  },
  {
@@ -11425,8 +11506,8 @@
   "id": "008031",
   "name": "BONACINI, FEDERICO",
   "position": "Guard",
-  "team": "Grissin Bon Reggio Emilia",
-  "team_id": "REG",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": null
  },
  {
@@ -11633,8 +11714,8 @@
   "id": "008084",
   "name": "MANTZOUKAS, ELEFTHERIOS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "Panathinaikos AKTOR Athens",
+  "team_id": "PAN",
   "valuation": null
  },
  {
@@ -11651,8 +11732,8 @@
   "id": "008099",
   "name": "STRAZEL, MATTHEW",
   "position": "Guard",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": {
    "date": "2026-07-29",
    "high": 1323858,
@@ -11692,7 +11773,7 @@
   "id": "008104",
   "name": "ZAGARS, ARTURS",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -11708,8 +11789,8 @@
   "id": "008108",
   "name": "CAMARA, GORA",
   "position": "Center",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": null
  },
  {
@@ -11821,7 +11902,7 @@
   "id": "008174",
   "name": "EKSIOGLU, MERT",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -11846,7 +11927,7 @@
   "id": "008177",
   "name": "SANCAKLI, EKREM",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -11864,8 +11945,8 @@
   "id": "008186",
   "name": "BLAZEVIC, MAREK",
   "position": "Center",
-  "team": "Wolves Twinsbet Vilnius",
-  "team_id": "WOL",
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": null
  },
  {
@@ -11948,6 +12029,15 @@
   "valuation": null
  },
  {
+  "country": "Germany",
+  "id": "008216",
+  "name": "ROEDL, ELIAS",
+  "position": "Forward",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
   "country": "Greece",
   "id": "008228",
   "name": "KOLOVEROS, IOSIF",
@@ -12013,8 +12103,8 @@
   "id": "008250",
   "name": "GRANT, SASHA",
   "position": "Forward",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
   "valuation": null
  },
  {
@@ -12040,8 +12130,8 @@
   "id": "008256",
   "name": "BAGGETTE, ELIAS",
   "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -12051,6 +12141,15 @@
   "position": "Forward",
   "team": "Turk Telekom Ankara",
   "team_id": "TTK",
+  "valuation": null
+ },
+ {
+  "country": "Estonia",
+  "id": "008260",
+  "name": "DRELL, HENRI",
+  "position": "Forward",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
   "valuation": null
  },
  {
@@ -12085,8 +12184,8 @@
   "id": "008278",
   "name": "BAS, GOKTUG",
   "position": "Forward",
-  "team": "Bahcesehir College Istanbul",
-  "team_id": "BAH",
+  "team": "Turk Telekom Ankara",
+  "team_id": "TTK",
   "valuation": {
    "date": "2026-07-29",
    "high": 221521,
@@ -12155,8 +12254,8 @@
   "id": "008325",
   "name": "KAMENJAS, KENAN",
   "position": "Center",
-  "team": "Dubai Basketball",
-  "team_id": "DUB",
+  "team": null,
+  "team_id": "BAS;DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 1061911,
@@ -12313,8 +12412,8 @@
   "id": "008442",
   "name": "MEZZANOTTE, ANDREA",
   "position": "Forward",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
   "valuation": null
  },
  {
@@ -12556,8 +12655,8 @@
   "id": "008811",
   "name": "FALL, MOUSTAPHA",
   "position": "Center",
-  "team": "Olympiacos Piraeus",
-  "team_id": "OLY",
+  "team": "Panathinaikos AKTOR Athens",
+  "team_id": "PAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 769276,
@@ -12732,8 +12831,8 @@
   "id": "008829",
   "name": "PETERS, ALEC",
   "position": "Forward",
-  "team": "Olympiacos Piraeus",
-  "team_id": "OLY",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1324310,
@@ -12798,12 +12897,12 @@
   "valuation": null
  },
  {
-  "country": "Greece",
+  "country": "United States of America",
   "id": "008855",
   "name": "WALKUP, THOMAS",
   "position": "Guard",
-  "team": "Olympiacos Piraeus",
-  "team_id": "OLY",
+  "team": "Dubai Basketball",
+  "team_id": "DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 858113,
@@ -12884,12 +12983,12 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Israel",
   "id": "008912",
   "name": "CARRINGTON, KHADEEN",
   "position": "Guard",
-  "team": "Hapoel Midtown Jerusalem",
-  "team_id": "JER",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
   "valuation": {
    "date": "2026-07-29",
    "high": 1208756,
@@ -13010,7 +13109,7 @@
   "id": "008945",
   "name": "NEEDHAM, DEREK",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -13098,7 +13197,7 @@
   "id": "008967",
   "name": "THOMAS, MATT",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -13132,8 +13231,8 @@
   "id": "008977",
   "name": "AMAIZE, ROBIN",
   "position": "Forward",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -13193,8 +13292,8 @@
   "id": "008987",
   "name": "LEDAY, ZACH",
   "position": "Forward",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
   "valuation": {
    "date": "2026-07-29",
    "high": 2935781,
@@ -13259,7 +13358,7 @@
   "valuation": null
  },
  {
-  "country": "Argentina",
+  "country": "Spain",
   "id": "009005",
   "name": "DECK, GABRIEL",
   "position": "Forward",
@@ -13315,7 +13414,7 @@
   "id": "009025",
   "name": "BROWN, ANTHONY",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -13403,8 +13502,8 @@
   "id": "009035",
   "name": "BOLOMBOY, JOEL",
   "position": "Center",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
   "valuation": {
    "date": "2026-07-29",
    "high": 1743399,
@@ -13469,12 +13568,12 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Bulgaria",
   "id": "009048",
   "name": "MILLER-MCINTYRE, CODI",
   "position": "Guard",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
   "valuation": {
    "date": "2026-07-29",
    "high": 1974901,
@@ -13525,8 +13624,17 @@
   "id": "009056",
   "name": "BONILLA, GAEL",
   "position": "Forward",
-  "team": "FC Barcelona",
-  "team_id": "BAR",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "009077",
+  "name": "CAISIN, RADII",
+  "position": "Forward",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
   "valuation": null
  },
  {
@@ -13684,9 +13792,9 @@
   "country": "Germany",
   "id": "009193",
   "name": "KOROMA, DWAYNE",
-  "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "position": "Forward",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
   "valuation": null
  },
  {
@@ -13694,8 +13802,8 @@
   "id": "009197",
   "name": "LEUCHTEN, BENT",
   "position": "Center",
-  "team": null,
-  "team_id": null,
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -13729,7 +13837,7 @@
   "country": "Spain",
   "id": "009213",
   "name": "NDIAYE, ELI",
-  "position": "Center",
+  "position": "Forward",
   "team": "Real Madrid",
   "team_id": "MAD",
   "valuation": null
@@ -13819,9 +13927,9 @@
   "country": "Lithuania",
   "id": "009299",
   "name": "RUBSTAVICIUS, MANTAS",
-  "position": "Guard",
-  "team": "Zalgiris Kaunas",
-  "team_id": "ZAL",
+  "position": "Forward",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
   "valuation": {
    "date": "2026-07-29",
    "high": 579632,
@@ -13852,8 +13960,8 @@
   "id": "009306",
   "name": "BASLYK, DANIEL",
   "position": "Forward",
-  "team": "Wolves Twinsbet Vilnius",
-  "team_id": "WOL",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
   "valuation": null
  },
  {
@@ -13870,8 +13978,8 @@
   "id": "009321",
   "name": "KREISMONTAS, LUKAS",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
   "valuation": null
  },
  {
@@ -13897,7 +14005,7 @@
   "id": "009359",
   "name": "KNUDSEN, GUSTAV",
   "position": "Forward",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -13938,8 +14046,8 @@
   "id": "009400",
   "name": "CASARIN, DAVIDE",
   "position": "Guard",
-  "team": "Umana Reyer Venice",
-  "team_id": "VNC",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
   "valuation": null
  },
  {
@@ -13979,12 +14087,12 @@
   "valuation": null
  },
  {
-  "country": "North Macedonia",
+  "country": "Bulgaria",
   "id": "009429",
   "name": "JAKIMOVSKI, ANDREJ",
   "position": "Forward",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": {
    "date": "2026-07-29",
    "high": 1038889,
@@ -14025,6 +14133,15 @@
    "provenance": "model",
    "value_eur": 127368
   }
+ },
+ {
+  "country": "Serbia",
+  "id": "009446",
+  "name": "RADOSAVLJEVIC, DUSAN",
+  "position": "Forward",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
+  "valuation": null
  },
  {
   "country": "United States of America",
@@ -14193,9 +14310,9 @@
   "country": "France",
   "id": "009557",
   "name": "YEGUETE, WILFRIED",
-  "position": "Forward",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "position": "Center",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
   "valuation": null
  },
  {
@@ -14338,8 +14455,8 @@
   "id": "009577",
   "name": "BAZINAS, ATHANASIOS",
   "position": "Guard",
-  "team": "Promitheas Patras",
-  "team_id": "PAT",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -14383,7 +14500,7 @@
   "id": "009582",
   "name": "HAMMONDS, LEYTON",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -14471,8 +14588,8 @@
   "id": "009622",
   "name": "BROWN, LORENZO",
   "position": "Guard",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
   "valuation": {
    "date": "2026-07-29",
    "high": 525665,
@@ -14508,7 +14625,7 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "France",
   "id": "009661",
   "name": "HAYES, KILLIAN",
   "position": "Guard",
@@ -14538,9 +14655,9 @@
   "country": "United States of America",
   "id": "009664",
   "name": "WILLIS, DEREK",
-  "position": "Forward",
-  "team": "Paris Basketball",
-  "team_id": "PRS",
+  "position": "Center",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 788451,
@@ -14582,7 +14699,7 @@
   "id": "009680",
   "name": "MORGAN, CONOR",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -14729,8 +14846,8 @@
   "id": "009758",
   "name": "LANSDOWNE, DEANDRE",
   "position": "Guard",
-  "team": "Germani Brescia",
-  "team_id": "BRE",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -14837,8 +14954,8 @@
   "id": "009783",
   "name": "COLSON, BONZIE",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": "Maccabi Rapyd Tel Aviv",
+  "team_id": "TEL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1297890,
@@ -14964,7 +15081,7 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Greece",
   "id": "009849",
   "name": "DORSEY, TYLER",
   "position": "Guard",
@@ -15045,7 +15162,7 @@
   "id": "009863",
   "name": "BALDWIN IV, WADE",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -15061,8 +15178,8 @@
   "id": "009864",
   "name": "HAPP, ETHAN",
   "position": "Center",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -15105,9 +15222,9 @@
   "country": "United States of America",
   "id": "009869",
   "name": "MOORE, BEN",
-  "position": "Forward",
-  "team": "Galatasaray Doga Sigorta Istanbul",
-  "team_id": "GAL",
+  "position": "Center",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -15275,8 +15392,8 @@
   "id": "009896",
   "name": "MILETIC, DUSAN",
   "position": "Center",
-  "team": "U-BT Cluj-Napoca",
-  "team_id": "CLU",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
   "valuation": {
    "date": "2026-07-29",
    "high": 2754951,
@@ -15388,8 +15505,8 @@
   "id": "009911",
   "name": "BROWNE, GARY",
   "position": "Guard",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
   "valuation": null
  },
  {
@@ -15663,8 +15780,8 @@
   "id": "010020",
   "name": "TAMBA, PABLO",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": null
  },
  {
@@ -15690,8 +15807,8 @@
   "id": "010035",
   "name": "VILLAR, RAFA",
   "position": "Guard",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 187680,
@@ -15733,8 +15850,8 @@
   "id": "010042",
   "name": "MONTERO, JEAN",
   "position": "Guard",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
   "valuation": {
    "date": "2026-07-29",
    "high": 3024942,
@@ -15785,8 +15902,8 @@
   "id": "010062",
   "name": "UBAL, AGUSTIN",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
-  "team_id": "MAN",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1493134,
@@ -15871,8 +15988,17 @@
   "id": "010074",
   "name": "RICHARDSON, ALEXANDER",
   "position": "Center",
-  "team": null,
-  "team_id": null,
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "010079",
+  "name": "LIEDTKE, LENNY",
+  "position": "Forward",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
   "valuation": null
  },
  {
@@ -15907,8 +16033,8 @@
   "id": "010091",
   "name": "PLOTAS, NIKOLAOS",
   "position": "Guard",
-  "team": "Promitheas Patras",
-  "team_id": "PAT",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
   "valuation": null
  },
  {
@@ -16054,7 +16180,7 @@
   "id": "010177",
   "name": "KALOGIROS, ANDREAS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -16129,6 +16255,15 @@
   "valuation": null
  },
  {
+  "country": "Italy",
+  "id": "010224",
+  "name": "EMEJURU, GIOVANNI",
+  "position": "Center",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
   "country": "United States of America",
   "id": "010230",
   "name": "TRICE, TRAVIS",
@@ -16169,8 +16304,8 @@
   "id": "010262",
   "name": "DJURISIC, NIKOLA",
   "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
   "valuation": null
  },
  {
@@ -16255,8 +16390,8 @@
   "id": "010316",
   "name": "AJINCA, MELVIN",
   "position": "Forward",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
   "valuation": {
    "date": "2026-07-29",
    "high": 270097,
@@ -16287,8 +16422,8 @@
   "id": "010319",
   "name": "TRAORE, ARMEL",
   "position": "Forward",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
   "valuation": {
    "date": "2026-07-29",
    "high": 708481,
@@ -16348,8 +16483,8 @@
   "id": "010357",
   "name": "YABUSELE, GUERSCHON",
   "position": "Forward",
-  "team": "Real Madrid",
-  "team_id": "MAD",
+  "team": "Panathinaikos AKTOR Athens",
+  "team_id": "PAN",
   "valuation": null
  },
  {
@@ -16366,8 +16501,8 @@
   "id": "010386",
   "name": "FOSTER, MARCUS",
   "position": "Guard",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -16375,8 +16510,8 @@
   "id": "010387",
   "name": "PERSIDIS, NIKOLAOS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -16393,8 +16528,8 @@
   "id": "010390",
   "name": "HAYES, KEVARRIUS",
   "position": "Center",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1266777,
@@ -16409,8 +16544,8 @@
   "id": "010391",
   "name": "WEILER-BABB, NICK",
   "position": "Guard",
-  "team": "Anadolu Efes Istanbul",
-  "team_id": "IST",
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
   "valuation": {
    "date": "2026-07-29",
    "high": 1743185,
@@ -16441,8 +16576,8 @@
   "id": "010393",
   "name": "PRADILLA, JAIME",
   "position": "Forward",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "Real Madrid",
+  "team_id": "MAD",
   "valuation": {
    "date": "2026-07-29",
    "high": 1292982,
@@ -16484,7 +16619,7 @@
   "id": "010397",
   "name": "WILLIS, DARRAL",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -16802,7 +16937,7 @@
   "id": "010449",
   "name": "BENITEZ, HUGO",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -16920,12 +17055,12 @@
   "valuation": null
  },
  {
-  "country": "Eritrea",
+  "country": "Canada",
   "id": "010464",
   "name": "BERHANEMESKEL , JOHNNY",
   "position": "Guard",
-  "team": "Nanterre 92",
-  "team_id": "NTR",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
   "valuation": null
  },
  {
@@ -17168,7 +17303,7 @@
   "id": "010560",
   "name": "PIERRE, DYSHAWN",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -17177,8 +17312,8 @@
   "id": "010568",
   "name": "JONES, CHRIS",
   "position": "Guard",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
   "valuation": {
    "date": "2026-07-29",
    "high": 1222327,
@@ -17238,8 +17373,8 @@
   "id": "010579",
   "name": "PETRUCELLI, JOHN",
   "position": "Guard",
-  "team": "Germani Brescia",
-  "team_id": "BRE",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": null
  },
  {
@@ -17252,12 +17387,12 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Germany",
   "id": "010581",
   "name": "OSETKOWSKI, DYLAN",
   "position": "Forward",
-  "team": "Partizan Mozzart Bet Belgrade",
-  "team_id": "PAR",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
   "valuation": {
    "date": "2026-07-29",
    "high": 1135932,
@@ -17272,8 +17407,8 @@
   "id": "010582",
   "name": "KLEPEISZ, THOMAS",
   "position": "Guard",
-  "team": "ratiopharm ulm",
-  "team_id": "ULM",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
   "valuation": {
    "date": "2026-07-29",
    "high": 196479,
@@ -17332,9 +17467,9 @@
   "country": "United States of America",
   "id": "010588",
   "name": "BROWN III, JOHN",
-  "position": "Forward",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "position": "Center",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": null
  },
  {
@@ -17360,8 +17495,8 @@
   "id": "010594",
   "name": "SCUKA, LUKA",
   "position": "Forward",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": null
  },
  {
@@ -17386,9 +17521,9 @@
   "country": "Italy",
   "id": "010597",
   "name": "BERTINI, ALESSANDRO",
-  "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "position": "Forward",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
   "valuation": null
  },
  {
@@ -17540,7 +17675,7 @@
   "id": "010652",
   "name": "TERRY, EMANUEL",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -17720,8 +17855,8 @@
   "id": "010726",
   "name": "JENSEN, TOBIAS",
   "position": "Guard",
-  "team": "ratiopharm ulm",
-  "team_id": "ULM",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
   "valuation": {
    "date": "2026-07-29",
    "high": 575261,
@@ -17779,8 +17914,8 @@
   "id": "010769",
   "name": "REED, MARCQUISE",
   "position": "Guard",
-  "team": "Nanterre 92",
-  "team_id": "NTR",
+  "team": "Bahcesehir College Istanbul",
+  "team_id": "BAH",
   "valuation": null
  },
  {
@@ -17806,7 +17941,7 @@
   "id": "010776",
   "name": "O'QUINN, KYLE BRANDON",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -18218,8 +18353,8 @@
   "id": "011050",
   "name": "KOPRIVICA, BALSA",
   "position": "Center",
-  "team": "Bahcesehir College Istanbul",
-  "team_id": "BAH",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": {
    "date": "2026-07-29",
    "high": 608212,
@@ -18250,8 +18385,8 @@
   "id": "011052",
   "name": "MADAR, YAM",
   "position": "Guard",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "Maccabi Rapyd Tel Aviv",
+  "team_id": "TEL",
   "valuation": {
    "date": "2026-07-29",
    "high": 505402,
@@ -18266,8 +18401,8 @@
   "id": "011064",
   "name": "MANNION, NICCOLO",
   "position": "Guard",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
   "valuation": {
    "date": "2026-07-29",
    "high": 573177,
@@ -18327,8 +18462,8 @@
   "id": "011078",
   "name": "THOMPSON, DARIUS",
   "position": "Guard",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1497697,
@@ -18454,8 +18589,8 @@
   "id": "011157",
   "name": "MOTLEY, JOHNATHAN",
   "position": "Center",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
   "valuation": {
    "date": "2026-07-29",
    "high": 1661981,
@@ -18497,8 +18632,8 @@
   "id": "011165",
   "name": "KOLENDA, LUKASZ",
   "position": "Guard",
-  "team": "Slask Wroclaw",
-  "team_id": "WRO",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": null
  },
  {
@@ -18623,8 +18758,8 @@
   "id": "011192",
   "name": "SMITH, JALEEN",
   "position": "Guard",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
   "valuation": {
    "date": "2026-07-29",
    "high": 887606,
@@ -18687,8 +18822,8 @@
   "id": "011199",
   "name": "NEBO, JOSH",
   "position": "Center",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 2683231,
@@ -18727,9 +18862,9 @@
   "country": "Canada",
   "id": "011202",
   "name": "SHAYOK, MARIAL",
-  "position": "Guard",
-  "team": "Maccabi Rapyd Tel Aviv",
-  "team_id": "TEL",
+  "position": "Forward",
+  "team": "Buducnost VOLI Podgorica",
+  "team_id": "BUD",
   "valuation": null
  },
  {
@@ -18753,8 +18888,8 @@
   "id": "011205",
   "name": "HALL, DEVON",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1120289,
@@ -18777,7 +18912,7 @@
   "country": "Greece",
   "id": "011209",
   "name": "KALAITZAKIS, PANAGIOTIS",
-  "position": "Forward",
+  "position": "Guard",
   "team": "Panathinaikos AKTOR Athens",
   "team_id": "PAN",
   "valuation": {
@@ -18794,8 +18929,8 @@
   "id": "011212",
   "name": "OKOBO, ELIE",
   "position": "Guard",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Dubai Basketball",
+  "team_id": "DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 2210511,
@@ -18806,12 +18941,12 @@
   }
  },
  {
-  "country": "Cuba",
+  "country": "Spain",
   "id": "011214",
   "name": "RIVERO, JASIEL",
-  "position": "Center",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "position": "Forward",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
   "valuation": {
    "date": "2026-07-29",
    "high": 1037452,
@@ -18850,9 +18985,9 @@
   "country": "United States of America",
   "id": "011218",
   "name": "EVANS, KEENAN",
-  "position": "Guard",
-  "team": "Olympiacos Piraeus",
-  "team_id": "OLY",
+  "position": "Forward",
+  "team": "London Lions",
+  "team_id": "LLI",
   "valuation": {
    "date": "2026-07-29",
    "high": 1780000,
@@ -18892,7 +19027,7 @@
   "id": "011221",
   "name": "ANTETOKOUNMPO, KOSTAS",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -18960,8 +19095,8 @@
   "id": "011231",
   "name": "BLOSSOMGAME, JARON",
   "position": "Forward",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Dubai Basketball",
+  "team_id": "DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 1054850,
@@ -19037,7 +19172,7 @@
   "id": "011239",
   "name": "ENOCH, STEVEN",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -19340,8 +19475,8 @@
   "id": "011284",
   "name": "FARIED, KENNETH",
   "position": "Center",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
   "valuation": {
    "date": "2026-07-29",
    "high": 461354,
@@ -19526,11 +19661,20 @@
   "valuation": null
  },
  {
+  "country": "Lithuania",
+  "id": "011334",
+  "name": "SAKAITIS, RYTIS",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
   "country": "Turkiye",
   "id": "011357",
   "name": "YIGITOGLU, SAMET",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -19557,7 +19701,7 @@
   "id": "011379",
   "name": "KONAN, KEREM",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -19584,8 +19728,8 @@
   "id": "011396",
   "name": "CHOUGKAZ, NIKOS",
   "position": "Forward",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": {
    "date": "2026-07-29",
    "high": 420674,
@@ -19722,8 +19866,8 @@
   "id": "011579",
   "name": "PERRIN, ZACHARIE",
   "position": "Center",
-  "team": "Veolia Towers Hamburg",
-  "team_id": "HAM",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
   "valuation": {
    "date": "2026-07-29",
    "high": 2422647,
@@ -19806,6 +19950,15 @@
   "valuation": null
  },
  {
+  "country": "Lithuania",
+  "id": "011646",
+  "name": "CIVILIS, ROKAS",
+  "position": "Forward",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
   "country": "Russian Federation",
   "id": "011647",
   "name": "DEMIN, EGOR",
@@ -19824,12 +19977,12 @@
   "valuation": null
  },
  {
-  "country": "Argentina",
+  "country": "Italy",
   "id": "011664",
   "name": "MARETTO, OCTAVIO",
-  "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "position": "Guard",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
   "valuation": null
  },
  {
@@ -19858,12 +20011,21 @@
   }
  },
  {
+  "country": "Slovenia",
+  "id": "011688",
+  "name": "KROFLIC, URBAN",
+  "position": "Guard",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
+  "valuation": null
+ },
+ {
   "country": "Spain",
   "id": "011706",
   "name": "SAINT-SUPERY, MARIO",
   "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "team": "Valencia Basket",
+  "team_id": "PAM",
   "valuation": null
  },
  {
@@ -19948,8 +20110,8 @@
   "id": "011811",
   "name": "ATKINS, DARION",
   "position": "Center",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
   "valuation": null
  },
  {
@@ -19966,8 +20128,8 @@
   "id": "011816",
   "name": "AKELE, NICOLA",
   "position": "Forward",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
   "valuation": {
    "date": "2026-07-29",
    "high": 295915,
@@ -20015,9 +20177,9 @@
   "country": "United States of America",
   "id": "011826",
   "name": "GUY, KYLE",
-  "position": "Guard",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "position": "Forward",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -20052,8 +20214,8 @@
   "id": "011836",
   "name": "MIKE, ISIAHA",
   "position": "Forward",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": "Bahcesehir College Istanbul",
+  "team_id": "BAH",
   "valuation": {
    "date": "2026-07-29",
    "high": 1028273,
@@ -20068,8 +20230,8 @@
   "id": "011837",
   "name": "KOKILA, KEVIN",
   "position": "Center",
-  "team": "Cosea JL Bourg-en-Bresse",
-  "team_id": "BOU",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
   "valuation": {
    "date": "2026-07-29",
    "high": 902861,
@@ -20215,8 +20377,8 @@
   "id": "011924",
   "name": "ALLMAN, KYLE",
   "position": "Guard",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1178132,
@@ -20240,7 +20402,7 @@
   "id": "011926",
   "name": "KAMAGATE, ISMAEL",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -20340,7 +20502,7 @@
   "id": "011936",
   "name": "MATHEWS, JONAH",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -20365,8 +20527,8 @@
   "id": "011938",
   "name": "OBASOHAN, RETIN",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
-  "team_id": "MAN",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": {
    "date": "2026-07-29",
    "high": 645135,
@@ -20424,8 +20586,8 @@
   "id": "011943",
   "name": "TKACHENKO, IVAN",
   "position": "Forward",
-  "team": "Prometey Slobozhanske",
-  "team_id": "PMT",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
   "valuation": null
  },
  {
@@ -20542,10 +20704,10 @@
  {
   "country": "Canada",
   "id": "011965",
-  "name": "MITROU-LONG, NAZ",
+  "name": "MITROU LONG, NAZ",
   "position": "Guard",
-  "team": "Olympiacos Piraeus",
-  "team_id": "OLY",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -20605,8 +20767,8 @@
   "id": "011973",
   "name": "ALEXANDER, KYLE",
   "position": "Center",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": {
    "date": "2026-07-29",
    "high": 1972890,
@@ -20664,8 +20826,8 @@
   "id": "011980",
   "name": "SESTINA, NATHAN",
   "position": "Forward",
-  "team": null,
-  "team_id": "PAM;MIL",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
   "valuation": {
    "date": "2026-07-29",
    "high": 291524,
@@ -20680,8 +20842,8 @@
   "id": "011981",
   "name": "JONES, TYRIQUE",
   "position": "Center",
-  "team": null,
-  "team_id": "OLY;PAR",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
   "valuation": {
    "date": "2026-07-29",
    "high": 2966826,
@@ -20728,8 +20890,8 @@
   "id": "011987",
   "name": "EDWARDS, CARSEN",
   "position": "Guard",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": {
    "date": "2026-07-29",
    "high": 2269355,
@@ -20803,8 +20965,8 @@
   "id": "012003",
   "name": "COWAN JR, ANTHONY",
   "position": "Guard",
-  "team": "Wolves Twinsbet Vilnius",
-  "team_id": "WOL",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
   "valuation": null
  },
  {
@@ -20820,9 +20982,9 @@
   "country": "Greece",
   "id": "012005",
   "name": "KAKLAMANAKIS, DIMITRIOS",
-  "position": "Forward",
-  "team": "Promitheas Patras",
-  "team_id": "PAT",
+  "position": "Center",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -21051,8 +21213,8 @@
   "id": "012042",
   "name": "ROBINSON, DEVIN",
   "position": "Forward",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
   "valuation": null
  },
  {
@@ -21175,7 +21337,7 @@
   "id": "012077",
   "name": "PLUMMER, ALFONSO",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -21200,8 +21362,8 @@
   "id": "012080",
   "name": "LUWAWU-CABARROT, TIMOTHE",
   "position": "Forward",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "Real Madrid",
+  "team_id": "MAD",
   "valuation": {
    "date": "2026-07-29",
    "high": 1973872,
@@ -21267,9 +21429,9 @@
   "country": "Brazil",
   "id": "012096",
   "name": "CABOCLO, BRUNO",
-  "position": "Forward",
-  "team": null,
-  "team_id": "HTA;DUB",
+  "position": "Center",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
   "valuation": {
    "date": "2026-07-29",
    "high": 780390,
@@ -21371,6 +21533,15 @@
   "country": "Germany",
   "id": "012156",
   "name": "CWIK, JOEL",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "012158",
+  "name": "JERKIC, NIKO",
   "position": "Guard",
   "team": null,
   "team_id": null,
@@ -21530,7 +21701,7 @@
   "id": "012233",
   "name": "AKSU, YAGIZ",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -21549,6 +21720,15 @@
    "provenance": "model",
    "value_eur": 109699
   }
+ },
+ {
+  "country": "Congo",
+  "id": "012244",
+  "name": "ODZEBE, GIANNIS",
+  "position": "Forward",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
  },
  {
   "country": "United States of America",
@@ -21582,8 +21762,8 @@
   "id": "012268",
   "name": "ATAMNA, ADAM",
   "position": "Guard",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
   "valuation": {
    "date": "2026-07-29",
    "high": 131216,
@@ -21881,6 +22061,15 @@
   "valuation": null
  },
  {
+  "country": "Romania",
+  "id": "012461",
+  "name": "ILLES, LUCA-IONUT",
+  "position": "Guard",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
   "country": "Serbia",
   "id": "012463",
   "name": "DIMITRIJEVIC, ALEKSA",
@@ -21926,12 +22115,21 @@
   "valuation": null
  },
  {
+  "country": "Spain",
+  "id": "012501",
+  "name": "ENABULELE , MICHAEL",
+  "position": "Center",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
   "country": "United States of America",
   "id": "012515",
   "name": "TARPEY, TERRY",
   "position": "Guard",
-  "team": "AS Monaco",
-  "team_id": "MCO",
+  "team": "Paris Basketball",
+  "team_id": "PRS",
   "valuation": {
    "date": "2026-07-29",
    "high": 270297,
@@ -21955,8 +22153,8 @@
   "id": "012577",
   "name": "THURMAN, TRE'SHAWN",
   "position": "Forward",
-  "team": "Wolves Twinsbet Vilnius",
-  "team_id": "WOL",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
   "valuation": null
  },
  {
@@ -21981,9 +22179,9 @@
   "country": "United States of America",
   "id": "012580",
   "name": "CHRISTMAS, WILLIAM",
-  "position": "Forward",
-  "team": "Veolia Towers Hamburg",
-  "team_id": "HAM",
+  "position": "Guard",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
   "valuation": null
  },
  {
@@ -22000,8 +22198,8 @@
   "id": "012582",
   "name": "DURHAM, ALJAMI",
   "position": "Guard",
-  "team": "Veolia Towers Hamburg",
-  "team_id": "HAM",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -22034,8 +22232,8 @@
   "id": "012585",
   "name": "MORGAN, MATTHEW",
   "position": "Guard",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
    "high": 1871105,
@@ -22064,7 +22262,7 @@
   "valuation": null
  },
  {
-  "country": "Georgia",
+  "country": "Italy",
   "id": "012588",
   "name": "JANELIDZE, GIGA",
   "position": "Forward",
@@ -22136,8 +22334,8 @@
   "id": "012595",
   "name": "HUBB, PRENTISS",
   "position": "Guard",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
   "valuation": null
  },
  {
@@ -22154,8 +22352,8 @@
   "id": "012597",
   "name": "BALDWIN, KAMAR",
   "position": "Guard",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": null,
+  "team_id": "MUN;TEL",
   "valuation": {
    "date": "2026-07-29",
    "high": 900368,
@@ -22229,7 +22427,7 @@
   "id": "012603",
   "name": "FIGUEROA, LJ",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -22275,12 +22473,12 @@
   }
  },
  {
-  "country": "United States of America",
+  "country": "North Macedonia",
   "id": "012608",
   "name": "SHORTS, TJ",
   "position": "Guard",
-  "team": "Panathinaikos AKTOR Athens",
-  "team_id": "PAN",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
   "valuation": {
    "date": "2026-07-29",
    "high": 2803302,
@@ -22295,8 +22493,8 @@
   "id": "012609",
   "name": "MALCOLM, COLLIN",
   "position": "Forward",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": {
    "date": "2026-07-29",
    "high": 1187380,
@@ -22359,8 +22557,8 @@
   "id": "012613",
   "name": "JANTUNEN, MIKAEL",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": "Real Madrid",
+  "team_id": "MAD",
   "valuation": {
    "date": "2026-07-29",
    "high": 864446,
@@ -22375,7 +22573,7 @@
   "id": "012615",
   "name": "SANOGO, ISMAEL",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -22384,8 +22582,8 @@
   "id": "012616",
   "name": "FILLIOS, GEORGIOS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": null
  },
  {
@@ -22436,8 +22634,8 @@
   "id": "012621",
   "name": "JONES, BRYCE",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1616854,
@@ -22477,7 +22675,7 @@
   "id": "012624",
   "name": "OZBEK, ATA",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -22536,7 +22734,7 @@
   "id": "012638",
   "name": "KAZAMIAS, VASILLIS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -22568,7 +22766,7 @@
   "id": "012647",
   "name": "DELGADO, ANGEL",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -22671,9 +22869,9 @@
   "country": "France",
   "id": "012698",
   "name": "MOKOKA, ADAM",
-  "position": "Guard",
-  "team": "Cosea JL Bourg-en-Bresse",
-  "team_id": "BOU",
+  "position": "Forward",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
    "high": 1186890,
@@ -22696,9 +22894,9 @@
   "country": "United States of America",
   "id": "012700",
   "name": "STEWART, DJ",
-  "position": "Guard",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "position": "Forward",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
   "valuation": {
    "date": "2026-07-29",
    "high": 1175224,
@@ -22713,7 +22911,7 @@
   "id": "012702",
   "name": "DE SOUSA, SILVIO",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -22749,8 +22947,8 @@
   "id": "012707",
   "name": "CARR, MARCUS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
   "valuation": null
  },
  {
@@ -22758,7 +22956,7 @@
   "id": "012708",
   "name": "GALLINAT, ROBERTO",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -22792,8 +22990,8 @@
   "id": "012711",
   "name": "SIMONOVIC, MARKO",
   "position": "Center",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
   "valuation": {
    "date": "2026-07-29",
    "high": 787930,
@@ -22833,8 +23031,8 @@
   "id": "012714",
   "name": "CACOK, DEVONTAE",
   "position": "Center",
-  "team": "Virtus Bologna",
-  "team_id": "VIR",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
   "valuation": null
  },
  {
@@ -22851,7 +23049,7 @@
   "id": "012716",
   "name": "HARRELL, RONNIE",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -22867,7 +23065,7 @@
   "id": "012717",
   "name": "BLUMBERGS, ROBERTS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -22875,9 +23073,9 @@
   "country": "United States of America",
   "id": "012720",
   "name": "BROWN, STERLING",
-  "position": "Forward",
-  "team": "Partizan Mozzart Bet Belgrade",
-  "team_id": "PAR",
+  "position": "Guard",
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1514630,
@@ -22901,7 +23099,7 @@
   "id": "012722",
   "name": "SLAFTSAKIS, DIAMANTIS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -22910,7 +23108,7 @@
   "id": "012724",
   "name": "MESTOGLU, HAMZA",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -22928,17 +23126,17 @@
   "id": "012730",
   "name": "EGBUNU, JOHN",
   "position": "Center",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
   "valuation": null
  },
  {
   "country": "Senegal",
   "id": "012731",
   "name": "NDIAYE, MBAYE",
-  "position": "Center",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "position": "Forward",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
   "valuation": {
    "date": "2026-07-29",
    "high": 1461474,
@@ -23073,7 +23271,7 @@
   "id": "012748",
   "name": "COBAN, YIGIT",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -23315,7 +23513,7 @@
   "id": "012792",
   "name": "STARK, JONATHAN",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -23401,8 +23599,8 @@
   "id": "012801",
   "name": "SMART, JAVONTE",
   "position": "Guard",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
   "valuation": null
  },
  {
@@ -23410,6 +23608,15 @@
   "id": "012804",
   "name": "GIMENEZ, GILDAS",
   "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Serbia",
+  "id": "012806",
+  "name": "BJELIC, ANDREJ",
+  "position": "Guard",
   "team": null,
   "team_id": null,
   "valuation": null
@@ -23424,7 +23631,7 @@
   "valuation": null
  },
  {
-  "country": "Turkiye",
+  "country": "Canada",
   "id": "012812",
   "name": "USTUN, DERIN CAN",
   "position": "Guard",
@@ -23449,6 +23656,15 @@
   "valuation": null
  },
  {
+  "country": "Serbia",
+  "id": "012838",
+  "name": "SUSIC, ANDRIJA",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
   "country": "Germany",
   "id": "012840",
   "name": "SERMPEZIS, NIKOLAS",
@@ -23461,9 +23677,9 @@
   "country": "Senegal",
   "id": "012865",
   "name": "SANKARE, ASSANE",
-  "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "position": "Center",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": null
  },
  {
@@ -23498,8 +23714,8 @@
   "id": "012878",
   "name": "WRIGHT, MOSES",
   "position": "Center",
-  "team": "Zalgiris Kaunas",
-  "team_id": "ZAL",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
   "valuation": {
    "date": "2026-07-29",
    "high": 2644177,
@@ -23508,6 +23724,15 @@
    "provenance": "model",
    "value_eur": 2240828
   }
+ },
+ {
+  "country": "Mali",
+  "id": "012879",
+  "name": "KONE, ABDU",
+  "position": "Center",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
+  "valuation": null
  },
  {
   "country": "Lithuania",
@@ -23542,6 +23767,15 @@
    "provenance": "model",
    "value_eur": 478693
   }
+ },
+ {
+  "country": "Germany",
+  "id": "012916",
+  "name": "EDOKA, JAMIE",
+  "position": "Guard",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
  },
  {
   "country": "Italy",
@@ -23581,7 +23815,7 @@
   "country": "Serbia",
   "id": "012948",
   "name": "NEDELJKOVIC, ALEKSEJ",
-  "position": "Forward",
+  "position": "Guard",
   "team": null,
   "team_id": null,
   "valuation": null
@@ -23599,6 +23833,15 @@
   "country": "Serbia",
   "id": "012972",
   "name": "DZEPINA, NIKOLA",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "012975",
+  "name": "PREKEVICIUS, EMILIS",
   "position": "Forward",
   "team": null,
   "team_id": null,
@@ -23650,7 +23893,7 @@
   "id": "012992",
   "name": "LEFAS, PANAGIOTIS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -23750,7 +23993,7 @@
   "id": "013046",
   "name": "CHATZILAMPROU, CHRYSOSTOMOS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -23766,8 +24009,17 @@
   "id": "013049",
   "name": "POURLIDAS, VASSILIS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "013061",
+  "name": "SOLIMAN, NATHAN",
+  "position": "Forward",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
   "valuation": null
  },
  {
@@ -23834,14 +24086,32 @@
   "id": "013114",
   "name": "CATTAPAN, FEDERICO",
   "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
   "valuation": null
  },
  {
   "country": "France",
   "id": "013127",
   "name": "MOUNGALLA, ILIAN",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "013135",
+  "name": "PENDA, SWANN",
+  "position": "Forward",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "Greece",
+  "id": "013141",
+  "name": "BOURNELES, GEORGIOS",
   "position": "Guard",
   "team": null,
   "team_id": null,
@@ -23886,8 +24156,8 @@
   "id": "013248",
   "name": "BANKS, JAMES",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
   "valuation": null
  },
  {
@@ -23895,17 +24165,17 @@
   "id": "013249",
   "name": "NOLLEY, LANDERS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Slovakia",
   "id": "013250",
-  "name": "DeJULIUS, DAVID",
+  "name": "DEJULIUS, DAVID",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
-  "team_id": "ARI",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": null
  },
  {
@@ -23913,8 +24183,8 @@
   "id": "013251",
   "name": "WOODBURY, TREY",
   "position": "Guard",
-  "team": "U-BT Cluj-Napoca",
-  "team_id": "CLU",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
   "valuation": {
    "date": "2026-07-29",
    "high": 779073,
@@ -23929,7 +24199,7 @@
   "id": "013252",
   "name": "ROBERTS, JOSHUA",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -23938,7 +24208,7 @@
   "id": "013253",
   "name": "HODGE, D MOI",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -23947,7 +24217,7 @@
   "id": "013254",
   "name": "ADIGUZEL, EMIR",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -23963,7 +24233,7 @@
   "id": "013255",
   "name": "MARTIN, KELAN",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": null
  },
@@ -24015,8 +24285,8 @@
   "id": "013260",
   "name": "JONES, DEVANTE",
   "position": "Guard",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "London Lions",
+  "team_id": "LLI",
   "valuation": {
    "date": "2026-07-29",
    "high": 2316692,
@@ -24031,8 +24301,8 @@
   "id": "013261",
   "name": "LEMAR, BRYNTON",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
-  "team_id": "BES",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": {
    "date": "2026-07-29",
    "high": 748774,
@@ -24114,9 +24384,9 @@
   "country": "United States of America",
   "id": "013269",
   "name": "CALE, MYLES",
-  "position": "Guard",
-  "team": "FC Barcelona",
-  "team_id": "BAR",
+  "position": "Forward",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
   "valuation": {
    "date": "2026-07-29",
    "high": 409960,
@@ -24163,8 +24433,8 @@
   "id": "013272",
   "name": "LAMB, ANTHONY",
   "position": "Forward",
-  "team": "Hapoel Midtown Jerusalem",
-  "team_id": "JER",
+  "team": "Turk Telekom Ankara",
+  "team_id": "TTK",
   "valuation": {
    "date": "2026-07-29",
    "high": 1106149,
@@ -24197,8 +24467,8 @@
   "id": "013276",
   "name": "SMITH, JUSTIN",
   "position": "Center",
-  "team": "Hapoel Midtown Jerusalem",
-  "team_id": "JER",
+  "team": "Buducnost VOLI Podgorica",
+  "team_id": "BUD",
   "valuation": {
    "date": "2026-07-29",
    "high": 1037323,
@@ -24222,8 +24492,8 @@
   "id": "013278",
   "name": "WILEY, AUSTIN",
   "position": "Center",
-  "team": "Hapoel Midtown Jerusalem",
-  "team_id": "JER",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
   "valuation": {
    "date": "2026-07-29",
    "high": 1615541,
@@ -24306,7 +24576,7 @@
   "id": "013285",
   "name": "DOTSON, DEVON",
   "position": "Guard",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -24349,8 +24619,8 @@
   "id": "013289",
   "name": "SANTOS, MARCIO",
   "position": "Center",
-  "team": "Maccabi Rapyd Tel Aviv",
-  "team_id": "TEL",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
   "valuation": {
    "date": "2026-07-29",
    "high": 682742,
@@ -24462,8 +24732,8 @@
   "id": "013300",
   "name": "BESS, JAVON",
   "position": "Forward",
-  "team": "Turk Telekom Ankara",
-  "team_id": "TTK",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
   "valuation": null
  },
  {
@@ -24521,8 +24791,8 @@
   "id": "013305",
   "name": "WHEATLE, CARL",
   "position": "Forward",
-  "team": "Umana Reyer Venice",
-  "team_id": "VNC",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": {
    "date": "2026-07-29",
    "high": 778785,
@@ -24588,9 +24858,9 @@
   "country": "United States of America",
   "id": "013311",
   "name": "KENNEDY, KEONDRE",
-  "position": "Guard",
-  "team": "Veolia Towers Hamburg",
-  "team_id": "HAM",
+  "position": "Forward",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
   "valuation": null
  },
  {
@@ -24641,7 +24911,7 @@
   "id": "013355",
   "name": "CHATZIDAKIS, EMMANOUIL",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -24650,7 +24920,7 @@
   "id": "013356",
   "name": "GKIOUZELIS, GEORGIOS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -24666,7 +24936,7 @@
   "id": "013360",
   "name": "CLAY, DONOVAN LA'NELL",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -24709,7 +24979,7 @@
   "id": "013365",
   "name": "BROWN, VITTO",
   "position": "Center",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -24734,8 +25004,8 @@
   "id": "013367",
   "name": "FORREST, TRENT",
   "position": "Guard",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
    "high": 2675759,
@@ -24782,8 +25052,8 @@
   "id": "013370",
   "name": "WASHINGTON, DUANE",
   "position": "Guard",
-  "team": "Partizan Mozzart Bet Belgrade",
-  "team_id": "PAR",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
   "valuation": {
    "date": "2026-07-29",
    "high": 1418945,
@@ -24855,7 +25125,7 @@
   "id": "013375",
   "name": "ALKINS, RAWLE",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -24946,8 +25216,8 @@
   "id": "013383",
   "name": "GABRIEL, WENYEN",
   "position": "Center",
-  "team": "FC Bayern Munich",
-  "team_id": "MUN",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
    "high": 869917,
@@ -24962,8 +25232,8 @@
   "id": "013384",
   "name": "BROOKS, ARMONI",
   "position": "Guard",
-  "team": "Armani Olimpia Milan",
-  "team_id": "MIL",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
   "valuation": {
    "date": "2026-07-29",
    "high": 1377377,
@@ -25010,8 +25280,8 @@
   "id": "013389",
   "name": "LEE, SABEN",
   "position": "Guard",
-  "team": null,
-  "team_id": "OLY;IST",
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1236801,
@@ -25026,7 +25296,7 @@
   "id": "013393",
   "name": "LASZEWSKI, NATHAN JAMES",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -25035,7 +25305,7 @@
   "id": "013395",
   "name": "VISSARIOU, TILEMACHOS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -25085,8 +25355,8 @@
   "id": "013403",
   "name": "WALKER IV, LONNIE",
   "position": "Guard",
-  "team": "Maccabi Rapyd Tel Aviv",
-  "team_id": "TEL",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
    "high": 2269012,
@@ -25125,6 +25395,33 @@
  },
  {
   "country": "Turkiye",
+  "id": "013431",
+  "name": "KARUTASU, DARIUS",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Senegal",
+  "id": "013457",
+  "name": "MBENGUE, CODE",
+  "position": "Center",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
+  "valuation": null
+ },
+ {
+  "country": "Uruguay",
+  "id": "013461",
+  "name": "TABOADA, JOAQUIN",
+  "position": "Guard",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
   "id": "013468",
   "name": "KARA, YAVUZ",
   "position": "Forward",
@@ -25137,6 +25434,15 @@
   "id": "013473",
   "name": "AYDIN, ARDA",
   "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "013494",
+  "name": "CARNEVALE, FRANCESCO",
+  "position": "Guard",
   "team": null,
   "team_id": null,
   "valuation": null
@@ -25162,7 +25468,7 @@
   "id": "013498",
   "name": "FERNANDEZ, GERARD",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25178,7 +25484,7 @@
   "id": "013499",
   "name": "SANCHEZ, LUCAS",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25194,7 +25500,7 @@
   "id": "013500",
   "name": "COOPER, SHARIFE",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": null
  },
@@ -25212,8 +25518,8 @@
   "id": "013503",
   "name": "STOVE, JOHNATHAN",
   "position": "Guard",
-  "team": "Veolia Towers Hamburg",
-  "team_id": "HAM",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
   "valuation": null
  },
  {
@@ -25221,8 +25527,8 @@
   "id": "013504",
   "name": "ALLEYNE, NAHIEM",
   "position": "Guard",
-  "team": "Trefl Sopot",
-  "team_id": "TSO",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
   "valuation": null
  },
  {
@@ -25239,8 +25545,8 @@
   "id": "013506",
   "name": "BINGHAM, MARCUS",
   "position": "Center",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": null
  },
  {
@@ -25364,12 +25670,12 @@
   "valuation": null
  },
  {
-  "country": "Spain",
+  "country": "Latvia",
   "id": "013530",
   "name": "TALCIS, TOMAS",
-  "position": "Guard",
-  "team": null,
-  "team_id": null,
+  "position": "Forward",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
   "valuation": null
  },
  {
@@ -25377,6 +25683,24 @@
   "id": "013541",
   "name": "VOSSENBERG, CASPAR",
   "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "013545",
+  "name": "CRNJAC, IVAN",
+  "position": "Forward",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "013553",
+  "name": "KAYSER, FABIAN",
+  "position": "Forward",
   "team": null,
   "team_id": null,
   "valuation": null
@@ -25401,9 +25725,18 @@
   "country": "Germany",
   "id": "013579",
   "name": "FISCHER, KILIAN",
-  "position": "Forward",
+  "position": "Center",
   "team": null,
   "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "013621",
+  "name": "GRUNKIS, DOMINYKAS",
+  "position": "Guard",
+  "team": "London Lions",
+  "team_id": "LLI",
   "valuation": null
  },
  {
@@ -25436,8 +25769,8 @@
   "id": "013667",
   "name": "FERNANDO, BRUNO",
   "position": "Center",
-  "team": null,
-  "team_id": "PAR;MAD",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": {
    "date": "2026-07-29",
    "high": 1418955,
@@ -25461,7 +25794,7 @@
   "id": "013696",
   "name": "BANGO, JILSON",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -25500,7 +25833,7 @@
   "valuation": null
  },
  {
-  "country": "Senegal",
+  "country": "Italy",
   "id": "013756",
   "name": "NIANG, CHEICKH",
   "position": "Guard",
@@ -25543,12 +25876,21 @@
   "valuation": null
  },
  {
-  "country": "Nigeria",
+  "country": "Turkiye",
+  "id": "013788",
+  "name": "ALYANAK, ANIL",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
   "id": "013845",
   "name": "AKOBUNDU-EHIOGU, KAODIRICHI",
   "position": "Center",
-  "team": "Kids&Us Manresa ",
-  "team_id": "MAN",
+  "team": "Zalgiris Kaunas",
+  "team_id": "ZAL",
   "valuation": {
    "date": "2026-07-29",
    "high": 489805,
@@ -25563,7 +25905,7 @@
   "id": "013846",
   "name": "GASPA, MAX",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25579,7 +25921,7 @@
   "id": "013847",
   "name": "REYES, ALEX",
   "position": "Forward",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25595,7 +25937,7 @@
   "id": "013848",
   "name": "STEINBERGS, MARCIS",
   "position": "Forward",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25611,7 +25953,7 @@
   "id": "013849",
   "name": "GOLDEN, GRANT",
   "position": "Center",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25627,7 +25969,7 @@
   "id": "013850",
   "name": "IZAW-BOLAVIE, ARCHANGE",
   "position": "Center",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -25643,7 +25985,7 @@
   "id": "013853",
   "name": "KUS, CANBERK",
   "position": "Forward",
-  "team": "Besiktas Istanbul",
+  "team": "Besiktas Fuzul Istanbul",
   "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
@@ -25675,8 +26017,8 @@
   "id": "013855",
   "name": "GIBSON, UMOJA",
   "position": "Guard",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 2001903,
@@ -25771,8 +26113,8 @@
   "id": "013861",
   "name": "STEWARD, DJ",
   "position": "Guard",
-  "team": "Dolomiti Energia Trento",
-  "team_id": "TRN",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": {
    "date": "2026-07-29",
    "high": 1207495,
@@ -25787,8 +26129,8 @@
   "id": "013862",
   "name": "MEDINA BOUZA, JOSE",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
   "valuation": null
  },
  {
@@ -25869,8 +26211,8 @@
   "id": "013883",
   "name": "PACEVICIUS, MARTYNAS",
   "position": "Center",
-  "team": "Neptunas Klaipeda",
-  "team_id": "KLA",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
   "valuation": {
    "date": "2026-07-29",
    "high": 571545,
@@ -25933,8 +26275,8 @@
   "id": "013890",
   "name": "DAVIS JR., COREY",
   "position": "Guard",
-  "team": "NINERS Chemnitz",
-  "team_id": "NIN",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1247164,
@@ -26044,9 +26386,9 @@
   "country": "Germany",
   "id": "013897",
   "name": "BEDIME, ROMAN",
-  "position": "Forward",
-  "team": "NINERS Chemnitz",
-  "team_id": "NIN",
+  "position": "Center",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
   "valuation": {
    "date": "2026-07-29",
    "high": 303215,
@@ -26093,8 +26435,8 @@
   "id": "013900",
   "name": "GACH, BOTH",
   "position": "Forward",
-  "team": "Cosea JL Bourg-en-Bresse",
-  "team_id": "BOU",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
   "valuation": {
    "date": "2026-07-29",
    "high": 1481539,
@@ -26201,7 +26543,7 @@
   }
  },
  {
-  "country": "United States of America",
+  "country": "Turkiye",
   "id": "013908",
   "name": "FLYNN, MALACHI",
   "position": "Guard",
@@ -26268,9 +26610,9 @@
   "country": "United States of America",
   "id": "013912",
   "name": "WAHL, TYLER",
-  "position": "Center",
-  "team": "Panionios Cosmorama Travel Athens",
-  "team_id": "NIO",
+  "position": "Forward",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
   "valuation": {
    "date": "2026-07-29",
    "high": 511828,
@@ -26348,9 +26690,9 @@
   "country": "Germany",
   "id": "013917",
   "name": "SENGFELDER, CHRISTIAN",
-  "position": "Center",
-  "team": "ratiopharm ulm",
-  "team_id": "ULM",
+  "position": "Forward",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
   "valuation": {
    "date": "2026-07-29",
    "high": 799551,
@@ -26396,9 +26738,9 @@
   "country": "Canada",
   "id": "013920",
   "name": "KIRKWOOD, NOAH",
-  "position": "Guard",
-  "team": "Slask Wroclaw",
-  "team_id": "WRO",
+  "position": "Forward",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
   "valuation": {
    "date": "2026-07-29",
    "high": 1402865,
@@ -26469,7 +26811,7 @@
   "country": "United States of America",
   "id": "013925",
   "name": "COLEMAN -JONES, JARED",
-  "position": "Forward",
+  "position": "Center",
   "team": "Slask Wroclaw",
   "team_id": "WRO",
   "valuation": {
@@ -26486,8 +26828,8 @@
   "id": "013926",
   "name": "MOLINAR, IVERSON",
   "position": "Guard",
-  "team": "U-BT Cluj-Napoca",
-  "team_id": "CLU",
+  "team": "Buducnost VOLI Podgorica",
+  "team_id": "BUD",
   "valuation": {
    "date": "2026-07-29",
    "high": 1137757,
@@ -26534,8 +26876,8 @@
   "id": "013929",
   "name": "COLE, RJ",
   "position": "Guard",
-  "team": "Umana Reyer Venice",
-  "team_id": "VNC",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
   "valuation": {
    "date": "2026-07-29",
    "high": 1343535,
@@ -26564,10 +26906,10 @@
  {
   "country": "United States of America",
   "id": "013931",
-  "name": "STEWART, CARLOS",
+  "name": "STEWART JR, CARLOS",
   "position": "Guard",
-  "team": "Veolia Towers Hamburg",
-  "team_id": "HAM",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
   "valuation": {
    "date": "2026-07-29",
    "high": 358080,
@@ -26648,8 +26990,8 @@
   "id": "013943",
   "name": "RUSSELL, DARON",
   "position": "Guard",
-  "team": "U-BT Cluj-Napoca",
-  "team_id": "CLU",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": {
    "date": "2026-07-29",
    "high": 2644101,
@@ -26664,7 +27006,7 @@
   "id": "013957",
   "name": "FORBES, BRYN",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -26680,7 +27022,7 @@
   "id": "013958",
   "name": "POULIANITIS, STYLIANOS",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -26694,9 +27036,9 @@
  {
   "country": "Greece",
   "id": "013959",
-  "name": "LONG, ELIJAH - MITROU",
+  "name": "MITROU - LONG, ELIJAH",
   "position": "Guard",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -26753,8 +27095,8 @@
   "id": "013973",
   "name": "KENNEDY, THOMAS",
   "position": "Center",
-  "team": "Cedevita Olimpija Ljubljana",
-  "team_id": "LJU",
+  "team": "London Lions",
+  "team_id": "LLI",
   "valuation": {
    "date": "2026-07-29",
    "high": 1058508,
@@ -26817,8 +27159,8 @@
   "id": "014007",
   "name": "MILTON, SHAKE",
   "position": "Guard",
-  "team": "Partizan Mozzart Bet Belgrade",
-  "team_id": "PAR",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
   "valuation": {
    "date": "2026-07-29",
    "high": 719145,
@@ -26833,8 +27175,8 @@
   "id": "014008",
   "name": "ROBINSON, JUSTIN",
   "position": "Guard",
-  "team": "Paris Basketball",
-  "team_id": "PRS",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 2974541,
@@ -26849,8 +27191,8 @@
   "id": "014009",
   "name": "STEVENS, LAMAR",
   "position": "Forward",
-  "team": "Paris Basketball",
-  "team_id": "PRS",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1119535,
@@ -26913,8 +27255,8 @@
   "id": "014013",
   "name": "WATSON, GLYNN",
   "position": "Guard",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
   "valuation": {
    "date": "2026-07-29",
    "high": 2392355,
@@ -26945,8 +27287,8 @@
   "id": "014015",
   "name": "BACOT JR., ARMANDO",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": "Maccabi Rapyd Tel Aviv",
+  "team_id": "TEL",
   "valuation": {
    "date": "2026-07-29",
    "high": 132301,
@@ -26961,7 +27303,7 @@
   "id": "014016",
   "name": "BOSTON JR., BRANDON",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -26977,7 +27319,7 @@
   "id": "014017",
   "name": "NASPLER, GUILLEM",
   "position": "Forward",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -27059,8 +27401,8 @@
   "id": "014027",
   "name": "DIAKITE, MAMADI",
   "position": "Center",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "Dubai Basketball",
+  "team_id": "DUB",
   "valuation": {
    "date": "2026-07-29",
    "high": 1926302,
@@ -27087,7 +27429,7 @@
   }
  },
  {
-  "country": "Nigeria",
+  "country": "Serbia",
   "id": "014029",
   "name": "IZUNDU, EBUKA",
   "position": "Center",
@@ -27207,7 +27549,7 @@
   "id": "014038",
   "name": "FORRESTER, JAKOB DWIGHT",
   "position": "Center",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -27272,9 +27614,9 @@
   "country": "United States of America",
   "id": "014088",
   "name": "SELJAAS, ZACHARY",
-  "position": "Center",
-  "team": "LDLC ASVEL Villeurbanne",
-  "team_id": "ASV",
+  "position": "Forward",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": {
    "date": "2026-07-29",
    "high": 801982,
@@ -27337,8 +27679,8 @@
   "id": "014097",
   "name": "REYNOLDS JR, SHAVAR",
   "position": "Guard",
-  "team": "London Lions",
-  "team_id": "LLI",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
   "valuation": {
    "date": "2026-07-29",
    "high": 1409494,
@@ -27385,8 +27727,8 @@
   "id": "014100",
   "name": "MIKESELL, RYAN",
   "position": "Forward",
-  "team": "London Lions",
-  "team_id": "LLI",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
   "valuation": {
    "date": "2026-07-29",
    "high": 209098,
@@ -27545,7 +27887,7 @@
   }
  },
  {
-  "country": "United States of America",
+  "country": "North Macedonia",
   "id": "014115",
   "name": "MOORE, OMARI",
   "position": "Guard",
@@ -27654,8 +27996,8 @@
   "id": "014123",
   "name": "DOWTIN JR, JEFFREY",
   "position": "Guard",
-  "team": "Maccabi Rapyd Tel Aviv",
-  "team_id": "TEL",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
   "valuation": {
    "date": "2026-07-29",
    "high": 930747,
@@ -27670,7 +28012,7 @@
   "id": "014124",
   "name": "HORTON TUCKER, TALEN",
   "position": "Guard",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
@@ -27768,8 +28110,8 @@
   "id": "014134",
   "name": "NORRIS, MILES",
   "position": "Forward",
-  "team": "FC Barcelona",
-  "team_id": "BAR",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
   "valuation": {
    "date": "2026-07-29",
    "high": 481299,
@@ -27834,7 +28176,7 @@
   "id": "014151",
   "name": "MERKVILADZE, ALEKSANDRE",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",
@@ -27978,8 +28320,8 @@
   "id": "014168",
   "name": "KEY, BRAXTON",
   "position": "Forward",
-  "team": "Valencia Basket",
-  "team_id": "PAM",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
   "valuation": {
    "date": "2026-07-29",
    "high": 833693,
@@ -28074,8 +28416,8 @@
   "id": "014177",
   "name": "RYAN, MATT",
   "position": "Forward",
-  "team": "Dubai Basketball",
-  "team_id": "DUB",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
   "valuation": {
    "date": "2026-07-29",
    "high": 525162,
@@ -28154,8 +28496,8 @@
   "id": "014185",
   "name": "CEASER, NIGHAEL",
   "position": "Center",
-  "team": "U-BT Cluj-Napoca",
-  "team_id": "CLU",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
   "valuation": {
    "date": "2026-07-29",
    "high": 730040,
@@ -28207,12 +28549,12 @@
   "valuation": null
  },
  {
-  "country": "United States of America",
+  "country": "Bahamas",
   "id": "014206",
   "name": "MOBLEY, ISAIAH",
   "position": "Forward",
-  "team": "Hapoel Midtown Jerusalem",
-  "team_id": "JER",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
    "high": 404135,
@@ -28227,8 +28569,8 @@
   "id": "014207",
   "name": "OMORUYI, EUGENE",
   "position": "Center",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
   "valuation": {
    "date": "2026-07-29",
    "high": 2223806,
@@ -28243,7 +28585,7 @@
   "id": "014208",
   "name": "BROOKS, ELI",
   "position": "Guard",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -28300,8 +28642,8 @@
   "id": "014213",
   "name": "PAYNE, CAMERON",
   "position": "Guard",
-  "team": "Partizan Mozzart Bet Belgrade",
-  "team_id": "PAR",
+  "team": "Anadolu Efes Istanbul",
+  "team_id": "IST",
   "valuation": {
    "date": "2026-07-29",
    "high": 1344790,
@@ -28357,8 +28699,8 @@
   "id": "014220",
   "name": "SILVA, CHRIS",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
-  "team_id": "ULK",
+  "team": null,
+  "team_id": "ULK;PAR",
   "valuation": {
    "date": "2026-07-29",
    "high": 707913,
@@ -28439,8 +28781,8 @@
   "id": "014228",
   "name": "BARRA, ANTONIO",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
   "valuation": null
  },
  {
@@ -28464,7 +28806,7 @@
   "id": "014230",
   "name": "PAULICAP, PAULY",
   "position": "Center",
-  "team": "Kids&Us Manresa ",
+  "team": "Kids&Us Manresa",
   "team_id": "MAN",
   "valuation": {
    "date": "2026-07-29",
@@ -28474,6 +28816,33 @@
    "provenance": "model",
    "value_eur": 347117
   }
+ },
+ {
+  "country": "Spain",
+  "id": "014237",
+  "name": "MUNCUNILL, ALEX",
+  "position": "Guard",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "Mali",
+  "id": "014244",
+  "name": "DOLO, SEYDOU",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014277",
+  "name": "BASSOUMBA, YOHAN",
+  "position": "Forward",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
  },
  {
   "country": "Canada",
@@ -28501,12 +28870,48 @@
   "valuation": null
  },
  {
+  "country": "Lithuania",
+  "id": "014362",
+  "name": "ZYMANTAS, AIRONAS",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "014379",
+  "name": "ROBINSON, RHYS",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014380",
+  "name": "KUTLUAY, OMER",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "014384",
+  "name": "MERA, PABLO",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
   "country": "United Kingdom",
   "id": "014391",
   "name": "ZIBUDA, EMILIS",
   "position": "Forward",
-  "team": null,
-  "team_id": null,
+  "team": "London Lions",
+  "team_id": "LLI",
   "valuation": null
  },
  {
@@ -28514,8 +28919,8 @@
   "id": "014416",
   "name": "EDWARDS, KESSLER",
   "position": "Forward",
-  "team": "Hapoel IBI Tel Aviv",
-  "team_id": "HTA",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
   "valuation": {
    "date": "2026-07-29",
    "high": 592488,
@@ -28526,10 +28931,2350 @@
   }
  },
  {
+  "country": "Slovenia",
+  "id": "014422",
+  "name": "SIFTAR, JAKOB",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "014423",
+  "name": "POZA, NIL",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "014434",
+  "name": "JAHOVICS, MARKUSS",
+  "position": "Guard",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
+  "valuation": null
+ },
+ {
+  "country": "Gambia",
+  "id": "014436",
+  "name": "BAYO, MANSOUR",
+  "position": "Forward",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
+  "valuation": null
+ },
+ {
+  "country": "Brazil",
+  "id": "014506",
+  "name": "ALVES DE SOUZA, THIERRY HENRY",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "014515",
+  "name": "FASOLO, FEDERICO",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014597",
+  "name": "SANZ, LORENZ",
+  "position": "Guard",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014604",
+  "name": "BRIANT, BESIR",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Senegal",
+  "id": "014635",
+  "name": "SARR, SERIGNE",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
   "country": "Latvia",
   "id": "014666",
   "name": "FEIERBERGS, KRISTIANS",
   "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014728",
+  "name": "BALDWIN, PATRICK",
+  "position": "Forward",
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014731",
+  "name": "MINTZ, DAVION",
+  "position": "Guard",
+  "team": "Dubai Basketball",
+  "team_id": "DUB",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014732",
+  "name": "BEAUCHAMP, MARJON",
+  "position": "Forward",
+  "team": "FC Bayern Munich",
+  "team_id": "MUN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014733",
+  "name": "JUZANG, JOHNNY",
+  "position": "Forward",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014734",
+  "name": "LAWSON, A.J.",
+  "position": "Forward",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
+  "valuation": null
+ },
+ {
+  "country": "Dominican Republic",
+  "id": "014735",
+  "name": "DUARTE, CHRIS",
+  "position": "Forward",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014736",
+  "name": "BAUGH, DAMION",
+  "position": "Guard",
+  "team": "Kosner Baskonia Vitoria-Gasteiz",
+  "team_id": "BAS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014737",
+  "name": "MOORE, WENDELL",
+  "position": "Guard",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
+  "valuation": null
+ },
+ {
+  "country": "Sweden",
+  "id": "014738",
+  "name": "KLINTMAN, BO",
+  "position": "Forward",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
+  "valuation": null
+ },
+ {
+  "country": "Senegal",
+  "id": "014739",
+  "name": "GUEYE, MOUHAMADOU",
+  "position": "Forward",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "014740",
+  "name": "CORBALAN, GONZALO",
+  "position": "Forward",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "014741",
+  "name": "CARDENAS, ALVARO",
+  "position": "Guard",
+  "team": "Valencia Basket",
+  "team_id": "PAM",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014742",
+  "name": "THOMPSON, ETHAN",
+  "position": "Forward",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014782",
+  "name": "BURNELL, JASON",
+  "position": "Forward",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014783",
+  "name": "MATHEWS, GARRISON",
+  "position": "Guard",
+  "team": "Armani Olimpia Milan",
+  "team_id": "MIL",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014785",
+  "name": "JEFFRIES, DAQUAN",
+  "position": "Forward",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014786",
+  "name": "NOWELL, JAYLEN",
+  "position": "Guard",
+  "team": "Besiktas Fuzul Istanbul",
+  "team_id": "BES",
+  "valuation": null
+ },
+ {
+  "country": "Brazil",
+  "id": "014801",
+  "name": "PEREIRA, MAOZINHA",
+  "position": "Forward",
+  "team": "Paris Basketball",
+  "team_id": "PRS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014802",
+  "name": "BELLO, RASHEED",
+  "position": "Guard",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014835",
+  "name": "RICE, SIR'JABARI",
+  "position": "Guard",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
+  "valuation": null
+ },
+ {
+  "country": "Canada",
+  "id": "014836",
+  "name": "BOAKYE, ENOCH",
+  "position": "Center",
+  "team": "Umana Reyer Venice",
+  "team_id": "VNC",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014838",
+  "name": "LIVINGSTON II, OTIS",
+  "position": "Guard",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "Romania",
+  "id": "014839",
+  "name": "BERNAT, THOMAS",
+  "position": "Guard",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "Serbia",
+  "id": "014840",
+  "name": "BESLAC, DUSAN",
+  "position": "Forward",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014841",
+  "name": "MC CREARY, JALYN",
+  "position": "Forward",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "Romania",
+  "id": "014842",
+  "name": "CAMPEAN, ALEXANDRU",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014843",
+  "name": "BISHOP, CHRISTIAN",
+  "position": "Center",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014844",
+  "name": "HILL, MALCOLM",
+  "position": "Guard",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "Romania",
+  "id": "014845",
+  "name": "NICOLESCU, BOBE",
+  "position": "Forward",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "Montenegro",
+  "id": "014847",
+  "name": "HADZIBEGOVIC, EMIR",
+  "position": "Forward",
+  "team": "Buducnost VOLI Podgorica",
+  "team_id": "BUD",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014848",
+  "name": "MURRAY, BRANDON",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014849",
+  "name": "GAINEY, JORDAN",
+  "position": "Guard",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014850",
+  "name": "JOHNSON, JAYCE",
+  "position": "Center",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014853",
+  "name": "BROWN II, DARIUS",
+  "position": "Guard",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014854",
+  "name": "BROWN JR, CHARLIE",
+  "position": "Forward",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014855",
+  "name": "OLIVARI, QUINCY",
+  "position": "Guard",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "014856",
+  "name": "FLAUTO, COSIMO",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014857",
+  "name": "BIGELOW, ISAIAH",
+  "position": "Forward",
+  "team": "Dolomiti Energia Trento",
+  "team_id": "TRN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014858",
+  "name": "ALLEN, TIMMY",
+  "position": "Forward",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014859",
+  "name": "NOTAE, JD",
+  "position": "Guard",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014860",
+  "name": "BEAUFORT, LUCAS",
+  "position": "Guard",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "Nigeria",
+  "id": "014861",
+  "name": "AGBO, CHIBUZO",
+  "position": "Forward",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "South Africa",
+  "id": "014862",
+  "name": "ONGENDA, NICK",
+  "position": "Center",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "Senegal",
+  "id": "014863",
+  "name": "TJ , BAMBA",
+  "position": "Forward",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
+  "valuation": null
+ },
+ {
+  "country": "Azerbaijan",
+  "id": "014864",
+  "name": "VAN BECK , WESLEY",
+  "position": "Forward",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014866",
+  "name": "GRASSHOFF, BASTIEN",
+  "position": "Guard",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "Jamaica",
+  "id": "014867",
+  "name": "KING, JORDAN",
+  "position": "Guard",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014869",
+  "name": "COGNET, AFENY",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014871",
+  "name": "DELAUNAY, LEOPOLD",
+  "position": "Guard",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014872",
+  "name": "DOUMBIA NIANG, UGO",
+  "position": "Guard",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014873",
+  "name": "WOOD, MOSES",
+  "position": "Forward",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "Israel",
+  "id": "014874",
+  "name": "BURG, ETHAN",
+  "position": "Guard",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014875",
+  "name": "THOMAS, TASHAWN",
+  "position": "Center",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014876",
+  "name": "DIABY-CISSE, MADIBA",
+  "position": "Forward",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014877",
+  "name": "BERACOU, TYLER",
+  "position": "Center",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014878",
+  "name": "DUFEAL, LUCAS",
+  "position": "Forward",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "Switzerland",
+  "id": "014880",
+  "name": "SCHUMACHER, ALEXANDER",
+  "position": "Guard",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "014881",
+  "name": "SIMONIS, ZYGIMANTAS",
+  "position": "Forward",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
+  "valuation": null
+ },
+ {
+  "country": "Serbia",
+  "id": "014882",
+  "name": "ILIC, VELJKO",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Serbia",
+  "id": "014883",
+  "name": "ILIC, MILOS",
+  "position": "Forward",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "014884",
+  "name": "NEMEIKSA, GYTIS",
+  "position": "Forward",
+  "team": "Lietkabelis Panevezys",
+  "team_id": "LKB",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014885",
+  "name": "GRAY, RAIQUAN",
+  "position": "Forward",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014886",
+  "name": "TYREE, BREEIN",
+  "position": "Guard",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014887",
+  "name": "HUDGINS, TREVOR",
+  "position": "Guard",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014888",
+  "name": "FLOWERS, TRENTYN",
+  "position": "Forward",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014889",
+  "name": "STEVENSON, ERIK",
+  "position": "Guard",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014890",
+  "name": "AYAYI, GERALD",
+  "position": "Guard",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014891",
+  "name": "IUZZOLINO, MICHAEL",
+  "position": "Guard",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014892",
+  "name": "CROCKETT JR, TJ",
+  "position": "Guard",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014893",
+  "name": "COPELAND, ZACH",
+  "position": "Guard",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014894",
+  "name": "OWENS, ISAYAH",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "014895",
+  "name": "HARTWICH, PHILIPP",
+  "position": "Center",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "014896",
+  "name": "LOLL, BRUNO",
+  "position": "Center",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "014897",
+  "name": "TILSEN, MATTHES",
+  "position": "Forward",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014898",
+  "name": "WITHERS, TODD",
+  "position": "Forward",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "Estonia",
+  "id": "014899",
+  "name": "KONONTSUK, ARTUR",
+  "position": "Forward",
+  "team": "Rostock Seawolves",
+  "team_id": "RTK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014900",
+  "name": "GORHAM, JUSTIN",
+  "position": "Forward",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "014901",
+  "name": "DI MEO, EDOARDO",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014902",
+  "name": "MADDOX JR, DANTE",
+  "position": "Guard",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014903",
+  "name": "LOFTON JR, KENNY",
+  "position": "Forward",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014904",
+  "name": "RODDY, DAVID",
+  "position": "Forward",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "014906",
+  "name": "SARAKAUSKAS, SIMAS",
+  "position": "Guard",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
+  "valuation": null
+ },
+ {
+  "country": "Iceland",
+  "id": "014907",
+  "name": "FRIDRIKSSON, ELVAR",
+  "position": "Guard",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014908",
+  "name": "SOMERVILLE, RAYMOND",
+  "position": "Center",
+  "team": "Neptunas Klaipeda",
+  "team_id": "KLA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014910",
+  "name": "ROBINSON - EARL, JEREMIAH",
+  "position": "Forward",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014911",
+  "name": "LIDDELL, E.J",
+  "position": "Forward",
+  "team": "Aris Thessaloniki",
+  "team_id": "ARI",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014915",
+  "name": "WATSON, IBI",
+  "position": "Guard",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "014916",
+  "name": "SCHMIDT, DEVIN",
+  "position": "Guard",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014917",
+  "name": "SIMS, JAYLEN",
+  "position": "Guard",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014918",
+  "name": "FISCHER, LUCAS",
+  "position": "Guard",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
+  "country": "Canada",
+  "id": "014919",
+  "name": "SHITTU, SIMISOLA",
+  "position": "Center",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014920",
+  "name": "JORDAN JR, KEITH",
+  "position": "Guard",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "Antigua and Barbuda",
+  "id": "014921",
+  "name": "SAMUEL, TYRESE",
+  "position": "Forward",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014922",
+  "name": "WALKER, TYSON",
+  "position": "Guard",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014923",
+  "name": "GAUDOUX, LIONEL",
+  "position": "Center",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014924",
+  "name": "SHEDRICK, KADIN",
+  "position": "Center",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "014925",
+  "name": "ROBINEAU, HUGO",
+  "position": "Guard",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014928",
+  "name": "FLEMING JR, PHLANDROUS",
+  "position": "Guard",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "Canada",
+  "id": "014929",
+  "name": "SMITH, STEFAN",
+  "position": "Guard",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014930",
+  "name": "KING, URALD",
+  "position": "Forward",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014931",
+  "name": "WILLIAMS, COBE",
+  "position": "Guard",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014932",
+  "name": "BURNHAM, BEN",
+  "position": "Forward",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "014933",
+  "name": "VON SECKENDORFF, JANNIS",
+  "position": "Forward",
+  "team": "NINERS Chemnitz",
+  "team_id": "NIN",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014938",
+  "name": "GONUL, BERKAY",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014939",
+  "name": "CORUMLULAR, KEREM",
+  "position": "Guard",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014940",
+  "name": "CARTER II, TERRELL",
+  "position": "Center",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014941",
+  "name": "KABACA, SADIK",
+  "position": "Forward",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014942",
+  "name": "MCNEACE, JAMUNI",
+  "position": "Center",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014943",
+  "name": "POSTEL, EFE",
+  "position": "Guard",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "014944",
+  "name": "SERBEST, EMIRHAN",
+  "position": "Center",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "014945",
+  "name": "BROWN, GABRIEL",
+  "position": "Forward",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015010",
+  "name": "HOLIDAY, AARON",
+  "position": "Guard",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015011",
+  "name": "ALIBEGOVIC, MIRZA",
+  "position": "Guard",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015012",
+  "name": "VERONESI, GIOVANNI",
+  "position": "Forward",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015013",
+  "name": "MOON, XAVIER",
+  "position": "Guard",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015023",
+  "name": "WATSON JR, PAUL",
+  "position": "Forward",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015029",
+  "name": "FRAZIER, TRENT",
+  "position": "Guard",
+  "team": "Virtus Bologna",
+  "team_id": "VIR",
+  "valuation": null
+ },
+ {
+  "country": "Australia",
+  "id": "015031",
+  "name": "OKWERA, DAVID",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015032",
+  "name": "EDGE, DARNELL",
+  "position": "Guard",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015033",
+  "name": "STOIMENOV, ALEKSANDAR",
+  "position": "Guard",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Australia",
+  "id": "015034",
+  "name": "DUCAS, ALEX",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015035",
+  "name": "MCCOY, JAVANTE",
+  "position": "Guard",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Cameroon",
+  "id": "015036",
+  "name": "CHOMCHE, ULRICH",
+  "position": "Center",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015037",
+  "name": "TOSHKOV, KONSTANTIN",
+  "position": "Guard",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015038",
+  "name": "DIMITROV, DIMITAR",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015039",
+  "name": "ALIPIEV, IVAN",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015040",
+  "name": "SPIROV, IVAN",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015041",
+  "name": "HICKEY, ANTHONY",
+  "position": "Guard",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015042",
+  "name": "PARSONS, MALIK",
+  "position": "Guard",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
+  "valuation": null
+ },
+ {
+  "country": "Poland",
+  "id": "015043",
+  "name": "WRZESZCZ, ANTHONY",
+  "position": "Guard",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
+  "valuation": null
+ },
+ {
+  "country": "Poland",
+  "id": "015044",
+  "name": "DUNIN-WASOWICZ, LEON",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015045",
+  "name": "BOCK, ANTON",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "id": "015046",
+  "name": "KLJESTAN, MILJAN",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015047",
+  "name": "PIPES JR, SHAWN",
+  "position": "Guard",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "id": "015048",
+  "name": "MANDZUKIC, ADIN",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "id": "015049",
+  "name": "TALIC, DARKO",
+  "position": "Guard",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "id": "015050",
+  "name": "LIVADIC, DAUT",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "id": "015051",
+  "name": "ISLAMOVIC, ALIJA",
+  "position": "Center",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015052",
+  "name": "HAWKINS, RYAN",
+  "position": "Forward",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015056",
+  "name": "FAGGIAN, LEONARDO",
+  "position": "Forward",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
+  "valuation": null
+ },
+ {
+  "country": "Australia",
+  "id": "015057",
+  "name": "WHITE, JACK",
+  "position": "Forward",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015058",
+  "name": "RAMSEY, JAHMI'US",
+  "position": "Guard",
+  "team": "Napoli Basketball",
+  "team_id": "NAP",
+  "valuation": null
+ },
+ {
+  "country": "Switzerland",
+  "id": "015059",
+  "name": "FOFANA, SELIM",
+  "position": "Guard",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015060",
+  "name": "HENDERSON JR, CEDRIC",
+  "position": "Guard",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "015061",
+  "name": "ROMANCENKO, DOVYDAS",
+  "position": "Forward",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015062",
+  "name": "MCKNIGHT, DAYVION",
+  "position": "Guard",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015063",
+  "name": "REID, EFTON",
+  "position": "Center",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015064",
+  "name": "CAFFEY, MICHAEL",
+  "position": "Guard",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015065",
+  "name": "PERKINS, TONY",
+  "position": "Guard",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "015066",
+  "name": "SKUJA, TOMS",
+  "position": "Guard",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "015067",
+  "name": "KAMPUSS, GUSTAVS",
+  "position": "Guard",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "015068",
+  "name": "KIKUSTS, KRISTERS",
+  "position": "Forward",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015085",
+  "name": "WALLACE, KEATON",
+  "position": "Guard",
+  "team": "Maccabi Rapyd Tel Aviv",
+  "team_id": "TEL",
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "015094",
+  "name": "SULCS, ROLANDS",
+  "position": "Guard",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "Jamaica",
+  "id": "015095",
+  "name": "AUDIGE, CHASE",
+  "position": "Guard",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "015096",
+  "name": "LOBACO, RAUL",
+  "position": "Guard",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015097",
+  "name": "HARDING, JERRICK",
+  "position": "Guard",
+  "team": "Turk Telekom Ankara",
+  "team_id": "TTK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015098",
+  "name": "SWOPE, ISAIAH",
+  "position": "Guard",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015099",
+  "name": "THOMPSON, RACE",
+  "position": "Center",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
+ },
+ {
+  "country": "Czech Republic",
+  "id": "015100",
+  "name": "SMAZAK, LUKAS",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015101",
+  "name": "NIKOLIC, DUSAN",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Ukraine",
+  "id": "015102",
+  "name": "SHULGA, MAKSYM",
+  "position": "Forward",
+  "team": "Real Madrid",
+  "team_id": "MAD",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015103",
+  "name": "JONES, DAMIAN",
+  "position": "Center",
+  "team": "Real Madrid",
+  "team_id": "MAD",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015105",
+  "name": "JOHNSON, ISAAC",
+  "position": "Center",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015106",
+  "name": "DOMASK, MARCUS",
+  "position": "Guard",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015107",
+  "name": "GHOLSTON, DEANDRE",
+  "position": "Guard",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "Denmark",
+  "id": "015108",
+  "name": "ERICHSEN, GUSTAV DREJER",
+  "position": "Forward",
+  "team": "Kids&Us Manresa",
+  "team_id": "MAN",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015109",
+  "name": "KNAUF, JACOB",
+  "position": "Center",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015110",
+  "name": "ARCIDIACONO, RYAN",
+  "position": "Guard",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015111",
+  "name": "NUTALL, ZACH",
+  "position": "Guard",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "015112",
+  "name": "PASAOGLU, POYRAZ",
+  "position": "Forward",
+  "team": "Tofas Bursa",
+  "team_id": "BUR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015113",
+  "name": "SHUNGU, BENJAMIN",
+  "position": "Guard",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015120",
+  "name": "LEWIS III, MAXWELL",
+  "position": "Forward",
+  "team": "London Lions",
+  "team_id": "LLI",
+  "valuation": null
+ },
+ {
+  "country": "United Kingdom",
+  "id": "015121",
+  "name": "O'GARRO, JOSHUA",
+  "position": "Forward",
+  "team": "London Lions",
+  "team_id": "LLI",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015122",
+  "name": "HORTON, LANDRIUS",
+  "position": "Guard",
+  "team": "London Lions",
+  "team_id": "LLI",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015123",
+  "name": "MESSER, JULIUS",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015124",
+  "name": "MINTZ, JUDAH",
+  "position": "Guard",
+  "team": "Skyliners Frankfurt",
+  "team_id": "FRA",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015125",
+  "name": "PETERS, MAXIMILIAN",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Greece",
+  "id": "015126",
+  "name": "KARAGIANNIDIS, ANTONIS",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Greece",
+  "id": "015134",
+  "name": "CHARALAMPIDIS, GEORGIOS",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Greece",
+  "id": "015135",
+  "name": "SPANOS, IOANNIS",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015138",
+  "name": "MARTIN, TYRESE",
+  "position": "Forward",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
+  "valuation": null
+ },
+ {
+  "country": "Nigeria",
+  "id": "015139",
+  "name": "UMUDE, STANLEY",
+  "position": "Forward",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
+  "valuation": null
+ },
+ {
+  "country": "Finland",
+  "id": "015140",
+  "name": "NKAMHOUA, OLIVIER",
+  "position": "Forward",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
+  "valuation": null
+ },
+ {
+  "country": "United Kingdom",
+  "id": "015141",
+  "name": "EVBUOMWAN, TOSAN",
+  "position": "Forward",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
+  "valuation": null
+ },
+ {
+  "country": "Dominican Republic",
+  "id": "015142",
+  "name": "MINAYA, JUSTIN",
+  "position": "Guard",
+  "team": "FC Barcelona",
+  "team_id": "BAR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015143",
+  "name": "ETIENNE, TYSON",
+  "position": "Guard",
+  "team": "Paris Basketball",
+  "team_id": "PRS",
+  "valuation": null
+ },
+ {
+  "country": "Israel",
+  "id": "015144",
+  "name": "HANOCHI, YOTAM",
+  "position": "Center",
+  "team": "Hapoel Midtown Jerusalem",
+  "team_id": "JER",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015151",
+  "name": "TOPPIN, JACOB",
+  "position": "Forward",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015152",
+  "name": "GERMAN, EUGENE",
+  "position": "Guard",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015153",
+  "name": "COFFEY, AMIR",
+  "position": "Guard",
+  "team": "Hapoel IBI Tel Aviv",
+  "team_id": "HTA",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015157",
+  "name": "GROZEV, NIKOLAY",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Bulgaria",
+  "id": "015158",
+  "name": "SOTIROV , MARTIN",
+  "position": "Forward",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "Greece",
+  "id": "015159",
+  "name": "VARVARITIS, IASON",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015160",
+  "name": "JOHNSON, ALIZE",
+  "position": "Forward",
+  "team": "Paris Basketball",
+  "team_id": "PRS",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "015161",
+  "name": "FODZO DADA, MARC-OWEN",
+  "position": "Guard",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015162",
+  "name": "WASHINGTON JR, TYTY",
+  "position": "Guard",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "Australia",
+  "id": "015163",
+  "name": "MILLS, PATTY",
+  "position": "Guard",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "015164",
+  "name": "BESSON, HUGO",
+  "position": "Guard",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015165",
+  "name": "WATERS, TREMONT",
+  "position": "Guard",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015166",
+  "name": "CROWDER, JAE",
+  "position": "Forward",
+  "team": "LDLC ASVEL Villeurbanne",
+  "team_id": "ASV",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015167",
+  "name": "LUC, KYRELL",
+  "position": "Guard",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015168",
+  "name": "WARREN, TJ",
+  "position": "Forward",
+  "team": "Paris Basketball",
+  "team_id": "PRS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015181",
+  "name": "PERRY, REGINALD",
+  "position": "Center",
+  "team": "BOSNA BH Telecom Sarajevo",
+  "team_id": "BOS",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015183",
+  "name": "DILEO, DAVID",
+  "position": "Forward",
+  "team": "Bahcesehir College Istanbul",
+  "team_id": "BAH",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015199",
+  "name": "CIOTOLI, VALERIO",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Montenegro",
+  "id": "015204",
+  "name": "DOZIC, ANDRIJA",
+  "position": "Forward",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
+  "valuation": null
+ },
+ {
+  "country": "Switzerland",
+  "id": "015205",
+  "name": "ZUMSTEIN, BRAYDEN",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "South Africa",
+  "id": "015207",
+  "name": "OSIFO, OSAYI",
+  "position": "Center",
+  "team": "Cedevita Olimpija Ljubljana",
+  "team_id": "LJU",
+  "valuation": null
+ },
+ {
+  "country": "Austria",
+  "id": "015210",
+  "name": "BENCZAK, LENNY",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Israel",
+  "id": "015211",
+  "name": "LOBERBOUM, SHACHAR",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015219",
+  "name": "ANTHONY JR., CJ",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015220",
+  "name": "MOORE, ISAIH",
+  "position": "Center",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
+  "valuation": null
+ },
+ {
+  "country": "Lithuania",
+  "id": "015221",
+  "name": "KATAUSKAS, TITAS",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "015223",
+  "name": "SELEBANGUE, MORGAN",
+  "position": "Guard",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015230",
+  "name": "HECKEL, MARVIN",
+  "position": "Guard",
+  "team": "ratiopharm ulm",
+  "team_id": "ULM",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015231",
+  "name": "SARGHINI, GABRIELE",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Poland",
+  "id": "015233",
+  "name": "WILCZEK, ADAM",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Germany",
+  "id": "015234",
+  "name": "FAILENSCHMID, NIL",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015235",
+  "name": "TYSON, HUNTER",
+  "position": "Forward",
+  "team": "Maxima Roma",
+  "team_id": "MRO",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015239",
+  "name": "NICHOLSON, KASSIM",
+  "position": "Forward",
+  "team": "Siauliai Basketball",
+  "team_id": "SIA",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015241",
+  "name": "RODRIGUEZ, RAMIRO",
+  "position": "Guard",
+  "team": "Recoletas Salud San Pablo Burgos",
+  "team_id": "BGS",
+  "valuation": null
+ },
+ {
+  "country": "Armenia",
+  "id": "015243",
+  "name": "MELIKYAN, YURA",
+  "position": "Center",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015244",
+  "name": "SMITH JR, NICK",
+  "position": "Forward",
+  "team": "Real Madrid",
+  "team_id": "MAD",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015245",
+  "name": "SCRUGGS, PAUL",
+  "position": "Guard",
+  "team": "Slask Wroclaw",
+  "team_id": "WRO",
+  "valuation": null
+ },
+ {
+  "country": "Italy",
+  "id": "015253",
+  "name": "TAVERNELLI, RICCARDO",
+  "position": "Guard",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015254",
+  "name": "MATHON, SUKHMAIL",
+  "position": "Center",
+  "team": "Balkan Botevgrad",
+  "team_id": "BLK",
+  "valuation": null
+ },
+ {
+  "country": "France",
+  "id": "015255",
+  "name": "TAPONAT, JULIEN",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Turkiye",
+  "id": "015257",
+  "name": "ACAR,  YIGIT",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Latvia",
+  "id": "015259",
+  "name": "NIKOLAJEVS, RITVARS",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Canada",
+  "id": "015260",
+  "name": "OLYNYK, KELLY",
+  "position": "Center",
+  "team": "Roma Basketball",
+  "team_id": "BCR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015262",
+  "name": "CAMPBELL, TYGER",
+  "position": "Guard",
+  "team": "Cosea JL Bourg-en-Bresse",
+  "team_id": "BOU",
+  "valuation": null
+ },
+ {
+  "country": "Israel",
+  "id": "015332",
+  "name": "KELLER, YONATAN",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Slovenia",
+  "id": "015395",
+  "name": "STJEPANOVIC, UROS",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Cameroon",
+  "id": "015396",
+  "name": "KOLOKO, CHRISTIAN",
+  "position": "Center",
+  "team": "Crvena Zvezda Meridianbet Belgrade",
+  "team_id": "RED",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015397",
+  "name": "REEVES, ANTONIO",
+  "position": "Guard",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015398",
+  "name": "HUNTER, SHANE",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015399",
+  "name": "OGUAMA, ODY",
+  "position": "Center",
+  "team": "Riga Zelli",
+  "team_id": "RIG",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015400",
+  "name": "FRANKS, ROBERT",
+  "position": "Forward",
+  "team": "Partizan Mozzart Bet Belgrade",
+  "team_id": "PAR",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015402",
+  "name": "KONCHAR, JOHN",
+  "position": "Forward",
+  "team": "Olympiacos Piraeus",
+  "team_id": "OLY",
+  "valuation": null
+ },
+ {
+  "country": "Netherlands",
+  "id": "015403",
+  "name": "KUTA, NATHAN",
+  "position": "Center",
+  "team": "Le Mans Sarthe Basket",
+  "team_id": "LEM",
+  "valuation": null
+ },
+ {
+  "country": "Canada",
+  "id": "015405",
+  "name": "POWELL, DWIGHT",
+  "position": "Center",
+  "team": "Fenerbahce Tarfin Istanbul",
+  "team_id": "ULK",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015407",
+  "name": "WALKER, LELAND",
+  "position": "Guard",
+  "team": "U-BT Cluj-Napoca",
+  "team_id": "CLU",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015409",
+  "name": "VITAL, CHRISTIAN",
+  "position": "Guard",
+  "team": "Baglietto Derthona Tortona",
+  "team_id": "TRT",
+  "valuation": null
+ },
+ {
+  "country": "Spain",
+  "id": "015410",
+  "name": "SEGUI, JAUME",
+  "position": "Forward",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Mali",
+  "id": "015411",
+  "name": "SANGARE , MOHAMED",
+  "position": "Forward",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
+  "valuation": null
+ },
+ {
+  "country": "Nigeria",
+  "id": "015417",
+  "name": "ADEBAYO, ADE",
+  "position": "Guard",
+  "team": "London Lions",
+  "team_id": "LLI",
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015418",
+  "name": "SHACKELFORD, JADEN",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Montenegro",
+  "id": "015493",
+  "name": "JOCOVIC, LUKA",
+  "position": "Guard",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "Mali",
+  "id": "015550",
+  "name": "SISSOKO, MADY",
+  "position": "Center",
+  "team": null,
+  "team_id": null,
+  "valuation": null
+ },
+ {
+  "country": "United States of America",
+  "id": "015557",
+  "name": "ONYEMA, ZE'RIK",
+  "position": "Center",
   "team": null,
   "team_id": null,
   "valuation": null
@@ -29295,8 +32040,8 @@
   "id": "JUJ",
   "name": "HUERTAS, MARCELINHO",
   "position": "Guard",
-  "team": "Kosner Baskonia Vitoria-Gasteiz",
-  "team_id": "BAS",
+  "team": "La Laguna Tenerife",
+  "team_id": "TNF",
   "valuation": null
  },
  {
@@ -29563,8 +32308,8 @@
   "id": "LCZ",
   "name": "MOTIEJUNAS, DONATAS",
   "position": "Center",
-  "team": "Crvena Zvezda Meridianbet Belgrade",
-  "team_id": "RED",
+  "team": "PAOK Thessaloniki",
+  "team_id": "PAO",
   "valuation": {
    "date": "2026-07-29",
    "high": 575914,
@@ -29696,7 +32441,7 @@
   "id": "LIM",
   "name": "HERSEK, BARIS",
   "position": "Forward",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -29786,7 +32531,7 @@
   "id": "LMG",
   "name": "MARJANOVIC, BOBAN",
   "position": "Center",
-  "team": "Fenerbahce Istanbul",
+  "team": "Fenerbahce Tarfin Istanbul",
   "team_id": "ULK",
   "valuation": null
  },
@@ -29946,7 +32691,7 @@
   "id": "TEN",
   "name": "TSAIRELIS, MICHALIS",
   "position": "Forward",
-  "team": "Aris Thessaloniki Betsson",
+  "team": "Aris Thessaloniki",
   "team_id": "ARI",
   "valuation": {
    "date": "2026-07-29",

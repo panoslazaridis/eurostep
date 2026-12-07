@@ -2,8 +2,121 @@
  "id": "BLK",
  "movements": [],
  "name": "Balkan Botevgrad",
- "roster": [],
- "roster_source": "latest_season_stats",
+ "roster": [
+  {
+   "birth_date": "1993-03-28",
+   "country": "Bulgaria",
+   "id": "001692",
+   "name": "IVANOV, PAVLIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-02-26",
+   "country": "Mexico",
+   "id": "009056",
+   "name": "BONILLA, GAEL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-07-31",
+   "country": "Australia",
+   "id": "015031",
+   "name": "OKWERA, DAVID",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-08-12",
+   "country": "United States of America",
+   "id": "015032",
+   "name": "EDGE, DARNELL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-10-26",
+   "country": "Bulgaria",
+   "id": "015033",
+   "name": "STOIMENOV, ALEKSANDAR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-12-11",
+   "country": "Australia",
+   "id": "015034",
+   "name": "DUCAS, ALEX",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-01-24",
+   "country": "United States of America",
+   "id": "015035",
+   "name": "MCCOY, JAVANTE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2005-12-30",
+   "country": "Cameroon",
+   "id": "015036",
+   "name": "CHOMCHE, ULRICH",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-02-14",
+   "country": "Bulgaria",
+   "id": "015037",
+   "name": "TOSHKOV, KONSTANTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-03-01",
+   "country": "Bulgaria",
+   "id": "015038",
+   "name": "DIMITROV, DIMITAR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-07-28",
+   "country": "Bulgaria",
+   "id": "015039",
+   "name": "ALIPIEV, IVAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-10-10",
+   "country": "Bulgaria",
+   "id": "015040",
+   "name": "SPIROV, IVAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-02-17",
+   "country": "Bulgaria",
+   "id": "015157",
+   "name": "GROZEV, NIKOLAY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-11-07",
+   "country": "Bulgaria",
+   "id": "015158",
+   "name": "SOTIROV , MARTIN",
+   "position": "Forward",
+   "valuation": null
+  }
+ ],
+ "roster_source": "roster_feed",
  "season_ids": [
   "U2026"
  ],

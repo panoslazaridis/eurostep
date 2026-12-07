@@ -6,7 +6,7 @@
  "movements": [],
  "name": "MIROTIC, NIKOLA",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -315,10 +315,54 @@
     "stl": 22.0,
     "tov": 22.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 61.8,
+   "fg3_pct": 40.5,
+   "ft_pct": 94.7,
+   "games": 10,
+   "games_started": 4,
+   "label": "2026-27",
+   "minutes": 167.3,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.6,
+    "pir": 29.1,
+    "pts": 26.5,
+    "reb": 6.9,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 16.7,
+    "pir": 13.5,
+    "pts": 12.3,
+    "reb": 3.2,
+    "stl": 0.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 7.0,
+    "blk": 3.0,
+    "pir": 135.0,
+    "pts": 123.0,
+    "reb": 32.0,
+    "stl": 4.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "AS Monaco",
- "team_id": "MCO",
+ "team": "Valencia Basket",
+ "team_id": "PAM",
  "valuation": {
   "date": "2026-07-29",
   "high": 1891434,

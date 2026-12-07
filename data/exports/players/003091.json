@@ -6,7 +6,7 @@
  "movements": [],
  "name": "BIRSEN, METECAN",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "E",
@@ -83,7 +83,7 @@
    "season_id": "E2021",
    "source": "euroleague",
    "start_year": 2021,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 4.0,
@@ -127,7 +127,7 @@
    "season_id": "E2022",
    "source": "euroleague",
    "start_year": 2022,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 9.0,
@@ -170,7 +170,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 0.0,
@@ -214,7 +214,7 @@
    "season_id": "E2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 8.0,
@@ -225,10 +225,54 @@
     "stl": 8.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 36.0,
+   "fg3_pct": 33.3,
+   "ft_pct": 87.5,
+   "games": 11,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 142.4,
+   "per36": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 8.1,
+    "pts": 10.1,
+    "reb": 8.8,
+    "stl": 0.3,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 12.9,
+    "pir": 2.9,
+    "pts": 3.6,
+    "reb": 3.2,
+    "stl": 0.1,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 32.0,
+    "pts": 40.0,
+    "reb": 35.0,
+    "stl": 1.0,
+    "tov": 10.0
+   }
   }
  ],
- "team": "Fenerbahce Istanbul",
- "team_id": "ULK",
+ "team": "Besiktas Fuzul Istanbul",
+ "team_id": "BES",
  "valuation": {
   "date": "2026-07-29",
   "high": 281461,

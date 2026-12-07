@@ -1,7 +1,7 @@
 {
  "birth_date": "1994-08-03",
  "country": "Canada",
- "height_cm": 206,
+ "height_cm": 208,
  "id": "009680",
  "movements": [],
  "name": "MORGAN, CONOR",
@@ -260,7 +260,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 24.0,
@@ -304,7 +304,7 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 45.0,
@@ -315,9 +315,53 @@
     "stl": 7.0,
     "tov": 25.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 72.7,
+   "fg3_pct": 42.9,
+   "ft_pct": 66.7,
+   "games": 14,
+   "games_started": 4,
+   "label": "2026-27",
+   "minutes": 265.8,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.5,
+    "pir": 13.7,
+    "pts": 13.3,
+    "reb": 5.4,
+    "stl": 0.5,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.3,
+    "minutes": 19.0,
+    "pir": 7.2,
+    "pts": 7.0,
+    "reb": 2.9,
+    "stl": 0.3,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 20.0,
+    "blk": 4.0,
+    "pir": 101.0,
+    "pts": 98.0,
+    "reb": 40.0,
+    "stl": 4.0,
+    "tov": 15.0
+   }
   }
  ],
- "team": "Besiktas Istanbul",
+ "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
   "date": "2026-07-29",

@@ -19,21 +19,6 @@
    }
   },
   {
-   "birth_date": "1991-11-08",
-   "country": "Serbia",
-   "id": "004866",
-   "name": "KALINIC, NIKOLA",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 632345,
-    "low": 439426,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 535886
-   }
-  },
-  {
    "birth_date": "1997-01-14",
    "country": "Germany",
    "id": "006482",
@@ -70,6 +55,21 @@
    "name": "DJURISIC, NIKOLA",
    "position": "Guard",
    "valuation": null
+  },
+  {
+   "birth_date": "1995-12-12",
+   "country": "Germany",
+   "id": "010391",
+   "name": "WEILER-BABB, NICK",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1743185,
+    "low": 1211366,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1477276
+   }
   },
   {
    "birth_date": "1993-04-10",
@@ -147,11 +147,19 @@
    }
   },
   {
+   "birth_date": "2008-03-17",
+   "country": "Serbia",
+   "id": "012806",
+   "name": "BJELIC, ANDREJ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "birth_date": "2008-05-05",
    "country": "Serbia",
    "id": "012948",
    "name": "NEDELJKOVIC, ALEKSEJ",
-   "position": "Forward",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -170,16 +178,8 @@
    }
   },
   {
-   "birth_date": "2008-01-15",
-   "country": "Serbia",
-   "id": "013701",
-   "name": "BIKIC, JOVAN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
    "birth_date": "1996-06-28",
-   "country": "Nigeria",
+   "country": "Serbia",
    "id": "014029",
    "name": "IZUNDU, EBUKA",
    "position": "Center",
@@ -221,6 +221,30 @@
     "provenance": "model",
     "value_eur": 1575198
    }
+  },
+  {
+   "birth_date": "2009-09-28",
+   "country": "Serbia",
+   "id": "014196",
+   "name": "SIMJANOVSKI, OGNJEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-11-18",
+   "country": "United States of America",
+   "id": "014728",
+   "name": "BALDWIN, PATRICK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-06-20",
+   "country": "Cameroon",
+   "id": "015396",
+   "name": "KOLOKO, CHRISTIAN",
+   "position": "Center",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

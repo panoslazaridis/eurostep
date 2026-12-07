@@ -39,7 +39,7 @@
    "season_id": "E2016",
    "source": "euroleague",
    "start_year": 2016,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 0.0,
@@ -94,10 +94,54 @@
     "stl": 22.0,
     "tov": 27.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 28.6,
+   "fg3_pct": 0.0,
+   "ft_pct": 66.7,
+   "games": 7,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 88.7,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 4.9,
+    "reb": 11.4,
+    "stl": 3.2,
+    "tov": 0.8
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "minutes": 12.7,
+    "pir": 5.3,
+    "pts": 1.7,
+    "reb": 4.0,
+    "stl": 1.1,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Kids&Us Manresa",
+   "team_id": "MAN",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 37.0,
+    "pts": 12.0,
+    "reb": 28.0,
+    "stl": 8.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "NINERS Chemnitz",
- "team_id": "NIN",
+ "team": "Kids&Us Manresa",
+ "team_id": "MAN",
  "valuation": {
   "date": "2026-07-29",
   "high": 830669,

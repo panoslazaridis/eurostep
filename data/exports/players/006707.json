@@ -94,10 +94,53 @@
     "stl": 1.0,
     "tov": 2.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 70.0,
+   "fg3_pct": 25.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 61.5,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.0,
+    "pir": 13.5,
+    "pts": 13.5,
+    "reb": 5.3,
+    "stl": 1.2,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "minutes": 7.7,
+    "pir": 2.9,
+    "pts": 2.9,
+    "reb": 1.1,
+    "stl": 0.2,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Virtus Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": 23.0,
+    "pts": 23.0,
+    "reb": 9.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
   }
  ],
- "team": "Armani Olimpia Milan",
- "team_id": "MIL",
+ "team": "Virtus Bologna",
+ "team_id": "VIR",
  "valuation": null,
  "valuation_history": []
 }

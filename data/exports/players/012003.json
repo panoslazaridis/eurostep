@@ -1,7 +1,7 @@
 {
  "birth_date": "1997-10-07",
  "country": "United States of America",
- "height_cm": 183,
+ "height_cm": 180,
  "id": "012003",
  "movements": [],
  "name": "COWAN JR, ANTHONY",
@@ -95,10 +95,54 @@
     "stl": 25.0,
     "tov": 54.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 23.5,
+   "ft_pct": 83.6,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 163.4,
+   "per36": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "pir": 19.6,
+    "pts": 20.9,
+    "reb": 3.5,
+    "stl": 1.1,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "minutes": 20.4,
+    "pir": 11.1,
+    "pts": 11.9,
+    "reb": 2.0,
+    "stl": 0.6,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 21.0,
+    "blk": 0.0,
+    "pir": 89.0,
+    "pts": 95.0,
+    "reb": 16.0,
+    "stl": 5.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Wolves Twinsbet Vilnius",
- "team_id": "WOL",
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
  "valuation": null,
  "valuation_history": []
 }

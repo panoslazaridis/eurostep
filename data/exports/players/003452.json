@@ -1,7 +1,7 @@
 {
  "birth_date": "1990-06-30",
  "country": "Slovenia",
- "height_cm": 194,
+ "height_cm": 196,
  "id": "003452",
  "movements": [],
  "name": "BLAZIC, JAKA",
@@ -402,6 +402,50 @@
     "reb": 60.0,
     "stl": 11.0,
     "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 14.3,
+   "ft_pct": 50.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 41.9,
+   "per36": {
+    "ast": 4.3,
+    "blk": 0.0,
+    "pir": 4.3,
+    "pts": 4.3,
+    "reb": 6.0,
+    "stl": 1.7,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 8.4,
+    "pir": 1.0,
+    "pts": 1.0,
+    "reb": 1.4,
+    "stl": 0.4,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 5.0,
+    "pts": 5.0,
+    "reb": 7.0,
+    "stl": 2.0,
+    "tov": 1.0
    }
   }
  ],

@@ -260,7 +260,7 @@
    "season_id": "E2021",
    "source": "euroleague",
    "start_year": 2021,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 45.0,
@@ -304,7 +304,7 @@
    "season_id": "E2022",
    "source": "euroleague",
    "start_year": 2022,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 33.0,
@@ -446,6 +446,50 @@
     "reb": 127.0,
     "stl": 12.0,
     "tov": 33.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 38.7,
+   "fg3_pct": 30.0,
+   "ft_pct": 84.6,
+   "games": 9,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 140.3,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "pir": 14.9,
+    "pts": 14.1,
+    "reb": 8.7,
+    "stl": 0.5,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "minutes": 15.6,
+    "pir": 6.4,
+    "pts": 6.1,
+    "reb": 3.8,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 10.0,
+    "blk": 0.0,
+    "pir": 58.0,
+    "pts": 55.0,
+    "reb": 34.0,
+    "stl": 2.0,
+    "tov": 11.0
    }
   }
  ],

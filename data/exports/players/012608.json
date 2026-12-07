@@ -1,6 +1,6 @@
 {
  "birth_date": "1997-10-15",
- "country": "United States of America",
+ "country": "North Macedonia",
  "height_cm": 175,
  "id": "012608",
  "movements": [],
@@ -139,10 +139,54 @@
     "stl": 27.0,
     "tov": 43.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.3,
+   "fg3_pct": 42.9,
+   "ft_pct": 74.1,
+   "games": 14,
+   "games_started": 14,
+   "label": "2026-27",
+   "minutes": 327.9,
+   "per36": {
+    "ast": 9.1,
+    "blk": 0.1,
+    "pir": 30.4,
+    "pts": 25.3,
+    "reb": 3.1,
+    "stl": 1.4,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 5.9,
+    "blk": 0.1,
+    "minutes": 23.4,
+    "pir": 19.8,
+    "pts": 16.4,
+    "reb": 2.0,
+    "stl": 0.9,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Valencia Basket",
+   "team_id": "PAM",
+   "totals": {
+    "ast": 83.0,
+    "blk": 1.0,
+    "pir": 277.0,
+    "pts": 230.0,
+    "reb": 28.0,
+    "stl": 13.0,
+    "tov": 25.0
+   }
   }
  ],
- "team": "Panathinaikos AKTOR Athens",
- "team_id": "PAN",
+ "team": "Valencia Basket",
+ "team_id": "PAM",
  "valuation": {
   "date": "2026-07-29",
   "high": 2803302,

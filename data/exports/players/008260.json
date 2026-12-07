@@ -1,0 +1,60 @@
+{
+ "birth_date": "2000-04-25",
+ "country": "Estonia",
+ "height_cm": 205,
+ "id": "008260",
+ "movements": [],
+ "name": "DRELL, HENRI",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 53.8,
+   "fg3_pct": 33.3,
+   "ft_pct": 75.0,
+   "games": 8,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 220.4,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.7,
+    "pir": 15.7,
+    "pts": 20.7,
+    "reb": 5.9,
+    "stl": 0.8,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.5,
+    "minutes": 27.5,
+    "pir": 12.0,
+    "pts": 15.9,
+    "reb": 4.5,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 11.0,
+    "blk": 4.0,
+    "pir": 96.0,
+    "pts": 127.0,
+    "reb": 36.0,
+    "stl": 5.0,
+    "tov": 19.0
+   }
+  }
+ ],
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
+ "valuation": null,
+ "valuation_history": []
+}

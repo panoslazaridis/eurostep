@@ -39,7 +39,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 3.0,
@@ -50,10 +50,53 @@
     "stl": 5.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 66.7,
+   "ft_pct": 83.3,
+   "games": 4,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 39.8,
+   "per36": {
+    "ast": 0.0,
+    "blk": 1.8,
+    "pir": 8.1,
+    "pts": 11.8,
+    "reb": 6.3,
+    "stl": 0.9,
+    "tov": 5.4
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.5,
+    "minutes": 10.0,
+    "pir": 2.2,
+    "pts": 3.2,
+    "reb": 1.8,
+    "stl": 0.2,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "BOSNA BH Telecom Sarajevo",
+   "team_id": "BOS",
+   "totals": {
+    "ast": 0.0,
+    "blk": 2.0,
+    "pir": 9.0,
+    "pts": 13.0,
+    "reb": 7.0,
+    "stl": 1.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
- "team_id": "ARI",
+ "team": "BOSNA BH Telecom Sarajevo",
+ "team_id": "BOS",
  "valuation": null,
  "valuation_history": []
 }

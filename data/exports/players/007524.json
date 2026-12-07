@@ -6,7 +6,7 @@
  "movements": [],
  "name": "VENSKUS, ERIKAS",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -134,10 +134,54 @@
     "stl": 3.0,
     "tov": 2.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 63.6,
+   "fg3_pct": 38.5,
+   "ft_pct": 25.0,
+   "games": 8,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 115.8,
+   "per36": {
+    "ast": 1.9,
+    "blk": 0.3,
+    "pir": 11.8,
+    "pts": 9.6,
+    "reb": 5.6,
+    "stl": 0.6,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.1,
+    "minutes": 14.5,
+    "pir": 4.8,
+    "pts": 3.9,
+    "reb": 2.2,
+    "stl": 0.2,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Siauliai Basketball",
+   "team_id": "SIA",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 38.0,
+    "pts": 31.0,
+    "reb": 18.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Lietkabelis Panevezys",
- "team_id": "LKB",
+ "team": "Siauliai Basketball",
+ "team_id": "SIA",
  "valuation": null,
  "valuation_history": []
 }

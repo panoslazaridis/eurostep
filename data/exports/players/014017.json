@@ -1,7 +1,7 @@
 {
  "birth_date": "2007-11-16",
  "country": "Spain",
- "height_cm": 196,
+ "height_cm": 197,
  "id": "014017",
  "movements": [],
  "name": "NASPLER, GUILLEM",
@@ -29,7 +29,48 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Kids&Us Manresa ",
+   "team": "Kids&Us Manresa",
+   "team_id": "MAN",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
+   "competition": "U",
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 1.6,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 1.6,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Kids&Us Manresa",
    "team_id": "MAN",
    "totals": {
     "ast": 0.0,
@@ -42,7 +83,7 @@
    }
   }
  ],
- "team": "Kids&Us Manresa ",
+ "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
   "date": "2026-07-29",

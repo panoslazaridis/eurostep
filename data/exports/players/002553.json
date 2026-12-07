@@ -6,7 +6,7 @@
  "movements": [],
  "name": "MITROVIC, LUKA",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "E",
@@ -313,10 +313,53 @@
     "stl": 6.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "ft_pct": 54.5,
+   "games": 6,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 54.5,
+   "per36": {
+    "ast": 2.6,
+    "blk": 0.7,
+    "pir": 5.9,
+    "pts": 9.2,
+    "reb": 7.3,
+    "stl": 1.3,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.2,
+    "minutes": 9.1,
+    "pir": 1.5,
+    "pts": 2.3,
+    "reb": 1.8,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 9.0,
+    "pts": 14.0,
+    "reb": 11.0,
+    "stl": 2.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Crvena Zvezda Meridianbet Belgrade",
- "team_id": "RED",
+ "team": "Bahcesehir College Istanbul",
+ "team_id": "BAH",
  "valuation": null,
  "valuation_history": []
 }

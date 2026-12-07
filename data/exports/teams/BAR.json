@@ -4,21 +4,6 @@
  "name": "FC Barcelona",
  "roster": [
   {
-   "birth_date": "1991-10-05",
-   "country": "Georgia",
-   "id": "001133",
-   "name": "SHENGELIA, TORNIKE",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 1899940,
-    "low": 1320297,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 1610119
-   }
-  },
-  {
    "birth_date": "2000-04-04",
    "country": "Spain",
    "id": "007464",
@@ -37,8 +22,16 @@
    "birth_date": "2000-11-19",
    "country": "Poland",
    "id": "007553",
-   "name": "BALCEROWSKI, ALEKSANDER",
+   "name": "BALCEROWSKI, OLEK",
    "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-07-27",
+   "country": "France",
+   "id": "009661",
+   "name": "HAYES, KILLIAN",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -117,6 +110,29 @@
    }
   },
   {
+   "birth_date": "2000-08-09",
+   "country": "France",
+   "id": "011935",
+   "name": "MAKOUNDOU, YOAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1174673,
+    "low": 816298,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 995486
+   }
+  },
+  {
+   "birth_date": "2009-01-20",
+   "country": "Mali",
+   "id": "012879",
+   "name": "KONE, ABDU",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "1998-07-04",
    "country": "United States of America",
    "id": "013855",
@@ -145,6 +161,62 @@
     "provenance": "model",
     "value_eur": 2520798
    }
+  },
+  {
+   "birth_date": "2009-02-03",
+   "country": "Slovenia",
+   "id": "014422",
+   "name": "SIFTAR, JAKOB",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-02-16",
+   "country": "Spain",
+   "id": "014423",
+   "name": "POZA, NIL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-03-07",
+   "country": "United States of America",
+   "id": "015138",
+   "name": "MARTIN, TYRESE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-04-12",
+   "country": "Nigeria",
+   "id": "015139",
+   "name": "UMUDE, STANLEY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-05-02",
+   "country": "Finland",
+   "id": "015140",
+   "name": "NKAMHOUA, OLIVIER",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-02-16",
+   "country": "United Kingdom",
+   "id": "015141",
+   "name": "EVBUOMWAN, TOSAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-03-26",
+   "country": "Dominican Republic",
+   "id": "015142",
+   "name": "MINAYA, JUSTIN",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

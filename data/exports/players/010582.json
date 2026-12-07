@@ -269,10 +269,54 @@
     "stl": 3.0,
     "tov": 2.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "fg3_pct": 47.6,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 122.7,
+   "per36": {
+    "ast": 5.0,
+    "blk": 0.0,
+    "pir": 14.7,
+    "pts": 13.5,
+    "reb": 2.3,
+    "stl": 1.2,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.0,
+    "minutes": 15.3,
+    "pir": 6.2,
+    "pts": 5.8,
+    "reb": 1.0,
+    "stl": 0.5,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 17.0,
+    "blk": 0.0,
+    "pir": 50.0,
+    "pts": 46.0,
+    "reb": 8.0,
+    "stl": 4.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "ratiopharm ulm",
- "team_id": "ULM",
+ "team": "Skyliners Frankfurt",
+ "team_id": "FRA",
  "valuation": {
   "date": "2026-07-29",
   "high": 196479,

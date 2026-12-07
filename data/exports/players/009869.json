@@ -6,7 +6,7 @@
  "movements": [],
  "name": "MOORE, BEN",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "U",
@@ -51,10 +51,53 @@
     "stl": 3.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.3,
+   "ft_pct": 60.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 150.7,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.7,
+    "pir": 6.9,
+    "pts": 7.4,
+    "reb": 6.9,
+    "stl": 1.7,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.4,
+    "minutes": 18.8,
+    "pir": 3.6,
+    "pts": 3.9,
+    "reb": 3.6,
+    "stl": 0.9,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "PAOK Thessaloniki",
+   "team_id": "PAO",
+   "totals": {
+    "ast": 3.0,
+    "blk": 3.0,
+    "pir": 29.0,
+    "pts": 31.0,
+    "reb": 29.0,
+    "stl": 7.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Galatasaray Doga Sigorta Istanbul",
- "team_id": "GAL",
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

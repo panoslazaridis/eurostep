@@ -1,6 +1,6 @@
 {
  "birth_date": "1996-06-28",
- "country": "Nigeria",
+ "country": "Serbia",
  "height_cm": 208,
  "id": "014029",
  "movements": [],
@@ -49,6 +49,49 @@
     "reb": 140.0,
     "stl": 14.0,
     "tov": 20.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 43.8,
+   "ft_pct": 72.2,
+   "games": 9,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 122.4,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "pir": 9.7,
+    "pts": 12.1,
+    "reb": 9.4,
+    "stl": 0.9,
+    "tov": 2.1
+   },
+   "per_game": {
+    "ast": 0.3,
+    "blk": 0.1,
+    "minutes": 13.6,
+    "pir": 3.7,
+    "pts": 4.6,
+    "reb": 3.6,
+    "stl": 0.3,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 33.0,
+    "pts": 41.0,
+    "reb": 32.0,
+    "stl": 3.0,
+    "tov": 7.0
    }
   }
  ],

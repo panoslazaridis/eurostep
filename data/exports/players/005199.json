@@ -6,7 +6,7 @@
  "movements": [],
  "name": "ABROMAITIS, TIM",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "E",
@@ -95,10 +95,53 @@
     "stl": 6.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 58.3,
+   "fg3_pct": 52.2,
+   "games": 8,
+   "games_started": 4,
+   "label": "2026-27",
+   "minutes": 162.2,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.7,
+    "pir": 14.6,
+    "pts": 11.1,
+    "reb": 7.1,
+    "stl": 0.7,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.4,
+    "minutes": 20.3,
+    "pir": 8.2,
+    "pts": 6.2,
+    "reb": 4.0,
+    "stl": 0.4,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "La Laguna Tenerife",
+   "team_id": "TNF",
+   "totals": {
+    "ast": 8.0,
+    "blk": 3.0,
+    "pir": 66.0,
+    "pts": 50.0,
+    "reb": 32.0,
+    "stl": 3.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "Unicaja Malaga",
- "team_id": "MAL",
+ "team": "La Laguna Tenerife",
+ "team_id": "TNF",
  "valuation": null,
  "valuation_history": []
 }

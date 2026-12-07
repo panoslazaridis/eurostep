@@ -95,10 +95,54 @@
     "stl": 14.0,
     "tov": 38.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.1,
+   "fg3_pct": 44.6,
+   "ft_pct": 75.8,
+   "games": 12,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 249.0,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 28.6,
+    "reb": 3.2,
+    "stl": 0.9,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "minutes": 20.7,
+    "pir": 12.7,
+    "pts": 16.5,
+    "reb": 1.8,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 35.0,
+    "blk": 0.0,
+    "pir": 152.0,
+    "pts": 198.0,
+    "reb": 22.0,
+    "stl": 6.0,
+    "tov": 23.0
+   }
   }
  ],
- "team": "Partizan Mozzart Bet Belgrade",
- "team_id": "PAR",
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
  "valuation": {
   "date": "2026-07-29",
   "high": 1418945,

@@ -259,7 +259,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 1.0,
@@ -270,10 +270,54 @@
     "stl": 2.0,
     "tov": 4.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 63.6,
+   "fg3_pct": 52.9,
+   "ft_pct": 66.7,
+   "games": 6,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 91.7,
+   "per36": {
+    "ast": 2.0,
+    "blk": 1.2,
+    "pir": 15.3,
+    "pts": 16.9,
+    "reb": 5.5,
+    "stl": 0.4,
+    "tov": 1.6
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.5,
+    "minutes": 15.3,
+    "pir": 6.5,
+    "pts": 7.2,
+    "reb": 2.3,
+    "stl": 0.2,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 5.0,
+    "blk": 3.0,
+    "pir": 39.0,
+    "pts": 43.0,
+    "reb": 14.0,
+    "stl": 1.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
- "team_id": "ARI",
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
  "valuation": null,
  "valuation_history": []
 }

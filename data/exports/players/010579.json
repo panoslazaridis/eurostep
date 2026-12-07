@@ -95,10 +95,54 @@
     "stl": 17.0,
     "tov": 16.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 38.1,
+   "fg3_pct": 36.0,
+   "ft_pct": 64.5,
+   "games": 8,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 196.1,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.2,
+    "pir": 11.9,
+    "pts": 14.5,
+    "reb": 2.8,
+    "stl": 2.6,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 2.9,
+    "blk": 0.1,
+    "minutes": 24.5,
+    "pir": 8.1,
+    "pts": 9.9,
+    "reb": 1.9,
+    "stl": 1.8,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 23.0,
+    "blk": 1.0,
+    "pir": 65.0,
+    "pts": 79.0,
+    "reb": 15.0,
+    "stl": 14.0,
+    "tov": 15.0
+   }
   }
  ],
- "team": "Germani Brescia",
- "team_id": "BRE",
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": null,
  "valuation_history": []
 }

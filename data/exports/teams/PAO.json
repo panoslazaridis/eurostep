@@ -1,7 +1,7 @@
 {
  "id": "PAO",
  "movements": [],
- "name": "PAOK Thessaloniki ",
+ "name": "PAOK Thessaloniki",
  "roster": [
   {
    "birth_date": "1989-02-07",
@@ -34,6 +34,22 @@
    }
   },
   {
+   "birth_date": "2003-10-18",
+   "country": "Greece",
+   "id": "009577",
+   "name": "BAZINAS, ATHANASIOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-05-13",
+   "country": "United States of America",
+   "id": "009869",
+   "name": "MOORE, BEN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "1995-06-03",
    "country": "United States of America",
    "id": "010386",
@@ -42,10 +58,33 @@
    "valuation": null
   },
   {
+   "birth_date": "1995-09-08",
+   "country": "Greece",
+   "id": "010387",
+   "name": "PERSIDIS, NIKOLAOS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-10-04",
+   "country": "Greece",
+   "id": "011396",
+   "name": "CHOUGKAZ, NIKOS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 420674,
+    "low": 292333,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 356504
+   }
+  },
+  {
    "birth_date": "1993-08-03",
    "country": "Canada",
    "id": "011965",
-   "name": "MITROU-LONG, NAZ",
+   "name": "MITROU LONG, NAZ",
    "position": "Guard",
    "valuation": null
   },
@@ -69,22 +108,85 @@
    "country": "Greece",
    "id": "012005",
    "name": "KAKLAMANAKIS, DIMITRIOS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-02-10",
+   "country": "Greece",
+   "id": "012616",
+   "name": "FILLIOS, GEORGIOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-11-19",
+   "country": "United States of America",
+   "id": "012795",
+   "name": "ANDERSON, JUSTIN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 591261,
+    "low": 410876,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 501069
+   }
+  },
+  {
+   "birth_date": "1999-07-07",
+   "country": "United States of America",
+   "id": "014885",
+   "name": "GRAY, RAIQUAN",
    "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "2001-10-11",
-   "country": "Nigeria",
-   "id": "014121",
-   "name": "OMORUYI, CLIFFORD",
+   "birth_date": "1998-01-13",
+   "country": "United States of America",
+   "id": "014886",
+   "name": "TYREE, BREEIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-03-23",
+   "country": "United States of America",
+   "id": "014887",
+   "name": "HUDGINS, TREVOR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2011-01-14",
+   "country": "Greece",
+   "id": "015134",
+   "name": "CHARALAMPIDIS, GEORGIOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-01-26",
+   "country": "Greece",
+   "id": "015135",
+   "name": "SPANOS, IOANNIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-09-20",
+   "country": "Lithuania",
+   "id": "LCZ",
+   "name": "MOTIEJUNAS, DONATAS",
    "position": "Center",
    "valuation": {
     "date": "2026-07-29",
-    "high": 828500,
-    "low": 575737,
+    "high": 575914,
+    "low": 400211,
     "model_version": "1.0",
     "provenance": "model",
-    "value_eur": 702119
+    "value_eur": 488063
    }
   }
  ],

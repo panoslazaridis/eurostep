@@ -34,21 +34,6 @@
    }
   },
   {
-   "birth_date": "1995-06-15",
-   "country": "Israel",
-   "id": "004161",
-   "name": "SEGEV, ITAY",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 765893,
-    "low": 532230,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 649062
-   }
-  },
-  {
    "birth_date": "1992-03-02",
    "country": "Israel",
    "id": "004846",
@@ -64,23 +49,8 @@
    }
   },
   {
-   "birth_date": "1994-08-24",
-   "country": "Canada",
-   "id": "008858",
-   "name": "ENNIS, TYLER",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 825315,
-    "low": 573524,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 699420
-   }
-  },
-  {
    "birth_date": "1995-10-03",
-   "country": "United States of America",
+   "country": "Israel",
    "id": "008912",
    "name": "CARRINGTON, KHADEEN",
    "position": "Guard",
@@ -124,14 +94,6 @@
    }
   },
   {
-   "birth_date": "1992-12-29",
-   "country": "Israel",
-   "id": "009877",
-   "name": "BLAYZER, OZ",
-   "position": "Forward",
-   "valuation": null
-  },
-  {
    "birth_date": "1994-11-07",
    "country": "Israel",
    "id": "010550",
@@ -144,6 +106,21 @@
     "model_version": "1.0",
     "provenance": "model",
     "value_eur": 529850
+   }
+  },
+  {
+   "birth_date": "1997-05-04",
+   "country": "Israel",
+   "id": "011193",
+   "name": "BLATT, TAMIR",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1529160,
+    "low": 1062637,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1295899
    }
   },
   {
@@ -162,6 +139,21 @@
    }
   },
   {
+   "birth_date": "1995-09-21",
+   "country": "Brazil",
+   "id": "012096",
+   "name": "CABOCLO, BRUNO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 780390,
+    "low": 542305,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 661348
+   }
+  },
+  {
    "birth_date": "1999-09-20",
    "country": "United States of America",
    "id": "012788",
@@ -174,21 +166,6 @@
     "model_version": "1.0",
     "provenance": "model",
     "value_eur": 2575262
-   }
-  },
-  {
-   "birth_date": "2000-09-25",
-   "country": "Israel",
-   "id": "013283",
-   "name": "PALATIN, GUY",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 417428,
-    "low": 290077,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 353753
    }
   },
   {
@@ -220,6 +197,30 @@
     "provenance": "model",
     "value_eur": 1306175
    }
+  },
+  {
+   "birth_date": "2000-05-08",
+   "country": "United States of America",
+   "id": "015151",
+   "name": "TOPPIN, JACOB",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-12-02",
+   "country": "United States of America",
+   "id": "015152",
+   "name": "GERMAN, EUGENE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-06-17",
+   "country": "United States of America",
+   "id": "015153",
+   "name": "COFFEY, AMIR",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

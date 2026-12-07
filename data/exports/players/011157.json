@@ -84,7 +84,7 @@
    "season_id": "E2022",
    "source": "euroleague",
    "start_year": 2022,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 57.0,
@@ -128,7 +128,7 @@
    "season_id": "E2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 40.0,
@@ -227,10 +227,54 @@
     "stl": 9.0,
     "tov": 40.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 28.6,
+   "fg3_pct": 0.0,
+   "ft_pct": 0.0,
+   "games": 5,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 65.9,
+   "per36": {
+    "ast": 2.7,
+    "blk": 0.5,
+    "pir": -4.9,
+    "pts": 4.4,
+    "reb": 8.2,
+    "stl": 0.0,
+    "tov": 6.6
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.2,
+    "minutes": 13.2,
+    "pir": -1.8,
+    "pts": 1.6,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": -9.0,
+    "pts": 8.0,
+    "reb": 15.0,
+    "stl": 0.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "Hapoel IBI Tel Aviv",
- "team_id": "HTA",
+ "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team_id": "RED",
  "valuation": {
   "date": "2026-07-29",
   "high": 1661981,

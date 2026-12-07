@@ -82,7 +82,7 @@
    "season_id": "E2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 21.0,
@@ -125,7 +125,7 @@
    "season_id": "E2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 19.0,
@@ -136,10 +136,53 @@
     "stl": 14.0,
     "tov": 43.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 62.5,
+   "ft_pct": 78.6,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 121.8,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.9,
+    "pir": 14.5,
+    "pts": 9.2,
+    "reb": 7.4,
+    "stl": 0.9,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.4,
+    "minutes": 15.2,
+    "pir": 6.1,
+    "pts": 3.9,
+    "reb": 3.1,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Aris Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 4.0,
+    "blk": 3.0,
+    "pir": 49.0,
+    "pts": 31.0,
+    "reb": 25.0,
+    "stl": 3.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Fenerbahce Istanbul",
- "team_id": "ULK",
+ "team": "Aris Thessaloniki",
+ "team_id": "ARI",
  "valuation": {
   "date": "2026-07-29",
   "high": 393846,

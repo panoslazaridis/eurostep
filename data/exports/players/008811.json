@@ -306,10 +306,53 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 64.7,
+   "ft_pct": 36.4,
+   "games": 8,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 69.5,
+   "per36": {
+    "ast": 2.1,
+    "blk": 2.6,
+    "pir": 17.1,
+    "pts": 13.5,
+    "reb": 10.4,
+    "stl": 0.0,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.6,
+    "minutes": 8.7,
+    "pir": 4.1,
+    "pts": 3.2,
+    "reb": 2.5,
+    "stl": 0.0,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 4.0,
+    "blk": 5.0,
+    "pir": 33.0,
+    "pts": 26.0,
+    "reb": 20.0,
+    "stl": 0.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Olympiacos Piraeus",
- "team_id": "OLY",
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
  "valuation": {
   "date": "2026-07-29",
   "high": 769276,

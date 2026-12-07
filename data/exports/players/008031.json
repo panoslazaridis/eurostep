@@ -49,10 +49,54 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 100.0,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 46.5,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 8.5,
+    "pts": 10.1,
+    "reb": 6.2,
+    "stl": 2.3,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 6.6,
+    "pir": 1.6,
+    "pts": 1.9,
+    "reb": 1.1,
+    "stl": 0.4,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Maxima Roma",
+   "team_id": "MRO",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 11.0,
+    "pts": 13.0,
+    "reb": 8.0,
+    "stl": 3.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "Grissin Bon Reggio Emilia",
- "team_id": "REG",
+ "team": "Maxima Roma",
+ "team_id": "MRO",
  "valuation": null,
  "valuation_history": []
 }

@@ -40,7 +40,7 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 16.0,
@@ -51,9 +51,51 @@
     "stl": 6.0,
     "tov": 15.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 8.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 8.1,
+    "pts": 8.1,
+    "reb": 0.0,
+    "stl": 4.0,
+    "tov": 4.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 8.9,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Aris Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
+ "team": "Aris Thessaloniki",
  "team_id": "ARI",
  "valuation": {
   "date": "2026-07-29",

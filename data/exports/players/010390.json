@@ -270,10 +270,54 @@
     "stl": 29.0,
     "tov": 32.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 59.4,
+   "fg3_pct": 100.0,
+   "ft_pct": 54.3,
+   "games": 11,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 228.8,
+   "per36": {
+    "ast": 0.8,
+    "blk": 1.7,
+    "pir": 20.1,
+    "pts": 16.4,
+    "reb": 7.9,
+    "stl": 1.6,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 1.0,
+    "minutes": 20.8,
+    "pir": 11.6,
+    "pts": 9.5,
+    "reb": 4.5,
+    "stl": 0.9,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 5.0,
+    "blk": 11.0,
+    "pir": 128.0,
+    "pts": 104.0,
+    "reb": 50.0,
+    "stl": 10.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "AS Monaco",
- "team_id": "MCO",
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
  "valuation": {
   "date": "2026-07-29",
   "high": 1266777,

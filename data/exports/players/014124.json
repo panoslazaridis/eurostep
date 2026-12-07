@@ -40,7 +40,7 @@
    "season_id": "E2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 89.0,
@@ -51,9 +51,53 @@
     "stl": 29.0,
     "tov": 87.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.8,
+   "fg3_pct": 22.4,
+   "ft_pct": 90.6,
+   "games": 14,
+   "games_started": 9,
+   "label": "2026-27",
+   "minutes": 283.5,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.5,
+    "pir": 24.9,
+    "pts": 23.5,
+    "reb": 6.7,
+    "stl": 1.1,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.3,
+    "minutes": 20.2,
+    "pir": 14.0,
+    "pts": 13.2,
+    "reb": 3.8,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Fenerbahce Tarfin Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 29.0,
+    "blk": 4.0,
+    "pir": 196.0,
+    "pts": 185.0,
+    "reb": 53.0,
+    "stl": 9.0,
+    "tov": 27.0
+   }
   }
  ],
- "team": "Fenerbahce Istanbul",
+ "team": "Fenerbahce Tarfin Istanbul",
  "team_id": "ULK",
  "valuation": {
   "date": "2026-07-29",

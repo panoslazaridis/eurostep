@@ -6,7 +6,7 @@
  "movements": [],
  "name": "FRANKE, YANNICK",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
   {
    "competition": "U",
@@ -51,10 +51,54 @@
     "stl": 3.0,
     "tov": 9.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 45.2,
+   "ft_pct": 94.9,
+   "games": 8,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 218.8,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "pir": 20.6,
+    "pts": 20.7,
+    "reb": 3.9,
+    "stl": 0.8,
+    "tov": 3.1
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 27.3,
+    "pir": 15.6,
+    "pts": 15.8,
+    "reb": 3.0,
+    "stl": 0.6,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 19.0,
+    "blk": 0.0,
+    "pir": 125.0,
+    "pts": 126.0,
+    "reb": 24.0,
+    "stl": 5.0,
+    "tov": 19.0
+   }
   }
  ],
- "team": "Dolomiti Energia Trento",
- "team_id": "TRN",
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
  "valuation": null,
  "valuation_history": []
 }

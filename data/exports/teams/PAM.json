@@ -4,18 +4,18 @@
  "name": "Valencia Basket",
  "roster": [
   {
-   "birth_date": "1996-07-28",
+   "birth_date": "1991-02-11",
    "country": "Spain",
-   "id": "005596",
-   "name": "SIMA, YANKUBA",
-   "position": "Center",
+   "id": "000796",
+   "name": "MIROTIC, NIKOLA",
+   "position": "Forward",
    "valuation": {
     "date": "2026-07-29",
-    "high": 624758,
-    "low": 434153,
+    "high": 1891434,
+    "low": 1314387,
     "model_version": "1.0",
     "provenance": "model",
-    "value_eur": 529456
+    "value_eur": 1602911
    }
   },
   {
@@ -50,7 +50,7 @@
   },
   {
    "birth_date": "1996-08-08",
-   "country": "United States of America",
+   "country": "Germany",
    "id": "010581",
    "name": "OSETKOWSKI, DYLAN",
    "position": "Forward",
@@ -70,6 +70,21 @@
    "name": "MARI, LUCAS",
    "position": "Guard",
    "valuation": null
+  },
+  {
+   "birth_date": "1993-10-31",
+   "country": "Spain",
+   "id": "011214",
+   "name": "RIVERO, JASIEL",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1037452,
+    "low": 720941,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 879197
+   }
   },
   {
    "birth_date": "1994-10-05",
@@ -96,7 +111,7 @@
   },
   {
    "birth_date": "1997-10-15",
-   "country": "United States of America",
+   "country": "North Macedonia",
    "id": "012608",
    "name": "SHORTS, TJ",
    "position": "Guard",
@@ -125,8 +140,23 @@
    }
   },
   {
-   "birth_date": "2000-09-18",
+   "birth_date": "1998-06-05",
    "country": "United States of America",
+   "id": "013384",
+   "name": "BROOKS, ARMONI",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1377377,
+    "low": 957160,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1167269
+   }
+  },
+  {
+   "birth_date": "2000-09-18",
+   "country": "North Macedonia",
    "id": "014115",
    "name": "MOORE, OMARI",
    "position": "Guard",
@@ -138,6 +168,30 @@
     "provenance": "model",
     "value_eur": 927894
    }
+  },
+  {
+   "birth_date": "1998-07-06",
+   "country": "Senegal",
+   "id": "014739",
+   "name": "GUEYE, MOUHAMADOU",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-03-03",
+   "country": "Spain",
+   "id": "014740",
+   "name": "CORBALAN, GONZALO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-04-29",
+   "country": "Spain",
+   "id": "014741",
+   "name": "CARDENAS, ALVARO",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

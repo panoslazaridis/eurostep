@@ -139,10 +139,54 @@
     "stl": 16.0,
     "tov": 15.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.2,
+   "fg3_pct": 11.1,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 126.1,
+   "per36": {
+    "ast": 7.7,
+    "blk": 0.0,
+    "pir": 13.7,
+    "pts": 7.4,
+    "reb": 6.0,
+    "stl": 0.6,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "minutes": 15.8,
+    "pir": 6.0,
+    "pts": 3.2,
+    "reb": 2.6,
+    "stl": 0.2,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 27.0,
+    "blk": 0.0,
+    "pir": 48.0,
+    "pts": 26.0,
+    "reb": 21.0,
+    "stl": 2.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "Wolves Twinsbet Vilnius",
- "team_id": "WOL",
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
  "valuation": null,
  "valuation_history": []
 }

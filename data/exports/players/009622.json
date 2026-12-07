@@ -84,7 +84,7 @@
    "season_id": "E2020",
    "source": "euroleague",
    "start_year": 2020,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 128.0,
@@ -315,10 +315,54 @@
     "stl": 11.0,
     "tov": 15.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 28.6,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 112.6,
+   "per36": {
+    "ast": 8.6,
+    "blk": 0.0,
+    "pir": 10.2,
+    "pts": 11.8,
+    "reb": 3.8,
+    "stl": 1.9,
+    "tov": 5.1
+   },
+   "per_game": {
+    "ast": 3.9,
+    "blk": 0.0,
+    "minutes": 16.1,
+    "pir": 4.6,
+    "pts": 5.3,
+    "reb": 1.7,
+    "stl": 0.9,
+    "tov": 2.3
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 27.0,
+    "blk": 0.0,
+    "pir": 32.0,
+    "pts": 37.0,
+    "reb": 12.0,
+    "stl": 6.0,
+    "tov": 16.0
+   }
   }
  ],
- "team": "Armani Olimpia Milan",
- "team_id": "MIL",
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
  "valuation": {
   "date": "2026-07-29",
   "high": 525665,

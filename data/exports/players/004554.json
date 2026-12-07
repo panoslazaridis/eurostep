@@ -297,7 +297,7 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 25.0,
@@ -308,9 +308,52 @@
     "stl": 14.0,
     "tov": 28.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 68.0,
+   "ft_pct": 58.6,
+   "games": 13,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 207.1,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.7,
+    "pir": 22.3,
+    "pts": 14.8,
+    "reb": 10.3,
+    "stl": 1.0,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.9,
+    "blk": 0.3,
+    "minutes": 15.9,
+    "pir": 9.8,
+    "pts": 6.5,
+    "reb": 4.5,
+    "stl": 0.5,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 12.0,
+    "blk": 4.0,
+    "pir": 128.0,
+    "pts": 85.0,
+    "reb": 59.0,
+    "stl": 6.0,
+    "tov": 14.0
+   }
   }
  ],
- "team": "Besiktas Istanbul",
+ "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
   "date": "2026-07-29",

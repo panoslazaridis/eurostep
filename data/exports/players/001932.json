@@ -304,7 +304,7 @@
    "season_id": "E2022",
    "source": "euroleague",
    "start_year": 2022,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 191.0,
@@ -348,7 +348,7 @@
    "season_id": "E2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 183.0,
@@ -447,10 +447,54 @@
     "stl": 27.0,
     "tov": 45.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.7,
+   "fg3_pct": 23.8,
+   "ft_pct": 100.0,
+   "games": 7,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 157.6,
+   "per36": {
+    "ast": 10.7,
+    "blk": 0.0,
+    "pir": 16.7,
+    "pts": 10.7,
+    "reb": 6.9,
+    "stl": 1.8,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 6.7,
+    "blk": 0.0,
+    "minutes": 22.5,
+    "pir": 10.4,
+    "pts": 6.7,
+    "reb": 4.3,
+    "stl": 1.1,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "PAOK Thessaloniki",
+   "team_id": "PAO",
+   "totals": {
+    "ast": 47.0,
+    "blk": 0.0,
+    "pir": 73.0,
+    "pts": 47.0,
+    "reb": 30.0,
+    "stl": 8.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": null,
- "team_id": "MCO;PAR",
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": {
   "date": "2026-07-29",
   "high": 280332,

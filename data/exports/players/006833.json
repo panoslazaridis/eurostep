@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-02-20",
+ "country": "France",
+ "height_cm": 210,
+ "id": "006833",
+ "movements": [],
+ "name": "SARR, OLIVIER",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "fg3_pct": 25.0,
+   "ft_pct": 85.7,
+   "games": 4,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 37.7,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 17.2,
+    "pts": 12.4,
+    "reb": 5.7,
+    "stl": 3.8,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 9.4,
+    "pir": 4.5,
+    "pts": 3.2,
+    "reb": 1.5,
+    "stl": 1.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 18.0,
+    "pts": 13.0,
+    "reb": 6.0,
+    "stl": 4.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Real Madrid",
+ "team_id": "MAD",
+ "valuation": null,
+ "valuation_history": []
+}

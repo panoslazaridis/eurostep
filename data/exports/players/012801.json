@@ -51,10 +51,54 @@
     "stl": 4.0,
     "tov": 15.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 53.8,
+   "fg3_pct": 34.8,
+   "ft_pct": 91.7,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 232.9,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.5,
+    "pir": 17.3,
+    "pts": 19.3,
+    "reb": 5.1,
+    "stl": 0.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 3.2,
+    "blk": 0.4,
+    "minutes": 29.1,
+    "pir": 14.0,
+    "pts": 15.6,
+    "reb": 4.1,
+    "stl": 0.5,
+    "tov": 1.8
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "totals": {
+    "ast": 26.0,
+    "blk": 3.0,
+    "pir": 112.0,
+    "pts": 125.0,
+    "reb": 33.0,
+    "stl": 4.0,
+    "tov": 14.0
+   }
   }
  ],
- "team": "Crvena Zvezda Meridianbet Belgrade",
- "team_id": "RED",
+ "team": "U-BT Cluj-Napoca",
+ "team_id": "CLU",
  "valuation": null,
  "valuation_history": []
 }

@@ -183,10 +183,54 @@
     "stl": 42.0,
     "tov": 119.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.9,
+   "fg3_pct": 29.7,
+   "ft_pct": 73.5,
+   "games": 14,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 317.3,
+   "per36": {
+    "ast": 7.1,
+    "blk": 0.3,
+    "pir": 19.3,
+    "pts": 19.9,
+    "reb": 3.7,
+    "stl": 1.1,
+    "tov": 4.4
+   },
+   "per_game": {
+    "ast": 4.5,
+    "blk": 0.2,
+    "minutes": 22.7,
+    "pir": 12.1,
+    "pts": 12.5,
+    "reb": 2.4,
+    "stl": 0.7,
+    "tov": 2.8
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 63.0,
+    "blk": 3.0,
+    "pir": 170.0,
+    "pts": 175.0,
+    "reb": 33.0,
+    "stl": 10.0,
+    "tov": 39.0
+   }
   }
  ],
- "team": "Zalgiris Kaunas",
- "team_id": "ZAL",
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
  "valuation": {
   "date": "2026-07-29",
   "high": 3681482,

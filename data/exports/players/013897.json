@@ -6,7 +6,7 @@
  "movements": [],
  "name": "BEDIME, ROMAN",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "U",
@@ -51,10 +51,54 @@
     "stl": 1.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 63.2,
+   "fg3_pct": 20.0,
+   "ft_pct": 87.5,
+   "games": 6,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 88.4,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.4,
+    "pir": 12.2,
+    "pts": 15.1,
+    "reb": 9.8,
+    "stl": 0.4,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.2,
+    "minutes": 14.7,
+    "pir": 5.0,
+    "pts": 6.2,
+    "reb": 4.0,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 30.0,
+    "pts": 37.0,
+    "reb": 24.0,
+    "stl": 1.0,
+    "tov": 7.0
+   }
   }
  ],
- "team": "NINERS Chemnitz",
- "team_id": "NIN",
+ "team": "Skyliners Frankfurt",
+ "team_id": "FRA",
  "valuation": {
   "date": "2026-07-29",
   "high": 303215,

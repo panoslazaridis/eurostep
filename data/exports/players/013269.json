@@ -6,7 +6,7 @@
  "movements": [],
  "name": "CALE, MYLES",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "U",
@@ -95,10 +95,54 @@
     "stl": 17.0,
     "tov": 9.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.5,
+   "fg3_pct": 27.3,
+   "ft_pct": 66.7,
+   "games": 5,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 79.3,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.9,
+    "pir": 10.4,
+    "pts": 10.4,
+    "reb": 5.0,
+    "stl": 1.8,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.4,
+    "minutes": 15.9,
+    "pir": 4.6,
+    "pts": 4.6,
+    "reb": 2.2,
+    "stl": 0.8,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "totals": {
+    "ast": 7.0,
+    "blk": 2.0,
+    "pir": 23.0,
+    "pts": 23.0,
+    "reb": 11.0,
+    "stl": 4.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "FC Barcelona",
- "team_id": "BAR",
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
  "valuation": {
   "date": "2026-07-29",
   "high": 409960,

@@ -95,10 +95,54 @@
     "stl": 19.0,
     "tov": 58.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 70.4,
+   "fg3_pct": 0.0,
+   "ft_pct": 66.7,
+   "games": 11,
+   "games_started": 11,
+   "label": "2026-27",
+   "minutes": 210.2,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.7,
+    "pir": 21.6,
+    "pts": 15.4,
+    "reb": 11.1,
+    "stl": 0.9,
+    "tov": 2.7
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.4,
+    "minutes": 19.1,
+    "pir": 11.5,
+    "pts": 8.2,
+    "reb": 5.9,
+    "stl": 0.5,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 12.0,
+    "blk": 4.0,
+    "pir": 126.0,
+    "pts": 90.0,
+    "reb": 65.0,
+    "stl": 5.0,
+    "tov": 16.0
+   }
   }
  ],
- "team": null,
- "team_id": "PAR;MAD",
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
  "valuation": {
   "date": "2026-07-29",
   "high": 1418955,

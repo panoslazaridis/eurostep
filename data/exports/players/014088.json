@@ -6,7 +6,7 @@
  "movements": [],
  "name": "SELJAAS, ZACHARY",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -51,10 +51,54 @@
     "stl": 15.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.5,
+   "fg3_pct": 39.0,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 229.4,
+   "per36": {
+    "ast": 4.2,
+    "blk": 0.0,
+    "pir": 20.1,
+    "pts": 18.4,
+    "reb": 5.6,
+    "stl": 1.1,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 3.4,
+    "blk": 0.0,
+    "minutes": 28.7,
+    "pir": 16.0,
+    "pts": 14.6,
+    "reb": 4.5,
+    "stl": 0.9,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 27.0,
+    "blk": 0.0,
+    "pir": 128.0,
+    "pts": 117.0,
+    "reb": 36.0,
+    "stl": 7.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": {
   "date": "2026-07-29",
   "high": 801982,

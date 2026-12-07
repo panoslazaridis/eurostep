@@ -227,10 +227,54 @@
     "stl": 7.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 20.0,
+   "ft_pct": 91.7,
+   "games": 8,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 143.4,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.3,
+    "pir": 16.3,
+    "pts": 11.8,
+    "reb": 11.0,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 17.9,
+    "pir": 8.1,
+    "pts": 5.9,
+    "reb": 5.5,
+    "stl": 0.2,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Recoletas Salud San Pablo Burgos",
+   "team_id": "BGS",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 65.0,
+    "pts": 47.0,
+    "reb": 44.0,
+    "stl": 2.0,
+    "tov": 4.0
+   }
   }
  ],
- "team": "Kosner Baskonia Vitoria-Gasteiz",
- "team_id": "BAS",
+ "team": "Recoletas Salud San Pablo Burgos",
+ "team_id": "BGS",
  "valuation": null,
  "valuation_history": []
 }

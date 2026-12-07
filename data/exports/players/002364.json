@@ -183,10 +183,54 @@
     "stl": 7.0,
     "tov": 34.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.7,
+   "fg3_pct": 40.6,
+   "ft_pct": 93.3,
+   "games": 8,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 149.4,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 20.0,
+    "pts": 19.5,
+    "reb": 2.4,
+    "stl": 1.2,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.6,
+    "blk": 0.0,
+    "minutes": 18.7,
+    "pir": 10.4,
+    "pts": 10.1,
+    "reb": 1.2,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "La Laguna Tenerife",
+   "team_id": "TNF",
+   "totals": {
+    "ast": 21.0,
+    "blk": 0.0,
+    "pir": 83.0,
+    "pts": 81.0,
+    "reb": 10.0,
+    "stl": 5.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Unicaja Malaga",
- "team_id": "MAL",
+ "team": "La Laguna Tenerife",
+ "team_id": "TNF",
  "valuation": null,
  "valuation_history": []
 }

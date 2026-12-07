@@ -6,10 +6,55 @@
  "movements": [],
  "name": "SANKARE, ASSANE",
  "nba_person_id": null,
- "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 75.0,
+   "fg3_pct": 28.6,
+   "ft_pct": 16.7,
+   "games": 6,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 28.5,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.0,
+    "pir": 15.2,
+    "pts": 16.4,
+    "reb": 8.8,
+    "stl": 0.0,
+    "tov": 1.3
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.0,
+    "minutes": 4.7,
+    "pir": 2.0,
+    "pts": 2.2,
+    "reb": 1.2,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 13.0,
+    "reb": 7.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": null,
  "valuation_history": []
 }

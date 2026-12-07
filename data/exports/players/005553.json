@@ -1,7 +1,7 @@
 {
  "birth_date": "1996-04-13",
  "country": "Latvia",
- "height_cm": 193,
+ "height_cm": 191,
  "id": "005553",
  "movements": [],
  "name": "LOMAZS, RIHARDS",
@@ -183,10 +183,54 @@
     "stl": 20.0,
     "tov": 38.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 55.9,
+   "fg3_pct": 31.4,
+   "ft_pct": 81.2,
+   "games": 8,
+   "games_started": 4,
+   "label": "2026-27",
+   "minutes": 212.4,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.0,
+    "pir": 18.3,
+    "pts": 16.4,
+    "reb": 3.7,
+    "stl": 2.4,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 26.5,
+    "pir": 13.5,
+    "pts": 12.1,
+    "reb": 2.8,
+    "stl": 1.8,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 19.0,
+    "blk": 0.0,
+    "pir": 108.0,
+    "pts": 97.0,
+    "reb": 22.0,
+    "stl": 14.0,
+    "tov": 10.0
+   }
   }
  ],
- "team": "Neptunas Klaipeda",
- "team_id": "KLA",
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
  "valuation": {
   "date": "2026-07-29",
   "high": 1329293,

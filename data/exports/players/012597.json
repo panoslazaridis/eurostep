@@ -139,10 +139,54 @@
     "stl": 8.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 64.0,
+   "fg3_pct": 23.8,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 124.7,
+   "per36": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "pir": 14.7,
+    "pts": 15.9,
+    "reb": 3.8,
+    "stl": 1.2,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 15.6,
+    "pir": 6.4,
+    "pts": 6.9,
+    "reb": 1.6,
+    "stl": 0.5,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": null,
+   "team_id": "MUN;TEL",
+   "totals": {
+    "ast": 16.0,
+    "blk": 0.0,
+    "pir": 51.0,
+    "pts": 55.0,
+    "reb": 13.0,
+    "stl": 4.0,
+    "tov": 10.0
+   }
   }
  ],
- "team": "FC Bayern Munich",
- "team_id": "MUN",
+ "team": null,
+ "team_id": "MUN;TEL",
  "valuation": {
   "date": "2026-07-29",
   "high": 900368,

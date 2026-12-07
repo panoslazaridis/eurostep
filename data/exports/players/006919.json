@@ -346,7 +346,7 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Kids&Us Manresa ",
+   "team": "Kids&Us Manresa",
    "team_id": "MAN",
    "totals": {
     "ast": 15.0,
@@ -357,10 +357,54 @@
     "stl": 5.0,
     "tov": 23.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 52.4,
+   "fg3_pct": 75.0,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 94.6,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 24.3,
+    "pts": 17.9,
+    "reb": 12.9,
+    "stl": 0.8,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 18.9,
+    "pir": 12.8,
+    "pts": 9.4,
+    "reb": 6.8,
+    "stl": 0.4,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Umana Reyer Venice",
+   "team_id": "VNC",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 64.0,
+    "pts": 47.0,
+    "reb": 34.0,
+    "stl": 2.0,
+    "tov": 6.0
+   }
   }
  ],
- "team": "Kids&Us Manresa ",
- "team_id": "MAN",
+ "team": "Umana Reyer Venice",
+ "team_id": "VNC",
  "valuation": {
   "date": "2026-07-29",
   "high": 975939,

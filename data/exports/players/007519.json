@@ -315,10 +315,54 @@
     "stl": 28.0,
     "tov": 74.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 44.9,
+   "fg3_pct": 47.8,
+   "ft_pct": 80.0,
+   "games": 13,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 247.6,
+   "per36": {
+    "ast": 7.6,
+    "blk": 0.0,
+    "pir": 16.1,
+    "pts": 14.7,
+    "reb": 1.9,
+    "stl": 0.9,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "minutes": 19.0,
+    "pir": 8.5,
+    "pts": 7.8,
+    "reb": 1.0,
+    "stl": 0.5,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 52.0,
+    "blk": 0.0,
+    "pir": 111.0,
+    "pts": 101.0,
+    "reb": 13.0,
+    "stl": 6.0,
+    "tov": 25.0
+   }
   }
  ],
- "team": "Maccabi Rapyd Tel Aviv",
- "team_id": "TEL",
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
  "valuation": null,
  "valuation_history": []
 }

@@ -6,7 +6,7 @@
  "movements": [],
  "name": "MOKOKA, ADAM",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "U",
@@ -139,10 +139,54 @@
     "stl": 24.0,
     "tov": 27.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 22.6,
+   "ft_pct": 79.5,
+   "games": 8,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 191.4,
+   "per36": {
+    "ast": 2.3,
+    "blk": 0.0,
+    "pir": 11.8,
+    "pts": 16.2,
+    "reb": 3.9,
+    "stl": 0.6,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 23.9,
+    "pir": 7.9,
+    "pts": 10.8,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Aris Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 12.0,
+    "blk": 0.0,
+    "pir": 63.0,
+    "pts": 86.0,
+    "reb": 21.0,
+    "stl": 3.0,
+    "tov": 16.0
+   }
   }
  ],
- "team": "Cosea JL Bourg-en-Bresse",
- "team_id": "BOU",
+ "team": "Aris Thessaloniki",
+ "team_id": "ARI",
  "valuation": {
   "date": "2026-07-29",
   "high": 1186890,

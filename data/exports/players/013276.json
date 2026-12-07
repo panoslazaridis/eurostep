@@ -93,10 +93,54 @@
     "stl": 14.0,
     "tov": 18.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 53.6,
+   "fg3_pct": 50.0,
+   "ft_pct": 60.0,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 180.0,
+   "per36": {
+    "ast": 1.2,
+    "blk": 1.2,
+    "pir": 17.4,
+    "pts": 17.2,
+    "reb": 9.4,
+    "stl": 1.6,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.8,
+    "minutes": 22.5,
+    "pir": 10.9,
+    "pts": 10.8,
+    "reb": 5.9,
+    "stl": 1.0,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 6.0,
+    "blk": 6.0,
+    "pir": 87.0,
+    "pts": 86.0,
+    "reb": 47.0,
+    "stl": 8.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Hapoel Midtown Jerusalem",
- "team_id": "JER",
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
  "valuation": {
   "date": "2026-07-29",
   "high": 1037323,

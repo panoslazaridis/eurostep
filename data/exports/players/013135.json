@@ -1,0 +1,60 @@
+{
+ "birth_date": "2008-02-12",
+ "country": "France",
+ "height_cm": 205,
+ "id": "013135",
+ "movements": [],
+ "name": "PENDA, SWANN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 51.4,
+   "fg3_pct": 6.7,
+   "ft_pct": 53.8,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 138.2,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 12.0,
+    "reb": 5.5,
+    "stl": 1.0,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.0,
+    "minutes": 17.3,
+    "pir": 3.4,
+    "pts": 5.8,
+    "reb": 2.6,
+    "stl": 0.5,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Le Mans Sarthe Basket",
+   "team_id": "LEM",
+   "totals": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 27.0,
+    "pts": 46.0,
+    "reb": 21.0,
+    "stl": 4.0,
+    "tov": 11.0
+   }
+  }
+ ],
+ "team": "Le Mans Sarthe Basket",
+ "team_id": "LEM",
+ "valuation": null,
+ "valuation_history": []
+}

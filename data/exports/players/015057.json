@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-08-05",
+ "country": "Australia",
+ "height_cm": 195,
+ "id": "015057",
+ "movements": [],
+ "name": "WHITE, JACK",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 69.4,
+   "fg3_pct": 41.2,
+   "ft_pct": 50.0,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 169.1,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.9,
+    "pir": 23.8,
+    "pts": 17.7,
+    "reb": 10.2,
+    "stl": 1.3,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.5,
+    "minutes": 21.1,
+    "pir": 14.0,
+    "pts": 10.4,
+    "reb": 6.0,
+    "stl": 0.8,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 15.0,
+    "blk": 4.0,
+    "pir": 112.0,
+    "pts": 83.0,
+    "reb": 48.0,
+    "stl": 6.0,
+    "tov": 7.0
+   }
+  }
+ ],
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
+ "valuation": null,
+ "valuation_history": []
+}

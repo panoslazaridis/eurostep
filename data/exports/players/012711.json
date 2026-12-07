@@ -84,7 +84,7 @@
    "season_id": "U2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 12.0,
@@ -183,10 +183,54 @@
     "stl": 6.0,
     "tov": 26.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 70.6,
+   "fg3_pct": 42.9,
+   "ft_pct": 90.9,
+   "games": 7,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 133.2,
+   "per36": {
+    "ast": 1.4,
+    "blk": 0.5,
+    "pir": 26.7,
+    "pts": 20.8,
+    "reb": 10.0,
+    "stl": 1.1,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.3,
+    "minutes": 19.0,
+    "pir": 14.1,
+    "pts": 11.0,
+    "reb": 5.3,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Roma Basketball",
+   "team_id": "BCR",
+   "totals": {
+    "ast": 5.0,
+    "blk": 2.0,
+    "pir": 99.0,
+    "pts": 77.0,
+    "reb": 37.0,
+    "stl": 4.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Turk Telekom Ankara",
- "team_id": "TTK",
+ "team": "Roma Basketball",
+ "team_id": "BCR",
  "valuation": {
   "date": "2026-07-29",
   "high": 787930,

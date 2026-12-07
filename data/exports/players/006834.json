@@ -6,7 +6,7 @@
  "movements": [],
  "name": "DOUMBOUYA, SEKOU",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "U",
@@ -51,10 +51,54 @@
     "stl": 7.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 46.7,
+   "fg3_pct": 22.7,
+   "ft_pct": 78.3,
+   "games": 8,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 177.8,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.4,
+    "pir": 14.6,
+    "pts": 15.2,
+    "reb": 8.3,
+    "stl": 1.0,
+    "tov": 3.6
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.2,
+    "minutes": 22.2,
+    "pir": 9.0,
+    "pts": 9.4,
+    "reb": 5.1,
+    "stl": 0.6,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Recoletas Salud San Pablo Burgos",
+   "team_id": "BGS",
+   "totals": {
+    "ast": 16.0,
+    "blk": 2.0,
+    "pir": 72.0,
+    "pts": 75.0,
+    "reb": 41.0,
+    "stl": 5.0,
+    "tov": 18.0
+   }
   }
  ],
- "team": "Limoges CSP",
- "team_id": "LMG",
+ "team": "Recoletas Salud San Pablo Burgos",
+ "team_id": "BGS",
  "valuation": null,
  "valuation_history": []
 }

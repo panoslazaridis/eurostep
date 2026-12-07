@@ -6,7 +6,7 @@
  "movements": [],
  "name": "NDIAYE, MBAYE",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -139,10 +139,54 @@
     "stl": 37.0,
     "tov": 46.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 82.6,
+   "fg3_pct": 33.3,
+   "ft_pct": 48.4,
+   "games": 14,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 226.8,
+   "per36": {
+    "ast": 2.4,
+    "blk": 1.9,
+    "pir": 21.3,
+    "pts": 17.3,
+    "reb": 7.5,
+    "stl": 1.6,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.9,
+    "minutes": 16.2,
+    "pir": 9.6,
+    "pts": 7.8,
+    "reb": 3.4,
+    "stl": 0.7,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 15.0,
+    "blk": 12.0,
+    "pir": 134.0,
+    "pts": 109.0,
+    "reb": 47.0,
+    "stl": 10.0,
+    "tov": 20.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
  "valuation": {
   "date": "2026-07-29",
   "high": 1461474,

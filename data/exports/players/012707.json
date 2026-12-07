@@ -40,7 +40,7 @@
    "season_id": "U2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 14.0,
@@ -51,10 +51,54 @@
     "stl": 11.0,
     "tov": 15.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.9,
+   "fg3_pct": 33.3,
+   "ft_pct": 73.8,
+   "games": 14,
+   "games_started": 14,
+   "label": "2026-27",
+   "minutes": 306.1,
+   "per36": {
+    "ast": 8.0,
+    "blk": 0.0,
+    "pir": 17.1,
+    "pts": 19.6,
+    "reb": 3.3,
+    "stl": 1.1,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 4.9,
+    "blk": 0.0,
+    "minutes": 21.9,
+    "pir": 10.4,
+    "pts": 11.9,
+    "reb": 2.0,
+    "stl": 0.6,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Virtus Bologna",
+   "team_id": "VIR",
+   "totals": {
+    "ast": 68.0,
+    "blk": 0.0,
+    "pir": 145.0,
+    "pts": 167.0,
+    "reb": 28.0,
+    "stl": 9.0,
+    "tov": 27.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
- "team_id": "ARI",
+ "team": "Virtus Bologna",
+ "team_id": "VIR",
  "valuation": null,
  "valuation_history": []
 }

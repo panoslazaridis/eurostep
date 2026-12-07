@@ -4,7 +4,7 @@
  "height_cm": 185,
  "id": "013931",
  "movements": [],
- "name": "STEWART, CARLOS",
+ "name": "STEWART JR, CARLOS",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
@@ -51,10 +51,54 @@
     "stl": 4.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 43.1,
+   "fg3_pct": 28.6,
+   "ft_pct": 87.0,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 172.9,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.6,
+    "pir": 17.1,
+    "pts": 19.6,
+    "reb": 5.4,
+    "stl": 1.0,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 1.9,
+    "blk": 0.4,
+    "minutes": 21.6,
+    "pir": 10.2,
+    "pts": 11.8,
+    "reb": 3.2,
+    "stl": 0.6,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Le Mans Sarthe Basket",
+   "team_id": "LEM",
+   "totals": {
+    "ast": 15.0,
+    "blk": 3.0,
+    "pir": 82.0,
+    "pts": 94.0,
+    "reb": 26.0,
+    "stl": 5.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "Veolia Towers Hamburg",
- "team_id": "HAM",
+ "team": "Le Mans Sarthe Basket",
+ "team_id": "LEM",
  "valuation": {
   "date": "2026-07-29",
   "high": 358080,

@@ -138,10 +138,54 @@
     "stl": 4.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 46.2,
+   "fg3_pct": 33.3,
+   "ft_pct": 77.8,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 107.3,
+   "per36": {
+    "ast": 1.0,
+    "blk": 0.3,
+    "pir": 11.7,
+    "pts": 11.4,
+    "reb": 5.7,
+    "stl": 0.7,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.1,
+    "minutes": 13.4,
+    "pir": 4.4,
+    "pts": 4.2,
+    "reb": 2.1,
+    "stl": 0.2,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 35.0,
+    "pts": 34.0,
+    "reb": 17.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
   }
  ],
- "team": "Bahcesehir College Istanbul",
- "team_id": "BAH",
+ "team": "Besiktas Fuzul Istanbul",
+ "team_id": "BES",
  "valuation": null,
  "valuation_history": []
 }

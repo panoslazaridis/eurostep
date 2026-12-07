@@ -1,12 +1,12 @@
 {
  "birth_date": "1995-02-28",
  "country": "Germany",
- "height_cm": 201,
+ "height_cm": 203,
  "id": "013917",
  "movements": [],
  "name": "SENGFELDER, CHRISTIAN",
  "nba_person_id": null,
- "position": "Center",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "U",
@@ -51,10 +51,54 @@
     "stl": 16.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 38.7,
+   "fg3_pct": 37.5,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 2,
+   "label": "2026-27",
+   "minutes": 148.8,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.0,
+    "pir": 11.1,
+    "pts": 13.8,
+    "reb": 7.0,
+    "stl": 0.7,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 18.6,
+    "pir": 5.8,
+    "pts": 7.1,
+    "reb": 3.6,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Recoletas Salud San Pablo Burgos",
+   "team_id": "BGS",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 46.0,
+    "pts": 57.0,
+    "reb": 29.0,
+    "stl": 3.0,
+    "tov": 9.0
+   }
   }
  ],
- "team": "ratiopharm ulm",
- "team_id": "ULM",
+ "team": "Recoletas Salud San Pablo Burgos",
+ "team_id": "BGS",
  "valuation": {
   "date": "2026-07-29",
   "high": 799551,

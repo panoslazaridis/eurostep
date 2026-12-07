@@ -6,7 +6,7 @@
  "movements": [],
  "name": "ATIC, EDIN",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
   {
    "competition": "U",
@@ -95,10 +95,54 @@
     "stl": 9.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 56.7,
+   "fg3_pct": 26.1,
+   "ft_pct": 44.4,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 165.7,
+   "per36": {
+    "ast": 5.4,
+    "blk": 0.7,
+    "pir": 16.3,
+    "pts": 12.2,
+    "reb": 7.4,
+    "stl": 1.5,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 3.1,
+    "blk": 0.4,
+    "minutes": 20.7,
+    "pir": 9.4,
+    "pts": 7.0,
+    "reb": 4.2,
+    "stl": 0.9,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "BOSNA BH Telecom Sarajevo",
+   "team_id": "BOS",
+   "totals": {
+    "ast": 25.0,
+    "blk": 3.0,
+    "pir": 75.0,
+    "pts": 56.0,
+    "reb": 34.0,
+    "stl": 7.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Buducnost VOLI Podgorica",
- "team_id": "BUD",
+ "team": "BOSNA BH Telecom Sarajevo",
+ "team_id": "BOS",
  "valuation": null,
  "valuation_history": []
 }

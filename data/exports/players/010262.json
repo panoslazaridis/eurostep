@@ -7,9 +7,54 @@
  "name": "DJURISIC, NIKOLA",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 54.5,
+   "fg3_pct": 33.3,
+   "ft_pct": 50.0,
+   "games": 5,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 57.4,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.6,
+    "pir": 8.8,
+    "pts": 10.0,
+    "reb": 4.4,
+    "stl": 0.0,
+    "tov": 0.6
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.2,
+    "minutes": 11.5,
+    "pir": 2.8,
+    "pts": 3.2,
+    "reb": 1.4,
+    "stl": 0.0,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 14.0,
+    "pts": 16.0,
+    "reb": 7.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team_id": "RED",
  "valuation": null,
  "valuation_history": []
 }

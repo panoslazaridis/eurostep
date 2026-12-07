@@ -2,8 +2,157 @@
  "id": "BCR",
  "movements": [],
  "name": "Roma Basketball",
- "roster": [],
- "roster_source": "latest_season_stats",
+ "roster": [
+  {
+   "birth_date": "1998-10-23",
+   "country": "Latvia",
+   "id": "006609",
+   "name": "STRAUTINS, ARTURS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-04-08",
+   "country": "Italy",
+   "id": "008442",
+   "name": "MEZZANOTTE, ANDREA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-12-21",
+   "country": "Italy",
+   "id": "010224",
+   "name": "EMEJURU, GIOVANNI",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-03-14",
+   "country": "Italy",
+   "id": "011064",
+   "name": "MANNION, NICCOLO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 573177,
+    "low": 398310,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 485744
+   }
+  },
+  {
+   "birth_date": "2008-11-23",
+   "country": "Congo",
+   "id": "012244",
+   "name": "ODZEBE, GIANNIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-10-15",
+   "country": "Montenegro",
+   "id": "012711",
+   "name": "SIMONOVIC, MARKO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 787930,
+    "low": 547545,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 667738
+   }
+  },
+  {
+   "birth_date": "1999-03-05",
+   "country": "United States of America",
+   "id": "013269",
+   "name": "CALE, MYLES",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 409960,
+    "low": 284887,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 347424
+   }
+  },
+  {
+   "birth_date": "1997-06-04",
+   "country": "United States of America",
+   "id": "013890",
+   "name": "DAVIS JR., COREY",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1247164,
+    "low": 866673,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1056919
+   }
+  },
+  {
+   "birth_date": "2005-03-08",
+   "country": "United States of America",
+   "id": "014888",
+   "name": "FLOWERS, TRENTYN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-04-28",
+   "country": "United States of America",
+   "id": "014889",
+   "name": "STEVENSON, ERIK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-08-24",
+   "country": "France",
+   "id": "014890",
+   "name": "AYAYI, GERALD",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-08-28",
+   "country": "United States of America",
+   "id": "014891",
+   "name": "IUZZOLINO, MICHAEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-12-30",
+   "country": "United States of America",
+   "id": "015023",
+   "name": "WATSON JR, PAUL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-04-16",
+   "country": "Italy",
+   "id": "015199",
+   "name": "CIOTOLI, VALERIO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1991-04-19",
+   "country": "Canada",
+   "id": "015260",
+   "name": "OLYNYK, KELLY",
+   "position": "Center",
+   "valuation": null
+  }
+ ],
+ "roster_source": "roster_feed",
  "season_ids": [
   "U2026"
  ],

@@ -403,10 +403,54 @@
     "stl": 25.0,
     "tov": 50.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 59.2,
+   "fg3_pct": 40.0,
+   "ft_pct": 86.1,
+   "games": 14,
+   "games_started": 14,
+   "label": "2026-27",
+   "minutes": 333.4,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.1,
+    "pir": 20.1,
+    "pts": 17.4,
+    "reb": 6.6,
+    "stl": 1.0,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.6,
+    "blk": 0.1,
+    "minutes": 23.8,
+    "pir": 13.3,
+    "pts": 11.5,
+    "reb": 4.4,
+    "stl": 0.6,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Fenerbahce Tarfin Istanbul",
+   "team_id": "ULK",
+   "totals": {
+    "ast": 23.0,
+    "blk": 1.0,
+    "pir": 186.0,
+    "pts": 161.0,
+    "reb": 61.0,
+    "stl": 9.0,
+    "tov": 14.0
+   }
   }
  ],
- "team": "Armani Olimpia Milan",
- "team_id": "MIL",
+ "team": "Fenerbahce Tarfin Istanbul",
+ "team_id": "ULK",
  "valuation": {
   "date": "2026-07-29",
   "high": 2038184,

@@ -225,10 +225,53 @@
     "stl": 7.0,
     "tov": 28.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 54.7,
+   "ft_pct": 65.5,
+   "games": 10,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 228.2,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.9,
+    "pir": 19.1,
+    "pts": 12.1,
+    "reb": 12.1,
+    "stl": 0.3,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 0.6,
+    "minutes": 22.8,
+    "pir": 12.1,
+    "pts": 7.7,
+    "reb": 7.7,
+    "stl": 0.2,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 8.0,
+    "blk": 6.0,
+    "pir": 121.0,
+    "pts": 77.0,
+    "reb": 77.0,
+    "stl": 2.0,
+    "tov": 15.0
+   }
   }
  ],
- "team": "Armani Olimpia Milan",
- "team_id": "MIL",
+ "team": "FC Barcelona",
+ "team_id": "BAR",
  "valuation": {
   "date": "2026-07-29",
   "high": 2683231,

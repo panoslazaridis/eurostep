@@ -1,7 +1,7 @@
 {
  "id": "MAN",
  "movements": [],
- "name": "Kids&Us Manresa ",
+ "name": "Kids&Us Manresa",
  "roster": [
   {
    "birth_date": "1992-04-29",
@@ -42,21 +42,6 @@
    "valuation": null
   },
   {
-   "birth_date": "1998-10-17",
-   "country": "Bulgaria",
-   "id": "007423",
-   "name": "MINCHEV, YORDAN",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 830669,
-    "low": 577244,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 703957
-   }
-  },
-  {
    "birth_date": "2003-09-04",
    "country": "Spain",
    "id": "010020",
@@ -80,11 +65,143 @@
    }
   },
   {
+   "birth_date": "2001-01-20",
+   "country": "France",
+   "id": "010449",
+   "name": "BENITEZ, HUGO",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 871612,
+    "low": 605697,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 738655
+   }
+  },
+  {
+   "birth_date": "2002-05-23",
+   "country": "Slovenia",
+   "id": "010594",
+   "name": "SCUKA, LUKA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
    "birth_date": "1999-07-28",
    "country": "Poland",
    "id": "011165",
    "name": "KOLENDA, LUKASZ",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2006-03-09",
+   "country": "Spain",
+   "id": "012501",
+   "name": "ENABULELE , MICHAEL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-08-23",
+   "country": "Spain",
+   "id": "013498",
+   "name": "FERNANDEZ, GERARD",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 190796,
+    "low": 132587,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 161692
+   }
+  },
+  {
+   "birth_date": "2007-11-16",
+   "country": "Spain",
+   "id": "014017",
+   "name": "NASPLER, GUILLEM",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 202970,
+    "low": 141047,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 172009
+   }
+  },
+  {
+   "birth_date": "1999-09-24",
+   "country": "Bahamas",
+   "id": "014206",
+   "name": "MOBLEY, ISAIAH",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 404135,
+    "low": 280840,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 342488
+   }
+  },
+  {
+   "birth_date": "2008-07-09",
+   "country": "Spain",
+   "id": "014237",
+   "name": "MUNCUNILL, ALEX",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-01-09",
+   "country": "United States of America",
+   "id": "014858",
+   "name": "ALLEN, TIMMY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-10-27",
+   "country": "United States of America",
+   "id": "014859",
+   "name": "NOTAE, JD",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-05-24",
+   "country": "France",
+   "id": "014860",
+   "name": "BEAUFORT, LUCAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-11-28",
+   "country": "Nigeria",
+   "id": "014861",
+   "name": "AGBO, CHIBUZO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-09-29",
+   "country": "South Africa",
+   "id": "014862",
+   "name": "ONGENDA, NICK",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-02-21",
+   "country": "Denmark",
+   "id": "015108",
+   "name": "ERICHSEN, GUSTAV DREJER",
+   "position": "Forward",
    "valuation": null
   }
  ],

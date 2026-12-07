@@ -1,6 +1,6 @@
 {
  "birth_date": "1992-10-30",
- "country": "Eritrea",
+ "country": "Canada",
  "height_cm": 188,
  "id": "010464",
  "movements": [],
@@ -51,10 +51,54 @@
     "stl": 5.0,
     "tov": 18.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 31.2,
+   "fg3_pct": 50.0,
+   "ft_pct": 87.5,
+   "games": 5,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 76.3,
+   "per36": {
+    "ast": 0.9,
+    "blk": 0.0,
+    "pir": 14.6,
+    "pts": 17.9,
+    "reb": 3.3,
+    "stl": 1.4,
+    "tov": 0.5
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 15.3,
+    "pir": 6.2,
+    "pts": 7.6,
+    "reb": 1.4,
+    "stl": 0.6,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 31.0,
+    "pts": 38.0,
+    "reb": 7.0,
+    "stl": 3.0,
+    "tov": 1.0
+   }
   }
  ],
- "team": "Nanterre 92",
- "team_id": "NTR",
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
  "valuation": null,
  "valuation_history": []
 }

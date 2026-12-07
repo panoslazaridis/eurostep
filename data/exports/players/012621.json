@@ -84,7 +84,7 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 91.0,
@@ -95,10 +95,54 @@
     "stl": 19.0,
     "tov": 55.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 51.6,
+   "fg3_pct": 48.1,
+   "ft_pct": 95.7,
+   "games": 8,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 245.8,
+   "per36": {
+    "ast": 5.7,
+    "blk": 0.3,
+    "pir": 25.0,
+    "pts": 21.8,
+    "reb": 3.8,
+    "stl": 2.2,
+    "tov": 3.4
+   },
+   "per_game": {
+    "ast": 4.9,
+    "blk": 0.2,
+    "minutes": 30.7,
+    "pir": 21.4,
+    "pts": 18.6,
+    "reb": 3.2,
+    "stl": 1.9,
+    "tov": 2.9
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Tofas Bursa",
+   "team_id": "BUR",
+   "totals": {
+    "ast": 39.0,
+    "blk": 2.0,
+    "pir": 171.0,
+    "pts": 149.0,
+    "reb": 26.0,
+    "stl": 15.0,
+    "tov": 23.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
- "team_id": "ARI",
+ "team": "Tofas Bursa",
+ "team_id": "BUR",
  "valuation": {
   "date": "2026-07-29",
   "high": 1616854,

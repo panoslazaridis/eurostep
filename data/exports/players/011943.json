@@ -95,10 +95,53 @@
     "stl": 9.0,
     "tov": 8.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 75.0,
+   "fg3_pct": 34.4,
+   "games": 7,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 156.5,
+   "per36": {
+    "ast": 1.8,
+    "blk": 0.9,
+    "pir": 13.1,
+    "pts": 13.1,
+    "reb": 5.8,
+    "stl": 1.6,
+    "tov": 0.7
+   },
+   "per_game": {
+    "ast": 1.1,
+    "blk": 0.6,
+    "minutes": 22.4,
+    "pir": 8.1,
+    "pts": 8.1,
+    "reb": 3.6,
+    "stl": 1.0,
+    "tov": 0.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Riga Zelli",
+   "team_id": "RIG",
+   "totals": {
+    "ast": 8.0,
+    "blk": 4.0,
+    "pir": 57.0,
+    "pts": 57.0,
+    "reb": 25.0,
+    "stl": 7.0,
+    "tov": 3.0
+   }
   }
  ],
- "team": "Prometey Slobozhanske",
- "team_id": "PMT",
+ "team": "Riga Zelli",
+ "team_id": "RIG",
  "valuation": null,
  "valuation_history": []
 }

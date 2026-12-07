@@ -271,10 +271,54 @@
     "stl": 25.0,
     "tov": 49.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 62.9,
+   "fg3_pct": 26.9,
+   "ft_pct": 75.9,
+   "games": 14,
+   "games_started": 9,
+   "label": "2026-27",
+   "minutes": 290.1,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.1,
+    "pir": 22.7,
+    "pts": 19.0,
+    "reb": 7.1,
+    "stl": 0.7,
+    "tov": 2.0
+   },
+   "per_game": {
+    "ast": 1.8,
+    "blk": 0.1,
+    "minutes": 20.7,
+    "pir": 13.1,
+    "pts": 10.9,
+    "reb": 4.1,
+    "stl": 0.4,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "totals": {
+    "ast": 25.0,
+    "blk": 1.0,
+    "pir": 183.0,
+    "pts": 153.0,
+    "reb": 57.0,
+    "stl": 6.0,
+    "tov": 16.0
+   }
   }
  ],
- "team": "ALBA Berlin",
- "team_id": "BER",
+ "team": "FC Bayern Munich",
+ "team_id": "MUN",
  "valuation": null,
  "valuation_history": []
 }

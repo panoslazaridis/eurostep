@@ -50,10 +50,53 @@
     "stl": 5.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 66.0,
+   "ft_pct": 33.3,
+   "games": 7,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 149.3,
+   "per36": {
+    "ast": 3.9,
+    "blk": 0.5,
+    "pir": 24.8,
+    "pts": 17.4,
+    "reb": 10.1,
+    "stl": 1.9,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.3,
+    "blk": 0.3,
+    "minutes": 21.3,
+    "pir": 14.7,
+    "pts": 10.3,
+    "reb": 6.0,
+    "stl": 1.1,
+    "tov": 1.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 16.0,
+    "blk": 2.0,
+    "pir": 103.0,
+    "pts": 72.0,
+    "reb": 42.0,
+    "stl": 8.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Virtus Bologna",
- "team_id": "VIR",
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
  "valuation": null,
  "valuation_history": []
 }

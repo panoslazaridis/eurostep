@@ -359,10 +359,53 @@
     "stl": 10.0,
     "tov": 8.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "ft_pct": 100.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 9.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 11.8,
+    "pts": 15.7,
+    "reb": 3.9,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 9.2,
+    "pir": 3.0,
+    "pts": 4.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": null,
+   "team_id": "VIR;DUB",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 3.0,
+    "pts": 4.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "Dubai Basketball",
- "team_id": "DUB",
+ "team": null,
+ "team_id": "VIR;DUB",
  "valuation": {
   "date": "2026-07-29",
   "high": 133054,

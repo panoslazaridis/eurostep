@@ -34,40 +34,10 @@
    }
   },
   {
-   "birth_date": "1996-06-15",
+   "birth_date": "1999-02-03",
    "country": "Greece",
-   "id": "004292",
-   "name": "TOLIOPOULOS, VASSILIS",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 667629,
-    "low": 463946,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 565788
-   }
-  },
-  {
-   "birth_date": "1995-04-01",
-   "country": "Greece",
-   "id": "004451",
-   "name": "KOUZELOGLOU, IOANNIS",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 405102,
-    "low": 281511,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 343307
-   }
-  },
-  {
-   "birth_date": "1999-01-02",
-   "country": "Greece",
-   "id": "006586",
-   "name": "KALAITZAKIS, GEORGIOS",
+   "id": "006544",
+   "name": "MORAITIS, DIMITRIS",
    "position": "Guard",
    "valuation": null
   },
@@ -115,6 +85,29 @@
     "provenance": "model",
     "value_eur": 720854
    }
+  },
+  {
+   "birth_date": "1997-10-10",
+   "country": "France",
+   "id": "007975",
+   "name": "FRANCISCO, SYLVAIN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 3681482,
+    "low": 2558318,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 3119900
+   }
+  },
+  {
+   "birth_date": "2003-07-08",
+   "country": "Greece",
+   "id": "008084",
+   "name": "MANTZOUKAS, ELEFTHERIOS",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "birth_date": "1992-02-23",
@@ -185,6 +178,21 @@
    }
   },
   {
+   "birth_date": "1999-01-02",
+   "country": "Greece",
+   "id": "011209",
+   "name": "KALAITZAKIS, PANAGIOTIS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 194141,
+    "low": 134912,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 164527
+   }
+  },
+  {
    "birth_date": "1995-09-28",
    "country": "Spain",
    "id": "012712",
@@ -213,6 +221,14 @@
     "provenance": "model",
     "value_eur": 2702862
    }
+  },
+  {
+   "birth_date": "2010-05-01",
+   "country": "Greece",
+   "id": "015159",
+   "name": "VARVARITIS, IASON",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

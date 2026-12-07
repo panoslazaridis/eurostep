@@ -4,6 +4,21 @@
  "name": "Neptunas Klaipeda",
  "roster": [
   {
+   "birth_date": "1989-01-20",
+   "country": "Lithuania",
+   "id": "005024",
+   "name": "GIRDZIUNAS, MINDAUGAS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 155986,
+    "low": 108397,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 132192
+   }
+  },
+  {
    "birth_date": "1996-06-24",
    "country": "Lithuania",
    "id": "005516",
@@ -16,8 +31,23 @@
    "country": "Lithuania",
    "id": "005522",
    "name": "ECHODAS, MARTYNAS",
-   "position": "Forward",
+   "position": "Center",
    "valuation": null
+  },
+  {
+   "birth_date": "1994-03-30",
+   "country": "Lithuania",
+   "id": "005860",
+   "name": "TAROLIS, DONATAS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 958703,
+    "low": 666218,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 812461
+   }
   },
   {
    "birth_date": "1997-03-17",
@@ -47,6 +77,14 @@
    "country": "Netherlands",
    "id": "007830",
    "name": "FRANKE, YANNICK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-04-25",
+   "country": "Estonia",
+   "id": "008260",
+   "name": "DRELL, HENRI",
    "position": "Forward",
    "valuation": null
   },
@@ -56,6 +94,38 @@
    "id": "009321",
    "name": "KREISMONTAS, LUKAS",
    "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2004-07-23",
+   "country": "Lithuania",
+   "id": "011334",
+   "name": "SAKAITIS, RYTIS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-06-17",
+   "country": "Lithuania",
+   "id": "014362",
+   "name": "ZYMANTAS, AIRONAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-07-04",
+   "country": "Lithuania",
+   "id": "014906",
+   "name": "SARAKAUSKAS, SIMAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-11-11",
+   "country": "Iceland",
+   "id": "014907",
+   "name": "FRIDRIKSSON, ELVAR",
+   "position": "Guard",
    "valuation": null
   }
  ],

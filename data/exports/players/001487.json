@@ -7,9 +7,54 @@
  "name": "JOGELA, TAURAS",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 58.3,
+   "fg3_pct": 42.9,
+   "ft_pct": 100.0,
+   "games": 5,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 73.1,
+   "per36": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 16.2,
+    "pts": 14.3,
+    "reb": 8.9,
+    "stl": 0.5,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.0,
+    "minutes": 14.6,
+    "pir": 6.6,
+    "pts": 5.8,
+    "reb": 3.6,
+    "stl": 0.2,
+    "tov": 1.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Siauliai Basketball",
+   "team_id": "SIA",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 33.0,
+    "pts": 29.0,
+    "reb": 18.0,
+    "stl": 1.0,
+    "tov": 6.0
+   }
+  }
+ ],
+ "team": "Siauliai Basketball",
+ "team_id": "SIA",
  "valuation": null,
  "valuation_history": []
 }

@@ -51,10 +51,54 @@
     "stl": 12.0,
     "tov": 5.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 61.3,
+   "fg3_pct": 62.5,
+   "ft_pct": 95.2,
+   "games": 7,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 154.7,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 23.5,
+    "pts": 25.8,
+    "reb": 4.0,
+    "stl": 1.2,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 22.1,
+    "pir": 14.4,
+    "pts": 15.9,
+    "reb": 2.4,
+    "stl": 0.7,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 17.0,
+    "blk": 0.0,
+    "pir": 101.0,
+    "pts": 111.0,
+    "reb": 17.0,
+    "stl": 5.0,
+    "tov": 15.0
+   }
   }
  ],
- "team": "Nanterre 92",
- "team_id": "NTR",
+ "team": "Bahcesehir College Istanbul",
+ "team_id": "BAH",
  "valuation": null,
  "valuation_history": []
 }

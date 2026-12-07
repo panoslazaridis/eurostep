@@ -39,7 +39,7 @@
    "season_id": "U2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 6.0,
@@ -83,7 +83,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Aris Thessaloniki Betsson",
+   "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
     "ast": 11.0,
@@ -94,10 +94,52 @@
     "stl": 3.0,
     "tov": 2.0
    }
+  },
+  {
+   "competition": "U",
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 10.2,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "pir": -7.1,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 7.1
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 10.2,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "PAOK Thessaloniki",
+   "team_id": "PAO",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Aris Thessaloniki Betsson",
- "team_id": "ARI",
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

@@ -15,9 +15,39 @@
    "birth_date": "1999-01-01",
    "country": "Turkiye",
    "id": "007666",
-   "name": "APAYDIN, HARUN",
-   "position": "Guard",
+   "name": "APAYDIN, LEON",
+   "position": "Forward",
    "valuation": null
+  },
+  {
+   "birth_date": "1993-02-05",
+   "country": "United States of America",
+   "id": "008038",
+   "name": "RANDLE, CHASSON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 119833,
+    "low": 83274,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 101554
+   }
+  },
+  {
+   "birth_date": "2002-05-06",
+   "country": "Lithuania",
+   "id": "009299",
+   "name": "RUBSTAVICIUS, MANTAS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 579632,
+    "low": 402795,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 491214
+   }
   },
   {
    "birth_date": "1995-12-15",
@@ -56,6 +86,86 @@
     "provenance": "model",
     "value_eur": 1194487
    }
+  },
+  {
+   "birth_date": "2007-06-22",
+   "country": "Turkiye",
+   "id": "014938",
+   "name": "GONUL, BERKAY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-03-28",
+   "country": "Turkiye",
+   "id": "014939",
+   "name": "CORUMLULAR, KEREM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-01-06",
+   "country": "United States of America",
+   "id": "014940",
+   "name": "CARTER II, TERRELL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-12-13",
+   "country": "Turkiye",
+   "id": "014941",
+   "name": "KABACA, SADIK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1996-03-25",
+   "country": "United States of America",
+   "id": "014942",
+   "name": "MCNEACE, JAMUNI",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2006-06-03",
+   "country": "Turkiye",
+   "id": "014943",
+   "name": "POSTEL, EFE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-03-17",
+   "country": "Turkiye",
+   "id": "014944",
+   "name": "SERBEST, EMIRHAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2000-03-05",
+   "country": "United States of America",
+   "id": "014945",
+   "name": "BROWN, GABRIEL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-12-16",
+   "country": "United States of America",
+   "id": "015111",
+   "name": "NUTALL, ZACH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-01-04",
+   "country": "Turkiye",
+   "id": "015112",
+   "name": "PASAOGLU, POYRAZ",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

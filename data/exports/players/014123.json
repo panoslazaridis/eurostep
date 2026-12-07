@@ -51,10 +51,54 @@
     "stl": 11.0,
     "tov": 17.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 52.9,
+   "fg3_pct": 50.0,
+   "ft_pct": 90.0,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 205.7,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.5,
+    "pir": 19.4,
+    "pts": 19.4,
+    "reb": 2.8,
+    "stl": 1.4,
+    "tov": 2.6
+   },
+   "per_game": {
+    "ast": 3.6,
+    "blk": 0.4,
+    "minutes": 25.7,
+    "pir": 13.9,
+    "pts": 13.9,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 1.9
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 29.0,
+    "blk": 3.0,
+    "pir": 111.0,
+    "pts": 111.0,
+    "reb": 16.0,
+    "stl": 8.0,
+    "tov": 15.0
+   }
   }
  ],
- "team": "Maccabi Rapyd Tel Aviv",
- "team_id": "TEL",
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": {
   "date": "2026-07-29",
   "high": 930747,

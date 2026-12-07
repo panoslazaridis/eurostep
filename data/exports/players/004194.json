@@ -40,7 +40,7 @@
    "season_id": "E2018",
    "source": "euroleague",
    "start_year": 2018,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 40.0,
@@ -84,7 +84,7 @@
    "season_id": "E2019",
    "source": "euroleague",
    "start_year": 2019,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 16.0,
@@ -313,10 +313,53 @@
     "stl": 9.0,
     "tov": 18.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 31.2,
+   "ft_pct": 62.5,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 54.9,
+   "per36": {
+    "ast": 0.7,
+    "blk": 0.7,
+    "pir": 2.0,
+    "pts": 9.8,
+    "reb": 10.5,
+    "stl": 0.7,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.1,
+    "blk": 0.1,
+    "minutes": 6.9,
+    "pir": 0.4,
+    "pts": 1.9,
+    "reb": 2.0,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 1.0,
+    "pir": 3.0,
+    "pts": 15.0,
+    "reb": 16.0,
+    "stl": 1.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
  "valuation": null,
  "valuation_history": []
 }

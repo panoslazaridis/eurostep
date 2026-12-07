@@ -6,7 +6,7 @@
  "movements": [],
  "name": "WILLIS, DEREK",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Center",
  "seasons": [
   {
    "competition": "U",
@@ -271,10 +271,52 @@
     "stl": 11.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "E",
+   "fg3_pct": 100.0,
+   "games": 1,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 3.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 11.4,
+    "pir": 57.1,
+    "pts": 34.3,
+    "reb": 11.4,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "minutes": 3.1,
+    "pir": 5.0,
+    "pts": 3.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "pir": 5.0,
+    "pts": 3.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "Paris Basketball",
- "team_id": "PRS",
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
  "valuation": {
   "date": "2026-07-29",
   "high": 788451,

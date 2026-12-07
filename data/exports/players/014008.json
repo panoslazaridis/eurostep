@@ -51,10 +51,54 @@
     "stl": 32.0,
     "tov": 74.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 53.5,
+   "fg3_pct": 42.5,
+   "ft_pct": 79.5,
+   "games": 14,
+   "games_started": 14,
+   "label": "2026-27",
+   "minutes": 314.4,
+   "per36": {
+    "ast": 7.0,
+    "blk": 0.1,
+    "pir": 21.8,
+    "pts": 23.9,
+    "reb": 2.7,
+    "stl": 1.3,
+    "tov": 3.9
+   },
+   "per_game": {
+    "ast": 4.4,
+    "blk": 0.1,
+    "minutes": 22.5,
+    "pir": 13.6,
+    "pts": 14.9,
+    "reb": 1.7,
+    "stl": 0.8,
+    "tov": 2.4
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 61.0,
+    "blk": 1.0,
+    "pir": 190.0,
+    "pts": 209.0,
+    "reb": 24.0,
+    "stl": 11.0,
+    "tov": 34.0
+   }
   }
  ],
- "team": "Paris Basketball",
- "team_id": "PRS",
+ "team": "FC Barcelona",
+ "team_id": "BAR",
  "valuation": {
   "date": "2026-07-29",
   "high": 2974541,

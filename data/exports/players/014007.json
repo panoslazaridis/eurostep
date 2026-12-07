@@ -51,10 +51,54 @@
     "stl": 11.0,
     "tov": 30.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 42.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 94.7,
+   "games": 8,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 215.9,
+   "per36": {
+    "ast": 5.3,
+    "blk": 0.3,
+    "pir": 20.2,
+    "pts": 15.8,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.2,
+    "minutes": 27.0,
+    "pir": 15.1,
+    "pts": 11.9,
+    "reb": 3.0,
+    "stl": 0.8,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Hapoel Midtown Jerusalem",
+   "team_id": "JER",
+   "totals": {
+    "ast": 32.0,
+    "blk": 2.0,
+    "pir": 121.0,
+    "pts": 95.0,
+    "reb": 24.0,
+    "stl": 6.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "Partizan Mozzart Bet Belgrade",
- "team_id": "PAR",
+ "team": "Hapoel Midtown Jerusalem",
+ "team_id": "JER",
  "valuation": {
   "date": "2026-07-29",
   "high": 719145,

@@ -1,0 +1,60 @@
+{
+ "birth_date": "1999-05-04",
+ "country": "United States of America",
+ "height_cm": 193,
+ "id": "014742",
+ "movements": [],
+ "name": "THOMPSON, ETHAN",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 38.2,
+   "fg3_pct": 41.5,
+   "ft_pct": 63.6,
+   "games": 11,
+   "games_started": 11,
+   "label": "2026-27",
+   "minutes": 211.4,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.3,
+    "pir": 13.1,
+    "pts": 15.5,
+    "reb": 4.9,
+    "stl": 1.2,
+    "tov": 1.0
+   },
+   "per_game": {
+    "ast": 1.7,
+    "blk": 0.2,
+    "minutes": 19.2,
+    "pir": 7.0,
+    "pts": 8.3,
+    "reb": 2.6,
+    "stl": 0.6,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 19.0,
+    "blk": 2.0,
+    "pir": 77.0,
+    "pts": 91.0,
+    "reb": 29.0,
+    "stl": 7.0,
+    "tov": 6.0
+   }
+  }
+ ],
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
+ "valuation": null,
+ "valuation_history": []
+}

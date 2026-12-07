@@ -4,111 +4,173 @@
  "name": "Skyliners Frankfurt",
  "roster": [
   {
-   "birth_date": "1984-05-05",
-   "country": "Finland",
-   "id": "001141",
-   "name": "HUFF, SHAWN",
+   "birth_date": "1997-11-30",
+   "country": "Germany",
+   "id": "006254",
+   "name": "POELKING, MOSES",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-12-10",
+   "country": "Germany",
+   "id": "007306",
+   "name": "PAPE, TILL",
    "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1984-12-16",
-   "country": "United States of America",
-   "id": "003480",
-   "name": "ROBERTSON, QUANTEZ",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-04-29",
+   "birth_date": "2001-02-27",
    "country": "Germany",
-   "id": "004845",
-   "name": "VARGAS, AKEEM",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-08-31",
-   "country": "Germany",
-   "id": "005424",
-   "name": "FREUDENBERG, RICHARD",
+   "id": "009077",
+   "name": "CAISIN, RADII",
    "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1990-10-26",
+   "birth_date": "1991-08-04",
+   "country": "Austria",
+   "id": "010582",
+   "name": "KLEPEISZ, THOMAS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 196479,
+    "low": 136536,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 166508
+   }
+  },
+  {
+   "birth_date": "1996-12-08",
    "country": "United States of America",
-   "id": "006623",
-   "name": "MURPHY, ERIK",
-   "position": "Center",
+   "id": "012580",
+   "name": "CHRISTMAS, WILLIAM",
+   "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1999-05-22",
+   "birth_date": "2008-01-17",
    "country": "Germany",
-   "id": "006923",
-   "name": "KAYSER, AARON",
-   "position": "Center",
-   "valuation": null
-  },
-  {
-   "birth_date": "1998-07-03",
-   "country": "Sweden",
-   "id": "008410",
-   "name": "CLARANCE, ELIJAH",
+   "id": "012916",
+   "name": "EDOKA, JAMIE",
    "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1997-04-06",
-   "country": "Germany",
-   "id": "008412",
-   "name": "ZEEB, GARAI",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-06-19",
-   "country": "Canada",
-   "id": "008413",
-   "name": "HESLIP, BRADY THOMAS",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
-   "birth_date": "1990-01-16",
+   "birth_date": "2001-07-23",
    "country": "United States of America",
-   "id": "008414",
-   "name": "CLARK, JASON",
+   "id": "013504",
+   "name": "ALLEYNE, NAHIEM",
    "position": "Guard",
    "valuation": null
   },
   {
-   "birth_date": "1997-09-10",
+   "birth_date": "2007-03-10",
    "country": "Germany",
-   "id": "008415",
-   "name": "TRTOVAC, ARMIN",
-   "position": "Center",
+   "id": "013545",
+   "name": "CRNJAC, IVAN",
+   "position": "Forward",
    "valuation": null
   },
   {
-   "birth_date": "1989-01-06",
+   "birth_date": "2001-11-18",
    "country": "Germany",
-   "id": "008416",
-   "name": "VOELLER, MARCO",
+   "id": "013897",
+   "name": "BEDIME, ROMAN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 303215,
+    "low": 210708,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 256962
+   }
   },
   {
-   "birth_date": "1995-09-27",
+   "birth_date": "2003-04-22",
    "country": "United States of America",
-   "id": "009272",
-   "name": "HOLDER, TRA",
+   "id": "015098",
+   "name": "SWOPE, ISAIAH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-06-04",
+   "country": "United States of America",
+   "id": "015099",
+   "name": "THOMPSON, RACE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-09-08",
+   "country": "Czech Republic",
+   "id": "015100",
+   "name": "SMAZAK, LUKAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2005-02-28",
+   "country": "Germany",
+   "id": "015101",
+   "name": "NIKOLIC, DUSAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-03-12",
+   "country": "Germany",
+   "id": "015109",
+   "name": "KNAUF, JACOB",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1994-03-26",
+   "country": "United States of America",
+   "id": "015110",
+   "name": "ARCIDIACONO, RYAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-04-08",
+   "country": "Germany",
+   "id": "015123",
+   "name": "MESSER, JULIUS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-07-10",
+   "country": "United States of America",
+   "id": "015124",
+   "name": "MINTZ, JUDAH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2007-01-26",
+   "country": "Germany",
+   "id": "015125",
+   "name": "PETERS, MAXIMILIAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-12-02",
+   "country": "Austria",
+   "id": "015210",
+   "name": "BENCZAK, LENNY",
    "position": "Guard",
    "valuation": null
   }
  ],
- "roster_source": "latest_season_stats",
+ "roster_source": "roster_feed",
  "season_ids": [
   "U2018",
   "U2026"

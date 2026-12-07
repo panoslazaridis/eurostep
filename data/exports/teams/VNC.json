@@ -4,6 +4,36 @@
  "name": "Umana Reyer Venice",
  "roster": [
   {
+   "birth_date": "1994-10-07",
+   "country": "Italy",
+   "id": "003759",
+   "name": "TESSITORI,  AMEDEO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 702124,
+    "low": 487917,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 595021
+   }
+  },
+  {
+   "birth_date": "1996-06-10",
+   "country": "Italy",
+   "id": "005390",
+   "name": "DE NICOLAO, GIOVANNI",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 146574,
+    "low": 101857,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 124216
+   }
+  },
+  {
    "birth_date": "1998-03-19",
    "country": "Germany",
    "id": "006919",
@@ -58,11 +88,56 @@
   },
   {
    "birth_date": "2004-04-07",
-   "country": "Argentina",
+   "country": "Italy",
    "id": "011664",
    "name": "MARETTO, OCTAVIO",
-   "position": "Forward",
+   "position": "Guard",
    "valuation": null
+  },
+  {
+   "birth_date": "1994-04-06",
+   "country": "United States of America",
+   "id": "011909",
+   "name": "PARKS, JORDAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 641517,
+    "low": 445800,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 543659
+   }
+  },
+  {
+   "birth_date": "1995-04-03",
+   "country": "Italy",
+   "id": "012588",
+   "name": "JANELIDZE, GIGA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 225922,
+    "low": 156997,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 191460
+   }
+  },
+  {
+   "birth_date": "1997-06-16",
+   "country": "United States of America",
+   "id": "013928",
+   "name": "BOWMAN, KY",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 720707,
+    "low": 500830,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 610769
+   }
   },
   {
    "birth_date": "1997-03-09",
@@ -78,6 +153,38 @@
     "provenance": "model",
     "value_eur": 2027420
    }
+  },
+  {
+   "birth_date": "2008-07-22",
+   "country": "Italy",
+   "id": "014515",
+   "name": "FASOLO, FEDERICO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-12-28",
+   "country": "United States of America",
+   "id": "014835",
+   "name": "RICE, SIR'JABARI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2003-03-24",
+   "country": "Canada",
+   "id": "014836",
+   "name": "BOAKYE, ENOCH",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2008-12-19",
+   "country": "Italy",
+   "id": "015231",
+   "name": "SARGHINI, GABRIELE",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

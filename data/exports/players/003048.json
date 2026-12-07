@@ -447,10 +447,53 @@
     "stl": 5.0,
     "tov": 3.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 71.4,
+   "ft_pct": 0.0,
+   "games": 3,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 43.0,
+   "per36": {
+    "ast": 2.5,
+    "blk": 0.8,
+    "pir": 7.5,
+    "pts": 8.4,
+    "reb": 4.2,
+    "stl": 0.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.3,
+    "minutes": 14.3,
+    "pir": 3.0,
+    "pts": 3.3,
+    "reb": 1.7,
+    "stl": 0.0,
+    "tov": 0.7
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 9.0,
+    "pts": 10.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Armani Olimpia Milan",
- "team_id": "MIL",
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
  "valuation": {
   "date": "2026-07-29",
   "high": 209985,

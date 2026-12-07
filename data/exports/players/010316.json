@@ -95,10 +95,54 @@
     "stl": 15.0,
     "tov": 22.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 25.0,
+   "fg3_pct": 35.7,
+   "ft_pct": 82.4,
+   "games": 7,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 146.1,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "pir": 7.6,
+    "pts": 12.8,
+    "reb": 3.7,
+    "stl": 0.5,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 20.9,
+    "pir": 4.4,
+    "pts": 7.4,
+    "reb": 2.1,
+    "stl": 0.3,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Le Mans Sarthe Basket",
+   "team_id": "LEM",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 31.0,
+    "pts": 52.0,
+    "reb": 15.0,
+    "stl": 2.0,
+    "tov": 7.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Le Mans Sarthe Basket",
+ "team_id": "LEM",
  "valuation": {
   "date": "2026-07-29",
   "high": 270097,

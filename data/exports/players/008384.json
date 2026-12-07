@@ -183,6 +183,50 @@
     "stl": 0.0,
     "tov": 1.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 40.7,
+   "ft_pct": 83.3,
+   "games": 10,
+   "games_started": 7,
+   "label": "2026-27",
+   "minutes": 132.1,
+   "per36": {
+    "ast": 0.5,
+    "blk": 0.3,
+    "pir": 16.1,
+    "pts": 15.5,
+    "reb": 4.4,
+    "stl": 1.1,
+    "tov": 0.5
+   },
+   "per_game": {
+    "ast": 0.2,
+    "blk": 0.1,
+    "minutes": 13.2,
+    "pir": 5.9,
+    "pts": 5.7,
+    "reb": 1.6,
+    "stl": 0.4,
+    "tov": 0.2
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "totals": {
+    "ast": 2.0,
+    "blk": 1.0,
+    "pir": 59.0,
+    "pts": 57.0,
+    "reb": 16.0,
+    "stl": 4.0,
+    "tov": 2.0
+   }
   }
  ],
  "team": "Real Madrid",

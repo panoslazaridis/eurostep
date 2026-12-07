@@ -4,6 +4,36 @@
  "name": "LDLC ASVEL Villeurbanne",
  "roster": [
   {
+   "birth_date": "1989-09-18",
+   "country": "France",
+   "id": "000229",
+   "name": "JACKSON, EDWIN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 121478,
+    "low": 84417,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 102948
+   }
+  },
+  {
+   "birth_date": "1988-05-27",
+   "country": "United States of America",
+   "id": "003526",
+   "name": "LIGHTY, DAVID",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 82492,
+    "low": 57325,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 69909
+   }
+  },
+  {
    "birth_date": "1999-05-07",
    "country": "France",
    "id": "006832",
@@ -12,33 +42,56 @@
    "valuation": null
   },
   {
-   "birth_date": "1997-10-10",
+   "birth_date": "2000-11-06",
    "country": "France",
-   "id": "007975",
-   "name": "FRANCISCO, SYLVAIN",
-   "position": "Guard",
+   "id": "007483",
+   "name": "DOSSOU-YOVO, MATHIS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-08-07",
+   "country": "France",
+   "id": "008161",
+   "name": "BEGARIN, JUHANN",
+   "position": "Forward",
    "valuation": {
     "date": "2026-07-29",
-    "high": 3681482,
-    "low": 2558318,
+    "high": 319283,
+    "low": 221874,
     "model_version": "1.0",
     "provenance": "model",
-    "value_eur": 3119900
+    "value_eur": 270579
    }
   },
   {
-   "birth_date": "1995-12-12",
-   "country": "Germany",
-   "id": "010391",
-   "name": "WEILER-BABB, NICK",
-   "position": "Guard",
+   "birth_date": "1994-01-28",
+   "country": "United States of America",
+   "id": "009035",
+   "name": "BOLOMBOY, JOEL",
+   "position": "Center",
    "valuation": {
     "date": "2026-07-29",
-    "high": 1743185,
-    "low": 1211366,
+    "high": 1743399,
+    "low": 1211514,
     "model_version": "1.0",
     "provenance": "model",
-    "value_eur": 1477276
+    "value_eur": 1477457
+   }
+  },
+  {
+   "birth_date": "1997-05-12",
+   "country": "United States of America",
+   "id": "011980",
+   "name": "SESTINA, NATHAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 291524,
+    "low": 202585,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 247055
    }
   },
   {
@@ -57,33 +110,18 @@
    }
   },
   {
-   "birth_date": "1999-01-04",
-   "country": "Senegal",
-   "id": "012731",
-   "name": "NDIAYE, MBAYE",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-07-29",
-    "high": 1461474,
-    "low": 1015601,
-    "model_version": "1.0",
-    "provenance": "model",
-    "value_eur": 1238538
-   }
-  },
-  {
-   "birth_date": "1998-06-05",
+   "birth_date": "1999-03-05",
    "country": "United States of America",
-   "id": "013384",
-   "name": "BROOKS, ARMONI",
-   "position": "Guard",
+   "id": "013269",
+   "name": "CALE, MYLES",
+   "position": "Forward",
    "valuation": {
     "date": "2026-07-29",
-    "high": 1377377,
-    "low": 957160,
+    "high": 409960,
+    "low": 284887,
     "model_version": "1.0",
     "provenance": "model",
-    "value_eur": 1167269
+    "value_eur": 347424
    }
   },
   {
@@ -100,6 +138,70 @@
     "provenance": "model",
     "value_eur": 1255542
    }
+  },
+  {
+   "birth_date": "2009-12-18",
+   "country": "France",
+   "id": "014277",
+   "name": "BASSOUMBA, YOHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-09-24",
+   "country": "France",
+   "id": "014597",
+   "name": "SANZ, LORENZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2006-11-11",
+   "country": "France",
+   "id": "015161",
+   "name": "FODZO DADA, MARC-OWEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-11-15",
+   "country": "United States of America",
+   "id": "015162",
+   "name": "WASHINGTON JR, TYTY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1988-08-11",
+   "country": "Australia",
+   "id": "015163",
+   "name": "MILLS, PATTY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-04-26",
+   "country": "France",
+   "id": "015164",
+   "name": "BESSON, HUGO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1998-01-10",
+   "country": "United States of America",
+   "id": "015165",
+   "name": "WATERS, TREMONT",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1990-07-06",
+   "country": "United States of America",
+   "id": "015166",
+   "name": "CROWDER, JAE",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

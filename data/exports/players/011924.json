@@ -84,7 +84,7 @@
    "season_id": "U2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 29.0,
@@ -128,7 +128,7 @@
    "season_id": "U2024",
    "source": "euroleague",
    "start_year": 2024,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 64.0,
@@ -183,10 +183,54 @@
     "stl": 10.0,
     "tov": 45.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 38.9,
+   "fg3_pct": 35.0,
+   "ft_pct": 73.1,
+   "games": 10,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 186.8,
+   "per36": {
+    "ast": 4.0,
+    "blk": 0.4,
+    "pir": 11.8,
+    "pts": 13.1,
+    "reb": 3.1,
+    "stl": 1.0,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 2.1,
+    "blk": 0.2,
+    "minutes": 18.7,
+    "pir": 6.1,
+    "pts": 6.8,
+    "reb": 1.6,
+    "stl": 0.5,
+    "tov": 1.3
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "totals": {
+    "ast": 21.0,
+    "blk": 2.0,
+    "pir": 61.0,
+    "pts": 68.0,
+    "reb": 16.0,
+    "stl": 5.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "Turk Telekom Ankara",
- "team_id": "TTK",
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
  "valuation": {
   "date": "2026-07-29",
   "high": 1178132,

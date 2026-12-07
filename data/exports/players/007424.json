@@ -95,10 +95,54 @@
     "stl": 7.0,
     "tov": 16.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 58.3,
+   "ft_pct": 62.5,
+   "games": 5,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 123.2,
+   "per36": {
+    "ast": 3.5,
+    "blk": 0.0,
+    "pir": 16.4,
+    "pts": 15.5,
+    "reb": 4.1,
+    "stl": 0.3,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 2.4,
+    "blk": 0.0,
+    "minutes": 24.6,
+    "pir": 11.2,
+    "pts": 10.6,
+    "reb": 2.8,
+    "stl": 0.2,
+    "tov": 2.2
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 12.0,
+    "blk": 0.0,
+    "pir": 56.0,
+    "pts": 53.0,
+    "reb": 14.0,
+    "stl": 1.0,
+    "tov": 11.0
+   }
   }
  ],
- "team": "Darussafaka Tekfen Istanbul",
- "team_id": "DAR",
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": null,
  "valuation_history": []
 }

@@ -4,6 +4,21 @@
  "name": "Maccabi Rapyd Tel Aviv",
  "roster": [
   {
+   "birth_date": "1992-04-04",
+   "country": "Germany",
+   "id": "004132",
+   "name": "THEIS, DANIEL",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1404326,
+    "low": 975887,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 1190107
+   }
+  },
+  {
    "birth_date": "1999-10-06",
    "country": "Israel",
    "id": "006020",
@@ -102,6 +117,21 @@
    }
   },
   {
+   "birth_date": "1997-09-15",
+   "country": "United States of America",
+   "id": "012597",
+   "name": "BALDWIN, KAMAR",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 900368,
+    "low": 625679,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 763024
+   }
+  },
+  {
    "birth_date": "1997-04-01",
    "country": "Israel",
    "id": "013381",
@@ -147,6 +177,21 @@
    }
   },
   {
+   "birth_date": "2000-03-06",
+   "country": "United States of America",
+   "id": "014015",
+   "name": "BACOT JR., ARMANDO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 132301,
+    "low": 91938,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 112120
+   }
+  },
+  {
    "birth_date": "2001-03-27",
    "country": "Israel",
    "id": "014120",
@@ -162,7 +207,7 @@
    }
   },
   {
-   "birth_date": "1998-01-20",
+   "birth_date": "1998-06-20",
    "country": "Canada",
    "id": "014127",
    "name": "BRISSETT, O'SHAE J",
@@ -175,6 +220,22 @@
     "provenance": "model",
     "value_eur": 1466275
    }
+  },
+  {
+   "birth_date": "1999-02-26",
+   "country": "United States of America",
+   "id": "015085",
+   "name": "WALLACE, KEATON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-01-27",
+   "country": "United States of America",
+   "id": "015398",
+   "name": "HUNTER, SHANE",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

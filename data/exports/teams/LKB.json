@@ -4,10 +4,41 @@
  "name": "Lietkabelis Panevezys",
  "roster": [
   {
-   "birth_date": "1999-02-08",
+   "birth_date": "1995-09-01",
+   "country": "Serbia",
+   "id": "004058",
+   "name": "JARAMAZ, OGNJEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 226621,
+    "low": 157482,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 192052
+   }
+  },
+  {
+   "birth_date": "1990-07-30",
    "country": "France",
-   "id": "006831",
-   "name": "FEVRIER, IVAN",
+   "id": "005793",
+   "name": "SY, BANDJA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1999-05-04",
+   "country": "Lithuania",
+   "id": "007523",
+   "name": "VALINSKAS, MARIUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-02-24",
+   "country": "Lithuania",
+   "id": "009306",
+   "name": "BASLYK, DANIEL",
    "position": "Forward",
    "valuation": null
   },
@@ -31,7 +62,7 @@
    "country": "United States of America",
    "id": "013311",
    "name": "KENNEDY, KEONDRE",
-   "position": "Guard",
+   "position": "Forward",
    "valuation": null
   },
   {
@@ -48,6 +79,54 @@
     "provenance": "model",
     "value_eur": 328692
    }
+  },
+  {
+   "birth_date": "2001-02-20",
+   "country": "Switzerland",
+   "id": "014880",
+   "name": "SCHUMACHER, ALEXANDER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1995-02-08",
+   "country": "Lithuania",
+   "id": "014881",
+   "name": "SIMONIS, ZYGIMANTAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-04-08",
+   "country": "Serbia",
+   "id": "014882",
+   "name": "ILIC, VELJKO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "2002-04-08",
+   "country": "Serbia",
+   "id": "014883",
+   "name": "ILIC, MILOS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-09-17",
+   "country": "Lithuania",
+   "id": "014884",
+   "name": "NEMEIKSA, GYTIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-03-12",
+   "country": "Lithuania",
+   "id": "015221",
+   "name": "KATAUSKAS, TITAS",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

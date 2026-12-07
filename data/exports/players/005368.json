@@ -95,10 +95,54 @@
     "stl": 1.0,
     "tov": 3.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 57.5,
+   "fg3_pct": 58.3,
+   "ft_pct": 85.7,
+   "games": 13,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 167.4,
+   "per36": {
+    "ast": 1.3,
+    "blk": 0.2,
+    "pir": 14.8,
+    "pts": 17.0,
+    "reb": 4.5,
+    "stl": 1.3,
+    "tov": 2.8
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.1,
+    "minutes": 12.9,
+    "pir": 5.3,
+    "pts": 6.1,
+    "reb": 1.6,
+    "stl": 0.5,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 6.0,
+    "blk": 1.0,
+    "pir": 69.0,
+    "pts": 79.0,
+    "reb": 21.0,
+    "stl": 6.0,
+    "tov": 13.0
+   }
   }
  ],
- "team": "Real Madrid",
- "team_id": "MAD",
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
  "valuation": null,
  "valuation_history": []
 }

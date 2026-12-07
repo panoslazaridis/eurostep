@@ -40,7 +40,7 @@
    "season_id": "E2016",
    "source": "euroleague",
    "start_year": 2016,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 130.0,
@@ -84,7 +84,7 @@
    "season_id": "E2017",
    "source": "euroleague",
    "start_year": 2017,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 188.0,
@@ -128,7 +128,7 @@
    "season_id": "E2018",
    "source": "euroleague",
    "start_year": 2018,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 157.0,
@@ -172,7 +172,7 @@
    "season_id": "E2019",
    "source": "euroleague",
    "start_year": 2019,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 153.0,
@@ -446,6 +446,50 @@
     "reb": 74.0,
     "stl": 28.0,
     "tov": 48.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 60.0,
+   "fg3_pct": 41.7,
+   "ft_pct": 90.0,
+   "games": 5,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 74.3,
+   "per36": {
+    "ast": 6.8,
+    "blk": 0.0,
+    "pir": 16.0,
+    "pts": 14.5,
+    "reb": 2.4,
+    "stl": 1.0,
+    "tov": 2.4
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "minutes": 14.9,
+    "pir": 6.6,
+    "pts": 6.0,
+    "reb": 1.0,
+    "stl": 0.4,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Panathinaikos AKTOR Athens",
+   "team_id": "PAN",
+   "totals": {
+    "ast": 14.0,
+    "blk": 0.0,
+    "pir": 33.0,
+    "pts": 30.0,
+    "reb": 5.0,
+    "stl": 2.0,
+    "tov": 5.0
    }
   }
  ],

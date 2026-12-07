@@ -40,7 +40,7 @@
    "season_id": "E2020",
    "source": "euroleague",
    "start_year": 2020,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 2.0,
@@ -138,6 +138,50 @@
     "reb": 23.0,
     "stl": 8.0,
     "tov": 14.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 29.4,
+   "fg3_pct": 36.4,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 155.5,
+   "per36": {
+    "ast": 5.1,
+    "blk": 0.0,
+    "pir": 10.0,
+    "pts": 8.6,
+    "reb": 3.5,
+    "stl": 1.6,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 2.8,
+    "blk": 0.0,
+    "minutes": 19.4,
+    "pir": 5.4,
+    "pts": 4.6,
+    "reb": 1.9,
+    "stl": 0.9,
+    "tov": 1.4
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Bahcesehir College Istanbul",
+   "team_id": "BAH",
+   "totals": {
+    "ast": 22.0,
+    "blk": 0.0,
+    "pir": 43.0,
+    "pts": 37.0,
+    "reb": 15.0,
+    "stl": 7.0,
+    "tov": 11.0
    }
   }
  ],

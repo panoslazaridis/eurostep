@@ -6,7 +6,7 @@
  "movements": [],
  "name": "CHRISTMAS, WILLIAM",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
   {
    "competition": "U",
@@ -51,10 +51,54 @@
     "stl": 22.0,
     "tov": 39.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 54.5,
+   "fg3_pct": 35.7,
+   "ft_pct": 91.7,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 154.6,
+   "per36": {
+    "ast": 3.7,
+    "blk": 0.5,
+    "pir": 17.0,
+    "pts": 14.4,
+    "reb": 5.8,
+    "stl": 1.6,
+    "tov": 1.9
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.2,
+    "minutes": 19.3,
+    "pir": 9.1,
+    "pts": 7.8,
+    "reb": 3.1,
+    "stl": 0.9,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 16.0,
+    "blk": 2.0,
+    "pir": 73.0,
+    "pts": 62.0,
+    "reb": 25.0,
+    "stl": 7.0,
+    "tov": 8.0
+   }
   }
  ],
- "team": "Veolia Towers Hamburg",
- "team_id": "HAM",
+ "team": "Skyliners Frankfurt",
+ "team_id": "FRA",
  "valuation": null,
  "valuation_history": []
 }

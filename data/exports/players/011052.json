@@ -128,7 +128,7 @@
    "season_id": "E2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 61.0,
@@ -271,10 +271,54 @@
     "stl": 9.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 56.9,
+   "fg3_pct": 38.0,
+   "ft_pct": 85.2,
+   "games": 14,
+   "games_started": 11,
+   "label": "2026-27",
+   "minutes": 297.1,
+   "per36": {
+    "ast": 7.9,
+    "blk": 0.0,
+    "pir": 25.0,
+    "pts": 20.5,
+    "reb": 3.6,
+    "stl": 0.8,
+    "tov": 3.5
+   },
+   "per_game": {
+    "ast": 4.6,
+    "blk": 0.0,
+    "minutes": 21.2,
+    "pir": 14.7,
+    "pts": 12.1,
+    "reb": 2.1,
+    "stl": 0.5,
+    "tov": 2.1
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 65.0,
+    "blk": 0.0,
+    "pir": 206.0,
+    "pts": 169.0,
+    "reb": 30.0,
+    "stl": 7.0,
+    "tov": 29.0
+   }
   }
  ],
- "team": "Hapoel IBI Tel Aviv",
- "team_id": "HTA",
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
  "valuation": {
   "date": "2026-07-29",
   "high": 505402,

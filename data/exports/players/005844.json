@@ -258,7 +258,7 @@
    "season_id": "E2023",
    "source": "euroleague",
    "start_year": 2023,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 31.0,
@@ -353,6 +353,49 @@
     "pir": 26.0,
     "pts": 11.0,
     "reb": 17.0,
+    "stl": 2.0,
+    "tov": 2.0
+   }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 80.0,
+   "fg3_pct": 0.0,
+   "games": 6,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 79.5,
+   "per36": {
+    "ast": 3.2,
+    "blk": 0.5,
+    "pir": 9.1,
+    "pts": 7.2,
+    "reb": 4.1,
+    "stl": 0.9,
+    "tov": 0.9
+   },
+   "per_game": {
+    "ast": 1.2,
+    "blk": 0.2,
+    "minutes": 13.2,
+    "pir": 3.3,
+    "pts": 2.7,
+    "reb": 1.5,
+    "stl": 0.3,
+    "tov": 0.3
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "totals": {
+    "ast": 7.0,
+    "blk": 1.0,
+    "pir": 20.0,
+    "pts": 16.0,
+    "reb": 9.0,
     "stl": 2.0,
     "tov": 2.0
    }

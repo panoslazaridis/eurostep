@@ -1,0 +1,60 @@
+{
+ "birth_date": "1997-03-12",
+ "country": "Germany",
+ "height_cm": 210,
+ "id": "015109",
+ "movements": [],
+ "name": "KNAUF, JACOB",
+ "nba_person_id": null,
+ "position": "Center",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 60.0,
+   "fg3_pct": 17.6,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 100.0,
+   "per36": {
+    "ast": 1.1,
+    "blk": 0.0,
+    "pir": 1.8,
+    "pts": 9.4,
+    "reb": 5.8,
+    "stl": 0.4,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 0.4,
+    "blk": 0.0,
+    "minutes": 12.5,
+    "pir": 0.6,
+    "pts": 3.2,
+    "reb": 2.0,
+    "stl": 0.1,
+    "tov": 0.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 5.0,
+    "pts": 26.0,
+    "reb": 16.0,
+    "stl": 1.0,
+    "tov": 5.0
+   }
+  }
+ ],
+ "team": "Skyliners Frankfurt",
+ "team_id": "FRA",
+ "valuation": null,
+ "valuation_history": []
+}

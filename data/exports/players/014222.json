@@ -1,7 +1,7 @@
 {
  "birth_date": "2000-04-20",
  "country": "United States of America",
- "height_cm": 206,
+ "height_cm": 204,
  "id": "014222",
  "movements": [],
  "name": "HURT, MATTHEW",
@@ -50,6 +50,50 @@
     "reb": 25.0,
     "stl": 4.0,
     "tov": 4.0
+   }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 67.3,
+   "fg3_pct": 15.0,
+   "ft_pct": 72.7,
+   "games": 8,
+   "games_started": 6,
+   "label": "2026-27",
+   "minutes": 184.2,
+   "per36": {
+    "ast": 0.8,
+    "blk": 0.8,
+    "pir": 12.9,
+    "pts": 17.0,
+    "reb": 4.9,
+    "stl": 1.0,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 0.5,
+    "blk": 0.5,
+    "minutes": 23.0,
+    "pir": 8.2,
+    "pts": 10.9,
+    "reb": 3.1,
+    "stl": 0.6,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 4.0,
+    "blk": 4.0,
+    "pir": 66.0,
+    "pts": 87.0,
+    "reb": 25.0,
+    "stl": 5.0,
+    "tov": 13.0
    }
   }
  ],

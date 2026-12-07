@@ -1,7 +1,7 @@
 {
  "birth_date": "1992-10-10",
  "country": "United States of America",
- "height_cm": 198,
+ "height_cm": 203,
  "id": "009025",
  "movements": [],
  "name": "BROWN, ANTHONY",
@@ -259,7 +259,7 @@
    "season_id": "U2025",
    "source": "euroleague",
    "start_year": 2025,
-   "team": "Besiktas Istanbul",
+   "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
     "ast": 42.0,
@@ -270,9 +270,53 @@
     "stl": 15.0,
     "tov": 33.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 47.8,
+   "fg3_pct": 42.9,
+   "ft_pct": 85.7,
+   "games": 14,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 296.1,
+   "per36": {
+    "ast": 2.4,
+    "blk": 0.1,
+    "pir": 12.4,
+    "pts": 12.9,
+    "reb": 5.7,
+    "stl": 0.6,
+    "tov": 1.5
+   },
+   "per_game": {
+    "ast": 1.4,
+    "blk": 0.1,
+    "minutes": 21.1,
+    "pir": 7.3,
+    "pts": 7.6,
+    "reb": 3.4,
+    "stl": 0.4,
+    "tov": 0.9
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 20.0,
+    "blk": 1.0,
+    "pir": 102.0,
+    "pts": 106.0,
+    "reb": 47.0,
+    "stl": 5.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "Besiktas Istanbul",
+ "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
   "date": "2026-07-29",

@@ -51,10 +51,54 @@
     "stl": 14.0,
     "tov": 35.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 42.1,
+   "fg3_pct": 38.8,
+   "ft_pct": 75.0,
+   "games": 8,
+   "games_started": 3,
+   "label": "2026-27",
+   "minutes": 173.3,
+   "per36": {
+    "ast": 6.6,
+    "blk": 0.0,
+    "pir": 18.7,
+    "pts": 17.7,
+    "reb": 3.9,
+    "stl": 1.2,
+    "tov": 2.5
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "minutes": 21.7,
+    "pir": 11.2,
+    "pts": 10.6,
+    "reb": 2.4,
+    "stl": 0.8,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Baglietto Derthona Tortona",
+   "team_id": "TRT",
+   "totals": {
+    "ast": 32.0,
+    "blk": 0.0,
+    "pir": 90.0,
+    "pts": 85.0,
+    "reb": 19.0,
+    "stl": 6.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "Dolomiti Energia Trento",
- "team_id": "TRN",
+ "team": "Baglietto Derthona Tortona",
+ "team_id": "TRT",
  "valuation": null,
  "valuation_history": []
 }

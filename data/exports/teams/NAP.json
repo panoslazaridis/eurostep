@@ -12,8 +12,47 @@
    "valuation": null
   },
   {
+   "birth_date": "1997-07-08",
+   "country": "Italy",
+   "id": "006277",
+   "name": "TOTE, LEONARDO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-07-29",
+    "high": 1005246,
+    "low": 698561,
+    "model_version": "1.0",
+    "provenance": "model",
+    "value_eur": 851904
+   }
+  },
+  {
+   "birth_date": "1999-07-03",
+   "country": "Italy",
+   "id": "006721",
+   "name": "CARUSO, GUGLIELMO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "birth_date": "1992-01-29",
+   "country": "United States of America",
+   "id": "007424",
+   "name": "BROWN, MARKEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "1993-02-26",
+   "country": "United States of America",
+   "id": "008004",
+   "name": "TARCZEWSKI, KALEB",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "2001-03-18",
-   "country": "North Macedonia",
+   "country": "Bulgaria",
    "id": "009429",
    "name": "JAKIMOVSKI, ANDREJ",
    "position": "Forward",
@@ -39,7 +78,7 @@
    "country": "Senegal",
    "id": "012865",
    "name": "SANKARE, ASSANE",
-   "position": "Forward",
+   "position": "Center",
    "valuation": null
   },
   {
@@ -47,7 +86,7 @@
    "country": "United States of America",
    "id": "014088",
    "name": "SELJAAS, ZACHARY",
-   "position": "Center",
+   "position": "Forward",
    "valuation": {
     "date": "2026-07-29",
     "high": 801982,
@@ -71,6 +110,30 @@
     "provenance": "model",
     "value_eur": 788769
    }
+  },
+  {
+   "birth_date": "2004-02-06",
+   "country": "Italy",
+   "id": "015056",
+   "name": "FAGGIAN, LEONARDO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "1997-08-05",
+   "country": "Australia",
+   "id": "015057",
+   "name": "WHITE, JACK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2001-06-09",
+   "country": "United States of America",
+   "id": "015058",
+   "name": "RAMSEY, JAHMI'US",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

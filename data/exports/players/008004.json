@@ -222,10 +222,53 @@
     "stl": 6.0,
     "tov": 24.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 77.8,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 85.5,
+   "per36": {
+    "ast": 2.1,
+    "blk": 0.4,
+    "pir": 14.7,
+    "pts": 12.6,
+    "reb": 8.4,
+    "stl": 0.4,
+    "tov": 5.1
+   },
+   "per_game": {
+    "ast": 0.6,
+    "blk": 0.1,
+    "minutes": 10.7,
+    "pir": 4.4,
+    "pts": 3.8,
+    "reb": 2.5,
+    "stl": 0.1,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Napoli Basketball",
+   "team_id": "NAP",
+   "totals": {
+    "ast": 5.0,
+    "blk": 1.0,
+    "pir": 35.0,
+    "pts": 30.0,
+    "reb": 20.0,
+    "stl": 1.0,
+    "tov": 12.0
+   }
   }
  ],
- "team": "Armani Olimpia Milan",
- "team_id": "MIL",
+ "team": "Napoli Basketball",
+ "team_id": "NAP",
  "valuation": null,
  "valuation_history": []
 }

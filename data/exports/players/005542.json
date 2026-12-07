@@ -7,9 +7,53 @@
  "name": "OLEJNICZAK, DOMINIK",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 56.4,
+   "ft_pct": 100.0,
+   "games": 8,
+   "games_started": 8,
+   "label": "2026-27",
+   "minutes": 153.6,
+   "per36": {
+    "ast": 1.4,
+    "blk": 2.3,
+    "pir": 14.5,
+    "pts": 11.7,
+    "reb": 10.8,
+    "stl": 0.9,
+    "tov": 3.0
+   },
+   "per_game": {
+    "ast": 0.8,
+    "blk": 1.2,
+    "minutes": 19.2,
+    "pir": 7.8,
+    "pts": 6.2,
+    "reb": 5.8,
+    "stl": 0.5,
+    "tov": 1.6
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Baglietto Derthona Tortona",
+   "team_id": "TRT",
+   "totals": {
+    "ast": 6.0,
+    "blk": 10.0,
+    "pir": 62.0,
+    "pts": 50.0,
+    "reb": 46.0,
+    "stl": 4.0,
+    "tov": 13.0
+   }
+  }
+ ],
+ "team": "Baglietto Derthona Tortona",
+ "team_id": "TRT",
  "valuation": null,
  "valuation_history": []
 }

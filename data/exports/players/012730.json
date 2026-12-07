@@ -50,10 +50,53 @@
     "stl": 2.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 57.1,
+   "ft_pct": 45.0,
+   "games": 6,
+   "games_started": 5,
+   "label": "2026-27",
+   "minutes": 104.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 14.5,
+    "pts": 14.2,
+    "reb": 9.3,
+    "stl": 1.0,
+    "tov": 1.7
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 17.4,
+    "pir": 7.0,
+    "pts": 6.8,
+    "reb": 4.5,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 42.0,
+    "pts": 41.0,
+    "reb": 27.0,
+    "stl": 3.0,
+    "tov": 5.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
  "valuation": null,
  "valuation_history": []
 }

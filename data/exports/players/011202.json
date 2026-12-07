@@ -6,7 +6,7 @@
  "movements": [],
  "name": "SHAYOK, MARIAL",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "E",
@@ -40,7 +40,7 @@
    "season_id": "E2021",
    "source": "euroleague",
    "start_year": 2021,
-   "team": "Fenerbahce Istanbul",
+   "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
     "ast": 19.0,
@@ -95,10 +95,54 @@
     "stl": 14.0,
     "tov": 11.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 25.0,
+   "ft_pct": 100.0,
+   "games": 4,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 49.7,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "pir": 13.8,
+    "pts": 15.9,
+    "reb": 7.2,
+    "stl": 1.4,
+    "tov": 2.2
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 12.4,
+    "pir": 4.8,
+    "pts": 5.5,
+    "reb": 2.5,
+    "stl": 0.5,
+    "tov": 0.8
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 4.0,
+    "blk": 0.0,
+    "pir": 19.0,
+    "pts": 22.0,
+    "reb": 10.0,
+    "stl": 2.0,
+    "tov": 3.0
+   }
   }
  ],
- "team": "Maccabi Rapyd Tel Aviv",
- "team_id": "TEL",
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
  "valuation": null,
  "valuation_history": []
 }

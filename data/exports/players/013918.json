@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2001-01-03",
+ "claims": [],
+ "contract": null,
  "country": "Poland",
  "height_cm": 193,
  "id": "013918",
@@ -100,12 +103,12 @@
  "team": "Slask Wroclaw",
  "team_id": "WRO",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 157415,
-  "low": 109390,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 203243,
+  "low": 141236,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 133403
+  "value_eur": 172240
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 109390,
    "model_version": "1.0",
    "value_eur": 133403
+  },
+  {
+   "date": "2026-12-07",
+   "high": 203243,
+   "low": 141236,
+   "model_version": "1.1",
+   "value_eur": 172240
   }
  ]
 }

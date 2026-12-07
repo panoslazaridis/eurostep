@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1992-10-20",
+ "claims": [],
+ "contract": null,
  "country": "Slovenia",
  "height_cm": 192,
  "id": "002661",
@@ -364,12 +367,12 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 336163,
-  "low": 233604,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 225798,
+  "low": 156911,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 284884
+  "value_eur": 191355
  },
  "valuation_history": [
   {
@@ -378,6 +381,13 @@
    "low": 233604,
    "model_version": "1.0",
    "value_eur": 284884
+  },
+  {
+   "date": "2026-12-07",
+   "high": 225798,
+   "low": 156911,
+   "model_version": "1.1",
+   "value_eur": 191355
   }
  ]
 }

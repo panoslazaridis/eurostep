@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1991-03-16",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 188,
  "id": "015253",
@@ -44,6 +47,21 @@
  ],
  "team": "Roma Basketball",
  "team_id": "BCR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 221405,
+  "low": 153858,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 187632
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 221405,
+   "low": 153858,
+   "model_version": "1.1",
+   "value_eur": 187632
+  }
+ ]
 }

@@ -1,5 +1,16 @@
 {
+ "availability": {
+  "as_of": "2026-12-07",
+  "provenance": "reported",
+  "round": 15,
+  "season_id": "E2026",
+  "source_outlet": "Eurohoops",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+  "status": "out"
+ },
  "birth_date": "2000-08-17",
+ "claims": [],
+ "contract": null,
  "country": "Lithuania",
  "height_cm": 193,
  "id": "007513",
@@ -275,12 +286,12 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 278854,
-  "low": 193779,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 402131,
+  "low": 279446,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 236317
+  "value_eur": 340789
  },
  "valuation_history": [
   {
@@ -289,6 +300,13 @@
    "low": 193779,
    "model_version": "1.0",
    "value_eur": 236317
+  },
+  {
+   "date": "2026-12-07",
+   "high": 402131,
+   "low": 279446,
+   "model_version": "1.1",
+   "value_eur": 340789
   }
  ]
 }

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-03-12",
+ "claims": [],
+ "contract": null,
  "country": "Germany",
  "height_cm": 210,
  "id": "015109",
@@ -55,6 +58,21 @@
  ],
  "team": "Skyliners Frankfurt",
  "team_id": "FRA",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 437501,
+  "low": 304026,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 370764
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 437501,
+   "low": 304026,
+   "model_version": "1.1",
+   "value_eur": 370764
+  }
+ ]
 }

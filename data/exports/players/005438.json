@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-11-16",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 197,
  "id": "005438",
@@ -99,6 +102,21 @@
  ],
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 299743,
+  "low": 208296,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 254020
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 299743,
+   "low": 208296,
+   "model_version": "1.1",
+   "value_eur": 254020
+  }
+ ]
 }

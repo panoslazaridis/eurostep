@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2005-12-30",
+ "claims": [],
+ "contract": null,
  "country": "Cameroon",
  "height_cm": 212,
  "id": "015036",
@@ -54,6 +57,21 @@
  ],
  "team": "Balkan Botevgrad",
  "team_id": "BLK",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 732581,
+  "low": 509082,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 620832
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 732581,
+   "low": 509082,
+   "model_version": "1.1",
+   "value_eur": 620832
+  }
+ ]
 }

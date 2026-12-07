@@ -1,5 +1,19 @@
 {
+ "availability": null,
  "birth_date": "1993-02-05",
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 33.52287549062307,
+   "published_at": "2026-12-02",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUNSUjRmX0xUZ3dKMllCY1B3d2ZwRGJVd3lTemp6NHA5RGYxV0pWcGtJYWtnbk1qU3dCZFI1N2xEVFktQjUybDdkcjVrcHhWSDRrQkplbHlUVlVUNkNnaDNRdnJkVmI2RG5COHJUdVpweUR6S1ZrVExvVTlQZzl6c1FwNA?oc=5",
+   "status": "reported",
+   "summary": "Chasson Randle signs with Tofas, Jordan Tillmon to Riga Zelli",
+   "trending": false
+  }
+ ],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 188,
  "id": "008038",
@@ -100,12 +114,12 @@
  "team": "London Lions",
  "team_id": "LLI",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 119833,
-  "low": 83274,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 172351,
+  "low": 119770,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 101554
+  "value_eur": 146061
  },
  "valuation_history": [
   {
@@ -114,6 +128,13 @@
    "low": 83274,
    "model_version": "1.0",
    "value_eur": 101554
+  },
+  {
+   "date": "2026-12-07",
+   "high": 172351,
+   "low": 119770,
+   "model_version": "1.1",
+   "value_eur": 146061
   }
  ]
 }

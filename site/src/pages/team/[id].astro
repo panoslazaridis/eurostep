@@ -36,6 +36,11 @@ const totalBand =
 
 <Base title={team.name} description={`${team.name} — depth chart, roster values, ins & outs.`}>
   <article data-pagefind-body>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/teams/">Teams</a>
+      <span aria-hidden="true">/</span>
+      <span>{team.name}</span>
+    </nav>
     <p class="eyebrow">Depth chart</p>
     <header class="card head">
       <InitialsTile name={team.name} id={team.id} size={64} />
@@ -79,6 +84,16 @@ const totalBand =
 <style>
   section {
     margin-bottom: 32px;
+  }
+  .crumbs {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+  .crumbs a:hover {
+    color: var(--accent);
   }
   .eyebrow {
     margin-bottom: 12px;

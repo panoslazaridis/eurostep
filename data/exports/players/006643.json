@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-03-08",
+ "claims": [],
+ "contract": null,
  "country": "Spain",
  "height_cm": 202,
  "id": "006643",
@@ -398,12 +401,12 @@
  "team": "Valencia Basket",
  "team_id": "PAM",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 481032,
-  "low": 334277,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 591590,
+  "low": 411105,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 407655
+  "value_eur": 501348
  },
  "valuation_history": [
   {
@@ -412,6 +415,13 @@
    "low": 334277,
    "model_version": "1.0",
    "value_eur": 407655
+  },
+  {
+   "date": "2026-12-07",
+   "high": 591590,
+   "low": 411105,
+   "model_version": "1.1",
+   "value_eur": 501348
   }
  ]
 }

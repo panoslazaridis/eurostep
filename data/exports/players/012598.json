@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1998-11-18",
+ "claims": [],
+ "contract": null,
  "country": "Mali",
  "height_cm": 206,
  "id": "012598",
@@ -100,12 +103,12 @@
  "team": "NINERS Chemnitz",
  "team_id": "NIN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 902225,
-  "low": 626970,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1266917,
+  "low": 880400,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 764598
+  "value_eur": 1073659
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 626970,
    "model_version": "1.0",
    "value_eur": 764598
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1266917,
+   "low": 880400,
+   "model_version": "1.1",
+   "value_eur": 1073659
   }
  ]
 }

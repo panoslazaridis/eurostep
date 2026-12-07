@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2006-03-22",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 201,
  "id": "012289",
@@ -56,12 +59,12 @@
  "team": "Dolomiti Energia Trento",
  "team_id": "TRN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 187769,
-  "low": 130484,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 226103,
+  "low": 157122,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 159127
+  "value_eur": 191613
  },
  "valuation_history": [
   {
@@ -70,6 +73,13 @@
    "low": 130484,
    "model_version": "1.0",
    "value_eur": 159127
+  },
+  {
+   "date": "2026-12-07",
+   "high": 226103,
+   "low": 157122,
+   "model_version": "1.1",
+   "value_eur": 191613
   }
  ]
 }

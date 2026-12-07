@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2003-01-23",
+ "claims": [],
+ "contract": null,
  "country": "Lithuania",
  "height_cm": 192,
  "id": "010183",
@@ -56,12 +59,12 @@
  "team": "Neptunas Klaipeda",
  "team_id": "KLA",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 214760,
-  "low": 149240,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 231503,
+  "low": 160874,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 182000
+  "value_eur": 196189
  },
  "valuation_history": [
   {
@@ -70,6 +73,13 @@
    "low": 149240,
    "model_version": "1.0",
    "value_eur": 182000
+  },
+  {
+   "date": "2026-12-07",
+   "high": 231503,
+   "low": 160874,
+   "model_version": "1.1",
+   "value_eur": 196189
   }
  ]
 }

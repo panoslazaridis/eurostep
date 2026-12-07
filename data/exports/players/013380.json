@@ -1,11 +1,14 @@
 {
+ "availability": null,
  "birth_date": "1992-10-29",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 200,
  "id": "013380",
  "movements": [],
  "name": "FOURNIER, EVAN",
- "nba_person_id": null,
+ "nba_person_id": 203095,
  "position": "Forward",
  "seasons": [
   {
@@ -144,12 +147,12 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1075839,
-  "low": 747616,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2677720,
+  "low": 1860789,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 911728
+  "value_eur": 2269255
  },
  "valuation_history": [
   {
@@ -158,6 +161,13 @@
    "low": 747616,
    "model_version": "1.0",
    "value_eur": 911728
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2677720,
+   "low": 1860789,
+   "model_version": "1.1",
+   "value_eur": 2269255
   }
  ]
 }

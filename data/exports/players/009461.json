@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2003-08-29",
+ "claims": [],
+ "contract": null,
  "country": "Greece",
  "height_cm": 191,
  "id": "009461",
@@ -55,12 +58,12 @@
  "team": "Panionios Cosmorama Travel Athens",
  "team_id": "NIO",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 224023,
-  "low": 155677,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 212824,
+  "low": 147895,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 189850
+  "value_eur": 180360
  },
  "valuation_history": [
   {
@@ -69,6 +72,13 @@
    "low": 155677,
    "model_version": "1.0",
    "value_eur": 189850
+  },
+  {
+   "date": "2026-12-07",
+   "high": 212824,
+   "low": 147895,
+   "model_version": "1.1",
+   "value_eur": 180360
   }
  ]
 }

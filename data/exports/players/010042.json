@@ -1,5 +1,16 @@
 {
+ "availability": {
+  "as_of": "2026-12-07",
+  "provenance": "reported",
+  "round": 15,
+  "season_id": "E2026",
+  "source_outlet": "Eurohoops",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+  "status": "out"
+ },
  "birth_date": "2003-07-03",
+ "claims": [],
+ "contract": null,
  "country": "Dominican Republic",
  "height_cm": 188,
  "id": "010042",
@@ -188,12 +199,12 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 3024942,
-  "low": 2102079,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2503213,
+  "low": 1739520,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 2563511
+  "value_eur": 2121367
  },
  "valuation_history": [
   {
@@ -202,6 +213,13 @@
    "low": 2102079,
    "model_version": "1.0",
    "value_eur": 2563511
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2503213,
+   "low": 1739520,
+   "model_version": "1.1",
+   "value_eur": 2121367
   }
  ]
 }

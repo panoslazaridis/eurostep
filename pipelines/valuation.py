@@ -19,6 +19,7 @@ from pathlib import Path
 import yaml
 
 from pipelines.lib import db
+from pipelines.lib.identity import load_nba_pedigree_minutes
 from pipelines.lib.qa_gates import run_gates
 
 CALIBRATION_PATH = Path(__file__).resolve().parents[1] / "model" / "calibration.yaml"
@@ -43,6 +44,9 @@ class PlayerInputs:
     position: str | None
     seasons: list[SeasonInput] = field(default_factory=list)
     position_mean_pir36: float = 10.0
+    # Career NBA minutes across all seasons (pedigree), not limited to the
+    # three-year production window.
+    nba_career_minutes: float = 0.0
 
 
 @dataclass
@@ -76,6 +80,31 @@ def age_factor(age: int | None, cal: dict) -> float:
     if age < 23:
         base *= float(cal["youth_premium_under_23"])
     return base
+
+
+def nba_adapter_factor(best_euro: float, nba_career_minutes: float, cal: dict) -> float:
+    """Premium for players with a real NBA resume who also produce in Europe.
+
+    Pure tourists (NBA minutes, no Euro production) get 1.0. Thin Euro
+    samples get a partial boost; stars who adapted get the full premium.
+    """
+    cfg = cal.get("nba_adapter") or {}
+    if not cfg:
+        return 1.0
+    min_mins = float(cfg["min_career_minutes"])
+    if nba_career_minutes < min_mins or best_euro <= 0:
+        return 1.0
+    floor = float(cfg["min_euro_signal"])
+    full = float(cfg["full_boost_euro_signal"])
+    if best_euro < floor:
+        return 1.0
+    # Linear ramp from floor → full signal maps onto 1.0 → max_boost.
+    span = max(full - floor, 1e-6)
+    t = min(1.0, (best_euro - floor) / span)
+    boost = 1.0 + t * (float(cfg["max_boost"]) - 1.0)
+    if nba_career_minutes >= float(cfg.get("deep_career_minutes", 1e18)):
+        boost *= float(cfg.get("deep_career_extra", 1.0))
+    return boost
 
 
 def compute_valuation(inputs: PlayerInputs, cal: dict) -> ValuationRow | None:
@@ -115,7 +144,8 @@ def compute_valuation(inputs: PlayerInputs, cal: dict) -> ValuationRow | None:
 
     a_factor = age_factor(inputs.age, cal)
     scarcity = float(cal["scarcity"].get(inputs.position or "", 1.0))
-    signal = max(0.0, blended) * a_factor * scarcity
+    adapter = nba_adapter_factor(best_euro, inputs.nba_career_minutes, cal)
+    signal = max(0.0, blended) * a_factor * scarcity * adapter
 
     raw = float(cal["scale_eur"]) * (signal ** float(cal["gamma"]))
     value = int(min(max(raw, float(cal["min_value_eur"])), float(cal["max_value_eur"])))
@@ -129,6 +159,9 @@ def compute_valuation(inputs: PlayerInputs, cal: dict) -> ValuationRow | None:
             "blended_production": round(blended, 3),
             "age_factor": round(a_factor, 3),
             "scarcity": scarcity,
+            "nba_adapter": round(adapter, 3),
+            "nba_career_minutes": round(inputs.nba_career_minutes, 1),
+            "best_euro_signal": round(best_euro, 3),
             "seasons_used": [s.season_id for s, _ in signals],
         },
     )
@@ -190,6 +223,19 @@ def build_inputs(conn, player, anchor_year: int, position_means: dict) -> Player
             minutes_share=min(1.0, (minutes / games) / game_len),
         ))
 
+    # Career NBA minutes (full history) feed the adapter premium even when
+    # those seasons fall outside the three-year production window. Pedigree
+    # overrides cover the gap when nba_enrich cannot reach stats.nba.com.
+    nba_career_minutes = conn.execute(
+        """SELECT COALESCE(SUM(minutes), 0) FROM player_season_stats
+           WHERE player_id = ? AND source = 'nba' AND minutes > 0""",
+        (player["player_id"],),
+    ).fetchone()[0] or 0.0
+    nba_career_minutes = max(
+        float(nba_career_minutes),
+        float(load_nba_pedigree_minutes().get(player["player_id"], 0.0)),
+    )
+
     age = None
     if player["birth_date"]:
         born = dt.date.fromisoformat(player["birth_date"])
@@ -202,6 +248,7 @@ def build_inputs(conn, player, anchor_year: int, position_means: dict) -> Player
         position=player["position"],
         seasons=seasons,
         position_mean_pir36=position_means.get(player["position"], 10.0),
+        nba_career_minutes=float(nba_career_minutes),
     )
 
 

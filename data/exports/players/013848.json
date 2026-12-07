@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2001-08-28",
+ "claims": [],
+ "contract": null,
  "country": "Latvia",
  "height_cm": 207,
  "id": "013848",
@@ -56,12 +59,12 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 250075,
-  "low": 173780,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 254169,
+  "low": 176626,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 211928
+  "value_eur": 215398
  },
  "valuation_history": [
   {
@@ -70,6 +73,13 @@
    "low": 173780,
    "model_version": "1.0",
    "value_eur": 211928
+  },
+  {
+   "date": "2026-12-07",
+   "high": 254169,
+   "low": 176626,
+   "model_version": "1.1",
+   "value_eur": 215398
   }
  ]
 }

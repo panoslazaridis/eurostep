@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1993-06-16",
+ "claims": [],
+ "contract": null,
  "country": "Ukraine",
  "height_cm": 213,
  "id": "014169",
@@ -56,12 +59,12 @@
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 325993,
-  "low": 226538,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 529791,
+  "low": 368160,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 276266
+  "value_eur": 448976
  },
  "valuation_history": [
   {
@@ -70,6 +73,13 @@
    "low": 226538,
    "model_version": "1.0",
    "value_eur": 276266
+  },
+  {
+   "date": "2026-12-07",
+   "high": 529791,
+   "low": 368160,
+   "model_version": "1.1",
+   "value_eur": 448976
   }
  ]
 }

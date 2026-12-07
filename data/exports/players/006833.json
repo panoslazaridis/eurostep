@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-02-20",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 210,
  "id": "006833",
@@ -55,6 +58,21 @@
  ],
  "team": "Real Madrid",
  "team_id": "MAD",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 1376790,
+  "low": 956753,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 1166772
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 1376790,
+   "low": 956753,
+   "model_version": "1.1",
+   "value_eur": 1166772
+  }
+ ]
 }

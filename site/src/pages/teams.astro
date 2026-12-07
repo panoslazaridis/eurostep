@@ -1,0 +1,145 @@
+---
+import Base from "../layouts/Base.astro";
+import InitialsTile from "../components/InitialsTile.astro";
+import { COMPETITION_NAMES, formatBand, getTeamsByValue } from "../lib/data";
+
+const teams = getTeamsByValue();
+const el = teams.filter((t) => t.competitions.includes("E"));
+const ec = teams.filter((t) => t.competitions.includes("U") && !t.competitions.includes("E"));
+
+function band(t: (typeof teams)[number]) {
+  if (!t.roster_value_eur) return null;
+  return formatBand({
+    date: "",
+    value_eur: t.roster_value_eur,
+    low: t.roster_value_low,
+    high: t.roster_value_high,
+    model_version: "",
+  });
+}
+---
+
+<Base
+  title="Teams"
+  description="EuroLeague and EuroCup clubs ranked by estimated roster market value."
+>
+  <p class="eyebrow">Club ledgers</p>
+  <h1>Teams by value</h1>
+  <p class="lede">
+    Sum of estimated player values on the latest roster snapshot. Contract salaries and
+    non-playing budgets are not public structured data yet — when they are, they will
+    appear as a second sort here.
+  </p>
+
+  {(
+    [
+      { title: COMPETITION_NAMES.E, rows: el },
+      { title: COMPETITION_NAMES.U, rows: ec },
+    ] as const
+  ).map(({ title, rows }) => (
+    <section>
+      <p class="eyebrow">{title}</p>
+      {rows.length === 0 ? (
+        <p class="empty card">No current-season rosters exported.</p>
+      ) : (
+        <div class="card pad">
+          <div class="scroller">
+            <table class="tabular">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th class="left">Club</th>
+                  <th>Players</th>
+                  <th>Valued</th>
+                  <th class="right">Est. roster value</th>
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((t, i) => (
+                  <tr>
+                    <td class="pos">{i + 1}</td>
+                    <td class="left">
+                      <a href={`/team/${t.id}/`} class="team">
+                        <InitialsTile name={t.name} id={t.id} size={22} />
+                        {t.name}
+                      </a>
+                    </td>
+                    <td>{t.roster_size}</td>
+                    <td>{t.valued_players}</td>
+                    <td class="right band">{band(t) ?? "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+    </section>
+  ))}
+</Base>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin: 4px 0 8px;
+  }
+  .lede {
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+    max-width: 42rem;
+  }
+  section {
+    margin-bottom: 36px;
+  }
+  .eyebrow {
+    margin-bottom: 10px;
+  }
+  .scroller {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th,
+  td {
+    padding: 10px 12px;
+    text-align: right;
+    border-bottom: 1px solid var(--glass-weak);
+  }
+  th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .left {
+    text-align: left;
+  }
+  .right {
+    text-align: right;
+  }
+  .pos {
+    color: var(--text-muted);
+    width: 2rem;
+  }
+  .team {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .team:hover {
+    color: var(--accent);
+  }
+  .band {
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .empty {
+    padding: 16px;
+    color: var(--text-muted);
+  }
+</style>

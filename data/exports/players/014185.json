@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-02-03",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 203,
  "id": "014185",
@@ -99,12 +102,12 @@
  "team": "NINERS Chemnitz",
  "team_id": "NIN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 730040,
-  "low": 507315,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1167901,
+  "low": 811592,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 618678
+  "value_eur": 989747
  },
  "valuation_history": [
   {
@@ -113,6 +116,13 @@
    "low": 507315,
    "model_version": "1.0",
    "value_eur": 618678
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1167901,
+   "low": 811592,
+   "model_version": "1.1",
+   "value_eur": 989747
   }
  ]
 }

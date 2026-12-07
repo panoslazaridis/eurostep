@@ -137,6 +137,57 @@ CREATE TABLE IF NOT EXISTS valuations (
     inputs_json    TEXT NOT NULL,
     PRIMARY KEY (player_id, valuation_date, model_version)
 );
+
+-- GDPR-minimal availability status from public league/club filings.
+-- NEVER store body part, diagnosis, surgery notes, or expected-return medical text.
+CREATE TABLE IF NOT EXISTS injury_status (
+    player_id    TEXT NOT NULL,
+    as_of        TEXT NOT NULL,                 -- ISO date of the report
+    season_id    TEXT,
+    round        INTEGER,
+    status       TEXT NOT NULL,                 -- out | questionable | available
+    provenance   TEXT NOT NULL,                 -- official | reported
+    source_url   TEXT NOT NULL,
+    source_outlet TEXT,
+    PRIMARY KEY (player_id, as_of)
+);
+
+-- Contract end year only (not salary). High-confidence extractions only.
+CREATE TABLE IF NOT EXISTS contracts (
+    player_id          TEXT NOT NULL,
+    contract_end_year  INTEGER NOT NULL,        -- calendar year contract runs through (e.g. 2028)
+    announced_on       TEXT,                    -- ISO date if known
+    provenance         TEXT NOT NULL,           -- official | reported
+    source_url         TEXT NOT NULL,
+    source_outlet      TEXT,
+    confidence         REAL NOT NULL DEFAULT 1.0,
+    PRIMARY KEY (player_id, contract_end_year, source_url)
+);
+
+-- Attributed transfer/interest claims. Headline + URL only; no article body.
+CREATE TABLE IF NOT EXISTS claims (
+    claim_id       INTEGER PRIMARY KEY AUTOINCREMENT,
+    player_id      TEXT NOT NULL,
+    claim_type     TEXT NOT NULL,               -- interest | talks | agreement | signing
+    summary        TEXT NOT NULL,               -- our one-line paraphrase / headline truncate
+    status         TEXT NOT NULL DEFAULT 'rumour',  -- rumour | reported
+    source_outlet  TEXT NOT NULL,
+    source_url     TEXT NOT NULL,
+    published_at   TEXT,
+    ingested_at    TEXT NOT NULL,
+    language       TEXT NOT NULL DEFAULT 'en',
+    confidence     REAL NOT NULL DEFAULT 0.0,
+    trending       INTEGER NOT NULL DEFAULT 0
+);
+CREATE UNIQUE INDEX IF NOT EXISTS claims_dedupe ON claims (player_id, source_url);
+
+-- Wikidata / external identity grounding (not stats).
+CREATE TABLE IF NOT EXISTS player_xrefs (
+    player_id   TEXT NOT NULL,
+    system      TEXT NOT NULL,                  -- wikidata | nba | balldontlie
+    external_id TEXT NOT NULL,
+    PRIMARY KEY (player_id, system)
+);
 """
 
 

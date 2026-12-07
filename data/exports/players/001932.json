@@ -1,11 +1,14 @@
 {
+ "availability": null,
  "birth_date": "1989-02-07",
+ "claims": [],
+ "contract": null,
  "country": "Greece",
  "height_cm": 196,
  "id": "001932",
  "movements": [],
  "name": "CALATHES, NICK",
- "nba_person_id": null,
+ "nba_person_id": 201979,
  "position": "Guard",
  "seasons": [
   {
@@ -496,12 +499,12 @@
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 280332,
-  "low": 194807,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 149949,
+  "low": 104202,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 237570
+  "value_eur": 127076
  },
  "valuation_history": [
   {
@@ -510,6 +513,13 @@
    "low": 194807,
    "model_version": "1.0",
    "value_eur": 237570
+  },
+  {
+   "date": "2026-12-07",
+   "high": 149949,
+   "low": 104202,
+   "model_version": "1.1",
+   "value_eur": 127076
   }
  ]
 }

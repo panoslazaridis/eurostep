@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1996-05-21",
+ "claims": [],
+ "contract": null,
  "country": "Netherlands",
  "height_cm": 194,
  "id": "007830",
@@ -99,6 +102,21 @@
  ],
  "team": "Neptunas Klaipeda",
  "team_id": "KLA",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 1206991,
+  "low": 838756,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 1022874
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 1206991,
+   "low": 838756,
+   "model_version": "1.1",
+   "value_eur": 1022874
+  }
+ ]
 }

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-04-28",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 193,
  "id": "014889",
@@ -55,6 +58,21 @@
  ],
  "team": "Roma Basketball",
  "team_id": "BCR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 648817,
+  "low": 450872,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 549845
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 648817,
+   "low": 450872,
+   "model_version": "1.1",
+   "value_eur": 549845
+  }
+ ]
 }

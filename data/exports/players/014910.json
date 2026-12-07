@@ -1,11 +1,14 @@
 {
+ "availability": null,
  "birth_date": "2000-11-03",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 206,
  "id": "014910",
  "movements": [],
  "name": "ROBINSON - EARL, JEREMIAH",
- "nba_person_id": null,
+ "nba_person_id": 1630526,
  "position": "Forward",
  "seasons": [
   {
@@ -55,6 +58,21 @@
  ],
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 2107769,
+  "low": 1464720,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 1786245
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 2107769,
+   "low": 1464720,
+   "model_version": "1.1",
+   "value_eur": 1786245
+  }
+ ]
 }

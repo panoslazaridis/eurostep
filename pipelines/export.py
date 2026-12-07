@@ -127,6 +127,7 @@ def movement_entry(row: dict, teams: dict, players: dict) -> dict:
 
 def main() -> None:
     conn = db.connect()
+    db.migrate(conn)
     out = db.EXPORTS_DIR
 
     seasons = {r["season_id"]: dict(r) for r in conn.execute("SELECT * FROM seasons")}
@@ -185,6 +186,36 @@ def main() -> None:
                 (player_id,),
             )
         ]
+        # Latest injury status only (GDPR-minimal: status, never medical detail).
+        injury = conn.execute(
+            """SELECT as_of, status, provenance, source_url, source_outlet, round, season_id
+               FROM injury_status WHERE player_id = ?
+               ORDER BY as_of DESC LIMIT 1""",
+            (player_id,),
+        ).fetchone()
+        contract = conn.execute(
+            """SELECT contract_end_year, announced_on, provenance, source_url, source_outlet, confidence
+               FROM contracts WHERE player_id = ?
+               ORDER BY contract_end_year DESC, confidence DESC LIMIT 1""",
+            (player_id,),
+        ).fetchone()
+        player_claims = [
+            {
+                "claim_type": r["claim_type"],
+                "summary": r["summary"],
+                "status": r["status"],
+                "source_outlet": r["source_outlet"],
+                "source_url": r["source_url"],
+                "published_at": r["published_at"],
+                "confidence": r["confidence"],
+                "trending": bool(r["trending"]),
+            }
+            for r in conn.execute(
+                """SELECT * FROM claims WHERE player_id = ?
+                   ORDER BY published_at DESC LIMIT 20""",
+                (player_id,),
+            )
+        ]
         write_json(out / "players" / f"{player_id}.json", {
             "id": player_id,
             "name": player["full_name"],
@@ -199,6 +230,9 @@ def main() -> None:
             "movements": movements,
             "valuation": latest_valuation(conn, player_id),
             "valuation_history": valuation_history,
+            "availability": dict(injury) if injury else None,
+            "contract": dict(contract) if contract else None,
+            "claims": player_claims,
         })
         player_index.append({
             "id": player_id,
@@ -327,6 +361,30 @@ def main() -> None:
                 }
                 for r in ranked
             ]
+        def game_entry(r) -> dict:
+            return {
+                "season_id": r["season_id"],
+                "gamecode": r["gamecode"],
+                "round": r["round"],
+                "utc_date": r["utc_date"],
+                "home_team_id": r["home_team_id"],
+                "home": teams.get(r["home_team_id"], {}).get("name"),
+                "away_team_id": r["away_team_id"],
+                "away": teams.get(r["away_team_id"], {}).get("name"),
+                "home_score": r["home_score"],
+                "away_score": r["away_score"],
+                "played": bool(r["played"]),
+            }
+
+        # Full season slate for League / Historical views (cap keeps JSON lean).
+        season_games = [
+            game_entry(r)
+            for r in conn.execute(
+                """SELECT * FROM games WHERE season_id = ?
+                   ORDER BY utc_date IS NULL, utc_date, gamecode""",
+                (season_id,),
+            )
+        ]
         write_json(out / "competitions" / season["competition"] / f"{season_id}.json", {
             "season_id": season_id,
             "competition": season["competition"],
@@ -334,7 +392,52 @@ def main() -> None:
             "standings_round": last_round,
             "standings": standings,
             "leaders": leaders,
+            "games": season_games,
         })
+
+    # --- teams by estimated roster value (current-season clubs) ----------
+    team_values = []
+    for team_id, team in teams.items():
+        # Prefer current-season snapshot roster when present.
+        roster_ids = [
+            r["player_id"]
+            for r in conn.execute(
+                """SELECT player_id FROM roster_snapshots
+                   WHERE team_id = ? AND season_id IN (?, ?)
+                   AND snapshot_date = (
+                     SELECT MAX(snapshot_date) FROM roster_snapshots
+                     WHERE team_id = ? AND season_id IN (?, ?)
+                   )""",
+                (team_id, f"E{current_year}", f"U{current_year}",
+                 team_id, f"E{current_year}", f"U{current_year}"),
+            )
+        ]
+        if not roster_ids:
+            continue
+        vals = [latest_valuation(conn, pid) for pid in roster_ids]
+        valued = [v for v in vals if v]
+        total = sum(v["value_eur"] for v in valued)
+        comps = [
+            r["season_id"][0]
+            for r in conn.execute(
+                """SELECT DISTINCT season_id FROM roster_snapshots
+                   WHERE team_id = ? AND season_id IN (?, ?)""",
+                (team_id, f"E{current_year}", f"U{current_year}"),
+            )
+        ]
+        team_values.append({
+            "id": team_id,
+            "name": team["name"],
+            "short_code": team["short_code"],
+            "competitions": sorted(set(comps)),
+            "roster_size": len(roster_ids),
+            "valued_players": len(valued),
+            "roster_value_eur": total,
+            "roster_value_low": int(total * 0.85) if total else 0,
+            "roster_value_high": int(total * 1.15) if total else 0,
+        })
+    team_values.sort(key=lambda t: -t["roster_value_eur"])
+    write_json(out / "teams_value.json", team_values)
 
     # --- home page feeds --------------------------------------------------
     recent = [
@@ -396,11 +499,57 @@ def main() -> None:
         (p for p in values if p["change_90d_pct"] is not None),
         key=lambda p: p["change_90d_pct"],
     )
+    # Trending claims (two-source gated in claims_pull)
+    trending_claims = []
+    for r in conn.execute(
+        """SELECT c.*, p.full_name AS player
+           FROM claims c JOIN players p ON p.player_id = c.player_id
+           WHERE c.trending = 1
+           ORDER BY c.confidence DESC, c.published_at DESC LIMIT 40"""
+    ):
+        trending_claims.append({
+            "player_id": r["player_id"],
+            "player": r["player"],
+            "claim_type": r["claim_type"],
+            "summary": r["summary"],
+            "status": r["status"],
+            "source_outlet": r["source_outlet"],
+            "source_url": r["source_url"],
+            "published_at": r["published_at"],
+            "confidence": r["confidence"],
+        })
+
     write_json(out / "market.json", {
         "values": values[:200],
         "risers": [p for p in reversed(movers) if p["change_90d_pct"] > 0][:10],
         "fallers": [p for p in movers if p["change_90d_pct"] < 0][:10],
+        "trending": trending_claims,
     })
+
+    # Current availability board (status only)
+    availability = [
+        {
+            "player_id": r["player_id"],
+            "player": players.get(r["player_id"], {}).get("full_name"),
+            "team_id": latest_team(r["player_id"]),
+            "team": teams.get(latest_team(r["player_id"]), {}).get("name"),
+            "status": r["status"],
+            "as_of": r["as_of"],
+            "round": r["round"],
+            "provenance": r["provenance"],
+            "source_url": r["source_url"],
+            "source_outlet": r["source_outlet"],
+        }
+        for r in conn.execute(
+            """SELECT i.* FROM injury_status i
+               INNER JOIN (
+                 SELECT player_id, MAX(as_of) AS as_of FROM injury_status GROUP BY player_id
+               ) latest ON latest.player_id = i.player_id AND latest.as_of = i.as_of
+               WHERE i.status IN ('out', 'questionable')
+               ORDER BY i.status, i.as_of DESC"""
+        )
+    ]
+    write_json(out / "availability.json", availability)
 
     print(f"ok: exports written to {out} (current season year {current_year})")
 

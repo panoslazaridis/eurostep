@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-10-23",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 190,
  "id": "011212",
@@ -276,12 +279,12 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 2210511,
-  "low": 1536118,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2204845,
+  "low": 1532180,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1873315
+  "value_eur": 1868513
  },
  "valuation_history": [
   {
@@ -290,6 +293,13 @@
    "low": 1536118,
    "model_version": "1.0",
    "value_eur": 1873315
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2204845,
+   "low": 1532180,
+   "model_version": "1.1",
+   "value_eur": 1868513
   }
  ]
 }

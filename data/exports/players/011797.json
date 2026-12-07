@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1995-02-07",
+ "claims": [],
+ "contract": null,
  "country": "Cuba",
  "height_cm": 188,
  "id": "011797",
@@ -188,12 +191,12 @@
  "team": "U-BT Cluj-Napoca",
  "team_id": "CLU",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 713459,
-  "low": 495794,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 754168,
+  "low": 524083,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 604627
+  "value_eur": 639126
  },
  "valuation_history": [
   {
@@ -202,6 +205,13 @@
    "low": 495794,
    "model_version": "1.0",
    "value_eur": 604627
+  },
+  {
+   "date": "2026-12-07",
+   "high": 754168,
+   "low": 524083,
+   "model_version": "1.1",
+   "value_eur": 639126
   }
  ]
 }

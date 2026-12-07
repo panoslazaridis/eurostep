@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1993-06-04",
+ "claims": [],
+ "contract": null,
  "country": "Spain",
  "height_cm": 186,
  "id": "002364",
@@ -231,6 +234,21 @@
  ],
  "team": "La Laguna Tenerife",
  "team_id": "TNF",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 506631,
+  "low": 352066,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 429349
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 506631,
+   "low": 352066,
+   "model_version": "1.1",
+   "value_eur": 429349
+  }
+ ]
 }

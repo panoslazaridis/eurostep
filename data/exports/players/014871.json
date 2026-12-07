@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2001-11-14",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 193,
  "id": "014871",
@@ -55,6 +58,21 @@
  ],
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 469943,
+  "low": 326570,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 398257
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 469943,
+   "low": 326570,
+   "model_version": "1.1",
+   "value_eur": 398257
+  }
+ ]
 }

@@ -1,11 +1,14 @@
 {
+ "availability": null,
  "birth_date": "1991-10-05",
+ "claims": [],
+ "contract": null,
  "country": "Georgia",
  "height_cm": 207,
  "id": "001133",
  "movements": [],
  "name": "SHENGELIA, TORNIKE",
- "nba_person_id": null,
+ "nba_person_id": 203129,
  "position": "Forward",
  "seasons": [
   {
@@ -540,12 +543,12 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1899940,
-  "low": 1320297,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1092662,
+  "low": 759307,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1610119
+  "value_eur": 925985
  },
  "valuation_history": [
   {
@@ -554,6 +557,13 @@
    "low": 1320297,
    "model_version": "1.0",
    "value_eur": 1610119
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1092662,
+   "low": 759307,
+   "model_version": "1.1",
+   "value_eur": 925985
   }
  ]
 }

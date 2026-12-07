@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-02-17",
+ "claims": [],
+ "contract": null,
  "country": "Senegal",
  "height_cm": 191,
  "id": "007527",
@@ -177,12 +180,12 @@
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1248858,
-  "low": 867851,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 827073,
+  "low": 574746,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1058355
+  "value_eur": 700910
  },
  "valuation_history": [
   {
@@ -191,6 +194,13 @@
    "low": 867851,
    "model_version": "1.0",
    "value_eur": 1058355
+  },
+  {
+   "date": "2026-12-07",
+   "high": 827073,
+   "low": 574746,
+   "model_version": "1.1",
+   "value_eur": 700910
   }
  ]
 }

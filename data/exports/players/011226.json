@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-06-29",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 201,
  "id": "011226",
@@ -232,12 +235,12 @@
  "team": "AS Monaco",
  "team_id": "MCO",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 2407979,
-  "low": 1673342,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2485356,
+  "low": 1727111,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 2040661
+  "value_eur": 2106234
  },
  "valuation_history": [
   {
@@ -246,6 +249,13 @@
    "low": 1673342,
    "model_version": "1.0",
    "value_eur": 2040661
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2485356,
+   "low": 1727111,
+   "model_version": "1.1",
+   "value_eur": 2106234
   }
  ]
 }

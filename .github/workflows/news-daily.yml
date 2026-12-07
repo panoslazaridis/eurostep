@@ -1,0 +1,60 @@
+name: news-daily
+
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Injuries (status only)
+        env:
+          EL_PROXY_URL: ${{ secrets.EL_PROXY_URL }}
+        run: uv run python -m pipelines.injuries_pull
+
+      - name: Contracts (end year only)
+        env:
+          EL_PROXY_URL: ${{ secrets.EL_PROXY_URL }}
+        run: uv run python -m pipelines.contracts_pull
+
+      - name: Transfer claims (gated rumours)
+        env:
+          EL_PROXY_URL: ${{ secrets.EL_PROXY_URL }}
+        run: uv run python -m pipelines.claims_pull
+
+      - name: Export JSON for site build
+        run: uv run python -m pipelines.export
+
+      - name: Commit if data changed
+        run: |
+          if git diff --quiet -- data/exports data/eurostep.sqlite HEALTH.md; then
+            echo "No data changes; skipping commit."
+            exit 0
+          fi
+          uv run python -m pipelines.lib.health injuries "$(date -u +%F)"
+          uv run python -m pipelines.lib.health contracts "$(date -u +%F)"
+          uv run python -m pipelines.lib.health claims "$(date -u +%F)"
+          git config user.name "eurostep-bot"
+          git config user.email "eurostep-bot@users.noreply.github.com"
+          git pull --rebase origin main
+          git add data HEALTH.md
+          git commit -m "data: news layers $(date -u +%F)"
+          git push

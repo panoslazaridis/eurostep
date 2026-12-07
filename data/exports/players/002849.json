@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1991-01-26",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 205,
  "id": "002849",
@@ -408,12 +411,12 @@
  "team": "Fenerbahce Tarfin Istanbul",
  "team_id": "ULK",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 602558,
-  "low": 418727,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 656986,
+  "low": 456549,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 510643
+  "value_eur": 556768
  },
  "valuation_history": [
   {
@@ -422,6 +425,13 @@
    "low": 418727,
    "model_version": "1.0",
    "value_eur": 510643
+  },
+  {
+   "date": "2026-12-07",
+   "high": 656986,
+   "low": 456549,
+   "model_version": "1.1",
+   "value_eur": 556768
   }
  ]
 }

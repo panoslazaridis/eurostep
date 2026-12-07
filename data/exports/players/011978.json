@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2005-04-03",
+ "claims": [],
+ "contract": null,
  "country": "Turkiye",
  "height_cm": 209,
  "id": "011978",
@@ -87,12 +90,12 @@
  "team": "Turk Telekom Ankara",
  "team_id": "TTK",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 267535,
-  "low": 185914,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 329282,
+  "low": 228823,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 226725
+  "value_eur": 279053
  },
  "valuation_history": [
   {
@@ -101,6 +104,13 @@
    "low": 185914,
    "model_version": "1.0",
    "value_eur": 226725
+  },
+  {
+   "date": "2026-12-07",
+   "high": 329282,
+   "low": 228823,
+   "model_version": "1.1",
+   "value_eur": 279053
   }
  ]
 }

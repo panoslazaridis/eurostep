@@ -10,12 +10,12 @@
    "name": "NIZIOL, JAKUB",
    "position": "Forward",
    "valuation": {
-    "date": "2026-07-29",
-    "high": 1117849,
-    "low": 776810,
-    "model_version": "1.0",
+    "date": "2026-12-07",
+    "high": 858157,
+    "low": 596346,
+    "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 947330
+    "value_eur": 727252
    }
   },
   {
@@ -25,12 +25,12 @@
    "name": "STERNICKI, TYMOTEUSZ",
    "position": "Forward",
    "valuation": {
-    "date": "2026-07-29",
-    "high": 150690,
-    "low": 104717,
-    "model_version": "1.0",
+    "date": "2026-12-07",
+    "high": 250010,
+    "low": 173735,
+    "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 127704
+    "value_eur": 211873
    }
   },
   {
@@ -39,7 +39,14 @@
    "id": "012042",
    "name": "ROBINSON, DEVIN",
    "position": "Forward",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 1343015,
+    "low": 933282,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1138149
+   }
   },
   {
    "birth_date": "1994-10-31",
@@ -47,7 +54,14 @@
    "id": "012730",
    "name": "EGBUNU, JOHN",
    "position": "Center",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 662127,
+    "low": 460122,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 561125
+   }
   },
   {
    "birth_date": "2001-01-03",
@@ -56,12 +70,12 @@
    "name": "KULIKOWSKI, BLAZEJ",
    "position": "Guard",
    "valuation": {
-    "date": "2026-07-29",
-    "high": 157415,
-    "low": 109390,
-    "model_version": "1.0",
+    "date": "2026-12-07",
+    "high": 203243,
+    "low": 141236,
+    "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 133403
+    "value_eur": 172240
    }
   },
   {
@@ -71,12 +85,12 @@
    "name": "COLEMAN -JONES, JARED",
    "position": "Center",
    "valuation": {
-    "date": "2026-07-29",
-    "high": 224156,
-    "low": 155769,
-    "model_version": "1.0",
+    "date": "2026-12-07",
+    "high": 692885,
+    "low": 481496,
+    "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 189963
+    "value_eur": 587191
    }
   },
   {
@@ -86,12 +100,12 @@
    "name": "CZERNIEWICZ, BLAZEJ",
    "position": "Guard",
    "valuation": {
-    "date": "2026-07-29",
-    "high": 166264,
-    "low": 115539,
-    "model_version": "1.0",
+    "date": "2026-12-07",
+    "high": 228430,
+    "low": 158739,
+    "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 140902
+    "value_eur": 193585
    }
   },
   {
@@ -100,7 +114,14 @@
    "id": "015041",
    "name": "HICKEY, ANTHONY",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 768038,
+    "low": 533721,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 650880
+   }
   },
   {
    "birth_date": "1999-08-17",
@@ -108,7 +129,14 @@
    "id": "015042",
    "name": "PARSONS, MALIK",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 881200,
+    "low": 612359,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 746780
+   }
   },
   {
    "birth_date": "2004-05-18",
@@ -116,7 +144,14 @@
    "id": "015043",
    "name": "WRZESZCZ, ANTHONY",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 223641,
+    "low": 155412,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 189527
+   }
   },
   {
    "birth_date": "2007-04-13",
@@ -132,7 +167,14 @@
    "id": "015167",
    "name": "LUC, KYRELL",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 278823,
+    "low": 193758,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 236291
+   }
   },
   {
    "birth_date": "2010-04-06",
@@ -148,7 +190,14 @@
    "id": "015245",
    "name": "SCRUGGS, PAUL",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 743018,
+    "low": 516335,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 629677
+   }
   }
  ],
  "roster_source": "roster_feed",

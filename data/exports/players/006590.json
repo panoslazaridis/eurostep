@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1988-02-24",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 188,
  "id": "006590",
@@ -452,12 +455,12 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 248325,
-  "low": 172564,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 121446,
+  "low": 84395,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 210445
+  "value_eur": 102921
  },
  "valuation_history": [
   {
@@ -466,6 +469,13 @@
    "low": 172564,
    "model_version": "1.0",
    "value_eur": 210445
+  },
+  {
+   "date": "2026-12-07",
+   "high": 121446,
+   "low": 84395,
+   "model_version": "1.1",
+   "value_eur": 102921
   }
  ]
 }

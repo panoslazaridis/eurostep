@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1998-08-15",
+ "claims": [],
+ "contract": null,
  "country": "Angola",
  "height_cm": 208,
  "id": "013667",
@@ -144,12 +147,12 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1418955,
-  "low": 986054,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1825745,
+  "low": 1268738,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1202505
+  "value_eur": 1547242
  },
  "valuation_history": [
   {
@@ -158,6 +161,13 @@
    "low": 986054,
    "model_version": "1.0",
    "value_eur": 1202505
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1825745,
+   "low": 1268738,
+   "model_version": "1.1",
+   "value_eur": 1547242
   }
  ]
 }

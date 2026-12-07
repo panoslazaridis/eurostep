@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1995-05-26",
+ "claims": [],
+ "contract": null,
  "country": "Turkiye",
  "height_cm": 197,
  "id": "005275",
@@ -188,12 +191,12 @@
  "team": "Bahcesehir College Istanbul",
  "team_id": "BAH",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 408322,
-  "low": 283749,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 411292,
+  "low": 285813,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 346036
+  "value_eur": 348553
  },
  "valuation_history": [
   {
@@ -202,6 +205,13 @@
    "low": 283749,
    "model_version": "1.0",
    "value_eur": 346036
+  },
+  {
+   "date": "2026-12-07",
+   "high": 411292,
+   "low": 285813,
+   "model_version": "1.1",
+   "value_eur": 348553
   }
  ]
 }

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1994-10-12",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 183,
  "id": "012621",
@@ -144,12 +147,12 @@
  "team": "Tofas Bursa",
  "team_id": "BUR",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1616854,
-  "low": 1123577,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2009230,
+  "low": 1396245,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1370216
+  "value_eur": 1702738
  },
  "valuation_history": [
   {
@@ -158,6 +161,13 @@
    "low": 1123577,
    "model_version": "1.0",
    "value_eur": 1370216
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2009230,
+   "low": 1396245,
+   "model_version": "1.1",
+   "value_eur": 1702738
   }
  ]
 }

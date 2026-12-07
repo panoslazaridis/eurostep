@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1994-07-23",
+ "claims": [],
+ "contract": null,
  "country": "Nigeria",
  "height_cm": 213,
  "id": "009733",
@@ -273,12 +276,12 @@
  "team": "Partizan Mozzart Bet Belgrade",
  "team_id": "PAR",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1331606,
-  "low": 925353,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2005001,
+  "low": 1393306,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1128480
+  "value_eur": 1699154
  },
  "valuation_history": [
   {
@@ -287,6 +290,13 @@
    "low": 925353,
    "model_version": "1.0",
    "value_eur": 1128480
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2005001,
+   "low": 1393306,
+   "model_version": "1.1",
+   "value_eur": 1699154
   }
  ]
 }

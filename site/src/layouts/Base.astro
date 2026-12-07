@@ -19,11 +19,15 @@ interface Props {
 const { title, description = "European basketball reference: players, stats, movements, market values." } = Astro.props;
 
 const NAV = [
-  { href: "/", label: "Home", icon: "⌂" },
-  { href: "/market/", label: "The Market", icon: "⇄" },
+  { href: "/league/", label: "League", icon: "▦" },
+  { href: "/historical/", label: "Historical", icon: "☰" },
+  { href: "/market/", label: "Market", icon: "⇄" },
+  { href: "/teams/", label: "Teams", icon: "▣" },
   { href: "/search/", label: "Search", icon: "⌕" },
 ];
 const current = Astro.url.pathname;
+const navActive = (href: string) =>
+  href === "/" ? current === "/" : current === href || current.startsWith(href);
 const buildDate = new Date().toISOString().slice(0, 10);
 ---
 
@@ -58,8 +62,8 @@ const buildDate = new Date().toISOString().slice(0, 10);
           {NAV.map((item) => (
             <a
               href={item.href}
-              class:list={{ active: current === item.href }}
-              aria-current={current === item.href ? "page" : undefined}
+              class:list={{ active: navActive(item.href) }}
+              aria-current={navActive(item.href) ? "page" : undefined}
             >
               {item.label}
             </a>
@@ -89,8 +93,8 @@ const buildDate = new Date().toISOString().slice(0, 10);
       {NAV.map((item) => (
         <a
           href={item.href}
-          class:list={{ active: current === item.href }}
-          aria-current={current === item.href ? "page" : undefined}
+          class:list={{ active: navActive(item.href) }}
+          aria-current={navActive(item.href) ? "page" : undefined}
         >
           <span class="icon" aria-hidden="true">{item.icon}</span>
           {item.label}

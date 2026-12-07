@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-09-29",
+ "claims": [],
+ "contract": null,
  "country": "South Africa",
  "height_cm": 211,
  "id": "014862",
@@ -54,6 +57,21 @@
  ],
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 1559688,
+  "low": 1083851,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 1321770
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 1559688,
+   "low": 1083851,
+   "model_version": "1.1",
+   "value_eur": 1321770
+  }
+ ]
 }

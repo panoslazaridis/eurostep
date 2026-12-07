@@ -1,5 +1,16 @@
 {
+ "availability": {
+  "as_of": "2026-12-07",
+  "provenance": "reported",
+  "round": 15,
+  "season_id": "E2026",
+  "source_outlet": "Eurohoops",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+  "status": "out"
+ },
  "birth_date": "1990-08-18",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 185,
  "id": "005985",
@@ -496,12 +507,12 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1994543,
-  "low": 1386038,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 821584,
+  "low": 570931,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1690291
+  "value_eur": 696258
  },
  "valuation_history": [
   {
@@ -510,6 +521,13 @@
    "low": 1386038,
    "model_version": "1.0",
    "value_eur": 1690291
+  },
+  {
+   "date": "2026-12-07",
+   "high": 821584,
+   "low": 570931,
+   "model_version": "1.1",
+   "value_eur": 696258
   }
  ]
 }

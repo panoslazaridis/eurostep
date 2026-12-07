@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1986-05-28",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 203,
  "id": "003048",
@@ -495,12 +498,12 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 209985,
-  "low": 145922,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 94707,
+  "low": 65814,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 177954
+  "value_eur": 80261
  },
  "valuation_history": [
   {
@@ -509,6 +512,13 @@
    "low": 145922,
    "model_version": "1.0",
    "value_eur": 177954
+  },
+  {
+   "date": "2026-12-07",
+   "high": 94707,
+   "low": 65814,
+   "model_version": "1.1",
+   "value_eur": 80261
   }
  ]
 }

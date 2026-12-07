@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2007-04-04",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 198,
  "id": "012115",
@@ -56,12 +59,12 @@
  "team": "ratiopharm ulm",
  "team_id": "ULM",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 109345,
-  "low": 75986,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 116622,
+  "low": 81043,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 92666
+  "value_eur": 98833
  },
  "valuation_history": [
   {
@@ -70,6 +73,13 @@
    "low": 75986,
    "model_version": "1.0",
    "value_eur": 92666
+  },
+  {
+   "date": "2026-12-07",
+   "high": 116622,
+   "low": 81043,
+   "model_version": "1.1",
+   "value_eur": 98833
   }
  ]
 }

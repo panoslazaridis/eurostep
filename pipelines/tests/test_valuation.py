@@ -4,6 +4,7 @@ from pipelines.valuation import (
     age_factor,
     compute_valuation,
     load_calibration,
+    nba_adapter_factor,
 )
 
 CAL = load_calibration()
@@ -54,11 +55,18 @@ def test_veteran_decline_beats_same_stats_at_36():
     assert value_of(prime) > value_of(veteran) * 1.5
 
 
+def test_mild_drop_at_33_sharp_after_35():
+    # 33 is only a slight step down from peak; 36 falls off a cliff.
+    assert 0.88 <= age_factor(33, CAL) <= 0.92
+    assert age_factor(36, CAL) < age_factor(35, CAL) * 0.75
+    assert age_factor(36, CAL) < age_factor(33, CAL) * 0.6
+
+
 def test_youth_premium_beats_plain_age_curve():
     seasons = [season(pir36=14, minutes=700, share=0.6)]
     young = PlayerInputs("A", age=20, position="Guard", seasons=seasons)
-    # same production at 31 (0.90 curve) — the 20-year-old (0.85 × 1.10) wins
-    older = PlayerInputs("B", age=31, position="Guard", seasons=seasons)
+    # 20yo (0.85 × 1.10) beats a 34yo on the mild pre-cliff decline
+    older = PlayerInputs("B", age=34, position="Guard", seasons=seasons)
     assert value_of(young) > value_of(older)
 
 
@@ -103,6 +111,18 @@ def test_nba_cap_limits_nba_only_inflation():
     assert value_of(capped) < value_of(uncapped_equivalent)
 
 
+def test_nba_adapter_boosts_proven_euro_producers():
+    seasons = [season(pir36=20, minutes=1000, share=0.75)]
+    plain = PlayerInputs("A", age=30, position="Guard", seasons=seasons, nba_career_minutes=0)
+    adapted = PlayerInputs(
+        "B", age=30, position="Guard", seasons=seasons, nba_career_minutes=9000
+    )
+    assert value_of(adapted) > value_of(plain) * 1.2
+    # No Euro production → no boost even with a long NBA career.
+    assert nba_adapter_factor(0.0, 10000, CAL) == 1.0
+    assert nba_adapter_factor(2.0, 10000, CAL) == 1.0
+
+
 def test_no_seasons_returns_none():
     empty = PlayerInputs("E", age=25, position="Guard", seasons=[])
     assert compute_valuation(empty, CAL) is None
@@ -110,7 +130,7 @@ def test_no_seasons_returns_none():
 
 def test_age_factor_interpolates_and_clamps():
     assert age_factor(26, CAL) == 1.0
-    assert age_factor(45, CAL) == age_factor(38, CAL)
+    assert age_factor(45, CAL) == age_factor(40, CAL)
     assert age_factor(30, CAL) < 1.0
     # unknown age is conservative, not flattering
     assert age_factor(None, CAL) <= 0.5

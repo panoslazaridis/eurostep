@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1993-04-05",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 188,
  "id": "006661",
@@ -493,12 +496,12 @@
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 611989,
-  "low": 425280,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1199775,
+  "low": 833742,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 518635
+  "value_eur": 1016759
  },
  "valuation_history": [
   {
@@ -507,6 +510,13 @@
    "low": 425280,
    "model_version": "1.0",
    "value_eur": 518635
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1199775,
+   "low": 833742,
+   "model_version": "1.1",
+   "value_eur": 1016759
   }
  ]
 }

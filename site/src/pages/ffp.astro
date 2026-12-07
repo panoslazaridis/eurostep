@@ -1,0 +1,116 @@
+---
+import Base from "../layouts/Base.astro";
+import { getFfp } from "../lib/data";
+
+const ffp = getFfp();
+const fmt = (n: number) =>
+  n >= 1_000_000
+    ? `€${(n / 1_000_000).toFixed(2).replace(/\.?0+$/, "")}M`
+    : `€${Math.round(n / 1000)}k`;
+---
+
+<Base
+  title="Financial Fair Play"
+  description="EuroLeague FFP league-wide thresholds. Per-club budgets are not shown."
+>
+  <p class="eyebrow">League context</p>
+  <h1>Financial Fair Play</h1>
+
+  {!ffp ? (
+    <p class="empty card">FFP figures not exported yet.</p>
+  ) : (
+    <>
+      <p class="lede">{ffp.summary}</p>
+      <p class="asof">
+        As of {ffp.as_of} · provenance <span class="chip">{ffp.provenance}</span>
+      </p>
+
+      <section>
+        <p class="eyebrow">Published thresholds</p>
+        <div class="stack">
+          {ffp.figures.map((f) => (
+            <div class="card pad">
+              <p class="label">{f.label}</p>
+              <p class="val tabular">{fmt(f.value_eur)}</p>
+              <p class="note">
+                {f.season}
+                {f.note ? ` · ${f.note}` : ""}
+                {" · "}
+                <a href={f.source_url} rel="noopener noreferrer" target="_blank">
+                  Source
+                </a>
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <p class="eyebrow">What we deliberately omit</p>
+        <ul>
+          {ffp.notes.map((n) => (
+            <li>{n}</li>
+          ))}
+        </ul>
+      </section>
+    </>
+  )}
+</Base>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin: 4px 0 12px;
+  }
+  .lede {
+    color: var(--text-secondary);
+    max-width: 42rem;
+    margin-bottom: 8px;
+  }
+  .asof {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+  }
+  section {
+    margin-bottom: 32px;
+  }
+  .eyebrow {
+    margin-bottom: 10px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .label {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .val {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 4px 0;
+  }
+  .note {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .note a {
+    color: var(--accent);
+  }
+  ul {
+    color: var(--text-secondary);
+    padding-left: 1.2rem;
+    max-width: 40rem;
+  }
+  li {
+    margin: 6px 0;
+  }
+  .empty {
+    padding: 16px;
+    color: var(--text-muted);
+  }
+</style>

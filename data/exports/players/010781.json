@@ -1,5 +1,16 @@
 {
+ "availability": {
+  "as_of": "2026-12-07",
+  "provenance": "reported",
+  "round": 15,
+  "season_id": "E2026",
+  "source_outlet": "Eurohoops",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+  "status": "out"
+ },
  "birth_date": "1994-12-04",
+ "claims": [],
+ "contract": null,
  "country": "Denmark",
  "height_cm": 193,
  "id": "010781",
@@ -320,12 +331,12 @@
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1428331,
-  "low": 992569,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1200465,
+  "low": 834222,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1210450
+  "value_eur": 1017344
  },
  "valuation_history": [
   {
@@ -334,6 +345,13 @@
    "low": 992569,
    "model_version": "1.0",
    "value_eur": 1210450
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1200465,
+   "low": 834222,
+   "model_version": "1.1",
+   "value_eur": 1017344
   }
  ]
 }

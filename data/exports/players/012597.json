@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-09-15",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 185,
  "id": "012597",
@@ -188,12 +191,12 @@
  "team": null,
  "team_id": "MUN;TEL",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 900368,
-  "low": 625679,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 779569,
+  "low": 541734,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 763024
+  "value_eur": 660652
  },
  "valuation_history": [
   {
@@ -202,6 +205,13 @@
    "low": 625679,
    "model_version": "1.0",
    "value_eur": 763024
+  },
+  {
+   "date": "2026-12-07",
+   "high": 779569,
+   "low": 541734,
+   "model_version": "1.1",
+   "value_eur": 660652
   }
  ]
 }

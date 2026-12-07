@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-05-01",
+ "claims": [],
+ "contract": null,
  "country": "Serbia",
  "height_cm": 216,
  "id": "011050",
@@ -271,12 +274,12 @@
  "team": "Recoletas Salud San Pablo Burgos",
  "team_id": "BGS",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 608212,
-  "low": 422655,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 740172,
+  "low": 514357,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 515434
+  "value_eur": 627265
  },
  "valuation_history": [
   {
@@ -285,6 +288,13 @@
    "low": 422655,
    "model_version": "1.0",
    "value_eur": 515434
+  },
+  {
+   "date": "2026-12-07",
+   "high": 740172,
+   "low": 514357,
+   "model_version": "1.1",
+   "value_eur": 627265
   }
  ]
 }

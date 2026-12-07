@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1995-05-04",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 206,
  "id": "011157",
@@ -276,12 +279,12 @@
  "team": "Crvena Zvezda Meridianbet Belgrade",
  "team_id": "RED",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1661981,
-  "low": 1154936,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1308707,
+  "low": 909440,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1408459
+  "value_eur": 1109074
  },
  "valuation_history": [
   {
@@ -290,6 +293,13 @@
    "low": 1154936,
    "model_version": "1.0",
    "value_eur": 1408459
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1308707,
+   "low": 909440,
+   "model_version": "1.1",
+   "value_eur": 1109074
   }
  ]
 }

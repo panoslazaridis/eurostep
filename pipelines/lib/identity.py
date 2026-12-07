@@ -34,6 +34,15 @@ def load_overrides() -> tuple[dict[str, int | None], set[str]]:
     return overrides, blocklist
 
 
+def load_nba_pedigree_minutes() -> dict[str, float]:
+    """Optional career-minute floors used by the valuation adapter when
+    live NBA stats have not been written yet (stats.nba.com outages)."""
+    if not OVERRIDES_PATH.exists():
+        return {}
+    data = json.loads(OVERRIDES_PATH.read_text())
+    return {str(k): float(v) for k, v in (data.get("pedigree_minutes") or {}).items()}
+
+
 def match_nba(
     full_name: str,
     birth_date: str | None,

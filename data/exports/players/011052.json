@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-12-21",
+ "claims": [],
+ "contract": null,
  "country": "Israel",
  "height_cm": 190,
  "id": "011052",
@@ -320,12 +323,12 @@
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 505402,
-  "low": 351211,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1588172,
+  "low": 1103645,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 428307
+  "value_eur": 1345909
  },
  "valuation_history": [
   {
@@ -334,6 +337,13 @@
    "low": 351211,
    "model_version": "1.0",
    "value_eur": 428307
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1588172,
+   "low": 1103645,
+   "model_version": "1.1",
+   "value_eur": 1345909
   }
  ]
 }

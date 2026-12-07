@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-10-21",
+ "claims": [],
+ "contract": null,
  "country": "Serbia",
  "height_cm": 205,
  "id": "005637",
@@ -232,12 +235,12 @@
  "team": "Partizan Mozzart Bet Belgrade",
  "team_id": "PAR",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1108602,
-  "low": 770385,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1350297,
+  "low": 938342,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 939494
+  "value_eur": 1144320
  },
  "valuation_history": [
   {
@@ -246,6 +249,13 @@
    "low": 770385,
    "model_version": "1.0",
    "value_eur": 939494
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1350297,
+   "low": 938342,
+   "model_version": "1.1",
+   "value_eur": 1144320
   }
  ]
 }

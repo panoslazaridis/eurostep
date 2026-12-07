@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1998-01-13",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 188,
  "id": "014886",
@@ -55,6 +58,21 @@
  ],
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 1108027,
+  "low": 769984,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 939006
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 1108027,
+   "low": 769984,
+   "model_version": "1.1",
+   "value_eur": 939006
+  }
+ ]
 }

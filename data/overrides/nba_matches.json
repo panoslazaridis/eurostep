@@ -1,5 +1,18 @@
 {
-  "_comment": "Manual identity-resolution fixes: euroleague player_id -> nba_person_id. Set a value of null to block a wrong auto-match. This file is the only manual touchpoint in the system.",
-  "overrides": {},
+  "_comment": "Manual identity-resolution fixes: euroleague player_id -> nba_person_id. Set a value of null to block a wrong auto-match. pedigree_minutes bridges the NBA adapter when stats.nba.com is unreachable — remove once nba_enrich has written real careers.",
+  "overrides": {
+    "013380": 203095,
+    "012774": 1629134,
+    "014316": 202709,
+    "010357": 1627824,
+    "014910": 1630526
+  },
+  "pedigree_minutes": {
+    "013380": 22000,
+    "012774": 5500,
+    "014316": 22000,
+    "010357": 2500,
+    "014910": 2800
+  },
   "blocklist": []
 }

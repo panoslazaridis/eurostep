@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-05-09",
+ "claims": [],
+ "contract": null,
  "country": "Estonia",
  "height_cm": 202,
  "id": "014899",
@@ -55,6 +58,21 @@
  ],
  "team": "Rostock Seawolves",
  "team_id": "RTK",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 405213,
+  "low": 281588,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 343401
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 405213,
+   "low": 281588,
+   "model_version": "1.1",
+   "value_eur": 343401
+  }
+ ]
 }

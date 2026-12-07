@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2005-02-13",
+ "claims": [],
+ "contract": null,
  "country": "Lithuania",
  "height_cm": 190,
  "id": "013866",
@@ -55,12 +58,12 @@
  "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 283931,
-  "low": 197308,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 306313,
+  "low": 212862,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 240620
+  "value_eur": 259588
  },
  "valuation_history": [
   {
@@ -69,6 +72,13 @@
    "low": 197308,
    "model_version": "1.0",
    "value_eur": 240620
+  },
+  {
+   "date": "2026-12-07",
+   "high": 306313,
+   "low": 212862,
+   "model_version": "1.1",
+   "value_eur": 259588
   }
  ]
 }

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2001-04-19",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 201,
  "id": "014095",
@@ -100,12 +103,12 @@
  "team": "London Lions",
  "team_id": "LLI",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 932961,
-  "low": 648328,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1265037,
+  "low": 879094,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 790645
+  "value_eur": 1072066
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 648328,
    "model_version": "1.0",
    "value_eur": 790645
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1265037,
+   "low": 879094,
+   "model_version": "1.1",
+   "value_eur": 1072066
   }
  ]
 }

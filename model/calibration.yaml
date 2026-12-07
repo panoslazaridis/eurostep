@@ -1,7 +1,7 @@
 # EUROSTEP value model calibration — the only knobs.
 # Bump model_version on ANY change here or in valuation.py logic;
 # history is never rewritten, trend charts annotate version changes.
-model_version: "1.0"
+model_version: "1.1"
 
 # Blend of the last three seasons' production, most recent first.
 blend_weights: [0.5, 0.3, 0.2]
@@ -14,9 +14,11 @@ competition_weights:
 
 # NBA seasons can't inflate a value past this multiple of the player's
 # best EL/EC season signal (garbage-time minutes shouldn't mint stars).
-nba_signal_cap_vs_best_euro: 1.4
+# Raised in 1.1 so proven European adapters keep more of their NBA signal.
+nba_signal_cap_vs_best_euro: 1.8
 
 # Age factor: linear interpolation between knots; flat outside the range.
+# 1.1: mild step-down through 33, then a cliff after 35.
 age_curve:
   18: 0.75
   20: 0.85
@@ -24,13 +26,30 @@ age_curve:
   24: 0.98
   26: 1.00
   29: 1.00
-  31: 0.90
-  33: 0.75
-  35: 0.60
-  38: 0.45
+  31: 0.96
+  33: 0.90
+  34: 0.86
+  35: 0.72
+  36: 0.48
+  38: 0.32
+  40: 0.22
 
 # Young players carry upside instead of a discount.
 youth_premium_under_23: 1.10
+
+# Players who put up real NBA minutes AND then produce in Europe get a
+# pedigree premium (Nunn, Fournier, Joseph, Yabusele). Pure NBA tourism
+# without European production gets nothing.
+nba_adapter:
+  min_career_minutes: 1500
+  # Best recent Euro season signal must clear this floor (pir36×share×weight).
+  min_euro_signal: 4.0
+  # At/above this Euro signal the full max_boost applies.
+  full_boost_euro_signal: 10.0
+  max_boost: 1.35
+  # Extra bump once career NBA minutes clear this bar (All-Star / long career).
+  deep_career_minutes: 8000
+  deep_career_extra: 1.08
 
 # Reliability shrinkage: seasons under this many minutes are pulled toward
 # the position mean proportionally.

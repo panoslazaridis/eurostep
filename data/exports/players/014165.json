@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1992-02-18",
+ "claims": [],
+ "contract": null,
  "country": "Germany",
  "height_cm": 203,
  "id": "014165",
@@ -56,12 +59,12 @@
  "team": "Veolia Towers Hamburg",
  "team_id": "HAM",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 303827,
-  "low": 211134,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 505193,
+  "low": 351066,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 257481
+  "value_eur": 428130
  },
  "valuation_history": [
   {
@@ -70,6 +73,13 @@
    "low": 211134,
    "model_version": "1.0",
    "value_eur": 257481
+  },
+  {
+   "date": "2026-12-07",
+   "high": 505193,
+   "low": 351066,
+   "model_version": "1.1",
+   "value_eur": 428130
   }
  ]
 }

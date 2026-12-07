@@ -1,0 +1,111 @@
+---
+import Base from "../layouts/Base.astro";
+import { COMPETITION_NAMES, getCompetitionSeason, listCompetitionSeasonIds } from "../lib/data";
+
+const archives = (["E", "U"] as const).map((comp) => {
+  const seasonIds = listCompetitionSeasonIds(comp);
+  const current = seasonIds[0];
+  const past = seasonIds.slice(1);
+  return {
+    comp,
+    current,
+    currentLabel: getCompetitionSeason(comp, current).label,
+    past: past.map((id) => ({
+      id,
+      label: getCompetitionSeason(comp, id).label,
+    })),
+  };
+});
+---
+
+<Base
+  title="Historical"
+  description="Past EuroLeague and EuroCup seasons — standings, leaders, and results archive."
+>
+  <p class="eyebrow">Archive</p>
+  <h1>Historical</h1>
+  <p class="lede">
+    Prior seasons including regular-season standings and leaders. Current standings and
+    fixtures are on <a href="/league/">League</a>.
+  </p>
+
+  {archives.map(({ comp, past }) => (
+    <section>
+      <h2>{COMPETITION_NAMES[comp]}</h2>
+      {past.length === 0 ? (
+        <p class="empty card">No prior seasons exported yet.</p>
+      ) : (
+        <div class="grid">
+          {past.map((s) => (
+            <a href={`/competition/${comp}/${s.id}/`} class="card season">
+              <span class="display label">{s.label}</span>
+              <span class="chev" aria-hidden="true">›</span>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  ))}
+
+  <section class="note-block">
+    <p class="eyebrow">Playoffs &amp; champions</p>
+    <p class="note">
+      Season pages currently carry regular-season standings and statistical leaders.
+      Dedicated playoff brackets and a champions roll will land here once those feeds are
+      wired into the daily pull.
+    </p>
+  </section>
+</Base>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin: 4px 0 8px;
+  }
+  .lede {
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+    max-width: 40rem;
+  }
+  .lede a {
+    color: var(--accent);
+  }
+  section {
+    margin-bottom: 36px;
+  }
+  h2 {
+    font-size: 24px;
+    margin: 0 0 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 10px;
+  }
+  .season {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+  }
+  .season:hover {
+    border-color: var(--accent);
+  }
+  .label {
+    font-size: 20px;
+  }
+  .chev {
+    color: var(--text-disabled);
+  }
+  .empty,
+  .note {
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .empty {
+    padding: 16px;
+  }
+  .note-block .eyebrow {
+    margin-bottom: 8px;
+  }
+</style>

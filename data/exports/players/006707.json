@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1998-01-29",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 190,
  "id": "006707",
@@ -141,6 +144,21 @@
  ],
  "team": "Virtus Bologna",
  "team_id": "VIR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 605396,
+  "low": 420699,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 513048
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 605396,
+   "low": 420699,
+   "model_version": "1.1",
+   "value_eur": 513048
+  }
+ ]
 }

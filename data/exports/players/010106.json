@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2004-06-04",
+ "claims": [],
+ "contract": null,
  "country": "Spain",
  "height_cm": 193,
  "id": "010106",
@@ -273,12 +276,12 @@
  "team": "FC Barcelona",
  "team_id": "BAR",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1004793,
-  "low": 698246,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 816416,
+  "low": 567339,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 851520
+  "value_eur": 691878
  },
  "valuation_history": [
   {
@@ -287,6 +290,13 @@
    "low": 698246,
    "model_version": "1.0",
    "value_eur": 851520
+  },
+  {
+   "date": "2026-12-07",
+   "high": 816416,
+   "low": 567339,
+   "model_version": "1.1",
+   "value_eur": 691878
   }
  ]
 }

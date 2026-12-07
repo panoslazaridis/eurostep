@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-08-27",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 198,
  "id": "014178",
@@ -100,12 +103,12 @@
  "team": "Paris Basketball",
  "team_id": "PRS",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1166441,
-  "low": 810578,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1400448,
+  "low": 973193,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 988510
+  "value_eur": 1186821
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 810578,
    "model_version": "1.0",
    "value_eur": 988510
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1400448,
+   "low": 973193,
+   "model_version": "1.1",
+   "value_eur": 1186821
   }
  ]
 }

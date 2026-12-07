@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1992-07-18",
+ "claims": [],
+ "contract": null,
  "country": "Greece",
  "height_cm": 200,
  "id": "007865",
@@ -142,6 +145,21 @@
  ],
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 191234,
+  "low": 132891,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 162063
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 191234,
+   "low": 132891,
+   "model_version": "1.1",
+   "value_eur": 162063
+  }
+ ]
 }

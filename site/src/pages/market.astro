@@ -6,6 +6,7 @@ import { displayName, getMarket, getMovements } from "../lib/data";
 
 const movements = getMovements();
 const market = getMarket();
+const trending = market.trending ?? [];
 const competitions = [...new Set(movements.map((m) => m.season_id?.[0]).filter(Boolean))];
 const types = ["transfer", "arrival", "departure"];
 const teams = [
@@ -31,6 +32,25 @@ const dateRanges = [
 <Base title="The Market" description="Movement feed and estimated market values for EuroLeague and EuroCup.">
   <p class="eyebrow">The Market</p>
   <h1>Movements</h1>
+
+  {trending.length > 0 && (
+    <section class="trending">
+      <p class="eyebrow">Highest trending · two independent sources required</p>
+      <div class="stack">
+        {trending.slice(0, 10).map((c) => (
+          <div class="card trend-row">
+            <a href={`/player/${c.player_id}/`} class="who">
+              {displayName(c.player ?? c.player_id ?? "")}
+            </a>
+            <a class="sum" href={c.source_url} rel="noopener noreferrer" target="_blank">
+              {c.summary}
+            </a>
+            <span class="src">{c.source_outlet} · {c.claim_type}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
 
   {movements.length === 0 ? (
     <p class="empty card">Nothing detected yet. No moves, no noise.</p>
@@ -125,6 +145,32 @@ const dateRanges = [
   h1 {
     font-size: 40px;
     margin-bottom: 20px;
+  }
+  .trending {
+    margin-bottom: 36px;
+  }
+  .trend-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+  }
+  .trend-row .who {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 18px;
+  }
+  .trend-row .who:hover,
+  .trend-row .sum:hover {
+    color: var(--accent);
+  }
+  .trend-row .sum {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .trend-row .src {
+    font-size: 12px;
+    color: var(--text-muted);
   }
   .filters {
     display: flex;

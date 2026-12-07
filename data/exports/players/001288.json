@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1989-06-17",
+ "claims": [],
+ "contract": null,
  "country": "Serbia",
  "height_cm": 204,
  "id": "001288",
@@ -496,12 +499,12 @@
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 613535,
-  "low": 426354,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 354771,
+  "low": 246536,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 519945
+  "value_eur": 300654
  },
  "valuation_history": [
   {
@@ -510,6 +513,13 @@
    "low": 426354,
    "model_version": "1.0",
    "value_eur": 519945
+  },
+  {
+   "date": "2026-12-07",
+   "high": 354771,
+   "low": 246536,
+   "model_version": "1.1",
+   "value_eur": 300654
   }
  ]
 }

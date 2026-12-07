@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1995-04-19",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 196,
  "id": "009846",
@@ -364,12 +367,12 @@
  "team": "Hapoel IBI Tel Aviv",
  "team_id": "HTA",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 3115014,
-  "low": 2164671,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 4209183,
+  "low": 2925026,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 2639843
+  "value_eur": 3567105
  },
  "valuation_history": [
   {
@@ -378,6 +381,13 @@
    "low": 2164671,
    "model_version": "1.0",
    "value_eur": 2639843
+  },
+  {
+   "date": "2026-12-07",
+   "high": 4209183,
+   "low": 2925026,
+   "model_version": "1.1",
+   "value_eur": 3567105
   }
  ]
 }

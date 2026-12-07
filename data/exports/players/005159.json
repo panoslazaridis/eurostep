@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1992-05-09",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 191,
  "id": "005159",
@@ -275,6 +278,21 @@
  ],
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 320394,
+  "low": 222647,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 271521
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 320394,
+   "low": 222647,
+   "model_version": "1.1",
+   "value_eur": 271521
+  }
+ ]
 }

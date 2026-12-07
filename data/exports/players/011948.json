@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-03-03",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 178,
  "id": "011948",
@@ -231,12 +234,12 @@
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1053917,
-  "low": 732383,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 739706,
+  "low": 514033,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 893150
+  "value_eur": 626870
  },
  "valuation_history": [
   {
@@ -245,6 +248,13 @@
    "low": 732383,
    "model_version": "1.0",
    "value_eur": 893150
+  },
+  {
+   "date": "2026-12-07",
+   "high": 739706,
+   "low": 514033,
+   "model_version": "1.1",
+   "value_eur": 626870
   }
  ]
 }

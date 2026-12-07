@@ -67,8 +67,24 @@ const latestSeasons = (["E", "U"] as const).map((c) => ({
   )}
 
   <section>
-    <p class="eyebrow">Competitions</p>
+    <p class="eyebrow">Navigate</p>
     <div class="stack">
+      <a href="/league/" class="card comp-link">
+        <span class="display comp-name">League</span>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
+      <a href="/historical/" class="card comp-link">
+        <span class="display comp-name">Historical</span>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
+      <a href="/teams/" class="card comp-link">
+        <span class="display comp-name">Teams by value</span>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
+      <a href="/ffp/" class="card comp-link">
+        <span class="display comp-name">Financial Fair Play</span>
+        <span class="chev" aria-hidden="true">›</span>
+      </a>
       {latestSeasons.map(({ comp, seasonId }) => (
         <a href={`/competition/${comp}/${seasonId}/`} class="card comp-link">
           <span class="display comp-name">{COMPETITION_NAMES[comp]}</span>

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1993-05-04",
+ "claims": [],
+ "contract": null,
  "country": "Latvia",
  "height_cm": 201,
  "id": "003398",
@@ -55,6 +58,21 @@
  ],
  "team": "Riga Zelli",
  "team_id": "RIG",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 218802,
+  "low": 152049,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 185426
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 218802,
+   "low": 152049,
+   "model_version": "1.1",
+   "value_eur": 185426
+  }
+ ]
 }

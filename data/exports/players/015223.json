@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2007-10-17",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 173,
  "id": "015223",
@@ -52,6 +55,21 @@
  ],
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 277855,
+  "low": 193086,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 235471
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 277855,
+   "low": 193086,
+   "model_version": "1.1",
+   "value_eur": 235471
+  }
+ ]
 }

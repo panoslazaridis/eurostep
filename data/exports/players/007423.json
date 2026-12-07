@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1998-10-17",
+ "claims": [],
+ "contract": null,
  "country": "Bulgaria",
  "height_cm": 205,
  "id": "007423",
@@ -143,12 +146,12 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 830669,
-  "low": 577244,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 497626,
+  "low": 345807,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 703957
+  "value_eur": 421717
  },
  "valuation_history": [
   {
@@ -157,6 +160,13 @@
    "low": 577244,
    "model_version": "1.0",
    "value_eur": 703957
+  },
+  {
+   "date": "2026-12-07",
+   "high": 497626,
+   "low": 345807,
+   "model_version": "1.1",
+   "value_eur": 421717
   }
  ]
 }

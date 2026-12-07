@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2008-03-01",
+ "claims": [],
+ "contract": null,
  "country": "Mali",
  "height_cm": 214,
  "id": "012885",
@@ -55,12 +58,12 @@
  "team": "FC Barcelona",
  "team_id": "BAR",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 564857,
-  "low": 392528,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 880080,
+  "low": 611581,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 478693
+  "value_eur": 745831
  },
  "valuation_history": [
   {
@@ -69,6 +72,13 @@
    "low": 392528,
    "model_version": "1.0",
    "value_eur": 478693
+  },
+  {
+   "date": "2026-12-07",
+   "high": 880080,
+   "low": 611581,
+   "model_version": "1.1",
+   "value_eur": 745831
   }
  ]
 }

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2001-03-07",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 206,
  "id": "013912",
@@ -100,12 +103,12 @@
  "team": "Riga Zelli",
  "team_id": "RIG",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 511828,
-  "low": 355677,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 807255,
+  "low": 560974,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 433753
+  "value_eur": 684115
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 355677,
    "model_version": "1.0",
    "value_eur": 433753
+  },
+  {
+   "date": "2026-12-07",
+   "high": 807255,
+   "low": 560974,
+   "model_version": "1.1",
+   "value_eur": 684115
   }
  ]
 }

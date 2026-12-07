@@ -1,5 +1,16 @@
 {
+ "availability": {
+  "as_of": "2026-12-07",
+  "provenance": "reported",
+  "round": 15,
+  "season_id": "E2026",
+  "source_outlet": "Eurohoops",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+  "status": "out"
+ },
  "birth_date": "1997-03-26",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 206,
  "id": "013383",
@@ -143,12 +154,12 @@
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 869917,
-  "low": 604518,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 1090138,
+  "low": 757553,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 737218
+  "value_eur": 923846
  },
  "valuation_history": [
   {
@@ -157,6 +168,13 @@
    "low": 604518,
    "model_version": "1.0",
    "value_eur": 737218
+  },
+  {
+   "date": "2026-12-07",
+   "high": 1090138,
+   "low": 757553,
+   "model_version": "1.1",
+   "value_eur": 923846
   }
  ]
 }

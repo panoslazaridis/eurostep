@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1994-10-31",
+ "claims": [],
+ "contract": null,
  "country": "Nigeria",
  "height_cm": 208,
  "id": "012730",
@@ -97,6 +100,21 @@
  ],
  "team": "Slask Wroclaw",
  "team_id": "WRO",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 662127,
+  "low": 460122,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 561125
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 662127,
+   "low": 460122,
+   "model_version": "1.1",
+   "value_eur": 561125
+  }
+ ]
 }

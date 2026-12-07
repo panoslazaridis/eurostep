@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-11-07",
+ "claims": [],
+ "contract": null,
  "country": "Bulgaria",
  "height_cm": 201,
  "id": "015158",
@@ -55,6 +58,21 @@
  ],
  "team": "Balkan Botevgrad",
  "team_id": "BLK",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 280895,
+  "low": 195198,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 238047
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 280895,
+   "low": 195198,
+   "model_version": "1.1",
+   "value_eur": 238047
+  }
+ ]
 }

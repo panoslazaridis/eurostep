@@ -1,0 +1,315 @@
+---
+import Base from "../layouts/Base.astro";
+import InitialsTile from "../components/InitialsTile.astro";
+import {
+  COMPETITION_NAMES,
+  displayName,
+  getAvailability,
+  getCompetitionSeason,
+  listCompetitionSeasonIds,
+  type Game,
+} from "../lib/data";
+
+const availability = getAvailability().slice(0, 24);
+
+const boards = (["E", "U"] as const).map((comp) => {
+  const seasonId = listCompetitionSeasonIds(comp)[0];
+  const data = getCompetitionSeason(comp, seasonId);
+  return { comp, seasonId, data };
+});
+
+function splitGames(games: Game[] = []) {
+  const played = games.filter((g) => g.played).slice(-8).reverse();
+  const upcoming = games.filter((g) => !g.played).slice(0, 8);
+  return { played, upcoming };
+}
+---
+
+<Base title="League" description="Current EuroLeague and EuroCup standings and fixtures.">
+  <p class="eyebrow">This season</p>
+  <h1>League</h1>
+  <p class="lede">
+    Live standings and fixtures. Past seasons live under
+    <a href="/historical/">Historical</a>. League FFP context:
+    <a href="/ffp/">Financial Fair Play</a>.
+  </p>
+
+  {availability.length > 0 && (
+    <section>
+      <p class="eyebrow">Availability · status only (no medical detail)</p>
+      <div class="avail card pad">
+        {availability.map((a) => (
+          <a href={`/player/${a.player_id}/`} class="avail-row">
+            <span class:list={["chip", a.status]}>{a.status}</span>
+            <span>{displayName(a.player ?? a.player_id)}</span>
+            <span class="muted">{a.team ?? ""}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {boards.map(({ comp, seasonId, data }) => {
+    const { played, upcoming } = splitGames(data.games);
+    const groups = [...new Set(data.standings.map((s) => s.group))];
+    return (
+      <section>
+        <div class="title-row">
+          <h2>
+            <a href={`/competition/${comp}/${seasonId}/`}>{COMPETITION_NAMES[comp]}</a>
+            <span class="season">{data.label}</span>
+          </h2>
+          <a class="chip" href={`/competition/${comp}/${seasonId}/`}>Full page ›</a>
+        </div>
+
+        {data.standings.length > 0 && (
+          <div class="block">
+            <p class="eyebrow">
+              Standings{data.standings_round ? ` · round ${data.standings_round}` : ""}
+            </p>
+            {groups.map((group) => (
+              <div class="card pad">
+                {group && <p class="group display">{group}</p>}
+                <div class="scroller">
+                  <table class="tabular">
+                    <thead>
+                      <tr>
+                        <th></th>
+                        <th class="left">Team</th>
+                        <th>W</th>
+                        <th>L</th>
+                        <th>+/−</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {data.standings
+                        .filter((s) => s.group === group)
+                        .map((s) => (
+                          <tr>
+                            <td class="pos">{s.position}</td>
+                            <td class="left">
+                              <a href={`/team/${s.team_id}/`} class="team">
+                                <InitialsTile name={s.team} id={s.team_id} size={22} />
+                                {s.team}
+                              </a>
+                            </td>
+                            <td>{s.wins}</td>
+                            <td>{s.losses}</td>
+                            <td>{s.points_for - s.points_against}</td>
+                          </tr>
+                        ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
+        <div class="fixtures">
+          <div>
+            <p class="eyebrow">Recent results</p>
+            {played.length === 0 ? (
+              <p class="empty card">No results yet.</p>
+            ) : (
+              <div class="stack">
+                {played.map((g) => (
+                  <div class="card game tabular">
+                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                    <span class="line">
+                      <a href={g.home_team_id ? `/team/${g.home_team_id}/` : "#"}>{g.home}</a>
+                      <strong>{g.home_score}</strong>
+                    </span>
+                    <span class="line">
+                      <a href={g.away_team_id ? `/team/${g.away_team_id}/` : "#"}>{g.away}</a>
+                      <strong>{g.away_score}</strong>
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+          <div>
+            <p class="eyebrow">Upcoming fixtures</p>
+            {upcoming.length === 0 ? (
+              <p class="empty card">No upcoming fixtures scheduled.</p>
+            ) : (
+              <div class="stack">
+                {upcoming.map((g) => (
+                  <div class="card game tabular">
+                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                    <span class="line">
+                      <a href={g.home_team_id ? `/team/${g.home_team_id}/` : "#"}>{g.home}</a>
+                    </span>
+                    <span class="line muted">
+                      <a href={g.away_team_id ? `/team/${g.away_team_id}/` : "#"}>{g.away}</a>
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+    );
+  })}
+</Base>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin: 4px 0 8px;
+  }
+  .lede {
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+    max-width: 40rem;
+  }
+  .lede a {
+    color: var(--accent);
+  }
+  section {
+    margin-bottom: 48px;
+  }
+  .title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  h2 {
+    font-size: 28px;
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  h2 a:hover {
+    color: var(--accent);
+  }
+  .season {
+    font-size: 16px;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .block {
+    margin-bottom: 24px;
+  }
+  .eyebrow {
+    margin-bottom: 10px;
+  }
+  .group {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: var(--text-muted);
+  }
+  .scroller {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th,
+  td {
+    padding: 8px 10px;
+    text-align: right;
+  }
+  th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  td {
+    border-bottom: 1px solid var(--glass-weak);
+  }
+  .left {
+    text-align: left;
+  }
+  .pos {
+    color: var(--text-muted);
+    width: 2rem;
+  }
+  .team {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .team:hover {
+    color: var(--accent);
+  }
+  .fixtures {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .game {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .when {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+  .line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .line.muted {
+    color: var(--text-secondary);
+  }
+  .empty {
+    padding: 16px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .avail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .avail-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    font-size: 14px;
+    padding: 4px 0;
+  }
+  .avail-row:hover {
+    color: var(--accent);
+  }
+  .avail-row .muted {
+    color: var(--text-muted);
+    text-align: right;
+  }
+  .chip.out {
+    border-color: var(--color-negative);
+    color: var(--color-negative);
+  }
+  .chip.questionable {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  @media (max-width: 720px) {
+    .fixtures {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

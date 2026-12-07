@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1995-04-06",
+ "claims": [],
+ "contract": null,
  "country": "Ireland",
  "height_cm": 205,
  "id": "003091",
@@ -274,12 +277,12 @@
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 281461,
-  "low": 195592,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 735529,
+  "low": 511130,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 238527
+  "value_eur": 623330
  },
  "valuation_history": [
   {
@@ -288,6 +291,13 @@
    "low": 195592,
    "model_version": "1.0",
    "value_eur": 238527
+  },
+  {
+   "date": "2026-12-07",
+   "high": 735529,
+   "low": 511130,
+   "model_version": "1.1",
+   "value_eur": 623330
   }
  ]
 }

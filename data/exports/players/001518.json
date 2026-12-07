@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1991-09-27",
+ "claims": [],
+ "contract": null,
  "country": "Italy",
  "height_cm": 201,
  "id": "001518",
@@ -363,12 +366,12 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 166299,
-  "low": 115564,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 236612,
+  "low": 164425,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 140932
+  "value_eur": 200519
  },
  "valuation_history": [
   {
@@ -377,6 +380,13 @@
    "low": 115564,
    "model_version": "1.0",
    "value_eur": 140932
+  },
+  {
+   "date": "2026-12-07",
+   "high": 236612,
+   "low": 164425,
+   "model_version": "1.1",
+   "value_eur": 200519
   }
  ]
 }

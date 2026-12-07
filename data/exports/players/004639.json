@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1995-02-26",
+ "claims": [],
+ "contract": null,
  "country": "Croatia",
  "height_cm": 201,
  "id": "004639",
@@ -100,12 +103,12 @@
  "team": "Cedevita Olimpija Ljubljana",
  "team_id": "LJU",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 761520,
-  "low": 529191,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 752356,
+  "low": 522823,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 645356
+  "value_eur": 637590
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 529191,
    "model_version": "1.0",
    "value_eur": 645356
+  },
+  {
+   "date": "2026-12-07",
+   "high": 752356,
+   "low": 522823,
+   "model_version": "1.1",
+   "value_eur": 637590
   }
  ]
 }

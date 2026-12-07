@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2008-11-23",
+ "claims": [],
+ "contract": null,
  "country": "Congo",
  "height_cm": 196,
  "id": "012244",
@@ -54,6 +57,21 @@
  ],
  "team": "Roma Basketball",
  "team_id": "BCR",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 251319,
+  "low": 174646,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 212983
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 251319,
+   "low": 174646,
+   "model_version": "1.1",
+   "value_eur": 212983
+  }
+ ]
 }

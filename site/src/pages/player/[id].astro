@@ -22,10 +22,21 @@ const facts = [
   player.height_cm ? `${player.height_cm} cm` : null,
   player.country,
 ].filter(Boolean);
+const euroSeasons = player.seasons.filter((s) => s.source === "euroleague");
+const nbaSeasons = player.seasons.filter((s) => s.source === "nba");
 ---
 
 <Base title={name} description={`${name} — scouting report: career stats, movements, estimated value.`}>
   <article data-pagefind-body>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {player.team_id ? (
+        <a href={`/team/${player.team_id}/`}>{player.team ?? "Team"}</a>
+      ) : (
+        <a href="/search/">Search</a>
+      )}
+      <span aria-hidden="true">/</span>
+      <span>{name}</span>
+    </nav>
     <p class="eyebrow">Scouting report</p>
     <header class="card head">
       <InitialsTile name={name} id={player.id} size={64} />
@@ -54,6 +65,40 @@ const facts = [
       )}
     </header>
 
+    {(player.availability || player.contract) && (
+      <section class="meta-row">
+        {player.availability && player.availability.status !== "available" && (
+          <div class="card pad meta">
+            <p class="eyebrow">Availability</p>
+            <p class="status">
+              Listed as <strong>{player.availability.status}</strong>
+              {player.availability.round ? ` · round ${player.availability.round}` : ""}
+            </p>
+            <p class="src">
+              Status only — no medical detail stored.
+              <a href={player.availability.source_url} rel="noopener noreferrer" target="_blank">
+                Source
+              </a>
+            </p>
+          </div>
+        )}
+        {player.contract && (
+          <div class="card pad meta">
+            <p class="eyebrow">Contract</p>
+            <p class="status">
+              Through <strong>{player.contract.contract_end_year}</strong>
+            </p>
+            <p class="src">
+              End year only — salaries are not shown.
+              <a href={player.contract.source_url} rel="noopener noreferrer" target="_blank">
+                Source
+              </a>
+            </p>
+          </div>
+        )}
+      </section>
+    )}
+
     {player.valuation_history.length > 1 && (
       <section>
         <p class="eyebrow">Value trend</p>
@@ -64,12 +109,23 @@ const facts = [
     )}
 
     <section>
-      <p class="eyebrow">Career <ProvenanceChip kind="official" /></p>
+      <p class="eyebrow">Europe <ProvenanceChip kind="official" /></p>
       <div class="card pad">
-        {player.seasons.length === 0 ? (
+        {euroSeasons.length === 0 ? (
           <p class="empty">No recorded EuroLeague or EuroCup minutes yet.</p>
         ) : (
-          <StatTable seasons={player.seasons} />
+          <StatTable seasons={euroSeasons} />
+        )}
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">NBA career <ProvenanceChip kind="official" /></p>
+      <div class="card pad">
+        {nbaSeasons.length === 0 ? (
+          <p class="empty">No NBA seasons linked yet.</p>
+        ) : (
+          <StatTable seasons={nbaSeasons} />
         )}
       </div>
     </section>
@@ -82,12 +138,78 @@ const facts = [
         </div>
       </section>
     )}
+
+    {(player.claims?.length ?? 0) > 0 && (
+      <section>
+        <p class="eyebrow">Linked with · attributed claims</p>
+        <div class="stack">
+          {player.claims!.map((c) => (
+            <a class="card claim" href={c.source_url} rel="noopener noreferrer" target="_blank">
+              <span class="claim-type">{c.claim_type}</span>
+              <span class="claim-sum">{c.summary}</span>
+              <span class="claim-src">{c.source_outlet}{c.published_at ? ` · ${c.published_at}` : ""}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
   </article>
 </Base>
 
 <style>
   section {
     margin-bottom: 32px;
+  }
+  .crumbs {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .crumbs a:hover {
+    color: var(--accent);
+  }
+  .meta-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .meta .status {
+    font-size: 16px;
+    margin: 4px 0 8px;
+  }
+  .meta .src {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .meta .src a {
+    color: var(--accent);
+    margin-left: 6px;
+  }
+  .claim {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+  }
+  .claim:hover {
+    border-color: var(--accent);
+  }
+  .claim-type {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+  }
+  .claim-sum {
+    font-size: 14px;
+    color: var(--text-primary);
+  }
+  .claim-src {
+    font-size: 12px;
+    color: var(--text-muted);
   }
   .eyebrow {
     margin-bottom: 12px;

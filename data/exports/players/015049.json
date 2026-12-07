@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1998-02-23",
+ "claims": [],
+ "contract": null,
  "country": "Bosnia and Herzegovina",
  "height_cm": 192,
  "id": "015049",
@@ -55,6 +58,21 @@
  ],
  "team": "BOSNA BH Telecom Sarajevo",
  "team_id": "BOS",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 539230,
+  "low": 374719,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 456975
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 539230,
+   "low": 374719,
+   "model_version": "1.1",
+   "value_eur": 456975
+  }
+ ]
 }

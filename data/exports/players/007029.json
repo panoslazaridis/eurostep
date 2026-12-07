@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-06-10",
+ "claims": [],
+ "contract": null,
  "country": "Lithuania",
  "height_cm": 204,
  "id": "007029",
@@ -317,12 +320,12 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 770770,
-  "low": 535619,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 615379,
+  "low": 427636,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 653195
+  "value_eur": 521508
  },
  "valuation_history": [
   {
@@ -331,6 +334,13 @@
    "low": 535619,
    "model_version": "1.0",
    "value_eur": 653195
+  },
+  {
+   "date": "2026-12-07",
+   "high": 615379,
+   "low": 427636,
+   "model_version": "1.1",
+   "value_eur": 521508
   }
  ]
 }

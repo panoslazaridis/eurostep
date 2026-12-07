@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1994-04-29",
+ "claims": [],
+ "contract": null,
  "country": "Canada",
  "height_cm": 191,
  "id": "013378",
@@ -100,12 +103,12 @@
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 343588,
-  "low": 238765,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 417494,
+  "low": 290123,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 291177
+  "value_eur": 353809
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 238765,
    "model_version": "1.0",
    "value_eur": 291177
+  },
+  {
+   "date": "2026-12-07",
+   "high": 417494,
+   "low": 290123,
+   "model_version": "1.1",
+   "value_eur": 353809
   }
  ]
 }

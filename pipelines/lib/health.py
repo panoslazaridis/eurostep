@@ -8,7 +8,16 @@ import sys
 from pathlib import Path
 
 HEALTH_PATH = Path(__file__).resolve().parents[2] / "HEALTH.md"
-PIPELINES = ("euroleague", "rosters", "nba", "valuation")
+PIPELINES = (
+    "euroleague",
+    "rosters",
+    "nba",
+    "valuation",
+    "injuries",
+    "contracts",
+    "claims",
+    "wikidata",
+)
 
 TEMPLATE = """# Pipeline health
 
@@ -21,6 +30,10 @@ update these — check the Actions tab for run status).
 | rosters | never |
 | nba | never |
 | valuation | never |
+| injuries | never |
+| contracts | never |
+| claims | never |
+| wikidata | never |
 """
 
 

@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1993-05-02",
+ "claims": [],
+ "contract": null,
  "country": "Lithuania",
  "height_cm": 203,
  "id": "001487",
@@ -55,6 +58,21 @@
  ],
  "team": "Siauliai Basketball",
  "team_id": "SIA",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 307342,
+  "low": 213577,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 260460
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 307342,
+   "low": 213577,
+   "model_version": "1.1",
+   "value_eur": 260460
+  }
+ ]
 }

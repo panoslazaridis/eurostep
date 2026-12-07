@@ -20,7 +20,11 @@ const { comp, season } = Astro.params;
 const data = getCompetitionSeason(comp, season);
 const compName = COMPETITION_NAMES[comp];
 const seasonIds = listCompetitionSeasonIds(comp);
+const isCurrent = seasonIds[0] === season;
 const groups = [...new Set(data.standings.map((s) => s.group))];
+const games = data.games ?? [];
+const recent = games.filter((g) => g.played).slice(-10).reverse();
+const upcoming = games.filter((g) => !g.played).slice(0, 10);
 
 const LEADER_LABELS: Record<string, string> = {
   pts: "Points",
@@ -31,20 +35,51 @@ const LEADER_LABELS: Record<string, string> = {
 ---
 
 <Base title={`${compName} ${data.label}`} description={`${compName} ${data.label}: standings and stat leaders.`}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href={isCurrent ? "/league/" : "/historical/"}>{isCurrent ? "League" : "Historical"}</a>
+    <span aria-hidden="true">/</span>
+    <span>{compName}</span>
+  </nav>
   <p class="eyebrow">{compName}</p>
   <div class="title-row">
     <h1>{data.label}</h1>
-    <nav class="season-nav" aria-label="Season">
-      {seasonIds.map((sid) => (
-        <a
-          href={`/competition/${comp}/${sid}/`}
-          class:list={["chip", { "chip-gold": sid === season }]}
-        >
-          {sid.slice(1)}-{String(Number(sid.slice(1)) + 1).slice(2)}
-        </a>
-      ))}
-    </nav>
+    {!isCurrent && (
+      <a class="chip" href="/historical/">All seasons</a>
+    )}
   </div>
+
+  {(recent.length > 0 || upcoming.length > 0) && (
+    <section class="fixtures">
+      <div>
+        <p class="eyebrow">Recent results</p>
+        <div class="stack">
+          {recent.map((g) => (
+            <div class="card game tabular">
+              <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+              <span class="line"><span>{g.home}</span><strong>{g.home_score}</strong></span>
+              <span class="line"><span>{g.away}</span><strong>{g.away_score}</strong></span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow">Upcoming fixtures</p>
+        <div class="stack">
+          {upcoming.length === 0 ? (
+            <p class="empty card">No upcoming fixtures.</p>
+          ) : (
+            upcoming.map((g) => (
+              <div class="card game tabular">
+                <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                <span class="line">{g.home}</span>
+                <span class="line muted">{g.away}</span>
+              </div>
+            ))
+          )}
+        </div>
+      </div>
+    </section>
+  )}
 
   {data.standings.length > 0 && (
     <section>
@@ -116,6 +151,16 @@ const LEADER_LABELS: Record<string, string> = {
   section {
     margin-bottom: 32px;
   }
+  .crumbs {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+  .crumbs a:hover {
+    color: var(--accent);
+  }
   .eyebrow {
     margin-bottom: 12px;
   }
@@ -129,10 +174,43 @@ const LEADER_LABELS: Record<string, string> = {
   h1 {
     font-size: 40px;
   }
-  .season-nav {
+  .fixtures {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .stack {
     display: flex;
-    gap: 6px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .game {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .when {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+  .line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .line.muted {
+    color: var(--text-secondary);
+  }
+  .empty {
+    padding: 14px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  @media (max-width: 720px) {
+    .fixtures {
+      grid-template-columns: 1fr;
+    }
   }
   .pad {
     padding: 16px;

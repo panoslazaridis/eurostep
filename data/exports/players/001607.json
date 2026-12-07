@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1992-04-29",
+ "claims": [],
+ "contract": null,
  "country": "Spain",
  "height_cm": 181,
  "id": "001607",
@@ -276,12 +279,12 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 278660,
-  "low": 193645,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 429511,
+  "low": 298474,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 236153
+  "value_eur": 363993
  },
  "valuation_history": [
   {
@@ -290,6 +293,13 @@
    "low": 193645,
    "model_version": "1.0",
    "value_eur": 236153
+  },
+  {
+   "date": "2026-12-07",
+   "high": 429511,
+   "low": 298474,
+   "model_version": "1.1",
+   "value_eur": 363993
   }
  ]
 }

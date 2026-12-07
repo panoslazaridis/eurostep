@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1999-02-15",
+ "claims": [],
+ "contract": null,
  "country": "Montenegro",
  "height_cm": 203,
  "id": "006566",
@@ -144,12 +147,12 @@
  "team": "Buducnost VOLI Podgorica",
  "team_id": "BUD",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 158706,
-  "low": 110287,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 167447,
+  "low": 116362,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 134497
+  "value_eur": 141905
  },
  "valuation_history": [
   {
@@ -158,6 +161,13 @@
    "low": 110287,
    "model_version": "1.0",
    "value_eur": 134497
+  },
+  {
+   "date": "2026-12-07",
+   "high": 167447,
+   "low": 116362,
+   "model_version": "1.1",
+   "value_eur": 141905
   }
  ]
 }

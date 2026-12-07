@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-02-15",
+ "claims": [],
+ "contract": null,
  "country": "Cameroon",
  "height_cm": 203,
  "id": "006725",
@@ -100,12 +103,12 @@
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1189857,
-  "low": 826850,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 998128,
+  "low": 693615,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1008354
+  "value_eur": 845872
  },
  "valuation_history": [
   {
@@ -114,6 +117,13 @@
    "low": 826850,
    "model_version": "1.0",
    "value_eur": 1008354
+  },
+  {
+   "date": "2026-12-07",
+   "high": 998128,
+   "low": 693615,
+   "model_version": "1.1",
+   "value_eur": 845872
   }
  ]
 }

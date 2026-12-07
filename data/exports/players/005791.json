@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1992-03-22",
+ "claims": [],
+ "contract": null,
  "country": "Cabo Verde",
  "height_cm": 220,
  "id": "005791",
@@ -444,12 +447,12 @@
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 1985444,
-  "low": 1379715,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 2803954,
+  "low": 1948511,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1682580
+  "value_eur": 2376233
  },
  "valuation_history": [
   {
@@ -458,6 +461,13 @@
    "low": 1379715,
    "model_version": "1.0",
    "value_eur": 1682580
+  },
+  {
+   "date": "2026-12-07",
+   "high": 2803954,
+   "low": 1948511,
+   "model_version": "1.1",
+   "value_eur": 2376233
   }
  ]
 }

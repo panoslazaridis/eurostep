@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-04-17",
+ "claims": [],
+ "contract": null,
  "country": "United States of America",
  "height_cm": 198,
  "id": "014177",
@@ -98,12 +101,12 @@
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 525162,
-  "low": 364943,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 505159,
+  "low": 351042,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 445053
+  "value_eur": 428101
  },
  "valuation_history": [
   {
@@ -112,6 +115,13 @@
    "low": 364943,
    "model_version": "1.0",
    "value_eur": 445053
+  },
+  {
+   "date": "2026-12-07",
+   "high": 505159,
+   "low": 351042,
+   "model_version": "1.1",
+   "value_eur": 428101
   }
  ]
 }

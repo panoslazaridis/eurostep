@@ -36,7 +36,7 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
       meaningful "market value" in European basketball, where transfer fees are rare.
       The formula is deliberately simple:
     </p>
-    <pre>value = production × age factor × competition weight × reliability × scarcity</pre>
+    <pre>value = production × age × competition × reliability × scarcity × NBA adapter</pre>
     <ul>
       <li>
         <strong>Production</strong> — PIR per 36 minutes, blended over the last three
@@ -44,12 +44,17 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
         efficiency.
       </li>
       <li>
-        <strong>Age factor</strong> — peaks at 26–29, discounts steeply after 33 and
-        moderately before 22; players under 23 get a small upside premium instead.
+        <strong>Age factor</strong> — peaks at 26–29, eases slightly through 33, then
+        drops hard after 35. Players under 23 get a small upside premium.
       </li>
       <li>
         <strong>Competition weight</strong> — EuroLeague 1.0, EuroCup 0.65, NBA seasons
-        1.25 with a capped contribution.
+        1.25 with a capped contribution against best European form.
+      </li>
+      <li>
+        <strong>NBA adapter</strong> — a real NBA career (minutes) plus solid European
+        production earns a pedigree premium. NBA tourism without Euro production does
+        not. This is how Nunn / Fournier / Joseph-style resumes lift value.
       </li>
       <li>
         <strong>Reliability</strong> — players under 300 season minutes are pulled toward
@@ -74,11 +79,37 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
       If a pull fails, the site keeps serving the last good data — stale beats wrong.
     </p>
 
-    <h2>What this site does not have</h2>
+    <h2>Availability, contracts, claims</h2>
+    <ul>
+      <li>
+        <strong>Availability</strong> — public injury-report articles, stored as status
+        only (out / questionable / available). No body part, diagnosis, or medical
+        timeline is stored (GDPR-minimal).
+      </li>
+      <li>
+        <strong>Contracts</strong> — end year only, from high-confidence headlines.
+        Salaries and buyout amounts are not shown.
+      </li>
+      <li>
+        <strong>Claims</strong> — attributed “linked with” headlines (Eurohoops /
+        BasketNews). Trending requires two independent outlets. Headline + URL only;
+        unresolved names are dropped automatically.
+      </li>
+      <li>
+        <strong>FFP</strong> — league-wide thresholds only. Per-club budgets are skipped.
+      </li>
+    </ul>
+
+    <h2>What this site still does not have</h2>
+    <ul>
+      <li>Complete salary tables or transfer-fee coverage</li>
+      <li>EuroLeague Fantasy credit prices (needs written permission)</li>
+      <li>Reddit / X as sources</li>
+      <li>Scraped Basketball-Reference or stats.nba.com career dumps</li>
+    </ul>
     <p>
-      Verified salary or transfer-fee data for European players does not exist as
-      structured public data, so it isn't here. When a value is a model estimate, it says
-      so.
+      When a value is a model estimate, it says so. Every claim and contract links to its
+      source.
     </p>
   </article>
 </Base>

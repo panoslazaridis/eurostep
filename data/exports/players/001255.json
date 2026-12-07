@@ -1,11 +1,14 @@
 {
+ "availability": null,
  "birth_date": "1990-07-31",
+ "claims": [],
+ "contract": null,
  "country": "Greece",
  "height_cm": 204,
  "id": "001255",
  "movements": [],
  "name": "PAPANIKOLAOU, KOSTAS",
- "nba_person_id": null,
+ "nba_person_id": 203123,
  "position": "Forward",
  "seasons": [
   {
@@ -496,12 +499,12 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 225637,
-  "low": 156798,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 120421,
+  "low": 83682,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 191218
+  "value_eur": 102052
  },
  "valuation_history": [
   {
@@ -510,6 +513,13 @@
    "low": 156798,
    "model_version": "1.0",
    "value_eur": 191218
+  },
+  {
+   "date": "2026-12-07",
+   "high": 120421,
+   "low": 83682,
+   "model_version": "1.1",
+   "value_eur": 102052
   }
  ]
 }

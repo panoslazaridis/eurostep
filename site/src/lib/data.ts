@@ -49,6 +49,38 @@ export interface Movement {
   source_url: string | null;
 }
 
+export interface Availability {
+  as_of: string;
+  status: "out" | "questionable" | "available";
+  provenance: string;
+  source_url: string;
+  source_outlet: string | null;
+  round: number | null;
+  season_id?: string | null;
+}
+
+export interface ContractInfo {
+  contract_end_year: number;
+  announced_on: string | null;
+  provenance: string;
+  source_url: string;
+  source_outlet: string | null;
+  confidence: number;
+}
+
+export interface Claim {
+  claim_type: string;
+  summary: string;
+  status: string;
+  source_outlet: string;
+  source_url: string;
+  published_at: string | null;
+  confidence: number;
+  trending?: boolean;
+  player_id?: string;
+  player?: string | null;
+}
+
 export interface Player {
   id: string;
   name: string;
@@ -62,6 +94,9 @@ export interface Player {
   movements: Movement[];
   valuation: Valuation | null;
   valuation_history: Valuation[];
+  availability?: Availability | null;
+  contract?: ContractInfo | null;
+  claims?: Claim[];
 }
 
 export interface PlayerIndexEntry {
@@ -118,6 +153,19 @@ export interface CompetitionSeason {
     string,
     Array<{ player_id: string; player: string; team_id: string; team: string; value: number; games: number }>
   >;
+  games?: Game[];
+}
+
+export interface TeamValue {
+  id: string;
+  name: string;
+  short_code: string | null;
+  competitions: string[];
+  roster_size: number;
+  valued_players: number;
+  roster_value_eur: number;
+  roster_value_low: number;
+  roster_value_high: number;
 }
 
 export interface Game {
@@ -148,10 +196,63 @@ export const getCompetitionSeason = (comp: string, seasonId: string) =>
   read<CompetitionSeason>("competitions", comp, `${seasonId}.json`);
 export const getMovements = () => read<Movement[]>("movements.json");
 export const getRecentGames = () => read<Game[]>("games_recent.json");
+export const getTeamsByValue = () => {
+  try {
+    return read<TeamValue[]>("teams_value.json");
+  } catch {
+    return [] as TeamValue[];
+  }
+};
 export type MarketEntry = PlayerIndexEntry & { change_90d_pct: number | null };
 
 export const getMarket = () =>
-  read<{ values: MarketEntry[]; risers: MarketEntry[]; fallers: MarketEntry[] }>("market.json");
+  read<{
+    values: MarketEntry[];
+    risers: MarketEntry[];
+    fallers: MarketEntry[];
+    trending?: Claim[];
+  }>("market.json");
+
+export const getAvailability = () => {
+  try {
+    return read<
+      Array<{
+        player_id: string;
+        player: string | null;
+        team_id: string | null;
+        team: string | null;
+        status: string;
+        as_of: string;
+        round: number | null;
+        provenance: string;
+        source_url: string;
+        source_outlet: string | null;
+      }>
+    >("availability.json");
+  } catch {
+    return [];
+  }
+};
+
+export const getFfp = () => {
+  try {
+    return read<{
+      as_of: string;
+      provenance: string;
+      summary: string;
+      figures: Array<{
+        label: string;
+        value_eur: number;
+        season: string;
+        source_url: string;
+        note?: string;
+      }>;
+      notes: string[];
+    }>("ffp.json");
+  } catch {
+    return null;
+  }
+};
 
 export const listCompetitionSeasonIds = (comp: string): string[] =>
   readdirSync(join(EXPORTS, "competitions", comp))

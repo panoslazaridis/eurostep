@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2009-12-18",
+ "claims": [],
+ "contract": null,
  "country": "France",
  "height_cm": 199,
  "id": "014277",
@@ -54,6 +57,21 @@
  ],
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 442020,
+  "low": 307167,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 374594
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 442020,
+   "low": 307167,
+   "model_version": "1.1",
+   "value_eur": 374594
+  }
+ ]
 }

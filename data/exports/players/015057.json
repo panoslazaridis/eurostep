@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "1997-08-05",
+ "claims": [],
+ "contract": null,
  "country": "Australia",
  "height_cm": 195,
  "id": "015057",
@@ -55,6 +58,21 @@
  ],
  "team": "Napoli Basketball",
  "team_id": "NAP",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-07",
+  "high": 818069,
+  "low": 568488,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 693279
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-07",
+   "high": 818069,
+   "low": 568488,
+   "model_version": "1.1",
+   "value_eur": 693279
+  }
+ ]
 }

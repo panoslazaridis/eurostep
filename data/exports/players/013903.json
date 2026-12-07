@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2002-07-24",
+ "claims": [],
+ "contract": null,
  "country": "Israel",
  "height_cm": null,
  "id": "013903",
@@ -55,12 +58,12 @@
  "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 228013,
-  "low": 158450,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 246538,
+  "low": 171323,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 193232
+  "value_eur": 208931
  },
  "valuation_history": [
   {
@@ -69,6 +72,13 @@
    "low": 158450,
    "model_version": "1.0",
    "value_eur": 193232
+  },
+  {
+   "date": "2026-12-07",
+   "high": 246538,
+   "low": 171323,
+   "model_version": "1.1",
+   "value_eur": 208931
   }
  ]
 }

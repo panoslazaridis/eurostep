@@ -1,5 +1,8 @@
 {
+ "availability": null,
  "birth_date": "2000-04-20",
+ "claims": [],
+ "contract": null,
  "country": "Finland",
  "height_cm": 205,
  "id": "012613",
@@ -188,12 +191,12 @@
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-07-29",
-  "high": 864446,
-  "low": 600717,
-  "model_version": "1.0",
+  "date": "2026-12-07",
+  "high": 865816,
+  "low": 601669,
+  "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 732582
+  "value_eur": 733743
  },
  "valuation_history": [
   {
@@ -202,6 +205,13 @@
    "low": 600717,
    "model_version": "1.0",
    "value_eur": 732582
+  },
+  {
+   "date": "2026-12-07",
+   "high": 865816,
+   "low": 601669,
+   "model_version": "1.1",
+   "value_eur": 733743
   }
  ]
 }

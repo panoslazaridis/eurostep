@@ -16,7 +16,7 @@ jobs:
   value:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: astral-sh/setup-uv@v5
         with:
@@ -40,7 +40,7 @@ jobs:
           uv run python -m pipelines.lib.health valuation "$(date -u +%F)"
           git config user.name "eurostep-bot"
           git config user.email "eurostep-bot@users.noreply.github.com"
-          git pull --rebase origin main
           git add data HEALTH.md
           git commit -m "data: valuation $(date -u +%F)"
+          git pull --rebase origin main
           git push

@@ -6,7 +6,26 @@
  "country": "Poland",
  "height_cm": 206,
  "id": "012777",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "GRAN CANARIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "URBANIAK, JAKUB",
+   "player_id": "012777",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  }
+ ],
  "name": "URBANIAK, JAKUB",
  "nba_person_id": null,
  "position": "Forward",

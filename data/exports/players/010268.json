@@ -1,0 +1,81 @@
+{
+ "availability": null,
+ "birth_date": "2003-05-23",
+ "claims": [],
+ "contract": null,
+ "country": "Ukraine",
+ "height_cm": 201,
+ "id": "010268",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "OREGON DUCKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KOBZYSTYI, OLEKSANDR",
+   "player_id": "010268",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  }
+ ],
+ "name": "KOBZYSTYI, OLEKSANDR",
+ "nba_person_id": null,
+ "position": "Forward",
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 33.3,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 12.5,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 5.8,
+    "pts": 14.4,
+    "reb": 5.8,
+    "stl": 0.0,
+    "tov": 2.9
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 12.5,
+    "pir": 2.0,
+    "pts": 5.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Riga Zelli",
+   "team_id": "RIG",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 5.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Riga Zelli",
+ "team_id": "RIG",
+ "valuation": null,
+ "valuation_history": []
+}

@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 58.3,
-   "fg3_pct": 45.5,
-   "ft_pct": 81.2,
-   "games": 10,
-   "games_started": 3,
+   "fg2_pct": 60.0,
+   "fg3_pct": 45.8,
+   "ft_pct": 83.3,
+   "games": 11,
+   "games_started": 4,
    "label": "2026-27",
-   "minutes": 205.1,
+   "minutes": 220.5,
    "per36": {
-    "ast": 5.6,
+    "ast": 5.4,
     "blk": 0.5,
-    "pir": 19.0,
-    "pts": 17.4,
-    "reb": 4.9,
+    "pir": 18.9,
+    "pts": 17.6,
+    "reb": 4.7,
     "stl": 0.7,
-    "tov": 2.8
+    "tov": 3.1
    },
    "per_game": {
-    "ast": 3.2,
+    "ast": 3.0,
     "blk": 0.3,
-    "minutes": 20.5,
-    "pir": 10.8,
-    "pts": 9.9,
-    "reb": 2.8,
+    "minutes": 20.0,
+    "pir": 10.5,
+    "pts": 9.8,
+    "reb": 2.6,
     "stl": 0.4,
-    "tov": 1.6
+    "tov": 1.7
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,13 +46,13 @@
    "team": "LDLC ASVEL Villeurbanne",
    "team_id": "ASV",
    "totals": {
-    "ast": 32.0,
+    "ast": 33.0,
     "blk": 3.0,
-    "pir": 108.0,
-    "pts": 99.0,
-    "reb": 28.0,
+    "pir": 116.0,
+    "pts": 108.0,
+    "reb": 29.0,
     "stl": 4.0,
-    "tov": 16.0
+    "tov": 19.0
    }
   }
  ],

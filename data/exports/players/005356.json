@@ -318,10 +318,53 @@
     "stl": 2.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 75.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 16.8,
+   "per36": {
+    "ast": 6.4,
+    "blk": 0.0,
+    "pir": 32.1,
+    "pts": 19.2,
+    "reb": 10.7,
+    "stl": 0.0,
+    "tov": 4.3
+   },
+   "per_game": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "minutes": 16.8,
+    "pir": 15.0,
+    "pts": 9.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "La Laguna Tenerife",
+   "team_id": "TNF",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 9.0,
+    "reb": 5.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Valencia Basket",
- "team_id": "PAM",
+ "team": "La Laguna Tenerife",
+ "team_id": "TNF",
  "valuation": {
   "date": "2026-12-07",
   "high": 681177,

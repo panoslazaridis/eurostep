@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 64.7,
-   "fg3_pct": 31.6,
-   "ft_pct": 88.9,
-   "games": 8,
+   "fg2_pct": 65.0,
+   "fg3_pct": 33.3,
+   "ft_pct": 90.9,
+   "games": 9,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 162.1,
+   "minutes": 183.3,
    "per36": {
-    "ast": 1.1,
+    "ast": 1.4,
     "blk": 0.2,
-    "pir": 11.5,
-    "pts": 10.7,
+    "pir": 12.8,
+    "pts": 11.8,
     "reb": 5.3,
-    "stl": 2.7,
-    "tov": 0.9
+    "stl": 2.6,
+    "tov": 0.8
    },
    "per_game": {
-    "ast": 0.6,
+    "ast": 0.8,
     "blk": 0.1,
-    "minutes": 20.3,
-    "pir": 6.5,
-    "pts": 6.0,
+    "minutes": 20.4,
+    "pir": 7.2,
+    "pts": 6.7,
     "reb": 3.0,
-    "stl": 1.5,
-    "tov": 0.5
+    "stl": 1.4,
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,12 +46,12 @@
    "team": "Skyliners Frankfurt",
    "team_id": "FRA",
    "totals": {
-    "ast": 5.0,
+    "ast": 7.0,
     "blk": 1.0,
-    "pir": 52.0,
-    "pts": 48.0,
-    "reb": 24.0,
-    "stl": 12.0,
+    "pir": 65.0,
+    "pts": 60.0,
+    "reb": 27.0,
+    "stl": 13.0,
     "tov": 4.0
    }
   }

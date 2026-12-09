@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 72.7,
-   "fg3_pct": 50.0,
+   "fg2_pct": 60.0,
+   "fg3_pct": 33.3,
    "ft_pct": 66.7,
-   "games": 7,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 75.8,
+   "minutes": 87.9,
    "per36": {
-    "ast": 1.0,
-    "blk": 1.9,
-    "pir": 14.3,
-    "pts": 10.0,
-    "reb": 4.8,
-    "stl": 1.9,
-    "tov": 0.5
+    "ast": 0.8,
+    "blk": 2.0,
+    "pir": 12.3,
+    "pts": 9.4,
+    "reb": 4.9,
+    "stl": 1.6,
+    "tov": 0.4
    },
    "per_game": {
-    "ast": 0.3,
+    "ast": 0.2,
     "blk": 0.6,
-    "minutes": 10.8,
-    "pir": 4.3,
-    "pts": 3.0,
-    "reb": 1.4,
-    "stl": 0.6,
+    "minutes": 11.0,
+    "pir": 3.8,
+    "pts": 2.9,
+    "reb": 1.5,
+    "stl": 0.5,
     "tov": 0.1
    },
    "provenance": "official",
@@ -47,10 +47,10 @@
    "team_id": "HTA",
    "totals": {
     "ast": 2.0,
-    "blk": 4.0,
+    "blk": 5.0,
     "pir": 30.0,
-    "pts": 21.0,
-    "reb": 10.0,
+    "pts": 23.0,
+    "reb": 12.0,
     "stl": 4.0,
     "tov": 1.0
    }

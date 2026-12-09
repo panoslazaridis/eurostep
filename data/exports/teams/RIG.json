@@ -1,6 +1,43 @@
 {
  "id": "RIG",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "OREGON DUCKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KOBZYSTYI, OLEKSANDR",
+   "player_id": "010268",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "KEILA COOLBET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "TILLMON, JORDAN",
+   "player_id": "015562",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  }
+ ],
  "name": "Riga Zelli",
  "roster": [
   {
@@ -47,6 +84,14 @@
     "provenance": "model",
     "value_eur": 907990
    }
+  },
+  {
+   "birth_date": "2003-05-23",
+   "country": "Ukraine",
+   "id": "010268",
+   "name": "KOBZYSTYI, OLEKSANDR",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "birth_date": "1997-04-23",
@@ -198,6 +243,14 @@
     "provenance": "model",
     "value_eur": 769821
    }
+  },
+  {
+   "birth_date": "2002-01-27",
+   "country": "United States of America",
+   "id": "015562",
+   "name": "TILLMON, JORDAN",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

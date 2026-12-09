@@ -10,9 +10,54 @@
  "name": "SHACKELFORD, JADEN",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 15.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -13.6,
+    "pts": 2.3,
+    "reb": 2.3,
+    "stl": 2.3,
+    "tov": 6.8
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 15.9,
+    "pir": -6.0,
+    "pts": 1.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "London Lions",
+   "team_id": "LLI",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -6.0,
+    "pts": 1.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 3.0
+   }
+  }
+ ],
+ "team": "London Lions",
+ "team_id": "LLI",
  "valuation": null,
  "valuation_history": []
 }

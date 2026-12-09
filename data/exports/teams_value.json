@@ -226,12 +226,12 @@
   ],
   "id": "PRS",
   "name": "Paris Basketball",
-  "roster_size": 15,
-  "roster_value_eur": 13366993,
-  "roster_value_high": 15372041,
-  "roster_value_low": 11361944,
+  "roster_size": 16,
+  "roster_value_eur": 13469914,
+  "roster_value_high": 15490401,
+  "roster_value_low": 11449426,
   "short_code": "Paris",
-  "valued_players": 15
+  "valued_players": 16
  },
  {
   "competitions": [
@@ -252,12 +252,12 @@
   ],
   "id": "ASV",
   "name": "LDLC ASVEL Villeurbanne",
-  "roster_size": 18,
-  "roster_value_eur": 11927708,
-  "roster_value_high": 13716864,
-  "roster_value_low": 10138551,
+  "roster_size": 17,
+  "roster_value_eur": 11483463,
+  "roster_value_high": 13205982,
+  "roster_value_low": 9760943,
   "short_code": "LDLC ASVEL",
-  "valued_players": 18
+  "valued_players": 17
  },
  {
   "competitions": [
@@ -278,7 +278,7 @@
   ],
   "id": "ARI",
   "name": "Aris Thessaloniki",
-  "roster_size": 16,
+  "roster_size": 17,
   "roster_value_eur": 9178562,
   "roster_value_high": 10555346,
   "roster_value_low": 7801777,
@@ -536,6 +536,19 @@
   "competitions": [
    "U"
   ],
+  "id": "WRO",
+  "name": "Slask Wroclaw",
+  "roster_size": 14,
+  "roster_value_eur": 6189295,
+  "roster_value_high": 7117689,
+  "roster_value_low": 5260900,
+  "short_code": "Slask",
+  "valued_players": 12
+ },
+ {
+  "competitions": [
+   "U"
+  ],
   "id": "RTK",
   "name": "Rostock Seawolves",
   "roster_size": 15,
@@ -544,19 +557,6 @@
   "roster_value_low": 5138139,
   "short_code": " Rostock",
   "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "WRO",
-  "name": "Slask Wroclaw",
-  "roster_size": 14,
-  "roster_value_eur": 6044570,
-  "roster_value_high": 6951255,
-  "roster_value_low": 5137884,
-  "short_code": "Slask",
-  "valued_players": 12
  },
  {
   "competitions": [
@@ -603,7 +603,7 @@
   ],
   "id": "RIG",
   "name": "Riga Zelli",
-  "roster_size": 14,
+  "roster_size": 16,
   "roster_value_eur": 5820808,
   "roster_value_high": 6693929,
   "roster_value_low": 4947686,

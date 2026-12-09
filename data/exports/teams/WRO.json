@@ -1,6 +1,25 @@
 {
  "id": "WRO",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "GRAN CANARIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "URBANIAK, JAKUB",
+   "player_id": "012777",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  }
+ ],
  "name": "Slask Wroclaw",
  "roster": [
   {
@@ -61,6 +80,21 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 561125
+   }
+  },
+  {
+   "birth_date": "2003-01-12",
+   "country": "Poland",
+   "id": "012777",
+   "name": "URBANIAK, JAKUB",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-07",
+    "high": 449598,
+    "low": 312433,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 381016
    }
   },
   {
@@ -160,21 +194,6 @@
    "name": "DUNIN-WASOWICZ, LEON",
    "position": "Center",
    "valuation": null
-  },
-  {
-   "birth_date": "2002-05-21",
-   "country": "United States of America",
-   "id": "015167",
-   "name": "LUC, KYRELL",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-12-07",
-    "high": 278823,
-    "low": 193758,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 236291
-   }
   },
   {
    "birth_date": "2010-04-06",

@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 30.8,
-   "ft_pct": 87.3,
-   "games": 14,
-   "games_started": 14,
+   "fg2_pct": 48.3,
+   "fg3_pct": 31.0,
+   "ft_pct": 86.4,
+   "games": 15,
+   "games_started": 15,
    "label": "2026-27",
-   "minutes": 352.9,
+   "minutes": 379.0,
    "per36": {
-    "ast": 3.2,
+    "ast": 3.0,
     "blk": 0.0,
-    "pir": 21.4,
-    "pts": 16.7,
-    "reb": 9.2,
-    "stl": 0.7,
-    "tov": 2.3
+    "pir": 20.7,
+    "pts": 16.5,
+    "reb": 9.0,
+    "stl": 0.9,
+    "tov": 2.5
    },
    "per_game": {
-    "ast": 2.2,
+    "ast": 2.1,
     "blk": 0.0,
-    "minutes": 25.2,
-    "pir": 15.0,
-    "pts": 11.7,
-    "reb": 6.4,
-    "stl": 0.5,
-    "tov": 1.6
+    "minutes": 25.3,
+    "pir": 14.5,
+    "pts": 11.6,
+    "reb": 6.3,
+    "stl": 0.6,
+    "tov": 1.7
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,13 +46,13 @@
    "team": "Anadolu Efes Istanbul",
    "team_id": "IST",
    "totals": {
-    "ast": 31.0,
+    "ast": 32.0,
     "blk": 0.0,
-    "pir": 210.0,
-    "pts": 164.0,
-    "reb": 90.0,
-    "stl": 7.0,
-    "tov": 23.0
+    "pir": 218.0,
+    "pts": 174.0,
+    "reb": 95.0,
+    "stl": 9.0,
+    "tov": 26.0
    }
   }
  ],

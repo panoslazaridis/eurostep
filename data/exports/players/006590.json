@@ -6,7 +6,26 @@
  "country": "France",
  "height_cm": 188,
  "id": "006590",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "ANADOLU EFES",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BEAUBOIS, RODRIGUE",
+   "player_id": "006590",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Paris Basketball",
+   "to_team_id": "PRS",
+   "type": "arrival"
+  }
+ ],
  "name": "BEAUBOIS, RODRIGUE",
  "nba_person_id": null,
  "position": "Guard",

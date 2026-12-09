@@ -109,10 +109,54 @@
     "stl": 1.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 25.0,
+   "fg3_pct": 0.0,
+   "ft_pct": 75.0,
+   "games": 1,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 17.7,
+   "per36": {
+    "ast": 4.1,
+    "blk": 0.0,
+    "pir": -2.0,
+    "pts": 10.2,
+    "reb": 4.1,
+    "stl": 0.0,
+    "tov": 4.1
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 17.7,
+    "pir": -1.0,
+    "pts": 5.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Tofas Bursa",
+   "team_id": "BUR",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": -1.0,
+    "pts": 5.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "London Lions",
- "team_id": "LLI",
+ "team": "Tofas Bursa",
+ "team_id": "BUR",
  "valuation": {
   "date": "2026-12-07",
   "high": 172351,

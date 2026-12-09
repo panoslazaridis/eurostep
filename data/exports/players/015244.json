@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 40.7,
+   "fg2_pct": 47.2,
+   "fg3_pct": 42.9,
    "ft_pct": 86.7,
-   "games": 11,
-   "games_started": 5,
+   "games": 12,
+   "games_started": 6,
    "label": "2026-27",
-   "minutes": 137.3,
+   "minutes": 154.3,
    "per36": {
-    "ast": 2.9,
-    "blk": 0.3,
-    "pir": 13.6,
-    "pts": 20.5,
-    "reb": 4.5,
-    "stl": 1.0,
-    "tov": 2.9
+    "ast": 2.8,
+    "blk": 0.2,
+    "pir": 12.4,
+    "pts": 19.4,
+    "reb": 4.4,
+    "stl": 0.9,
+    "tov": 3.5
    },
    "per_game": {
     "ast": 1.0,
     "blk": 0.1,
-    "minutes": 12.5,
-    "pir": 4.7,
-    "pts": 7.1,
-    "reb": 1.5,
-    "stl": 0.4,
-    "tov": 1.0
+    "minutes": 12.9,
+    "pir": 4.4,
+    "pts": 6.9,
+    "reb": 1.6,
+    "stl": 0.3,
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,13 +46,13 @@
    "team": "Real Madrid",
    "team_id": "MAD",
    "totals": {
-    "ast": 11.0,
+    "ast": 12.0,
     "blk": 1.0,
-    "pir": 52.0,
-    "pts": 78.0,
-    "reb": 17.0,
+    "pir": 53.0,
+    "pts": 83.0,
+    "reb": 19.0,
     "stl": 4.0,
-    "tov": 11.0
+    "tov": 15.0
    }
   }
  ],

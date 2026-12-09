@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 51.6,
-   "fg3_pct": 42.1,
-   "ft_pct": 96.4,
-   "games": 8,
+   "fg2_pct": 47.2,
+   "fg3_pct": 41.5,
+   "ft_pct": 96.7,
+   "games": 9,
    "games_started": 3,
    "label": "2026-27",
-   "minutes": 198.1,
+   "minutes": 220.0,
    "per36": {
-    "ast": 4.7,
+    "ast": 4.4,
     "blk": 0.2,
-    "pir": 21.6,
-    "pts": 19.4,
-    "reb": 2.4,
-    "stl": 1.5,
-    "tov": 1.8
+    "pir": 19.8,
+    "pts": 18.7,
+    "reb": 2.3,
+    "stl": 1.3,
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 3.2,
+    "ast": 3.0,
     "blk": 0.1,
-    "minutes": 24.8,
-    "pir": 14.9,
-    "pts": 13.4,
+    "minutes": 24.4,
+    "pir": 13.4,
+    "pts": 12.7,
     "reb": 1.6,
-    "stl": 1.0,
-    "tov": 1.2
+    "stl": 0.9,
+    "tov": 1.3
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,13 +46,13 @@
    "team": "BOSNA BH Telecom Sarajevo",
    "team_id": "BOS",
    "totals": {
-    "ast": 26.0,
+    "ast": 27.0,
     "blk": 1.0,
-    "pir": 119.0,
-    "pts": 107.0,
-    "reb": 13.0,
+    "pir": 121.0,
+    "pts": 114.0,
+    "reb": 14.0,
     "stl": 8.0,
-    "tov": 10.0
+    "tov": 12.0
    }
   }
  ],

@@ -20,7 +20,7 @@
  "movements": [],
  "name": "CALE, MYLES",
  "nba_person_id": null,
- "position": "Forward",
+ "position": "Guard",
  "seasons": [
   {
    "competition": "U",
@@ -153,10 +153,54 @@
     "stl": 4.0,
     "tov": 6.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 40.0,
+   "ft_pct": 100.0,
+   "games": 1,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 31.0,
+   "per36": {
+    "ast": 1.2,
+    "blk": 0.0,
+    "pir": 24.4,
+    "pts": 27.9,
+    "reb": 2.3,
+    "stl": 1.2,
+    "tov": 2.3
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 31.0,
+    "pir": 21.0,
+    "pts": 24.0,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Roma Basketball",
+   "team_id": "BCR",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 21.0,
+    "pts": 24.0,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Roma Basketball",
+ "team_id": "BCR",
  "valuation": {
   "date": "2026-12-07",
   "high": 524209,

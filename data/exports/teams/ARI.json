@@ -1,6 +1,25 @@
 {
  "id": "ARI",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "ANTWERP GIANTS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CHEEKS, ENOCH",
+   "player_id": "015566",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Aris Thessaloniki",
+   "to_team_id": "ARI",
+   "type": "arrival"
+  }
+ ],
  "name": "Aris Thessaloniki",
  "roster": [
   {
@@ -235,6 +254,14 @@
     "provenance": "model",
     "value_eur": 669552
    }
+  },
+  {
+   "birth_date": "2001-04-15",
+   "country": "United States of America",
+   "id": "015566",
+   "name": "CHEEKS, ENOCH",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

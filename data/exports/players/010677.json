@@ -98,10 +98,53 @@
     "stl": 3.0,
     "tov": 14.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 50.0,
+   "games": 1,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 19.7,
+   "per36": {
+    "ast": 11.0,
+    "blk": 0.0,
+    "pir": 27.4,
+    "pts": 14.6,
+    "reb": 5.5,
+    "stl": 5.5,
+    "tov": 5.5
+   },
+   "per_game": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "minutes": 19.7,
+    "pir": 15.0,
+    "pts": 8.0,
+    "reb": 3.0,
+    "stl": 3.0,
+    "tov": 3.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Recoletas Salud San Pablo Burgos",
+   "team_id": "BGS",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 15.0,
+    "pts": 8.0,
+    "reb": 3.0,
+    "stl": 3.0,
+    "tov": 3.0
+   }
   }
  ],
- "team": "Joventut Badalona",
- "team_id": "JOV",
+ "team": "Recoletas Salud San Pablo Burgos",
+ "team_id": "BGS",
  "valuation": null,
  "valuation_history": []
 }

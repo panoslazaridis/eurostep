@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 50.0,
-   "fg3_pct": 36.8,
-   "ft_pct": 0.0,
-   "games": 8,
-   "games_started": 1,
+   "fg2_pct": 57.1,
+   "fg3_pct": 32.0,
+   "ft_pct": 66.7,
+   "games": 9,
+   "games_started": 2,
    "label": "2026-27",
-   "minutes": 123.8,
+   "minutes": 159.3,
    "per36": {
-    "ast": 2.0,
-    "blk": 0.6,
-    "pir": 7.3,
-    "pts": 9.0,
-    "reb": 4.4,
-    "stl": 1.5,
-    "tov": 1.7
+    "ast": 2.3,
+    "blk": 0.5,
+    "pir": 9.5,
+    "pts": 9.9,
+    "reb": 4.7,
+    "stl": 1.4,
+    "tov": 1.6
    },
    "per_game": {
-    "ast": 0.9,
+    "ast": 1.1,
     "blk": 0.2,
-    "minutes": 15.5,
-    "pir": 3.1,
-    "pts": 3.9,
-    "reb": 1.9,
-    "stl": 0.6,
+    "minutes": 17.7,
+    "pir": 4.7,
+    "pts": 4.9,
+    "reb": 2.3,
+    "stl": 0.7,
     "tov": 0.8
    },
    "provenance": "official",
@@ -46,13 +46,13 @@
    "team": "Recoletas Salud San Pablo Burgos",
    "team_id": "BGS",
    "totals": {
-    "ast": 7.0,
+    "ast": 10.0,
     "blk": 2.0,
-    "pir": 25.0,
-    "pts": 31.0,
-    "reb": 15.0,
-    "stl": 5.0,
-    "tov": 6.0
+    "pir": 42.0,
+    "pts": 44.0,
+    "reb": 21.0,
+    "stl": 6.0,
+    "tov": 7.0
    }
   }
  ],

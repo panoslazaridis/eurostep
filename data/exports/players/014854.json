@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 34.1,
-   "fg3_pct": 33.3,
-   "ft_pct": 73.7,
-   "games": 8,
-   "games_started": 8,
+   "fg2_pct": 36.7,
+   "fg3_pct": 34.0,
+   "ft_pct": 78.3,
+   "games": 9,
+   "games_started": 9,
    "label": "2026-27",
-   "minutes": 210.8,
+   "minutes": 236.8,
    "per36": {
-    "ast": 3.2,
+    "ast": 4.3,
     "blk": 0.5,
-    "pir": 8.7,
-    "pts": 15.2,
-    "reb": 5.0,
+    "pir": 11.6,
+    "pts": 16.0,
+    "reb": 5.3,
     "stl": 0.9,
-    "tov": 3.9
+    "tov": 4.3
    },
    "per_game": {
-    "ast": 2.4,
-    "blk": 0.4,
-    "minutes": 26.4,
-    "pir": 6.4,
-    "pts": 11.1,
-    "reb": 3.6,
-    "stl": 0.6,
-    "tov": 2.9
+    "ast": 3.1,
+    "blk": 0.3,
+    "minutes": 26.3,
+    "pir": 8.4,
+    "pts": 11.7,
+    "reb": 3.9,
+    "stl": 0.7,
+    "tov": 3.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,13 +46,13 @@
    "team": "Dolomiti Energia Trento",
    "team_id": "TRN",
    "totals": {
-    "ast": 19.0,
+    "ast": 28.0,
     "blk": 3.0,
-    "pir": 51.0,
-    "pts": 89.0,
-    "reb": 29.0,
-    "stl": 5.0,
-    "tov": 23.0
+    "pir": 76.0,
+    "pts": 105.0,
+    "reb": 35.0,
+    "stl": 6.0,
+    "tov": 28.0
    }
   }
  ],

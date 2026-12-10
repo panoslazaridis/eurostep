@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 42.9,
+   "fg2_pct": 41.7,
    "fg3_pct": 33.3,
-   "ft_pct": 75.0,
-   "games": 1,
-   "games_started": 1,
+   "ft_pct": 76.9,
+   "games": 2,
+   "games_started": 2,
    "label": "2026-27",
-   "minutes": 24.9,
+   "minutes": 44.5,
    "per36": {
-    "ast": 7.2,
+    "ast": 7.3,
     "blk": 0.0,
-    "pir": 13.0,
-    "pts": 17.3,
-    "reb": 0.0,
-    "stl": 1.4,
-    "tov": 1.4
+    "pir": 21.1,
+    "pts": 21.1,
+    "reb": 4.0,
+    "stl": 0.8,
+    "tov": 1.6
    },
    "per_game": {
-    "ast": 5.0,
+    "ast": 4.5,
     "blk": 0.0,
-    "minutes": 24.9,
-    "pir": 9.0,
-    "pts": 12.0,
-    "reb": 0.0,
-    "stl": 1.0,
+    "minutes": 22.2,
+    "pir": 13.0,
+    "pts": 13.0,
+    "reb": 2.5,
+    "stl": 0.5,
     "tov": 1.0
    },
    "provenance": "official",
@@ -46,13 +46,13 @@
    "team": "U-BT Cluj-Napoca",
    "team_id": "CLU",
    "totals": {
-    "ast": 5.0,
+    "ast": 9.0,
     "blk": 0.0,
-    "pir": 9.0,
-    "pts": 12.0,
-    "reb": 0.0,
+    "pir": 26.0,
+    "pts": 26.0,
+    "reb": 5.0,
     "stl": 1.0,
-    "tov": 1.0
+    "tov": 2.0
    }
   }
  ],

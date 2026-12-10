@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 42.9,
-   "fg3_pct": 41.2,
+   "fg2_pct": 50.0,
+   "fg3_pct": 39.1,
    "ft_pct": 64.3,
-   "games": 8,
+   "games": 9,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 108.8,
+   "minutes": 129.6,
    "per36": {
-    "ast": 2.3,
-    "blk": 0.7,
-    "pir": 8.3,
-    "pts": 11.9,
-    "reb": 2.6,
-    "stl": 1.0,
-    "tov": 2.6
+    "ast": 2.8,
+    "blk": 0.6,
+    "pir": 10.8,
+    "pts": 12.8,
+    "reb": 3.9,
+    "stl": 1.1,
+    "tov": 2.8
    },
    "per_game": {
-    "ast": 0.9,
+    "ast": 1.1,
     "blk": 0.2,
-    "minutes": 13.6,
-    "pir": 3.1,
-    "pts": 4.5,
-    "reb": 1.0,
+    "minutes": 14.4,
+    "pir": 4.3,
+    "pts": 5.1,
+    "reb": 1.6,
     "stl": 0.4,
-    "tov": 1.0
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,13 +46,13 @@
    "team": "Umana Reyer Venice",
    "team_id": "VNC",
    "totals": {
-    "ast": 7.0,
+    "ast": 10.0,
     "blk": 2.0,
-    "pir": 25.0,
-    "pts": 36.0,
-    "reb": 8.0,
-    "stl": 3.0,
-    "tov": 8.0
+    "pir": 39.0,
+    "pts": 46.0,
+    "reb": 14.0,
+    "stl": 4.0,
+    "tov": 10.0
    }
   }
  ],

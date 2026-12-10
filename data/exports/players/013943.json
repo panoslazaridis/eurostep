@@ -98,10 +98,53 @@
     "stl": 5.0,
     "tov": 3.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 20.0,
+   "fg3_pct": 20.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 16.6,
+   "per36": {
+    "ast": 13.0,
+    "blk": 0.0,
+    "pir": 19.5,
+    "pts": 10.8,
+    "reb": 8.7,
+    "stl": 2.2,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "minutes": 16.6,
+    "pir": 9.0,
+    "pts": 5.0,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Maxima Roma",
+   "team_id": "MRO",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 9.0,
+    "pts": 5.0,
+    "reb": 4.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "Anadolu Efes Istanbul",
- "team_id": "IST",
+ "team": "Maxima Roma",
+ "team_id": "MRO",
  "valuation": {
   "date": "2026-12-07",
   "high": 1228251,

@@ -1953,52 +1953,52 @@
   },
   {
    "away": "Anadolu Efes Istanbul",
-   "away_score": null,
+   "away_score": 79,
    "away_team_id": "IST",
    "gamecode": 155,
    "home": "Fenerbahce Tarfin Istanbul",
-   "home_score": null,
+   "home_score": 86,
    "home_team_id": "ULK",
-   "played": false,
+   "played": true,
    "round": 16,
    "season_id": "E2026",
    "utc_date": "2026-12-10T17:45:00Z"
   },
   {
    "away": "Kosner Baskonia Vitoria-Gasteiz",
-   "away_score": null,
+   "away_score": 107,
    "away_team_id": "BAS",
    "gamecode": 152,
    "home": "Zalgiris Kaunas",
-   "home_score": null,
+   "home_score": 93,
    "home_team_id": "ZAL",
-   "played": false,
+   "played": true,
    "round": 16,
    "season_id": "E2026",
    "utc_date": "2026-12-10T18:00:00Z"
   },
   {
    "away": "LDLC ASVEL Villeurbanne",
-   "away_score": null,
+   "away_score": 81,
    "away_team_id": "ASV",
    "gamecode": 151,
    "home": "Hapoel IBI Tel Aviv",
-   "home_score": null,
+   "home_score": 110,
    "home_team_id": "HTA",
-   "played": false,
+   "played": true,
    "round": 16,
    "season_id": "E2026",
    "utc_date": "2026-12-10T18:45:00Z"
   },
   {
    "away": "FC Bayern Munich",
-   "away_score": null,
+   "away_score": 66,
    "away_team_id": "MUN",
    "gamecode": 153,
    "home": "Armani Olimpia Milan",
-   "home_score": null,
+   "home_score": 81,
    "home_team_id": "MIL",
-   "played": false,
+   "played": true,
    "round": 16,
    "season_id": "E2026",
    "utc_date": "2026-12-10T19:30:00Z"
@@ -5309,15 +5309,15 @@
    "wins": 11
   },
   {
-   "games": 15,
+   "games": 16,
    "group": "Regular Season",
    "losses": 5,
-   "points_against": 1167,
-   "points_for": 1258,
+   "points_against": 1246,
+   "points_for": 1344,
    "position": 4,
    "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
-   "wins": 10
+   "wins": 11
   },
   {
    "games": 15,
@@ -5386,12 +5386,23 @@
    "wins": 8
   },
   {
-   "games": 15,
+   "games": 16,
    "group": "Regular Season",
-   "losses": 7,
-   "points_against": 1311,
-   "points_for": 1298,
+   "losses": 8,
+   "points_against": 1406,
+   "points_for": 1438,
    "position": 11,
+   "team": "Hapoel IBI Tel Aviv",
+   "team_id": "HTA",
+   "wins": 8
+  },
+  {
+   "games": 16,
+   "group": "Regular Season",
+   "losses": 8,
+   "points_against": 1418,
+   "points_for": 1391,
+   "position": 12,
    "team": "Zalgiris Kaunas",
    "team_id": "ZAL",
    "wins": 8
@@ -5399,32 +5410,10 @@
   {
    "games": 15,
    "group": "Regular Season",
-   "losses": 8,
-   "points_against": 1325,
-   "points_for": 1328,
-   "position": 12,
-   "team": "Hapoel IBI Tel Aviv",
-   "team_id": "HTA",
-   "wins": 7
-  },
-  {
-   "games": 15,
-   "group": "Regular Season",
-   "losses": 9,
-   "points_against": 1288,
-   "points_for": 1286,
-   "position": 13,
-   "team": "Anadolu Efes Istanbul",
-   "team_id": "IST",
-   "wins": 6
-  },
-  {
-   "games": 15,
-   "group": "Regular Season",
    "losses": 9,
    "points_against": 1342,
    "points_for": 1309,
-   "position": 14,
+   "position": 13,
    "team": "Virtus Bologna",
    "team_id": "VIR",
    "wins": 6
@@ -5435,32 +5424,32 @@
    "losses": 9,
    "points_against": 1328,
    "points_for": 1280,
-   "position": 15,
+   "position": 14,
    "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "wins": 6
   },
   {
-   "games": 15,
+   "games": 16,
    "group": "Regular Season",
    "losses": 10,
-   "points_against": 1294,
-   "points_for": 1241,
+   "points_against": 1374,
+   "points_for": 1365,
+   "position": 15,
+   "team": "Anadolu Efes Istanbul",
+   "team_id": "IST",
+   "wins": 6
+  },
+  {
+   "games": 16,
+   "group": "Regular Season",
+   "losses": 10,
+   "points_against": 1360,
+   "points_for": 1322,
    "position": 16,
    "team": "Armani Olimpia Milan",
    "team_id": "MIL",
-   "wins": 5
-  },
-  {
-   "games": 15,
-   "group": "Regular Season",
-   "losses": 11,
-   "points_against": 1403,
-   "points_for": 1312,
-   "position": 17,
-   "team": "FC Bayern Munich",
-   "team_id": "MUN",
-   "wins": 4
+   "wins": 6
   },
   {
    "games": 15,
@@ -5468,33 +5457,44 @@
    "losses": 11,
    "points_against": 1343,
    "points_for": 1234,
-   "position": 18,
+   "position": 17,
    "team": "Maccabi Rapyd Tel Aviv",
    "team_id": "TEL",
    "wins": 4
   },
   {
-   "games": 15,
+   "games": 16,
    "group": "Regular Season",
-   "losses": 11,
-   "points_against": 1439,
-   "points_for": 1308,
-   "position": 19,
-   "team": "LDLC ASVEL Villeurbanne",
-   "team_id": "ASV",
+   "losses": 12,
+   "points_against": 1484,
+   "points_for": 1378,
+   "position": 18,
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
    "wins": 4
   },
   {
-   "games": 15,
+   "games": 16,
    "group": "Regular Season",
    "losses": 12,
-   "points_against": 1341,
-   "points_for": 1217,
-   "position": 20,
+   "points_against": 1434,
+   "points_for": 1324,
+   "position": 19,
    "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
-   "wins": 3
+   "wins": 4
+  },
+  {
+   "games": 16,
+   "group": "Regular Season",
+   "losses": 12,
+   "points_against": 1549,
+   "points_for": 1389,
+   "position": 20,
+   "team": "LDLC ASVEL Villeurbanne",
+   "team_id": "ASV",
+   "wins": 4
   }
  ],
- "standings_round": 15
+ "standings_round": 16
 }

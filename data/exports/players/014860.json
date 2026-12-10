@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 41.7,
-   "fg3_pct": 20.0,
+   "fg2_pct": 40.0,
+   "fg3_pct": 16.7,
    "ft_pct": 50.0,
-   "games": 7,
+   "games": 8,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 84.5,
+   "minutes": 95.8,
    "per36": {
-    "ast": 4.7,
+    "ast": 4.5,
     "blk": 0.0,
-    "pir": 4.7,
+    "pir": 2.6,
     "pts": 6.8,
-    "reb": 2.1,
-    "stl": 2.1,
-    "tov": 2.6
+    "reb": 1.9,
+    "stl": 2.3,
+    "tov": 3.0
    },
    "per_game": {
-    "ast": 1.6,
+    "ast": 1.5,
     "blk": 0.0,
-    "minutes": 12.1,
-    "pir": 1.6,
-    "pts": 2.3,
-    "reb": 0.7,
-    "stl": 0.7,
-    "tov": 0.9
+    "minutes": 12.0,
+    "pir": 0.9,
+    "pts": 2.2,
+    "reb": 0.6,
+    "stl": 0.8,
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,13 +46,13 @@
    "team": "Kids&Us Manresa",
    "team_id": "MAN",
    "totals": {
-    "ast": 11.0,
+    "ast": 12.0,
     "blk": 0.0,
-    "pir": 11.0,
-    "pts": 16.0,
+    "pir": 7.0,
+    "pts": 18.0,
     "reb": 5.0,
-    "stl": 5.0,
-    "tov": 6.0
+    "stl": 6.0,
+    "tov": 8.0
    }
   }
  ],

@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 51.5,
-   "fg3_pct": 31.4,
-   "ft_pct": 90.0,
-   "games": 7,
-   "games_started": 7,
+   "fg2_pct": 54.3,
+   "fg3_pct": 33.3,
+   "ft_pct": 92.3,
+   "games": 8,
+   "games_started": 8,
    "label": "2026-27",
-   "minutes": 170.4,
+   "minutes": 193.7,
    "per36": {
-    "ast": 6.5,
+    "ast": 5.9,
     "blk": 0.4,
-    "pir": 18.8,
-    "pts": 18.0,
-    "reb": 2.5,
-    "stl": 1.7,
-    "tov": 4.0
+    "pir": 19.7,
+    "pts": 18.8,
+    "reb": 2.2,
+    "stl": 2.0,
+    "tov": 3.7
    },
    "per_game": {
-    "ast": 4.4,
-    "blk": 0.3,
-    "minutes": 24.3,
-    "pir": 12.7,
-    "pts": 12.1,
-    "reb": 1.7,
-    "stl": 1.1,
-    "tov": 2.7
+    "ast": 4.0,
+    "blk": 0.2,
+    "minutes": 24.2,
+    "pir": 13.2,
+    "pts": 12.6,
+    "reb": 1.5,
+    "stl": 1.4,
+    "tov": 2.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,13 +46,13 @@
    "team": "Maxima Roma",
    "team_id": "MRO",
    "totals": {
-    "ast": 31.0,
+    "ast": 32.0,
     "blk": 2.0,
-    "pir": 89.0,
-    "pts": 85.0,
+    "pir": 106.0,
+    "pts": 101.0,
     "reb": 12.0,
-    "stl": 8.0,
-    "tov": 19.0
+    "stl": 11.0,
+    "tov": 20.0
    }
   }
  ],

@@ -13,28 +13,28 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 0.0,
-   "games": 1,
+   "fg2_pct": 33.3,
+   "games": 2,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 10.1,
+   "minutes": 18.2,
    "per36": {
-    "ast": 3.6,
-    "blk": 0.0,
-    "pir": -10.7,
-    "pts": 0.0,
-    "reb": 3.6,
-    "stl": 0.0,
+    "ast": 5.9,
+    "blk": 2.0,
+    "pir": 9.9,
+    "pts": 4.0,
+    "reb": 7.9,
+    "stl": 2.0,
     "tov": 0.0
    },
    "per_game": {
-    "ast": 1.0,
-    "blk": 0.0,
-    "minutes": 10.1,
-    "pir": -3.0,
-    "pts": 0.0,
-    "reb": 1.0,
-    "stl": 0.0,
+    "ast": 1.5,
+    "blk": 0.5,
+    "minutes": 9.1,
+    "pir": 2.5,
+    "pts": 1.0,
+    "reb": 2.0,
+    "stl": 0.5,
     "tov": 0.0
    },
    "provenance": "official",
@@ -44,12 +44,12 @@
    "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
-    "ast": 1.0,
-    "blk": 0.0,
-    "pir": -3.0,
-    "pts": 0.0,
-    "reb": 1.0,
-    "stl": 0.0,
+    "ast": 3.0,
+    "blk": 1.0,
+    "pir": 5.0,
+    "pts": 2.0,
+    "reb": 4.0,
+    "stl": 1.0,
     "tov": 0.0
    }
   }

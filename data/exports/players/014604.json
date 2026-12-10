@@ -10,9 +10,52 @@
  "name": "BRIANT, BESIR",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "ft_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 6.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 5.2,
+    "pir": 5.2,
+    "pts": 5.2,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 5.2
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "minutes": 6.9,
+    "pir": 1.0,
+    "pts": 1.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cedevita Olimpija Ljubljana",
+   "team_id": "LJU",
+   "totals": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "pir": 1.0,
+    "pts": 1.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Cedevita Olimpija Ljubljana",
+ "team_id": "LJU",
  "valuation": null,
  "valuation_history": []
 }

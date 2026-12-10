@@ -10,9 +10,53 @@
  "name": "MASON, NATE",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 40.0,
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 14.8,
+   "per36": {
+    "ast": 17.1,
+    "blk": 0.0,
+    "pir": 14.6,
+    "pts": 9.8,
+    "reb": 2.4,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "minutes": 14.8,
+    "pir": 6.0,
+    "pts": 4.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Buducnost VOLI Podgorica",
+   "team_id": "BUD",
+   "totals": {
+    "ast": 7.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 4.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Buducnost VOLI Podgorica",
+ "team_id": "BUD",
  "valuation": null,
  "valuation_history": []
 }

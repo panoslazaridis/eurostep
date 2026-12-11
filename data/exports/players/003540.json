@@ -1,7 +1,28 @@
 {
  "availability": null,
  "birth_date": "1995-04-04",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 49.81480153451487,
+   "published_at": "2026-12-10",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5",
+   "status": "reported",
+   "summary": "Ilimane Diop signs with Cluj-Napoca, Jaylin Henderson to Trento",
+   "trending": false
+  },
+  {
+   "claim_type": "signing",
+   "confidence": 49.81480153451487,
+   "published_at": "2026-12-10",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://www.eurohoops.net/en/eurocup/2047291/ilimane-diop-to-cluj-napoca-jaylin-henderson-to-trento-eurocup/",
+   "status": "reported",
+   "summary": "Ilimane Diop signs with Cluj-Napoca, Jaylin Henderson to Trento",
+   "trending": false
+  }
+ ],
  "contract": null,
  "country": "Spain",
  "height_cm": 211,

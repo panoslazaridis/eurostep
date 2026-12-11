@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 60.0,
+   "fg2_pct": 58.8,
    "fg3_pct": 33.3,
-   "ft_pct": 66.7,
-   "games": 8,
+   "ft_pct": 75.0,
+   "games": 9,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 87.9,
+   "minutes": 102.0,
    "per36": {
-    "ast": 0.8,
-    "blk": 2.0,
-    "pir": 12.3,
-    "pts": 9.4,
-    "reb": 4.9,
-    "stl": 1.6,
-    "tov": 0.4
+    "ast": 1.1,
+    "blk": 1.8,
+    "pir": 14.8,
+    "pts": 10.2,
+    "reb": 6.4,
+    "stl": 1.4,
+    "tov": 0.7
    },
    "per_game": {
-    "ast": 0.2,
+    "ast": 0.3,
     "blk": 0.6,
-    "minutes": 11.0,
-    "pir": 3.8,
-    "pts": 2.9,
-    "reb": 1.5,
-    "stl": 0.5,
-    "tov": 0.1
+    "minutes": 11.3,
+    "pir": 4.7,
+    "pts": 3.2,
+    "reb": 2.0,
+    "stl": 0.4,
+    "tov": 0.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,13 +46,13 @@
    "team": "Hapoel IBI Tel Aviv",
    "team_id": "HTA",
    "totals": {
-    "ast": 2.0,
+    "ast": 3.0,
     "blk": 5.0,
-    "pir": 30.0,
-    "pts": 23.0,
-    "reb": 12.0,
+    "pir": 42.0,
+    "pts": 29.0,
+    "reb": 18.0,
     "stl": 4.0,
-    "tov": 1.0
+    "tov": 2.0
    }
   }
  ],

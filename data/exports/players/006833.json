@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 100.0,
+   "fg2_pct": 66.7,
    "fg3_pct": 25.0,
-   "ft_pct": 85.7,
-   "games": 4,
-   "games_started": 0,
+   "ft_pct": 77.8,
+   "games": 5,
+   "games_started": 1,
    "label": "2026-27",
-   "minutes": 37.7,
+   "minutes": 50.3,
    "per36": {
-    "ast": 1.0,
-    "blk": 0.0,
+    "ast": 0.7,
+    "blk": 0.7,
     "pir": 17.2,
-    "pts": 12.4,
-    "reb": 5.7,
-    "stl": 3.8,
-    "tov": 1.0
+    "pts": 10.0,
+    "reb": 8.6,
+    "stl": 2.9,
+    "tov": 1.4
    },
    "per_game": {
     "ast": 0.2,
-    "blk": 0.0,
-    "minutes": 9.4,
-    "pir": 4.5,
-    "pts": 3.2,
-    "reb": 1.5,
-    "stl": 1.0,
-    "tov": 0.2
+    "blk": 0.2,
+    "minutes": 10.1,
+    "pir": 4.8,
+    "pts": 2.8,
+    "reb": 2.4,
+    "stl": 0.8,
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -47,12 +47,12 @@
    "team_id": "MAD",
    "totals": {
     "ast": 1.0,
-    "blk": 0.0,
-    "pir": 18.0,
-    "pts": 13.0,
-    "reb": 6.0,
+    "blk": 1.0,
+    "pir": 24.0,
+    "pts": 14.0,
+    "reb": 12.0,
     "stl": 4.0,
-    "tov": 1.0
+    "tov": 2.0
    }
   }
  ],

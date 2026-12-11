@@ -1,6 +1,25 @@
 {
  "id": "TRN",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-11",
+   "fee_eur": null,
+   "from": "KOPING STARS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HENDERSON, JAYLIN",
+   "player_id": "015567",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  }
+ ],
  "name": "Dolomiti Energia Trento",
  "roster": [
   {
@@ -266,6 +285,14 @@
     "provenance": "model",
     "value_eur": 819086
    }
+  },
+  {
+   "birth_date": "2002-06-14",
+   "country": "United States of America",
+   "id": "015567",
+   "name": "HENDERSON, JAYLIN",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

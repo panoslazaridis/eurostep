@@ -13,29 +13,30 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 0.0,
-   "games": 1,
+   "fg2_pct": 33.3,
+   "ft_pct": 60.0,
+   "games": 2,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 4.1,
+   "minutes": 24.9,
    "per36": {
-    "ast": 0.0,
+    "ast": 2.9,
     "blk": 0.0,
-    "pir": -17.4,
-    "pts": 0.0,
-    "reb": 8.7,
+    "pir": 11.6,
+    "pts": 13.0,
+    "reb": 10.1,
     "stl": 0.0,
-    "tov": 8.7
+    "tov": 1.4
    },
    "per_game": {
-    "ast": 0.0,
+    "ast": 1.0,
     "blk": 0.0,
-    "minutes": 4.1,
-    "pir": -2.0,
-    "pts": 0.0,
-    "reb": 1.0,
+    "minutes": 12.4,
+    "pir": 4.0,
+    "pts": 4.5,
+    "reb": 3.5,
     "stl": 0.0,
-    "tov": 1.0
+    "tov": 0.5
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -44,11 +45,11 @@
    "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
-    "ast": 0.0,
+    "ast": 2.0,
     "blk": 0.0,
-    "pir": -2.0,
-    "pts": 0.0,
-    "reb": 1.0,
+    "pir": 8.0,
+    "pts": 9.0,
+    "reb": 7.0,
     "stl": 0.0,
     "tov": 1.0
    }

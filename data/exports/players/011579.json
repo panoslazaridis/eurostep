@@ -57,30 +57,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 84.6,
-   "ft_pct": 57.1,
-   "games": 2,
+   "fg2_pct": 81.0,
+   "fg3_pct": 100.0,
+   "ft_pct": 68.8,
+   "games": 3,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 48.9,
+   "minutes": 73.6,
    "per36": {
-    "ast": 3.7,
-    "blk": 0.0,
-    "pir": 31.7,
-    "pts": 19.1,
-    "reb": 13.3,
-    "stl": 0.0,
-    "tov": 2.2
+    "ast": 3.4,
+    "blk": 0.5,
+    "pir": 36.7,
+    "pts": 23.5,
+    "reb": 12.7,
+    "stl": 0.5,
+    "tov": 2.9
    },
    "per_game": {
-    "ast": 2.5,
-    "blk": 0.0,
-    "minutes": 24.4,
-    "pir": 21.5,
-    "pts": 13.0,
-    "reb": 9.0,
-    "stl": 0.0,
-    "tov": 1.5
+    "ast": 2.3,
+    "blk": 0.3,
+    "minutes": 24.5,
+    "pir": 25.0,
+    "pts": 16.0,
+    "reb": 8.7,
+    "stl": 0.3,
+    "tov": 2.0
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -89,13 +90,13 @@
    "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
-    "ast": 5.0,
-    "blk": 0.0,
-    "pir": 43.0,
-    "pts": 26.0,
-    "reb": 18.0,
-    "stl": 0.0,
-    "tov": 3.0
+    "ast": 7.0,
+    "blk": 1.0,
+    "pir": 75.0,
+    "pts": 48.0,
+    "reb": 26.0,
+    "stl": 1.0,
+    "tov": 6.0
    }
   }
  ],

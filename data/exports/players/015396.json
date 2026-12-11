@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 72.7,
-   "fg3_pct": 50.0,
-   "ft_pct": 88.9,
-   "games": 8,
-   "games_started": 8,
+   "fg2_pct": 73.0,
+   "fg3_pct": 40.0,
+   "ft_pct": 90.9,
+   "games": 9,
+   "games_started": 9,
    "label": "2026-27",
-   "minutes": 157.1,
+   "minutes": 172.8,
    "per36": {
-    "ast": 1.1,
-    "blk": 3.2,
-    "pir": 21.5,
-    "pts": 14.2,
-    "reb": 8.2,
-    "stl": 1.6,
-    "tov": 1.8
+    "ast": 1.0,
+    "blk": 3.1,
+    "pir": 21.7,
+    "pts": 14.6,
+    "reb": 8.7,
+    "stl": 1.5,
+    "tov": 1.9
    },
    "per_game": {
     "ast": 0.6,
-    "blk": 1.8,
-    "minutes": 19.6,
-    "pir": 11.8,
+    "blk": 1.7,
+    "minutes": 19.2,
+    "pir": 11.6,
     "pts": 7.8,
-    "reb": 4.5,
-    "stl": 0.9,
+    "reb": 4.7,
+    "stl": 0.8,
     "tov": 1.0
    },
    "provenance": "official",
@@ -47,12 +47,12 @@
    "team_id": "RED",
    "totals": {
     "ast": 5.0,
-    "blk": 14.0,
-    "pir": 94.0,
-    "pts": 62.0,
-    "reb": 36.0,
+    "blk": 15.0,
+    "pir": 104.0,
+    "pts": 70.0,
+    "reb": 42.0,
     "stl": 7.0,
-    "tov": 8.0
+    "tov": 9.0
    }
   }
  ],

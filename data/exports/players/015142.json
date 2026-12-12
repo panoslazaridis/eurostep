@@ -13,29 +13,29 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 66.7,
-   "fg3_pct": 52.9,
-   "ft_pct": 25.0,
-   "games": 12,
+   "fg2_pct": 75.0,
+   "fg3_pct": 45.0,
+   "ft_pct": 36.4,
+   "games": 13,
    "games_started": 6,
    "label": "2026-27",
-   "minutes": 185.4,
+   "minutes": 208.1,
    "per36": {
-    "ast": 1.2,
-    "blk": 0.4,
-    "pir": 10.5,
-    "pts": 8.0,
-    "reb": 6.6,
+    "ast": 1.4,
+    "blk": 0.3,
+    "pir": 11.6,
+    "pts": 8.5,
+    "reb": 6.9,
     "stl": 1.6,
-    "tov": 1.0
+    "tov": 0.9
    },
    "per_game": {
-    "ast": 0.5,
+    "ast": 0.6,
     "blk": 0.2,
-    "minutes": 15.5,
-    "pir": 4.5,
-    "pts": 3.4,
-    "reb": 2.8,
+    "minutes": 16.0,
+    "pir": 5.2,
+    "pts": 3.8,
+    "reb": 3.1,
     "stl": 0.7,
     "tov": 0.4
    },
@@ -46,12 +46,12 @@
    "team": "FC Barcelona",
    "team_id": "BAR",
    "totals": {
-    "ast": 6.0,
+    "ast": 8.0,
     "blk": 2.0,
-    "pir": 54.0,
-    "pts": 41.0,
-    "reb": 34.0,
-    "stl": 8.0,
+    "pir": 67.0,
+    "pts": 49.0,
+    "reb": 40.0,
+    "stl": 9.0,
     "tov": 5.0
    }
   }

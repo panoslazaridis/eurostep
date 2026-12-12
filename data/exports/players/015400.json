@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 66.7,
-   "fg3_pct": 28.6,
+   "fg2_pct": 65.0,
+   "fg3_pct": 29.2,
    "ft_pct": 75.0,
-   "games": 8,
-   "games_started": 6,
+   "games": 9,
+   "games_started": 7,
    "label": "2026-27",
-   "minutes": 164.6,
+   "minutes": 191.1,
    "per36": {
-    "ast": 2.2,
-    "blk": 0.9,
-    "pir": 13.3,
-    "pts": 11.2,
+    "ast": 2.1,
+    "blk": 0.8,
+    "pir": 13.0,
+    "pts": 11.1,
     "reb": 6.6,
-    "stl": 1.1,
-    "tov": 0.9
+    "stl": 0.9,
+    "tov": 1.1
    },
    "per_game": {
     "ast": 1.2,
-    "blk": 0.5,
-    "minutes": 20.6,
-    "pir": 7.6,
-    "pts": 6.4,
-    "reb": 3.8,
+    "blk": 0.4,
+    "minutes": 21.2,
+    "pir": 7.7,
+    "pts": 6.6,
+    "reb": 3.9,
     "stl": 0.6,
-    "tov": 0.5
+    "tov": 0.7
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,13 +46,13 @@
    "team": "Partizan Mozzart Bet Belgrade",
    "team_id": "PAR",
    "totals": {
-    "ast": 10.0,
+    "ast": 11.0,
     "blk": 4.0,
-    "pir": 61.0,
-    "pts": 51.0,
-    "reb": 30.0,
+    "pir": 69.0,
+    "pts": 59.0,
+    "reb": 35.0,
     "stl": 5.0,
-    "tov": 4.0
+    "tov": 6.0
    }
   }
  ],

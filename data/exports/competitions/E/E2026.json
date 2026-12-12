@@ -4947,6 +4947,14 @@
   "ast": [
    {
     "games": 16,
+    "player": "JONES, CARLIK",
+    "player_id": "013369",
+    "team": "Partizan Mozzart Bet Belgrade",
+    "team_id": "PAR",
+    "value": 5.9
+   },
+   {
+    "games": 16,
     "player": "SHORTS, TJ",
     "player_id": "012608",
     "team": "Valencia Basket",
@@ -4955,11 +4963,11 @@
    },
    {
     "games": 15,
-    "player": "JONES, CARLIK",
-    "player_id": "013369",
-    "team": "Partizan Mozzart Bet Belgrade",
-    "team_id": "PAR",
-    "value": 5.8
+    "player": "MILLER-MCINTYRE, CODI",
+    "player_id": "009048",
+    "team": "Olympiacos Piraeus",
+    "team_id": "OLY",
+    "value": 5.3
    },
    {
     "games": 15,
@@ -4968,14 +4976,6 @@
     "team": "Crvena Zvezda Meridianbet Belgrade",
     "team_id": "RED",
     "value": 5.3
-   },
-   {
-    "games": 14,
-    "player": "MILLER-MCINTYRE, CODI",
-    "player_id": "009048",
-    "team": "Olympiacos Piraeus",
-    "team_id": "OLY",
-    "value": 5.2
    },
    {
     "games": 13,
@@ -5002,6 +5002,14 @@
     "value": 4.8
    },
    {
+    "games": 16,
+    "player": "MADAR, YAM",
+    "player_id": "011052",
+    "team": "Maccabi Rapyd Tel Aviv",
+    "team_id": "TEL",
+    "value": 4.6
+   },
+   {
     "games": 13,
     "player": "MALEDON, THEO",
     "player_id": "007027",
@@ -5015,14 +5023,6 @@
     "player_id": "005928",
     "team": "Real Madrid",
     "team_id": "MAD",
-    "value": 4.5
-   },
-   {
-    "games": 15,
-    "player": "CARR, MARCUS",
-    "player_id": "012707",
-    "team": "Virtus Bologna",
-    "team_id": "VIR",
     "value": 4.5
    }
   ],
@@ -5052,12 +5052,12 @@
     "value": 20.3
    },
    {
-    "games": 15,
+    "games": 16,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
     "team_id": "VIR",
-    "value": 20.1
+    "value": 20.0
    },
    {
     "games": 16,
@@ -5085,6 +5085,14 @@
    },
    {
     "games": 16,
+    "player": "JONES, CARLIK",
+    "player_id": "013369",
+    "team": "Partizan Mozzart Bet Belgrade",
+    "team_id": "PAR",
+    "value": 18.8
+   },
+   {
+    "games": 16,
     "player": "VALANCIUNAS, JONAS",
     "player_id": "000898",
     "team": "Zalgiris Kaunas",
@@ -5098,14 +5106,6 @@
     "team": "Armani Olimpia Milan",
     "team_id": "MIL",
     "value": 18.2
-   },
-   {
-    "games": 15,
-    "player": "JONES, CARLIK",
-    "player_id": "013369",
-    "team": "Partizan Mozzart Bet Belgrade",
-    "team_id": "PAR",
-    "value": 18.1
    }
   ],
   "pts": [
@@ -5126,12 +5126,12 @@
     "value": 19.8
    },
    {
-    "games": 9,
+    "games": 10,
     "player": "NUNN, KENDRICK",
     "player_id": "012774",
     "team": "Panathinaikos AKTOR Athens",
     "team_id": "PAN",
-    "value": 18.9
+    "value": 18.0
    },
    {
     "games": 13,
@@ -5159,6 +5159,14 @@
    },
    {
     "games": 16,
+    "player": "JONES, CARLIK",
+    "player_id": "013369",
+    "team": "Partizan Mozzart Bet Belgrade",
+    "team_id": "PAR",
+    "value": 16.1
+   },
+   {
+    "games": 16,
     "player": "EDWARDS, CARSEN",
     "player_id": "011987",
     "team": "Zalgiris Kaunas",
@@ -5180,14 +5188,6 @@
     "team": "FC Bayern Munich",
     "team_id": "MUN",
     "value": 15.9
-   },
-   {
-    "games": 15,
-    "player": "JONES, CARLIK",
-    "player_id": "013369",
-    "team": "Partizan Mozzart Bet Belgrade",
-    "team_id": "PAR",
-    "value": 15.8
    }
   ],
   "reb": [
@@ -5216,14 +5216,6 @@
     "value": 7.7
    },
    {
-    "games": 15,
-    "player": "DIARRA, ALIOU",
-    "player_id": "014108",
-    "team": "Virtus Bologna",
-    "team_id": "VIR",
-    "value": 7.3
-   },
-   {
     "games": 5,
     "player": "KAMENJAS, KENAN",
     "player_id": "008325",
@@ -5237,6 +5229,14 @@
     "player_id": "005791",
     "team": "Real Madrid",
     "team_id": "MAD",
+    "value": 7.2
+   },
+   {
+    "games": 16,
+    "player": "DIARRA, ALIOU",
+    "player_id": "014108",
+    "team": "Virtus Bologna",
+    "team_id": "VIR",
     "value": 7.2
    },
    {
@@ -5264,11 +5264,11 @@
     "value": 6.5
    },
    {
-    "games": 14,
-    "player": "WILEY, AUSTIN",
-    "player_id": "013278",
-    "team": "FC Bayern Munich",
-    "team_id": "MUN",
+    "games": 16,
+    "player": "LESSORT, MATHIAS",
+    "player_id": "003842",
+    "team": "Panathinaikos AKTOR Athens",
+    "team_id": "PAN",
     "value": 6.2
    }
   ]

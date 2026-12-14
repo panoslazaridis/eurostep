@@ -1,8 +1,35 @@
 {
  "id": "CLU",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "BCH KNIGHTS ULAANBAATAR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DIOP, ILIMANE",
+   "player_id": "003540",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  }
+ ],
  "name": "U-BT Cluj-Napoca",
  "roster": [
+  {
+   "birth_date": "1995-04-04",
+   "country": "Spain",
+   "id": "003540",
+   "name": "DIOP, ILIMANE",
+   "position": "Center",
+   "valuation": null
+  },
   {
    "birth_date": "1998-12-22",
    "country": "Serbia",
@@ -76,21 +103,6 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 986386
-   }
-  },
-  {
-   "birth_date": "1996-04-01",
-   "country": "United States of America",
-   "id": "013300",
-   "name": "BESS, JAVON",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-12-07",
-    "high": 316538,
-    "low": 219967,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 268253
    }
   },
   {

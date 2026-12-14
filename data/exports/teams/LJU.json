@@ -1,6 +1,115 @@
 {
  "id": "LJU",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HEGIC, TIM",
+   "player_id": "014150",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KURANOVIC, BENJAMIN",
+   "player_id": "015571",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LUKANU, DAN MATONDO",
+   "player_id": "015570",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KEITA, LAMIN",
+   "player_id": "015569",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ROZNIK, NEJC",
+   "player_id": "014258",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JAGODNIK, JAKA",
+   "player_id": "014251",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  }
+ ],
  "name": "Cedevita Olimpija Ljubljana",
  "roster": [
   {
@@ -109,21 +218,6 @@
    }
   },
   {
-   "birth_date": "2007-03-07",
-   "country": "Canada",
-   "id": "012812",
-   "name": "USTUN, DERIN CAN",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-12-07",
-    "high": 273148,
-    "low": 189815,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 231482
-   }
-  },
-  {
    "birth_date": "2008-01-10",
    "country": "France",
    "id": "013063",
@@ -162,6 +256,14 @@
    "valuation": null
   },
   {
+   "birth_date": "2010-10-22",
+   "country": "Slovenia",
+   "id": "014150",
+   "name": "HEGIC, TIM",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "birth_date": "2000-04-20",
    "country": "United States of America",
    "id": "014222",
@@ -175,6 +277,22 @@
     "provenance": "model",
     "value_eur": 444199
    }
+  },
+  {
+   "birth_date": "2009-07-06",
+   "country": "Slovenia",
+   "id": "014251",
+   "name": "JAGODNIK, JAKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2009-06-11",
+   "country": "Slovenia",
+   "id": "014258",
+   "name": "ROZNIK, NEJC",
+   "position": "Center",
+   "valuation": null
   },
   {
    "birth_date": "2009-10-12",
@@ -220,6 +338,30 @@
    "id": "015395",
    "name": "STJEPANOVIC, UROS",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-12-26",
+   "country": "Slovenia",
+   "id": "015569",
+   "name": "KEITA, LAMIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-06-19",
+   "country": "Democratic Republic of the Congo",
+   "id": "015570",
+   "name": "LUKANU, DAN MATONDO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "birth_date": "2010-12-16",
+   "country": "Austria",
+   "id": "015571",
+   "name": "KURANOVIC, BENJAMIN",
+   "position": "Forward",
    "valuation": null
   }
  ],

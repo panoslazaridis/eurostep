@@ -434,7 +434,7 @@
   ],
   "id": "BGS",
   "name": "Recoletas Salud San Pablo Burgos",
-  "roster_size": 17,
+  "roster_size": 18,
   "roster_value_eur": 6557740,
   "roster_value_high": 7541400,
   "roster_value_low": 5574079,
@@ -510,14 +510,27 @@
   "competitions": [
    "U"
   ],
+  "id": "WRO",
+  "name": "Slask Wroclaw",
+  "roster_size": 15,
+  "roster_value_eur": 6189295,
+  "roster_value_high": 7117689,
+  "roster_value_low": 5260900,
+  "short_code": "Slask",
+  "valued_players": 12
+ },
+ {
+  "competitions": [
+   "U"
+  ],
   "id": "LJU",
   "name": "Cedevita Olimpija Ljubljana",
-  "roster_size": 16,
-  "roster_value_eur": 6401718,
-  "roster_value_high": 7361975,
-  "roster_value_low": 5441460,
+  "roster_size": 21,
+  "roster_value_eur": 6170236,
+  "roster_value_high": 7095771,
+  "roster_value_low": 5244700,
   "short_code": "Cedevita Olimp",
-  "valued_players": 13
+  "valued_players": 12
  },
  {
   "competitions": [
@@ -526,24 +539,11 @@
   "id": "CLU",
   "name": "U-BT Cluj-Napoca",
   "roster_size": 16,
-  "roster_value_eur": 6375275,
-  "roster_value_high": 7331566,
-  "roster_value_low": 5418983,
+  "roster_value_eur": 6107022,
+  "roster_value_high": 7023075,
+  "roster_value_low": 5190968,
   "short_code": "U-BT Cluj",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "WRO",
-  "name": "Slask Wroclaw",
-  "roster_size": 14,
-  "roster_value_eur": 6189295,
-  "roster_value_high": 7117689,
-  "roster_value_low": 5260900,
-  "short_code": "Slask",
-  "valued_players": 12
+  "valued_players": 13
  },
  {
   "competitions": [
@@ -614,19 +614,6 @@
   "competitions": [
    "U"
   ],
-  "id": "BLK",
-  "name": "Balkan Botevgrad",
-  "roster_size": 14,
-  "roster_value_eur": 5570820,
-  "roster_value_high": 6406442,
-  "roster_value_low": 4735197,
-  "short_code": "Balkan",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
   "id": "KLA",
   "name": "Neptunas Klaipeda",
   "roster_size": 14,
@@ -661,6 +648,19 @@
   "roster_value_low": 4467047,
   "short_code": "LL Tenerife",
   "valued_players": 14
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "BLK",
+  "name": "Balkan Botevgrad",
+  "roster_size": 14,
+  "roster_value_eur": 5045178,
+  "roster_value_high": 5801954,
+  "roster_value_low": 4288401,
+  "short_code": "Balkan",
+  "valued_players": 13
  },
  {
   "competitions": [

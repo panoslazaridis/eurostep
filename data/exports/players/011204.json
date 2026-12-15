@@ -279,12 +279,12 @@
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 889499,
-  "low": 618126,
+  "date": "2026-12-15",
+  "high": 845223,
+  "low": 587358,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 753813
+  "value_eur": 716291
  },
  "valuation_history": [
   {
@@ -300,6 +300,13 @@
    "low": 618126,
    "model_version": "1.1",
    "value_eur": 753813
+  },
+  {
+   "date": "2026-12-15",
+   "high": 845223,
+   "low": 587358,
+   "model_version": "1.1",
+   "value_eur": 716291
   }
  ]
 }

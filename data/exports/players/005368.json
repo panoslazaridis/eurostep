@@ -147,12 +147,12 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 632942,
-  "low": 439841,
+  "date": "2026-12-15",
+  "high": 630508,
+  "low": 438149,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 536392
+  "value_eur": 534329
  },
  "valuation_history": [
   {
@@ -161,6 +161,13 @@
    "low": 439841,
    "model_version": "1.1",
    "value_eur": 536392
+  },
+  {
+   "date": "2026-12-15",
+   "high": 630508,
+   "low": 438149,
+   "model_version": "1.1",
+   "value_eur": 534329
   }
  ]
 }

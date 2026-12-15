@@ -147,12 +147,12 @@
  "team": "Paris Basketball",
  "team_id": "PRS",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 230701,
-  "low": 160318,
+  "date": "2026-12-15",
+  "high": 172329,
+  "low": 119754,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 195510
+  "value_eur": 146042
  },
  "valuation_history": [
   {
@@ -168,6 +168,13 @@
    "low": 160318,
    "model_version": "1.1",
    "value_eur": 195510
+  },
+  {
+   "date": "2026-12-15",
+   "high": 172329,
+   "low": 119754,
+   "model_version": "1.1",
+   "value_eur": 146042
   }
  ]
 }

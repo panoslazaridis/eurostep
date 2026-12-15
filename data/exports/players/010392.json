@@ -278,12 +278,12 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 500701,
-  "low": 347944,
+  "date": "2026-12-15",
+  "high": 481028,
+  "low": 334273,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 424323
+  "value_eur": 407651
  },
  "valuation_history": [
   {
@@ -299,6 +299,13 @@
    "low": 347944,
    "model_version": "1.1",
    "value_eur": 424323
+  },
+  {
+   "date": "2026-12-15",
+   "high": 481028,
+   "low": 334273,
+   "model_version": "1.1",
+   "value_eur": 407651
   }
  ]
 }

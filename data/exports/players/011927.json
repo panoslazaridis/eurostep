@@ -191,12 +191,12 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 737795,
-  "low": 512705,
+  "date": "2026-12-15",
+  "high": 775721,
+  "low": 539060,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 625250
+  "value_eur": 657391
  },
  "valuation_history": [
   {
@@ -212,6 +212,13 @@
    "low": 512705,
    "model_version": "1.1",
    "value_eur": 625250
+  },
+  {
+   "date": "2026-12-15",
+   "high": 775721,
+   "low": 539060,
+   "model_version": "1.1",
+   "value_eur": 657391
   }
  ]
 }

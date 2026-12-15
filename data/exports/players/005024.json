@@ -235,12 +235,12 @@
  "team": "Neptunas Klaipeda",
  "team_id": "KLA",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 91171,
-  "low": 63356,
+  "date": "2026-12-15",
+  "high": 90767,
+  "low": 63076,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 77264
+  "value_eur": 76922
  },
  "valuation_history": [
   {
@@ -256,6 +256,13 @@
    "low": 63356,
    "model_version": "1.1",
    "value_eur": 77264
+  },
+  {
+   "date": "2026-12-15",
+   "high": 90767,
+   "low": 63076,
+   "model_version": "1.1",
+   "value_eur": 76922
   }
  ]
 }

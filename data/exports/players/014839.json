@@ -56,12 +56,12 @@
  "team": "U-BT Cluj-Napoca",
  "team_id": "CLU",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 274641,
-  "low": 190852,
+  "date": "2026-12-15",
+  "high": 262107,
+  "low": 182142,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 232747
+  "value_eur": 222125
  },
  "valuation_history": [
   {
@@ -70,6 +70,13 @@
    "low": 190852,
    "model_version": "1.1",
    "value_eur": 232747
+  },
+  {
+   "date": "2026-12-15",
+   "high": 262107,
+   "low": 182142,
+   "model_version": "1.1",
+   "value_eur": 222125
   }
  ]
 }

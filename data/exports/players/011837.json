@@ -232,12 +232,12 @@
  "team": "Virtus Bologna",
  "team_id": "VIR",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 998816,
-  "low": 694093,
+  "date": "2026-12-15",
+  "high": 912440,
+  "low": 634069,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 846455
+  "value_eur": 773255
  },
  "valuation_history": [
   {
@@ -253,6 +253,13 @@
    "low": 694093,
    "model_version": "1.1",
    "value_eur": 846455
+  },
+  {
+   "date": "2026-12-15",
+   "high": 912440,
+   "low": 634069,
+   "model_version": "1.1",
+   "value_eur": 773255
   }
  ]
 }

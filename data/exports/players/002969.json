@@ -496,12 +496,12 @@
  "team": "Fenerbahce Tarfin Istanbul",
  "team_id": "ULK",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 198583,
-  "low": 137998,
+  "date": "2026-12-15",
+  "high": 189683,
+  "low": 131814,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 168291
+  "value_eur": 160749
  },
  "valuation_history": [
   {
@@ -517,6 +517,13 @@
    "low": 137998,
    "model_version": "1.1",
    "value_eur": 168291
+  },
+  {
+   "date": "2026-12-15",
+   "high": 189683,
+   "low": 131814,
+   "model_version": "1.1",
+   "value_eur": 160749
   }
  ]
 }

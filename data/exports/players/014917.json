@@ -59,12 +59,12 @@
  "team": "ratiopharm ulm",
  "team_id": "ULM",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1028161,
-  "low": 714484,
+  "date": "2026-12-15",
+  "high": 1180896,
+  "low": 820623,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 871323
+  "value_eur": 1000760
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 714484,
    "model_version": "1.1",
    "value_eur": 871323
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1180896,
+   "low": 820623,
+   "model_version": "1.1",
+   "value_eur": 1000760
   }
  ]
 }

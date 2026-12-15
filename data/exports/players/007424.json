@@ -147,12 +147,12 @@
  "team": "Napoli Basketball",
  "team_id": "NAP",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 489502,
-  "low": 340163,
+  "date": "2026-12-15",
+  "high": 475641,
+  "low": 330530,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 414833
+  "value_eur": 403086
  },
  "valuation_history": [
   {
@@ -161,6 +161,13 @@
    "low": 340163,
    "model_version": "1.1",
    "value_eur": 414833
+  },
+  {
+   "date": "2026-12-15",
+   "high": 475641,
+   "low": 330530,
+   "model_version": "1.1",
+   "value_eur": 403086
   }
  ]
 }

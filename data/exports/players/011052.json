@@ -323,12 +323,12 @@
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1588172,
-  "low": 1103645,
+  "date": "2026-12-15",
+  "high": 1576430,
+  "low": 1095485,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1345909
+  "value_eur": 1335958
  },
  "valuation_history": [
   {
@@ -344,6 +344,13 @@
    "low": 1103645,
    "model_version": "1.1",
    "value_eur": 1345909
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1576430,
+   "low": 1095485,
+   "model_version": "1.1",
+   "value_eur": 1335958
   }
  ]
 }

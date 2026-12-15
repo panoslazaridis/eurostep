@@ -499,12 +499,12 @@
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 931162,
-  "low": 647079,
+  "date": "2026-12-15",
+  "high": 882973,
+  "low": 613592,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 789121
+  "value_eur": 748283
  },
  "valuation_history": [
   {
@@ -520,6 +520,13 @@
    "low": 647079,
    "model_version": "1.1",
    "value_eur": 789121
+  },
+  {
+   "date": "2026-12-15",
+   "high": 882973,
+   "low": 613592,
+   "model_version": "1.1",
+   "value_eur": 748283
   }
  ]
 }

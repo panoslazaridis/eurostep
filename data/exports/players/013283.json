@@ -102,12 +102,12 @@
  "team": "Hapoel IBI Tel Aviv",
  "team_id": "HTA",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 456006,
-  "low": 316885,
+  "date": "2026-12-15",
+  "high": 436566,
+  "low": 303377,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 386446
+  "value_eur": 369972
  },
  "valuation_history": [
   {
@@ -123,6 +123,13 @@
    "low": 316885,
    "model_version": "1.1",
    "value_eur": 386446
+  },
+  {
+   "date": "2026-12-15",
+   "high": 436566,
+   "low": 303377,
+   "model_version": "1.1",
+   "value_eur": 369972
   }
  ]
 }

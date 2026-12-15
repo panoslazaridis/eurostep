@@ -57,12 +57,12 @@
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 236507,
-  "low": 164352,
+  "date": "2026-12-15",
+  "high": 227257,
+  "low": 157924,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 200430
+  "value_eur": 192591
  },
  "valuation_history": [
   {
@@ -71,6 +71,13 @@
    "low": 164352,
    "model_version": "1.1",
    "value_eur": 200430
+  },
+  {
+   "date": "2026-12-15",
+   "high": 227257,
+   "low": 157924,
+   "model_version": "1.1",
+   "value_eur": 192591
   }
  ]
 }

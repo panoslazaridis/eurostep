@@ -147,12 +147,12 @@
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 727655,
-  "low": 505658,
+  "date": "2026-12-15",
+  "high": 718880,
+  "low": 499561,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 616657
+  "value_eur": 609221
  },
  "valuation_history": [
   {
@@ -168,6 +168,13 @@
    "low": 505658,
    "model_version": "1.1",
    "value_eur": 616657
+  },
+  {
+   "date": "2026-12-15",
+   "high": 718880,
+   "low": 499561,
+   "model_version": "1.1",
+   "value_eur": 609221
   }
  ]
 }

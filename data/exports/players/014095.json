@@ -103,12 +103,12 @@
  "team": "London Lions",
  "team_id": "LLI",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1265037,
-  "low": 879094,
+  "date": "2026-12-15",
+  "high": 1420681,
+  "low": 987252,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1072066
+  "value_eur": 1203967
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 879094,
    "model_version": "1.1",
    "value_eur": 1072066
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1420681,
+   "low": 987252,
+   "model_version": "1.1",
+   "value_eur": 1203967
   }
  ]
 }

@@ -103,12 +103,12 @@
  "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 821508,
-  "low": 570879,
+  "date": "2026-12-15",
+  "high": 814401,
+  "low": 565940,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 696194
+  "value_eur": 690171
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 570879,
    "model_version": "1.1",
    "value_eur": 696194
+  },
+  {
+   "date": "2026-12-15",
+   "high": 814401,
+   "low": 565940,
+   "model_version": "1.1",
+   "value_eur": 690171
   }
  ]
 }

@@ -48,12 +48,12 @@
  "team": "Tofas Bursa",
  "team_id": "BUR",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 253084,
-  "low": 175871,
+  "date": "2026-12-15",
+  "high": 240039,
+  "low": 166806,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 214478
+  "value_eur": 203423
  },
  "valuation_history": [
   {
@@ -62,6 +62,13 @@
    "low": 175871,
    "model_version": "1.1",
    "value_eur": 214478
+  },
+  {
+   "date": "2026-12-15",
+   "high": 240039,
+   "low": 166806,
+   "model_version": "1.1",
+   "value_eur": 203423
   }
  ]
 }

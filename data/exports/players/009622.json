@@ -367,12 +367,12 @@
  "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 188408,
-  "low": 130927,
+  "date": "2026-12-15",
+  "high": 188834,
+  "low": 131223,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 159668
+  "value_eur": 160029
  },
  "valuation_history": [
   {
@@ -388,6 +388,13 @@
    "low": 130927,
    "model_version": "1.1",
    "value_eur": 159668
+  },
+  {
+   "date": "2026-12-15",
+   "high": 188834,
+   "low": 131223,
+   "model_version": "1.1",
+   "value_eur": 160029
   }
  ]
 }

@@ -199,12 +199,12 @@
  "team": "AS Monaco",
  "team_id": "MCO",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1465974,
-  "low": 1018727,
+  "date": "2026-12-15",
+  "high": 1378530,
+  "low": 957961,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1242351
+  "value_eur": 1168246
  },
  "valuation_history": [
   {
@@ -220,6 +220,13 @@
    "low": 1018727,
    "model_version": "1.1",
    "value_eur": 1242351
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1378530,
+   "low": 957961,
+   "model_version": "1.1",
+   "value_eur": 1168246
   }
  ]
 }

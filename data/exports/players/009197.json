@@ -58,12 +58,12 @@
  "team": "Rostock Seawolves",
  "team_id": "RTK",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 819668,
-  "low": 569599,
+  "date": "2026-12-15",
+  "high": 799622,
+  "low": 555669,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 694634
+  "value_eur": 677646
  },
  "valuation_history": [
   {
@@ -72,6 +72,13 @@
    "low": 569599,
    "model_version": "1.1",
    "value_eur": 694634
+  },
+  {
+   "date": "2026-12-15",
+   "high": 799622,
+   "low": 555669,
+   "model_version": "1.1",
+   "value_eur": 677646
   }
  ]
 }

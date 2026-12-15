@@ -278,12 +278,12 @@
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 557955,
-  "low": 387732,
+  "date": "2026-12-15",
+  "high": 547761,
+  "low": 380648,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 472844
+  "value_eur": 464205
  },
  "valuation_history": [
   {
@@ -299,6 +299,13 @@
    "low": 387732,
    "model_version": "1.1",
    "value_eur": 472844
+  },
+  {
+   "date": "2026-12-15",
+   "high": 547761,
+   "low": 380648,
+   "model_version": "1.1",
+   "value_eur": 464205
   }
  ]
 }

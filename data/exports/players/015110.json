@@ -59,12 +59,12 @@
  "team": "Skyliners Frankfurt",
  "team_id": "FRA",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 307168,
-  "low": 213455,
+  "date": "2026-12-15",
+  "high": 308663,
+  "low": 214494,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 260312
+  "value_eur": 261579
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 213455,
    "model_version": "1.1",
    "value_eur": 260312
+  },
+  {
+   "date": "2026-12-15",
+   "high": 308663,
+   "low": 214494,
+   "model_version": "1.1",
+   "value_eur": 261579
   }
  ]
 }

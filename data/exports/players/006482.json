@@ -278,12 +278,12 @@
  "team": "Crvena Zvezda Meridianbet Belgrade",
  "team_id": "RED",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 366552,
-  "low": 254723,
+  "date": "2026-12-15",
+  "high": 324098,
+  "low": 225221,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 310638
+  "value_eur": 274660
  },
  "valuation_history": [
   {
@@ -299,6 +299,13 @@
    "low": 254723,
    "model_version": "1.1",
    "value_eur": 310638
+  },
+  {
+   "date": "2026-12-15",
+   "high": 324098,
+   "low": 225221,
+   "model_version": "1.1",
+   "value_eur": 274660
   }
  ]
 }

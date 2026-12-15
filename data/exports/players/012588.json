@@ -145,12 +145,12 @@
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 312566,
-  "low": 217207,
+  "date": "2026-12-15",
+  "high": 296918,
+  "low": 206333,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 264887
+  "value_eur": 251626
  },
  "valuation_history": [
   {
@@ -166,6 +166,13 @@
    "low": 217207,
    "model_version": "1.1",
    "value_eur": 264887
+  },
+  {
+   "date": "2026-12-15",
+   "high": 296918,
+   "low": 206333,
+   "model_version": "1.1",
+   "value_eur": 251626
   }
  ]
 }

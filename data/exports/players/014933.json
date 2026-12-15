@@ -58,12 +58,12 @@
  "team": "NINERS Chemnitz",
  "team_id": "NIN",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 290849,
-  "low": 202116,
+  "date": "2026-12-15",
+  "high": 279965,
+  "low": 194552,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 246483
+  "value_eur": 237259
  },
  "valuation_history": [
   {
@@ -72,6 +72,13 @@
    "low": 202116,
    "model_version": "1.1",
    "value_eur": 246483
+  },
+  {
+   "date": "2026-12-15",
+   "high": 279965,
+   "low": 194552,
+   "model_version": "1.1",
+   "value_eur": 237259
   }
  ]
 }

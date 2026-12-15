@@ -58,12 +58,12 @@
  "team": "Panionios Cosmorama Travel Athens",
  "team_id": "NIO",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 212824,
-  "low": 147895,
+  "date": "2026-12-15",
+  "high": 203285,
+  "low": 141266,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 180360
+  "value_eur": 172276
  },
  "valuation_history": [
   {
@@ -79,6 +79,13 @@
    "low": 147895,
    "model_version": "1.1",
    "value_eur": 180360
+  },
+  {
+   "date": "2026-12-15",
+   "high": 203285,
+   "low": 141266,
+   "model_version": "1.1",
+   "value_eur": 172276
   }
  ]
 }

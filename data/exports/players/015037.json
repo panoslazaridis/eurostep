@@ -59,12 +59,12 @@
  "team": "Balkan Botevgrad",
  "team_id": "BLK",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 944060,
-  "low": 656041,
+  "date": "2026-12-15",
+  "high": 995426,
+  "low": 691737,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 800051
+  "value_eur": 843582
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 656041,
    "model_version": "1.1",
    "value_eur": 800051
+  },
+  {
+   "date": "2026-12-15",
+   "high": 995426,
+   "low": 691737,
+   "model_version": "1.1",
+   "value_eur": 843582
   }
  ]
 }

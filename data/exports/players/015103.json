@@ -59,12 +59,12 @@
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1185543,
-  "low": 823852,
+  "date": "2026-12-15",
+  "high": 979120,
+  "low": 680405,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1004698
+  "value_eur": 829763
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 823852,
    "model_version": "1.1",
    "value_eur": 1004698
+  },
+  {
+   "date": "2026-12-15",
+   "high": 979120,
+   "low": 680405,
+   "model_version": "1.1",
+   "value_eur": 829763
   }
  ]
 }

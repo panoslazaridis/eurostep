@@ -59,12 +59,12 @@
  "team": "Siauliai Basketball",
  "team_id": "SIA",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 399843,
-  "low": 277857,
+  "date": "2026-12-15",
+  "high": 363935,
+  "low": 252904,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 338850
+  "value_eur": 308420
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 277857,
    "model_version": "1.1",
    "value_eur": 338850
+  },
+  {
+   "date": "2026-12-15",
+   "high": 363935,
+   "low": 252904,
+   "model_version": "1.1",
+   "value_eur": 308420
   }
  ]
 }

@@ -143,12 +143,12 @@
  "team": "Cedevita Olimpija Ljubljana",
  "team_id": "LJU",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 517345,
-  "low": 359510,
+  "date": "2026-12-15",
+  "high": 463255,
+  "low": 321922,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 438428
+  "value_eur": 392589
  },
  "valuation_history": [
   {
@@ -164,6 +164,13 @@
    "low": 359510,
    "model_version": "1.1",
    "value_eur": 438428
+  },
+  {
+   "date": "2026-12-15",
+   "high": 463255,
+   "low": 321922,
+   "model_version": "1.1",
+   "value_eur": 392589
   }
  ]
 }

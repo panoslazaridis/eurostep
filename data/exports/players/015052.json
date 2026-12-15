@@ -59,12 +59,12 @@
  "team": "BOSNA BH Telecom Sarajevo",
  "team_id": "BOS",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 351936,
-  "low": 244565,
+  "date": "2026-12-15",
+  "high": 308548,
+  "low": 214415,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 298251
+  "value_eur": 261482
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 244565,
    "model_version": "1.1",
    "value_eur": 298251
+  },
+  {
+   "date": "2026-12-15",
+   "high": 308548,
+   "low": 214415,
+   "model_version": "1.1",
+   "value_eur": 261482
   }
  ]
 }

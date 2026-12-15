@@ -59,12 +59,12 @@
  "team": "Partizan Mozzart Bet Belgrade",
  "team_id": "PAR",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 881539,
-  "low": 612594,
+  "date": "2026-12-15",
+  "high": 1030332,
+  "low": 715993,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 747067
+  "value_eur": 873163
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 612594,
    "model_version": "1.1",
    "value_eur": 747067
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1030332,
+   "low": 715993,
+   "model_version": "1.1",
+   "value_eur": 873163
   }
  ]
 }

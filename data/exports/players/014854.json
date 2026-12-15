@@ -59,12 +59,12 @@
  "team": "Dolomiti Energia Trento",
  "team_id": "TRN",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 454047,
-  "low": 315524,
+  "date": "2026-12-15",
+  "high": 592344,
+  "low": 411629,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 384786
+  "value_eur": 501987
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 315524,
    "model_version": "1.1",
    "value_eur": 384786
+  },
+  {
+   "date": "2026-12-15",
+   "high": 592344,
+   "low": 411629,
+   "model_version": "1.1",
+   "value_eur": 501987
   }
  ]
 }

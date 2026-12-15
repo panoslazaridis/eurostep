@@ -59,12 +59,12 @@
  "team": "Veolia Towers Hamburg",
  "team_id": "HAM",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 367048,
-  "low": 255067,
+  "date": "2026-12-15",
+  "high": 355395,
+  "low": 246970,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 311058
+  "value_eur": 301183
  },
  "valuation_history": [
   {
@@ -80,6 +80,13 @@
    "low": 255067,
    "model_version": "1.1",
    "value_eur": 311058
+  },
+  {
+   "date": "2026-12-15",
+   "high": 355395,
+   "low": 246970,
+   "model_version": "1.1",
+   "value_eur": 301183
   }
  ]
 }

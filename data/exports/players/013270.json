@@ -103,12 +103,12 @@
  "team": "Bahcesehir College Istanbul",
  "team_id": "BAH",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 740052,
-  "low": 514273,
+  "date": "2026-12-15",
+  "high": 730710,
+  "low": 507781,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 627163
+  "value_eur": 619246
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 514273,
    "model_version": "1.1",
    "value_eur": 627163
+  },
+  {
+   "date": "2026-12-15",
+   "high": 730710,
+   "low": 507781,
+   "model_version": "1.1",
+   "value_eur": 619246
   }
  ]
 }

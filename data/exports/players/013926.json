@@ -103,12 +103,12 @@
  "team": "Buducnost VOLI Podgorica",
  "team_id": "BUD",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 667197,
-  "low": 463646,
+  "date": "2026-12-15",
+  "high": 714184,
+  "low": 496297,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 565422
+  "value_eur": 605241
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 463646,
    "model_version": "1.1",
    "value_eur": 565422
+  },
+  {
+   "date": "2026-12-15",
+   "high": 714184,
+   "low": 496297,
+   "model_version": "1.1",
+   "value_eur": 605241
   }
  ]
 }

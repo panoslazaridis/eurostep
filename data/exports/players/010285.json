@@ -103,12 +103,12 @@
  "team": "Slask Wroclaw",
  "team_id": "WRO",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 250010,
-  "low": 173735,
+  "date": "2026-12-15",
+  "high": 238971,
+  "low": 166064,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 211873
+  "value_eur": 202518
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 173735,
    "model_version": "1.1",
    "value_eur": 211873
+  },
+  {
+   "date": "2026-12-15",
+   "high": 238971,
+   "low": 166064,
+   "model_version": "1.1",
+   "value_eur": 202518
   }
  ]
 }

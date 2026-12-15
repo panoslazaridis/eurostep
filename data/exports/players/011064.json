@@ -279,12 +279,12 @@
  "team": "Roma Basketball",
  "team_id": "BCR",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1143698,
-  "low": 794773,
+  "date": "2026-12-15",
+  "high": 1222784,
+  "low": 849731,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 969236
+  "value_eur": 1036258
  },
  "valuation_history": [
   {
@@ -300,6 +300,13 @@
    "low": 794773,
    "model_version": "1.1",
    "value_eur": 969236
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1222784,
+   "low": 849731,
+   "model_version": "1.1",
+   "value_eur": 1036258
   }
  ]
 }

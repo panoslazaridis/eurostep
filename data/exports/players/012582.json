@@ -103,12 +103,12 @@
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 372332,
-  "low": 258739,
+  "date": "2026-12-15",
+  "high": 354569,
+  "low": 246396,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 315536
+  "value_eur": 300483
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 258739,
    "model_version": "1.1",
    "value_eur": 315536
+  },
+  {
+   "date": "2026-12-15",
+   "high": 354569,
+   "low": 246396,
+   "model_version": "1.1",
+   "value_eur": 300483
   }
  ]
 }

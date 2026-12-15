@@ -146,12 +146,12 @@
  "team": "Turk Telekom Ankara",
  "team_id": "TTK",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 274458,
-  "low": 190725,
+  "date": "2026-12-15",
+  "high": 247939,
+  "low": 172296,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 232592
+  "value_eur": 210118
  },
  "valuation_history": [
   {
@@ -167,6 +167,13 @@
    "low": 190725,
    "model_version": "1.1",
    "value_eur": 232592
+  },
+  {
+   "date": "2026-12-15",
+   "high": 247939,
+   "low": 172296,
+   "model_version": "1.1",
+   "value_eur": 210118
   }
  ]
 }

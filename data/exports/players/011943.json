@@ -146,12 +146,12 @@
  "team": "Riga Zelli",
  "team_id": "RIG",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 497698,
-  "low": 345857,
+  "date": "2026-12-15",
+  "high": 483480,
+  "low": 335977,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 421778
+  "value_eur": 409729
  },
  "valuation_history": [
   {
@@ -160,6 +160,13 @@
    "low": 345857,
    "model_version": "1.1",
    "value_eur": 421778
+  },
+  {
+   "date": "2026-12-15",
+   "high": 483480,
+   "low": 335977,
+   "model_version": "1.1",
+   "value_eur": 409729
   }
  ]
 }

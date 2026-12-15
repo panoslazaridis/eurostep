@@ -59,12 +59,12 @@
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 391306,
-  "low": 271925,
+  "date": "2026-12-15",
+  "high": 353811,
+  "low": 245868,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 331616
+  "value_eur": 299840
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 271925,
    "model_version": "1.1",
    "value_eur": 331616
+  },
+  {
+   "date": "2026-12-15",
+   "high": 353811,
+   "low": 245868,
+   "model_version": "1.1",
+   "value_eur": 299840
   }
  ]
 }

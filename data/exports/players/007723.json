@@ -59,12 +59,12 @@
  "team": "La Laguna Tenerife",
  "team_id": "TNF",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 241058,
-  "low": 167515,
+  "date": "2026-12-15",
+  "high": 224827,
+  "low": 156236,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 204287
+  "value_eur": 190532
  },
  "valuation_history": [
   {
@@ -73,6 +73,13 @@
    "low": 167515,
    "model_version": "1.1",
    "value_eur": 204287
+  },
+  {
+   "date": "2026-12-15",
+   "high": 224827,
+   "low": 156236,
+   "model_version": "1.1",
+   "value_eur": 190532
   }
  ]
 }

@@ -56,12 +56,12 @@
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 548020,
-  "low": 380827,
+  "date": "2026-12-15",
+  "high": 523010,
+  "low": 363447,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 464424
+  "value_eur": 443229
  },
  "valuation_history": [
   {
@@ -70,6 +70,13 @@
    "low": 380827,
    "model_version": "1.1",
    "value_eur": 464424
+  },
+  {
+   "date": "2026-12-15",
+   "high": 523010,
+   "low": 363447,
+   "model_version": "1.1",
+   "value_eur": 443229
   }
  ]
 }

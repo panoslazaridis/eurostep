@@ -144,12 +144,12 @@
  "team": "Recoletas Salud San Pablo Burgos",
  "team_id": "BGS",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 565194,
-  "low": 392761,
+  "date": "2026-12-15",
+  "high": 471590,
+  "low": 327715,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 478978
+  "value_eur": 399653
  },
  "valuation_history": [
   {
@@ -158,6 +158,13 @@
    "low": 392761,
    "model_version": "1.1",
    "value_eur": 478978
+  },
+  {
+   "date": "2026-12-15",
+   "high": 471590,
+   "low": 327715,
+   "model_version": "1.1",
+   "value_eur": 399653
   }
  ]
 }

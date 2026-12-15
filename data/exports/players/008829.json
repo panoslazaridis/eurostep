@@ -411,12 +411,12 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-12-07",
-  "high": 1209839,
-  "low": 840736,
+  "date": "2026-12-15",
+  "high": 1206131,
+  "low": 838158,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1025288
+  "value_eur": 1022145
  },
  "valuation_history": [
   {
@@ -432,6 +432,13 @@
    "low": 840736,
    "model_version": "1.1",
    "value_eur": 1025288
+  },
+  {
+   "date": "2026-12-15",
+   "high": 1206131,
+   "low": 838158,
+   "model_version": "1.1",
+   "value_eur": 1022145
   }
  ]
 }

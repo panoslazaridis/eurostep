@@ -1875,78 +1875,78 @@
   },
   {
    "away": "Roma Basketball",
-   "away_score": null,
+   "away_score": 79,
    "away_team_id": "BCR",
    "gamecode": 160,
    "home": "Balkan Botevgrad",
-   "home_score": null,
+   "home_score": 57,
    "home_team_id": "BLK",
-   "played": false,
+   "played": true,
    "round": 10,
    "season_id": "U2026",
    "utc_date": "2026-12-15T17:00:00Z"
   },
   {
    "away": "Aris Thessaloniki",
-   "away_score": null,
+   "away_score": 104,
    "away_team_id": "ARI",
    "gamecode": 148,
    "home": "Baglietto Derthona Tortona",
-   "home_score": null,
+   "home_score": 86,
    "home_team_id": "TRT",
-   "played": false,
+   "played": true,
    "round": 10,
    "season_id": "U2026",
    "utc_date": "2026-12-15T18:30:00Z"
   },
   {
    "away": "London Lions",
-   "away_score": null,
+   "away_score": 89,
    "away_team_id": "LLI",
    "gamecode": 152,
    "home": "Skyliners Frankfurt",
-   "home_score": null,
+   "home_score": 88,
    "home_team_id": "FRA",
-   "played": false,
+   "played": true,
    "round": 10,
    "season_id": "U2026",
    "utc_date": "2026-12-15T18:30:00Z"
   },
   {
    "away": "Le Mans Sarthe Basket",
-   "away_score": null,
+   "away_score": 97,
    "away_team_id": "LEM",
    "gamecode": 147,
    "home": "Rostock Seawolves",
-   "home_score": null,
+   "home_score": 99,
    "home_team_id": "RTK",
-   "played": false,
+   "played": true,
    "round": 10,
    "season_id": "U2026",
    "utc_date": "2026-12-15T19:00:00Z"
   },
   {
    "away": "Slask Wroclaw",
-   "away_score": null,
+   "away_score": 75,
    "away_team_id": "WRO",
    "gamecode": 153,
    "home": "Napoli Basketball",
-   "home_score": null,
+   "home_score": 77,
    "home_team_id": "NAP",
-   "played": false,
+   "played": true,
    "round": 10,
    "season_id": "U2026",
    "utc_date": "2026-12-15T19:00:00Z"
   },
   {
    "away": "Bahcesehir College Istanbul",
-   "away_score": null,
+   "away_score": 77,
    "away_team_id": "BAH",
    "gamecode": 159,
    "home": "Kids&Us Manresa",
-   "home_score": null,
+   "home_score": 65,
    "home_team_id": "MAN",
-   "played": false,
+   "played": true,
    "round": 10,
    "season_id": "U2026",
    "utc_date": "2026-12-15T19:30:00Z"
@@ -3259,37 +3259,15 @@
    "wins": 9
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "A",
    "losses": 2,
-   "points_against": 725,
-   "points_for": 803,
+   "points_against": 811,
+   "points_for": 907,
    "position": 2,
    "team": "Aris Thessaloniki",
    "team_id": "ARI",
-   "wins": 7
-  },
-  {
-   "games": 9,
-   "group": "A",
-   "losses": 5,
-   "points_against": 738,
-   "points_for": 732,
-   "position": 3,
-   "team": "Le Mans Sarthe Basket",
-   "team_id": "LEM",
-   "wins": 4
-  },
-  {
-   "games": 9,
-   "group": "A",
-   "losses": 5,
-   "points_against": 752,
-   "points_for": 745,
-   "position": 4,
-   "team": "Baglietto Derthona Tortona",
-   "team_id": "TRT",
-   "wins": 4
+   "wins": 8
   },
   {
    "games": 9,
@@ -3297,9 +3275,42 @@
    "losses": 5,
    "points_against": 782,
    "points_for": 727,
-   "position": 5,
+   "position": 3,
    "team": "Riga Zelli",
    "team_id": "RIG",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 6,
+   "points_against": 837,
+   "points_for": 829,
+   "position": 4,
+   "team": "Le Mans Sarthe Basket",
+   "team_id": "LEM",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 6,
+   "points_against": 856,
+   "points_for": 831,
+   "position": 5,
+   "team": "Baglietto Derthona Tortona",
+   "team_id": "TRT",
+   "wins": 4
+  },
+  {
+   "games": 10,
+   "group": "A",
+   "losses": 6,
+   "points_against": 874,
+   "points_for": 821,
+   "position": 6,
+   "team": "Rostock Seawolves",
+   "team_id": "RTK",
    "wins": 4
   },
   {
@@ -3308,20 +3319,9 @@
    "losses": 6,
    "points_against": 694,
    "points_for": 651,
-   "position": 6,
+   "position": 7,
    "team": "Cedevita Olimpija Ljubljana",
    "team_id": "LJU",
-   "wins": 3
-  },
-  {
-   "games": 9,
-   "group": "A",
-   "losses": 6,
-   "points_against": 777,
-   "points_for": 722,
-   "position": 7,
-   "team": "Rostock Seawolves",
-   "team_id": "RTK",
    "wins": 3
   },
   {
@@ -3347,12 +3347,23 @@
    "wins": 8
   },
   {
+   "games": 10,
+   "group": "B",
+   "losses": 4,
+   "points_against": 750,
+   "points_for": 786,
+   "position": 2,
+   "team": "London Lions",
+   "team_id": "LLI",
+   "wins": 6
+  },
+  {
    "games": 9,
    "group": "B",
    "losses": 4,
    "points_against": 735,
    "points_for": 811,
-   "position": 2,
+   "position": 3,
    "team": "Umana Reyer Venice",
    "team_id": "VNC",
    "wins": 5
@@ -3363,28 +3374,17 @@
    "losses": 4,
    "points_against": 747,
    "points_for": 785,
-   "position": 3,
+   "position": 4,
    "team": "Maxima Roma",
    "team_id": "MRO",
    "wins": 5
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "B",
-   "losses": 4,
-   "points_against": 662,
-   "points_for": 697,
-   "position": 4,
-   "team": "London Lions",
-   "team_id": "LLI",
-   "wins": 5
-  },
-  {
-   "games": 9,
-   "group": "B",
-   "losses": 5,
-   "points_against": 855,
-   "points_for": 795,
+   "losses": 6,
+   "points_against": 944,
+   "points_for": 883,
    "position": 5,
    "team": "Skyliners Frankfurt",
    "team_id": "FRA",
@@ -3424,15 +3424,15 @@
    "wins": 3
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "C",
    "losses": 1,
-   "points_against": 756,
-   "points_for": 834,
+   "points_against": 831,
+   "points_for": 911,
    "position": 1,
    "team": "Napoli Basketball",
    "team_id": "NAP",
-   "wins": 8
+   "wins": 9
   },
   {
    "games": 9,
@@ -3501,26 +3501,26 @@
    "wins": 2
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "C",
-   "losses": 8,
-   "points_against": 812,
-   "points_for": 723,
+   "losses": 9,
+   "points_against": 889,
+   "points_for": 798,
    "position": 8,
    "team": "Slask Wroclaw",
    "team_id": "WRO",
    "wins": 1
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "D",
    "losses": 1,
-   "points_against": 675,
-   "points_for": 847,
+   "points_against": 740,
+   "points_for": 924,
    "position": 1,
    "team": "Bahcesehir College Istanbul",
    "team_id": "BAH",
-   "wins": 8
+   "wins": 9
   },
   {
    "games": 9,
@@ -3534,11 +3534,11 @@
    "wins": 7
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "D",
-   "losses": 4,
-   "points_against": 762,
-   "points_for": 770,
+   "losses": 5,
+   "points_against": 839,
+   "points_for": 835,
    "position": 3,
    "team": "Kids&Us Manresa",
    "team_id": "MAN",
@@ -3567,38 +3567,38 @@
    "wins": 4
   },
   {
+   "games": 10,
+   "group": "D",
+   "losses": 6,
+   "points_against": 875,
+   "points_for": 836,
+   "position": 6,
+   "team": "Roma Basketball",
+   "team_id": "BCR",
+   "wins": 4
+  },
+  {
    "games": 9,
    "group": "D",
    "losses": 6,
    "points_against": 749,
    "points_for": 721,
-   "position": 6,
+   "position": 7,
    "team": "BOSNA BH Telecom Sarajevo",
    "team_id": "BOS",
    "wins": 3
   },
   {
-   "games": 9,
+   "games": 10,
    "group": "D",
-   "losses": 6,
-   "points_against": 818,
-   "points_for": 757,
-   "position": 7,
-   "team": "Roma Basketball",
-   "team_id": "BCR",
-   "wins": 3
-  },
-  {
-   "games": 9,
-   "group": "D",
-   "losses": 7,
-   "points_against": 741,
-   "points_for": 624,
+   "losses": 8,
+   "points_against": 820,
+   "points_for": 681,
    "position": 8,
    "team": "Balkan Botevgrad",
    "team_id": "BLK",
    "wins": 2
   }
  ],
- "standings_round": 9
+ "standings_round": 10
 }

@@ -1,0 +1,43 @@
+---
+/** Official club crest when exported; InitialsTile fallback otherwise. */
+import InitialsTile from "./InitialsTile.astro";
+import { getTeamNameIndex } from "../lib/data";
+
+interface Props {
+  name: string;
+  id: string;
+  size?: number;
+  logoUrl?: string | null;
+}
+const { name, id, size = 40, logoUrl = null } = Astro.props;
+const fromIndex = id ? getTeamNameIndex().get(id)?.logo_url : null;
+const src = logoUrl || fromIndex || null;
+---
+
+{
+  src ? (
+    <img
+      class="crest"
+      src={src}
+      alt=""
+      width={size}
+      height={size}
+      loading="lazy"
+      decoding="async"
+      style={`--crest-size:${size}px;`}
+    />
+  ) : (
+    <InitialsTile name={name} id={id || name} size={size} />
+  )
+}
+
+<style>
+  .crest {
+    flex: none;
+    width: var(--crest-size);
+    height: var(--crest-size);
+    object-fit: contain;
+    border-radius: calc(var(--crest-size) / 8);
+    background: rgba(255, 255, 255, 0.06);
+  }
+</style>

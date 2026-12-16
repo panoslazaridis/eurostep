@@ -234,29 +234,29 @@
   {
    "competition": "E",
    "fg2_pct": 58.3,
-   "fg3_pct": 43.2,
-   "ft_pct": 64.5,
-   "games": 17,
-   "games_started": 10,
+   "fg3_pct": 44.4,
+   "ft_pct": 69.2,
+   "games": 14,
+   "games_started": 7,
    "label": "2026-27",
-   "minutes": 300.8,
+   "minutes": 239.3,
    "per36": {
-    "ast": 1.6,
-    "blk": 0.8,
-    "pir": 18.8,
-    "pts": 19.9,
-    "reb": 5.4,
-    "stl": 0.8,
-    "tov": 2.2
+    "ast": 1.5,
+    "blk": 1.1,
+    "pir": 19.7,
+    "pts": 20.8,
+    "reb": 5.1,
+    "stl": 1.1,
+    "tov": 2.4
    },
    "per_game": {
-    "ast": 0.8,
-    "blk": 0.4,
-    "minutes": 17.7,
-    "pir": 9.2,
-    "pts": 9.8,
-    "reb": 2.6,
-    "stl": 0.4,
+    "ast": 0.7,
+    "blk": 0.5,
+    "minutes": 17.1,
+    "pir": 9.4,
+    "pts": 9.9,
+    "reb": 2.4,
+    "stl": 0.5,
     "tov": 1.1
    },
    "provenance": "official",
@@ -266,25 +266,66 @@
    "team": "Maccabi Rapyd Tel Aviv",
    "team_id": "TEL",
    "totals": {
-    "ast": 13.0,
+    "ast": 10.0,
     "blk": 7.0,
-    "pir": 157.0,
-    "pts": 166.0,
-    "reb": 45.0,
+    "pir": 131.0,
+    "pts": 138.0,
+    "reb": 34.0,
     "stl": 7.0,
-    "tov": 18.0
+    "tov": 16.0
    }
   }
  ],
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1868546,
-  "low": 1298481,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 12.695,
+   "blended_production": 9.829,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1799116,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 239.3,
+     "minutes_share": 0.427,
+     "pir_per36": 19.7,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 870.5,
+     "minutes_share": 0.573,
+     "pir_per36": 22.17,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 770.9,
+     "minutes_share": 0.584,
+     "pir_per36": 18.4,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1250233,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1583514
+  "value_eur": 1524675
  },
  "valuation_history": [
   {
@@ -300,13 +341,6 @@
    "low": 1250233,
    "model_version": "1.1",
    "value_eur": 1524675
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1868546,
-   "low": 1298481,
-   "model_version": "1.1",
-   "value_eur": 1583514
   }
  ]
 }

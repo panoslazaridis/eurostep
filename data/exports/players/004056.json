@@ -364,28 +364,28 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 40.0,
-   "fg3_pct": 38.5,
+   "fg2_pct": 0.0,
+   "fg3_pct": 30.0,
    "ft_pct": 100.0,
-   "games": 5,
+   "games": 4,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 53.9,
+   "minutes": 39.2,
    "per36": {
-    "ast": 2.7,
-    "blk": 0.7,
-    "pir": 8.7,
-    "pts": 13.3,
-    "reb": 2.7,
+    "ast": 2.8,
+    "blk": 0.0,
+    "pir": 1.8,
+    "pts": 9.2,
+    "reb": 2.8,
     "stl": 0.0,
     "tov": 0.0
    },
    "per_game": {
     "ast": 0.8,
-    "blk": 0.2,
-    "minutes": 10.8,
-    "pir": 2.6,
-    "pts": 4.0,
+    "blk": 0.0,
+    "minutes": 9.8,
+    "pir": 0.5,
+    "pts": 2.5,
     "reb": 0.8,
     "stl": 0.0,
     "tov": 0.0
@@ -397,11 +397,11 @@
    "team": "Bahcesehir College Istanbul",
    "team_id": "BAH",
    "totals": {
-    "ast": 4.0,
-    "blk": 1.0,
-    "pir": 13.0,
-    "pts": 20.0,
-    "reb": 4.0,
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 10.0,
+    "reb": 3.0,
     "stl": 0.0,
     "tov": 0.0
    }
@@ -410,12 +410,53 @@
  "team": "Bahcesehir College Istanbul",
  "team_id": "BAH",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 230104,
-  "low": 159903,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 3.05,
+   "blended_production": 2.73,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2025",
+    "U2024"
+   ]
+  },
+  "high": 231560,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 39.2,
+     "minutes_share": 0.245,
+     "pir_per36": 1.84,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 154.1,
+     "minutes_share": 0.275,
+     "pir_per36": 7.01,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 225.3,
+     "minutes_share": 0.296,
+     "pir_per36": 11.51,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 160915,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 195004
+  "value_eur": 196238
  },
  "valuation_history": [
   {
@@ -431,13 +472,6 @@
    "low": 160915,
    "model_version": "1.1",
    "value_eur": 196238
-  },
-  {
-   "date": "2026-12-15",
-   "high": 230104,
-   "low": 159903,
-   "model_version": "1.1",
-   "value_eur": 195004
   }
  ]
 }

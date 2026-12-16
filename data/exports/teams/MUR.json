@@ -1,9 +1,141 @@
 {
  "id": "MUR",
+ "logo_url": null,
  "movements": [],
  "name": "UCAM Murcia",
+ "recent_games": [
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 85,
+   "away_team_id": "TIV",
+   "game_id": "U2016_162",
+   "gamecode": 162,
+   "home": "UCAM Murcia",
+   "home_score": 77,
+   "home_team_id": "MUR",
+   "id": "U2016_162",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2016",
+   "utc_date": "2017-02-08T19:45:00Z"
+  },
+  {
+   "away": "UCAM Murcia",
+   "away_score": 69,
+   "away_team_id": "MUR",
+   "game_id": "U2016_154",
+   "gamecode": 154,
+   "home": "Montakit Fuenlabrada",
+   "home_score": 85,
+   "home_team_id": "FUE",
+   "id": "U2016_154",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2016",
+   "utc_date": "2017-01-31T19:30:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 83,
+   "away_team_id": "CAN",
+   "game_id": "U2016_146",
+   "gamecode": 146,
+   "home": "UCAM Murcia",
+   "home_score": 67,
+   "home_team_id": "MUR",
+   "id": "U2016_146",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2016",
+   "utc_date": "2017-01-25T19:45:00Z"
+  },
+  {
+   "away": "UCAM Murcia",
+   "away_score": 85,
+   "away_team_id": "MUR",
+   "game_id": "U2016_138",
+   "gamecode": 138,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 94,
+   "home_team_id": "CAN",
+   "id": "U2016_138",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2016",
+   "utc_date": "2017-01-17T20:00:00Z"
+  },
+  {
+   "away": "UCAM Murcia",
+   "away_score": 60,
+   "away_team_id": "MUR",
+   "game_id": "U2016_130",
+   "gamecode": 130,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 70,
+   "home_team_id": "TIV",
+   "id": "U2016_130",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2016",
+   "utc_date": "2017-01-11T17:00:00Z"
+  },
+  {
+   "away": "Montakit Fuenlabrada",
+   "away_score": 75,
+   "away_team_id": "FUE",
+   "game_id": "U2016_122",
+   "gamecode": 122,
+   "home": "UCAM Murcia",
+   "home_score": 87,
+   "home_team_id": "MUR",
+   "id": "U2016_122",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2016",
+   "utc_date": "2017-01-04T19:45:00Z"
+  },
+  {
+   "away": "UCAM Murcia",
+   "away_score": 86,
+   "away_team_id": "MUR",
+   "game_id": "U2016_105",
+   "gamecode": 105,
+   "home": "Unicaja Malaga",
+   "home_score": 89,
+   "home_team_id": "MAL",
+   "id": "U2016_105",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2016",
+   "utc_date": "2016-12-07T19:45:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 90,
+   "away_team_id": "DYR",
+   "game_id": "U2016_91",
+   "gamecode": 91,
+   "home": "UCAM Murcia",
+   "home_score": 77,
+   "home_team_id": "MUR",
+   "id": "U2016_91",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2016",
+   "utc_date": "2016-11-30T17:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1988-05-05",
    "country": "Spain",
    "id": "001215",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-11-11",
    "country": "Montenegro",
    "id": "001795",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-04-28",
    "country": "Lithuania",
    "id": "001878",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-04",
    "country": "Spain",
    "id": "002388",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-02-23",
    "country": "Belgium",
    "id": "003639",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-07-16",
    "country": "Dominican Republic",
    "id": "007351",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-08-13",
    "country": "Spain",
    "id": "007401",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-05-07",
    "country": "Spain",
    "id": "CLE",
@@ -72,5 +211,6 @@
  "season_ids": [
   "U2016"
  ],
- "short_code": "UCAM Murcia"
+ "short_code": "UCAM Murcia",
+ "upcoming_games": []
 }

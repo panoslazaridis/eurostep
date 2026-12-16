@@ -6,7 +6,26 @@
  "country": "Italy",
  "height_cm": 182,
  "id": "004381",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "BASKET ZARAGOZA 2002 SAD",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SPISSU, MARCO",
+   "player_id": "004381",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  }
+ ],
  "name": "SPISSU, MARCO",
  "nba_person_id": null,
  "position": "Guard",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 41.7,
-   "fg3_pct": 46.4,
-   "ft_pct": 85.0,
-   "games": 9,
+   "fg2_pct": 40.0,
+   "fg3_pct": 52.2,
+   "ft_pct": 91.7,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 196.2,
+   "minutes": 179.9,
    "per36": {
-    "ast": 10.3,
+    "ast": 10.8,
     "blk": 0.0,
-    "pir": 20.6,
-    "pts": 12.1,
+    "pir": 21.4,
+    "pts": 11.0,
     "reb": 4.4,
-    "stl": 1.1,
-    "tov": 2.9
+    "stl": 1.2,
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 6.2,
+    "ast": 6.8,
     "blk": 0.0,
-    "minutes": 21.8,
-    "pir": 12.4,
-    "pts": 7.3,
-    "reb": 2.7,
-    "stl": 0.7,
-    "tov": 1.8
+    "minutes": 22.5,
+    "pir": 13.4,
+    "pts": 6.9,
+    "reb": 2.8,
+    "stl": 0.8,
+    "tov": 1.6
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -178,25 +197,50 @@
    "team": "Napoli Basketball",
    "team_id": "NAP",
    "totals": {
-    "ast": 56.0,
+    "ast": 54.0,
     "blk": 0.0,
-    "pir": 112.0,
-    "pts": 66.0,
-    "reb": 24.0,
+    "pir": 107.0,
+    "pts": 55.0,
+    "reb": 22.0,
     "stl": 6.0,
-    "tov": 16.0
+    "tov": 13.0
    }
   }
  ],
  "team": "Napoli Basketball",
  "team_id": "NAP",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 782697,
-  "low": 543908,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 5.977,
+   "blended_production": 5.977,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 811278,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 179.9,
+     "minutes_share": 0.562,
+     "pir_per36": 21.41,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 563769,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 663303
+  "value_eur": 687524
  },
  "valuation_history": [
   {
@@ -205,13 +249,6 @@
    "low": 563769,
    "model_version": "1.1",
    "value_eur": 687524
-  },
-  {
-   "date": "2026-12-15",
-   "high": 782697,
-   "low": 543908,
-   "model_version": "1.1",
-   "value_eur": 663303
   }
  ]
 }

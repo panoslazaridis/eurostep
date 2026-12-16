@@ -6,7 +6,26 @@
  "country": "Germany",
  "height_cm": 204,
  "id": "015234",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-25",
+   "fee_eur": null,
+   "from": "KIRCHHEIM KNIGHTS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FAILENSCHMID, NIL",
+   "player_id": "015234",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "ratiopharm ulm",
+   "to_team_id": "ULM",
+   "type": "arrival"
+  }
+ ],
  "name": "FAILENSCHMID, NIL",
  "nba_person_id": null,
  "position": "Forward",

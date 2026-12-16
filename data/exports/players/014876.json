@@ -13,28 +13,28 @@
  "seasons": [
   {
    "competition": "U",
-   "fg3_pct": 50.0,
-   "games": 2,
+   "fg3_pct": 0.0,
+   "games": 1,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 9.1,
+   "minutes": 8.3,
    "per36": {
-    "ast": 3.9,
+    "ast": 4.3,
     "blk": 0.0,
-    "pir": 7.9,
-    "pts": 11.8,
+    "pir": -4.3,
+    "pts": 0.0,
     "reb": 0.0,
-    "stl": 7.9,
+    "stl": 8.7,
     "tov": 0.0
    },
    "per_game": {
-    "ast": 0.5,
+    "ast": 1.0,
     "blk": 0.0,
-    "minutes": 4.6,
-    "pir": 1.0,
-    "pts": 1.5,
+    "minutes": 8.3,
+    "pir": -1.0,
+    "pts": 0.0,
     "reb": 0.0,
-    "stl": 1.0,
+    "stl": 2.0,
     "tov": 0.0
    },
    "provenance": "official",
@@ -46,8 +46,8 @@
    "totals": {
     "ast": 1.0,
     "blk": 0.0,
-    "pir": 2.0,
-    "pts": 3.0,
+    "pir": -1.0,
+    "pts": 0.0,
     "reb": 0.0,
     "stl": 2.0,
     "tov": 0.0
@@ -57,12 +57,37 @@
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 227257,
-  "low": 157924,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.825,
+   "best_euro_signal": 3.285,
+   "blended_production": 3.285,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 236507,
+  "inputs": {
+   "age": 18,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 8.3,
+     "minutes_share": 0.208,
+     "pir_per36": -4.34,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 164352,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 192591
+  "value_eur": 200430
  },
  "valuation_history": [
   {
@@ -71,13 +96,6 @@
    "low": 164352,
    "model_version": "1.1",
    "value_eur": 200430
-  },
-  {
-   "date": "2026-12-15",
-   "high": 227257,
-   "low": 157924,
-   "model_version": "1.1",
-   "value_eur": 192591
   }
  ]
 }

@@ -1,9 +1,141 @@
 {
  "id": "PAI",
+ "logo_url": null,
  "movements": [],
  "name": "Boulogne Metropolitans 92",
+ "recent_games": [
+  {
+   "away": "Boulogne Metropolitans 92",
+   "away_score": 85,
+   "away_team_id": "PAI",
+   "game_id": "U2021_190",
+   "gamecode": 190,
+   "home": "Valencia Basket",
+   "home_score": 98,
+   "home_team_id": "PAM",
+   "id": "U2021_190",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 20,
+   "season_id": "U2021",
+   "utc_date": "2022-04-27T18:30:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 66,
+   "away_team_id": "VNC",
+   "game_id": "U2021_183",
+   "gamecode": 183,
+   "home": "Boulogne Metropolitans 92",
+   "home_score": 87,
+   "home_team_id": "PAI",
+   "id": "U2021_183",
+   "phase": "Eighthfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2021",
+   "utc_date": "2022-04-20T18:00:00Z"
+  },
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 69,
+   "away_team_id": "LKB",
+   "game_id": "U2021_175",
+   "gamecode": 175,
+   "home": "Boulogne Metropolitans 92",
+   "home_score": 76,
+   "home_team_id": "PAI",
+   "id": "U2021_175",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2021",
+   "utc_date": "2022-04-06T18:30:00Z"
+  },
+  {
+   "away": "Boulogne Metropolitans 92",
+   "away_score": 83,
+   "away_team_id": "PAI",
+   "game_id": "U2021_162",
+   "gamecode": 162,
+   "home": "MoraBanc Andorra",
+   "home_score": 74,
+   "home_team_id": "ANR",
+   "id": "U2021_162",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2021",
+   "utc_date": "2022-03-29T18:00:00Z"
+  },
+  {
+   "away": "Joventut Badalona",
+   "away_score": 78,
+   "away_team_id": "JOV",
+   "game_id": "U2021_154",
+   "gamecode": 154,
+   "home": "Boulogne Metropolitans 92",
+   "home_score": 86,
+   "home_team_id": "PAI",
+   "id": "U2021_154",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2021",
+   "utc_date": "2022-03-23T19:30:00Z"
+  },
+  {
+   "away": "Boulogne Metropolitans 92",
+   "away_score": 72,
+   "away_team_id": "PAI",
+   "game_id": "U2021_143",
+   "gamecode": 143,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 87,
+   "home_team_id": "PAR",
+   "id": "U2021_143",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2021",
+   "utc_date": "2022-03-16T19:30:00Z"
+  },
+  {
+   "away": "Veolia Towers Hamburg",
+   "away_score": 62,
+   "away_team_id": "HAM",
+   "game_id": "U2021_133",
+   "gamecode": 133,
+   "home": "Boulogne Metropolitans 92",
+   "home_score": 85,
+   "home_team_id": "PAI",
+   "id": "U2021_133",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2021",
+   "utc_date": "2022-03-09T19:30:00Z"
+  },
+  {
+   "away": "Boulogne Metropolitans 92",
+   "away_score": 86,
+   "away_team_id": "PAI",
+   "game_id": "U2021_124",
+   "gamecode": 124,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 80,
+   "home_team_id": "TRN",
+   "id": "U2021_124",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2021",
+   "utc_date": "2022-02-08T19:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-11-19",
    "country": "France",
    "id": "001042",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1979-04-01",
    "country": "United States of America",
    "id": "002898",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-07-22",
    "country": "Bosnia and Herzegovina",
    "id": "003538",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-04-26",
    "country": "France",
    "id": "003650",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-08-01",
    "country": "France",
    "id": "004727",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-03-29",
    "country": "United States of America",
    "id": "005262",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-01-20",
    "country": "France",
    "id": "005622",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-11-17",
    "country": "France",
    "id": "006565",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-12-14",
    "country": "United States of America",
    "id": "006668",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-01-17",
    "country": "United States of America",
    "id": "007916",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-23",
    "country": "United States of America",
    "id": "007930",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-10-19",
    "country": "United States of America",
    "id": "007932",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-03-05",
    "country": "United States of America",
    "id": "007970",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-10-18",
    "country": "France",
    "id": "010478",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-03-14",
    "country": "France",
    "id": "010547",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-02-11",
    "country": "Zimbabwe",
    "id": "010548",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-06-16",
    "country": "Egypt",
    "id": "010614",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-08-17",
    "country": "United States of America",
    "id": "010675",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-01-30",
    "country": "United States of America",
    "id": "011071",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-06-12",
    "country": "France",
    "id": "011072",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1981-01-19",
    "country": "France",
    "id": "AZK",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-04-16",
    "country": "France",
    "id": "AZM",
@@ -186,5 +339,6 @@
   "U2020",
   "U2021"
  ],
- "short_code": "Boulogne Metropolitans 92"
+ "short_code": "Boulogne Metropolitans 92",
+ "upcoming_games": []
 }

@@ -6,7 +6,26 @@
  "country": "Senegal",
  "height_cm": 214,
  "id": "008108",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "BASKET RIMINI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CAMARA, GORA",
+   "player_id": "008108",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  }
+ ],
  "name": "CAMARA, GORA",
  "nba_person_id": null,
  "position": "Center",
@@ -54,30 +73,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 57.1,
-   "ft_pct": 58.3,
-   "games": 8,
+   "fg2_pct": 54.5,
+   "ft_pct": 56.5,
+   "games": 7,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 94.3,
+   "minutes": 79.8,
    "per36": {
-    "ast": 0.8,
-    "blk": 1.5,
-    "pir": 23.3,
-    "pts": 17.6,
-    "reb": 12.2,
-    "stl": 0.8,
-    "tov": 3.1
+    "ast": 0.9,
+    "blk": 1.8,
+    "pir": 20.8,
+    "pts": 16.7,
+    "reb": 12.6,
+    "stl": 0.9,
+    "tov": 3.6
    },
    "per_game": {
-    "ast": 0.2,
-    "blk": 0.5,
-    "minutes": 11.8,
-    "pir": 7.6,
-    "pts": 5.8,
+    "ast": 0.3,
+    "blk": 0.6,
+    "minutes": 11.4,
+    "pir": 6.6,
+    "pts": 5.3,
     "reb": 4.0,
-    "stl": 0.2,
-    "tov": 1.0
+    "stl": 0.3,
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -88,9 +107,9 @@
    "totals": {
     "ast": 2.0,
     "blk": 4.0,
-    "pir": 61.0,
-    "pts": 46.0,
-    "reb": 32.0,
+    "pir": 46.0,
+    "pts": 37.0,
+    "reb": 28.0,
     "stl": 2.0,
     "tov": 8.0
    }
@@ -99,12 +118,37 @@
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 655341,
-  "low": 455406,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 4.805,
+   "blended_production": 4.805,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 679682,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 79.8,
+     "minutes_share": 0.285,
+     "pir_per36": 20.76,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 472321,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 555374
+  "value_eur": 576002
  },
  "valuation_history": [
   {
@@ -113,13 +157,6 @@
    "low": 472321,
    "model_version": "1.1",
    "value_eur": 576002
-  },
-  {
-   "date": "2026-12-15",
-   "high": 655341,
-   "low": 455406,
-   "model_version": "1.1",
-   "value_eur": 555374
   }
  ]
 }

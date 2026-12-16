@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 190,
  "id": "015124",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "GLINT MANISA BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MINTZ, JUDAH",
+   "player_id": "015124",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Skyliners Frankfurt",
+   "to_team_id": "FRA",
+   "type": "arrival"
+  }
+ ],
  "name": "MINTZ, JUDAH",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 58.5,
-   "fg3_pct": 45.8,
-   "ft_pct": 80.0,
-   "games": 9,
-   "games_started": 9,
+   "fg2_pct": 56.5,
+   "fg3_pct": 42.1,
+   "ft_pct": 81.6,
+   "games": 8,
+   "games_started": 8,
    "label": "2026-27",
-   "minutes": 201.6,
+   "minutes": 175.5,
    "per36": {
-    "ast": 6.3,
+    "ast": 6.4,
     "blk": 0.0,
-    "pir": 32.7,
-    "pts": 31.6,
+    "pir": 30.2,
+    "pts": 29.1,
     "reb": 2.7,
-    "stl": 1.1,
-    "tov": 5.0
+    "stl": 1.2,
+    "tov": 5.5
    },
    "per_game": {
     "ast": 3.9,
     "blk": 0.0,
-    "minutes": 22.4,
-    "pir": 20.3,
-    "pts": 19.7,
-    "reb": 1.7,
-    "stl": 0.7,
-    "tov": 3.1
+    "minutes": 21.9,
+    "pir": 18.4,
+    "pts": 17.8,
+    "reb": 1.6,
+    "stl": 0.8,
+    "tov": 3.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,25 +65,50 @@
    "team": "Skyliners Frankfurt",
    "team_id": "FRA",
    "totals": {
-    "ast": 35.0,
+    "ast": 31.0,
     "blk": 0.0,
-    "pir": 183.0,
-    "pts": 177.0,
-    "reb": 15.0,
+    "pir": 147.0,
+    "pts": 142.0,
+    "reb": 13.0,
     "stl": 6.0,
-    "tov": 28.0
+    "tov": 27.0
    }
   }
  ],
  "team": "Skyliners Frankfurt",
  "team_id": "FRA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1453128,
-  "low": 1009801,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.965,
+   "best_euro_signal": 7.288,
+   "blended_production": 7.288,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 1123421,
+  "inputs": {
+   "age": 23,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 175.5,
+     "minutes_share": 0.548,
+     "pir_per36": 30.15,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 780682,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1231465
+  "value_eur": 952052
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 780682,
    "model_version": "1.1",
    "value_eur": 952052
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1453128,
-   "low": 1009801,
-   "model_version": "1.1",
-   "value_eur": 1231465
   }
  ]
 }

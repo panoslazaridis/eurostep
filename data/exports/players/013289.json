@@ -6,7 +6,26 @@
  "country": "Brazil",
  "height_cm": 204,
  "id": "013289",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-30",
+   "fee_eur": null,
+   "from": "MACCABI TEL AVIV",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SANTOS, MARCIO",
+   "player_id": "013289",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Kosner Baskonia Vitoria-Gasteiz",
+   "to_team_id": "BAS",
+   "type": "arrival"
+  }
+ ],
  "name": "SANTOS, MARCIO",
  "nba_person_id": null,
  "position": "Center",
@@ -101,30 +120,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 63.6,
-   "fg3_pct": 33.3,
-   "ft_pct": 84.0,
-   "games": 9,
+   "fg2_pct": 65.4,
+   "fg3_pct": 25.0,
+   "ft_pct": 81.8,
+   "games": 7,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 140.9,
+   "minutes": 115.0,
    "per36": {
-    "ast": 2.0,
+    "ast": 1.6,
     "blk": 0.3,
-    "pir": 20.4,
-    "pts": 18.4,
-    "reb": 7.9,
-    "stl": 2.0,
-    "tov": 2.6
+    "pir": 21.0,
+    "pts": 18.2,
+    "reb": 8.8,
+    "stl": 1.6,
+    "tov": 2.5
    },
    "per_game": {
-    "ast": 0.9,
+    "ast": 0.7,
     "blk": 0.1,
-    "minutes": 15.7,
-    "pir": 8.9,
-    "pts": 8.0,
-    "reb": 3.4,
-    "stl": 0.9,
+    "minutes": 16.4,
+    "pir": 9.6,
+    "pts": 8.3,
+    "reb": 4.0,
+    "stl": 0.7,
     "tov": 1.1
    },
    "provenance": "official",
@@ -134,25 +153,66 @@
    "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
-    "ast": 8.0,
+    "ast": 5.0,
     "blk": 1.0,
-    "pir": 80.0,
-    "pts": 72.0,
-    "reb": 31.0,
-    "stl": 8.0,
-    "tov": 10.0
+    "pir": 67.0,
+    "pts": 58.0,
+    "reb": 28.0,
+    "stl": 5.0,
+    "tov": 8.0
    }
   }
  ],
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1054148,
-  "low": 732543,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 8.35,
+   "blended_production": 6.689,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "U2024"
+   ]
+  },
+  "high": 1135290,
+  "inputs": {
+   "age": 24,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 115.0,
+     "minutes_share": 0.411,
+     "pir_per36": 20.97,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 520.4,
+     "minutes_share": 0.352,
+     "pir_per36": 15.29,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 246.4,
+     "minutes_share": 0.362,
+     "pir_per36": 18.26,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 788931,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 893346
+  "value_eur": 962111
  },
  "valuation_history": [
   {
@@ -168,13 +228,6 @@
    "low": 788931,
    "model_version": "1.1",
    "value_eur": 962111
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1054148,
-   "low": 732543,
-   "model_version": "1.1",
-   "value_eur": 893346
   }
  ]
 }

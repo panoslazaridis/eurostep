@@ -6,7 +6,26 @@
  "country": "Greece",
  "height_cm": 195,
  "id": "010091",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "PROMITHEAS PATRA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PLOTAS, NIKOLAOS",
+   "player_id": "010091",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "arrival"
+  }
+ ],
  "name": "PLOTAS, NIKOLAOS",
  "nba_person_id": null,
  "position": "Guard",
@@ -142,12 +161,37 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 645221,
-  "low": 448374,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.045,
+   "best_euro_signal": 4.9,
+   "blended_production": 4.9,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 676058,
+  "inputs": {
+   "age": 22,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 25.1,
+     "minutes_share": 0.21,
+     "pir_per36": 1.43,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 469803,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 546798
+  "value_eur": 572931
  },
  "valuation_history": [
   {
@@ -156,13 +200,6 @@
    "low": 469803,
    "model_version": "1.1",
    "value_eur": 572931
-  },
-  {
-   "date": "2026-12-15",
-   "high": 645221,
-   "low": 448374,
-   "model_version": "1.1",
-   "value_eur": 546798
   }
  ]
 }

@@ -1,9 +1,141 @@
 {
  "id": "NOV",
+ "logo_url": null,
  "movements": [],
  "name": "Nizhny Novgorod",
+ "recent_games": [
+  {
+   "away": "Hapoel Midtown Jerusalem",
+   "away_score": 81,
+   "away_team_id": "JER",
+   "game_id": "U2016_165",
+   "gamecode": 165,
+   "home": "Nizhny Novgorod",
+   "home_score": 73,
+   "home_team_id": "NOV",
+   "id": "U2016_165",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2016",
+   "utc_date": "2017-02-08T16:30:00Z"
+  },
+  {
+   "away": "Nizhny Novgorod",
+   "away_score": 66,
+   "away_team_id": "NOV",
+   "game_id": "U2016_157",
+   "gamecode": 157,
+   "home": "Zenit St Petersburg",
+   "home_score": 90,
+   "home_team_id": "DYR",
+   "id": "U2016_157",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2016",
+   "utc_date": "2017-02-01T17:00:00Z"
+  },
+  {
+   "away": "Nizhny Novgorod",
+   "away_score": 73,
+   "away_team_id": "NOV",
+   "game_id": "U2016_150",
+   "gamecode": 150,
+   "home": "Rytas Vilnius",
+   "home_score": 99,
+   "home_team_id": "LIE",
+   "id": "U2016_150",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2016",
+   "utc_date": "2017-01-25T17:00:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 97,
+   "away_team_id": "LIE",
+   "game_id": "U2016_142",
+   "gamecode": 142,
+   "home": "Nizhny Novgorod",
+   "home_score": 63,
+   "home_team_id": "NOV",
+   "id": "U2016_142",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2016",
+   "utc_date": "2017-01-17T16:30:00Z"
+  },
+  {
+   "away": "Nizhny Novgorod",
+   "away_score": 76,
+   "away_team_id": "NOV",
+   "game_id": "U2016_133",
+   "gamecode": 133,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": 98,
+   "home_team_id": "JER",
+   "id": "U2016_133",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2016",
+   "utc_date": "2017-01-11T18:15:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 105,
+   "away_team_id": "DYR",
+   "game_id": "U2016_125",
+   "gamecode": 125,
+   "home": "Nizhny Novgorod",
+   "home_score": 113,
+   "home_team_id": "NOV",
+   "id": "U2016_125",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2016",
+   "utc_date": "2017-01-04T16:30:00Z"
+  },
+  {
+   "away": "Cedevita Zagreb",
+   "away_score": 84,
+   "away_team_id": "CED",
+   "game_id": "U2016_111",
+   "gamecode": 111,
+   "home": "Nizhny Novgorod",
+   "home_score": 82,
+   "home_team_id": "NOV",
+   "id": "U2016_111",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2016",
+   "utc_date": "2016-12-14T16:30:00Z"
+  },
+  {
+   "away": "Nizhny Novgorod",
+   "away_score": 97,
+   "away_team_id": "NOV",
+   "game_id": "U2016_98",
+   "gamecode": 98,
+   "home": "MZT Skopje Aerodrom",
+   "home_score": 82,
+   "home_team_id": "SKO",
+   "id": "U2016_98",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2016",
+   "utc_date": "2016-12-07T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1993-07-03",
    "country": "Russian Federation",
    "id": "002439",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-04-25",
    "country": "Russian Federation",
    "id": "003568",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-04-06",
    "country": "Russian Federation",
    "id": "003901",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-04-04",
    "country": "Russian Federation",
    "id": "004426",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-04-18",
    "country": "Latvia",
    "id": "005712",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-11-01",
    "country": "Russian Federation",
    "id": "005837",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-05-17",
    "country": "Russian Federation",
    "id": "006537",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-05-12",
    "country": "United States of America",
    "id": "007324",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-09-04",
    "country": "United States of America",
    "id": "007433",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-07-27",
    "country": "Russian Federation",
    "id": "LWP",
@@ -88,5 +229,6 @@
  "season_ids": [
   "U2016"
  ],
- "short_code": "Nizhny Novgorod"
+ "short_code": "Nizhny Novgorod",
+ "upcoming_games": []
 }

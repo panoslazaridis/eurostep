@@ -7,7 +7,7 @@ import time
 import requests
 
 HEADERS = {
-    "User-Agent": "EUROSTEP/0.1 (+https://github.com/panoslazaridis/eurostep; research bot; contact via repo)",
+    "User-Agent": "BasketIndex/0.1 (+https://github.com/panoslazaridis/eurostep; research bot; contact via repo)",
     "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
 }
 

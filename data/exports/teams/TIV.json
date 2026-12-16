@@ -1,9 +1,141 @@
 {
  "id": "TIV",
+ "logo_url": null,
  "movements": [],
  "name": "Lokomotiv Kuban Krasnodar",
+ "recent_games": [
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 92,
+   "away_team_id": "TIV",
+   "game_id": "U2021_112",
+   "gamecode": 112,
+   "home": "Boulogne Metropolitans 92",
+   "home_score": 95,
+   "home_team_id": "PAI",
+   "id": "U2021_112",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2021",
+   "utc_date": "2022-02-02T19:30:00Z"
+  },
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 62,
+   "away_team_id": "LKB",
+   "game_id": "U2021_104",
+   "gamecode": 104,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 90,
+   "home_team_id": "TIV",
+   "id": "U2021_104",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2021",
+   "utc_date": "2022-01-26T16:30:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 86,
+   "away_team_id": "TIV",
+   "game_id": "U2021_93",
+   "gamecode": 93,
+   "home": "MoraBanc Andorra",
+   "home_score": 76,
+   "home_team_id": "ANR",
+   "id": "U2021_93",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2021",
+   "utc_date": "2022-01-19T19:00:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 77,
+   "away_team_id": "TIV",
+   "game_id": "U2021_83",
+   "gamecode": 83,
+   "home": "Joventut Badalona",
+   "home_score": 100,
+   "home_team_id": "JOV",
+   "id": "U2021_83",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2021",
+   "utc_date": "2022-01-12T20:00:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": 94,
+   "away_team_id": "PAR",
+   "game_id": "U2021_74",
+   "gamecode": 74,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 101,
+   "home_team_id": "TIV",
+   "id": "U2021_74",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2021",
+   "utc_date": "2021-12-22T16:30:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 82,
+   "away_team_id": "TIV",
+   "game_id": "U2021_62",
+   "gamecode": 62,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 100,
+   "home_team_id": "HAM",
+   "id": "U2021_62",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2021",
+   "utc_date": "2021-12-15T18:30:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 95,
+   "away_team_id": "TRN",
+   "game_id": "U2021_55",
+   "gamecode": 55,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 97,
+   "home_team_id": "TIV",
+   "id": "U2021_55",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2021",
+   "utc_date": "2021-12-08T16:30:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 85,
+   "away_team_id": "TIV",
+   "game_id": "U2021_41",
+   "gamecode": 41,
+   "home": "Turk Telekom Ankara",
+   "home_score": 88,
+   "home_team_id": "TTK",
+   "id": "U2021_41",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2021",
+   "utc_date": "2021-11-16T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1987-01-27",
    "country": "Serbia",
    "id": "002457",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-02-24",
    "country": "Russian Federation",
    "id": "002618",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-12-07",
    "country": "Russian Federation",
    "id": "003165",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-07-12",
    "country": "United States of America",
    "id": "004230",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-04-18",
    "country": "United States of America",
    "id": "004418",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-07-04",
    "country": "Russian Federation",
    "id": "004943",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-08-23",
    "country": "Australia",
    "id": "005195",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-08-04",
    "country": "United States of America",
    "id": "005463",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-11-03",
    "country": "United States of America",
    "id": "006423",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-02-07",
    "country": "Russian Federation",
    "id": "006662",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-02-16",
    "country": "Russian Federation",
    "id": "007484",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-03-18",
    "country": "Italy",
    "id": "007705",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-03-18",
    "country": "United States of America",
    "id": "007868",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-10-13",
    "country": "United States of America",
    "id": "007909",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-12-02",
    "country": "United States of America",
    "id": "008049",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-05-15",
    "country": "Russian Federation",
    "id": "008064",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-10-03",
    "country": "Russian Federation",
    "id": "009027",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-07-09",
    "country": "Russian Federation",
    "id": "009028",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-10-23",
    "country": "United States of America",
    "id": "009038",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-07-31",
    "country": "Russian Federation",
    "id": "009049",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-09-19",
    "country": "Russian Federation",
    "id": "009280",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-01-28",
    "country": "United States of America",
    "id": "009673",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-06-10",
    "country": "Russian Federation",
    "id": "009674",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-02-17",
    "country": "United States of America",
    "id": "009865",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-10-03",
    "country": "Russian Federation",
    "id": "010559",
@@ -204,6 +360,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-08-01",
    "country": "Russian Federation",
    "id": "010577",
@@ -212,6 +369,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-30",
    "country": "United States of America",
    "id": "010622",
@@ -220,6 +378,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-09-04",
    "country": "Russian Federation",
    "id": "010686",
@@ -228,6 +387,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-07-12",
    "country": "Russian Federation",
    "id": "011279",
@@ -236,6 +396,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-23",
    "country": "United States of America",
    "id": "011294",
@@ -244,6 +405,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-08-06",
    "country": "Russian Federation",
    "id": "LCH",
@@ -261,5 +423,6 @@
   "U2020",
   "U2021"
  ],
- "short_code": "Lokomotiv Kuban Krasnodar"
+ "short_code": "Lokomotiv Kuban Krasnodar",
+ "upcoming_games": []
 }

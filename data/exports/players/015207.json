@@ -6,7 +6,44 @@
  "country": "South Africa",
  "height_cm": 200,
  "id": "015207",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "Cedevita Olimpija Ljubljana",
+   "from_team_id": "LJU",
+   "low_confidence": false,
+   "player": "OSIFO, OSAYI",
+   "player_id": "015207",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "DENVER NUGGETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OSIFO, OSAYI",
+   "player_id": "015207",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  }
+ ],
  "name": "OSIFO, OSAYI",
  "nba_person_id": null,
  "position": "Center",
@@ -58,12 +95,37 @@
  "team": "Cedevita Olimpija Ljubljana",
  "team_id": "LJU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 401034,
-  "low": 278685,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.69,
+   "blended_production": 3.69,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 452694,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 65.5,
+     "minutes_share": 0.234,
+     "pir_per36": -3.85,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 314583,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 339860
+  "value_eur": 383639
  },
  "valuation_history": [
   {
@@ -72,13 +134,6 @@
    "low": 314583,
    "model_version": "1.1",
    "value_eur": 383639
-  },
-  {
-   "date": "2026-12-15",
-   "high": 401034,
-   "low": 278685,
-   "model_version": "1.1",
-   "value_eur": 339860
   }
  ]
 }

@@ -1,9 +1,141 @@
 {
  "id": "CED",
+ "logo_url": null,
  "movements": [],
  "name": "Cedevita Zagreb",
+ "recent_games": [
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 79,
+   "away_team_id": "DYR",
+   "game_id": "U2018_168",
+   "gamecode": 168,
+   "home": "Cedevita Zagreb",
+   "home_score": 75,
+   "home_team_id": "CED",
+   "id": "U2018_168",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2018",
+   "utc_date": "2019-02-06T18:00:00Z"
+  },
+  {
+   "away": "Cedevita Zagreb",
+   "away_score": 81,
+   "away_team_id": "CED",
+   "game_id": "U2018_160",
+   "gamecode": 160,
+   "home": "MoraBanc Andorra",
+   "home_score": 87,
+   "home_team_id": "ANR",
+   "id": "U2018_160",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2018",
+   "utc_date": "2019-01-30T19:00:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 100,
+   "away_team_id": "UNK",
+   "game_id": "U2018_152",
+   "gamecode": 152,
+   "home": "Cedevita Zagreb",
+   "home_score": 83,
+   "home_team_id": "CED",
+   "id": "U2018_152",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2018",
+   "utc_date": "2019-01-23T18:30:00Z"
+  },
+  {
+   "away": "Cedevita Zagreb",
+   "away_score": 70,
+   "away_team_id": "CED",
+   "game_id": "U2018_144",
+   "gamecode": 144,
+   "home": "UNICS Kazan",
+   "home_score": 105,
+   "home_team_id": "UNK",
+   "id": "U2018_144",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2018",
+   "utc_date": "2019-01-16T16:00:00Z"
+  },
+  {
+   "away": "Cedevita Zagreb",
+   "away_score": 84,
+   "away_team_id": "CED",
+   "game_id": "U2018_136",
+   "gamecode": 136,
+   "home": "Zenit St Petersburg",
+   "home_score": 98,
+   "home_team_id": "DYR",
+   "id": "U2018_136",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2018",
+   "utc_date": "2019-01-09T17:00:00Z"
+  },
+  {
+   "away": "MoraBanc Andorra",
+   "away_score": 87,
+   "away_team_id": "ANR",
+   "game_id": "U2018_128",
+   "gamecode": 128,
+   "home": "Cedevita Zagreb",
+   "home_score": 81,
+   "home_team_id": "CED",
+   "id": "U2018_128",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2018",
+   "utc_date": "2019-01-02T18:30:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 96,
+   "away_team_id": "BUR",
+   "game_id": "U2018_112",
+   "gamecode": 112,
+   "home": "Cedevita Zagreb",
+   "home_score": 92,
+   "home_team_id": "CED",
+   "id": "U2018_112",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2018",
+   "utc_date": "2018-12-18T19:00:00Z"
+  },
+  {
+   "away": "Cedevita Zagreb",
+   "away_score": 76,
+   "away_team_id": "CED",
+   "game_id": "U2018_101",
+   "gamecode": 101,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 80,
+   "home_team_id": "TIV",
+   "id": "U2018_101",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2018",
+   "utc_date": "2018-12-12T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-09-17",
    "country": "Spain",
    "id": "001098",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-29",
    "country": "Croatia",
    "id": "001761",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-07-09",
    "country": "Croatia",
    "id": "001771",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-07-17",
    "country": "United States of America",
    "id": "002501",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-09-25",
    "country": "Croatia",
    "id": "002947",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-08-22",
    "country": "Croatia",
    "id": "003177",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-09-04",
    "country": "United States of America",
    "id": "003482",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-07-25",
    "country": "Croatia",
    "id": "004551",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-02-07",
    "country": "Croatia",
    "id": "004635",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-03-06",
    "country": "United States of America",
    "id": "005201",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-08-12",
    "country": "Croatia",
    "id": "005461",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-04-10",
    "country": "Croatia",
    "id": "006007",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-03-14",
    "country": "Croatia",
    "id": "006023",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-01-07",
    "country": "United States of America",
    "id": "006497",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-12-04",
    "country": "Croatia",
    "id": "007242",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-06-24",
    "country": "United States of America",
    "id": "007330",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-11-28",
    "country": "United States of America",
    "id": "008796",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-04-09",
    "country": "Croatia",
    "id": "008978",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-08-31",
    "country": "Croatia",
    "id": "ATS",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-12-26",
    "country": "Croatia",
    "id": "BCC",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-01-03",
    "country": "Croatia",
    "id": "CPS",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-07-09",
    "country": "Slovenia",
    "id": "JBJ",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-02-09",
    "country": "Spain",
    "id": "KSF",
@@ -194,5 +348,6 @@
   "U2017",
   "U2018"
  ],
- "short_code": "Cedevita Zagreb"
+ "short_code": "Cedevita Zagreb",
+ "upcoming_games": []
 }

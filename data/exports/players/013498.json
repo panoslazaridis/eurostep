@@ -57,31 +57,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 33.3,
-   "fg3_pct": 66.7,
+   "fg2_pct": 66.7,
+   "fg3_pct": 80.0,
    "ft_pct": 100.0,
-   "games": 5,
+   "games": 4,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 52.8,
+   "minutes": 40.2,
    "per36": {
-    "ast": 2.0,
-    "blk": 0.7,
-    "pir": 2.7,
-    "pts": 12.3,
-    "reb": 2.0,
-    "stl": 0.7,
-    "tov": 4.1
+    "ast": 2.7,
+    "blk": 0.9,
+    "pir": 6.3,
+    "pts": 16.1,
+    "reb": 0.0,
+    "stl": 0.9,
+    "tov": 5.4
    },
    "per_game": {
-    "ast": 0.6,
+    "ast": 0.8,
     "blk": 0.2,
-    "minutes": 10.6,
-    "pir": 0.8,
-    "pts": 3.6,
-    "reb": 0.6,
+    "minutes": 10.1,
+    "pir": 1.8,
+    "pts": 4.5,
+    "reb": 0.0,
     "stl": 0.2,
-    "tov": 1.2
+    "tov": 1.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -92,9 +92,9 @@
    "totals": {
     "ast": 3.0,
     "blk": 1.0,
-    "pir": 4.0,
+    "pir": 7.0,
     "pts": 18.0,
-    "reb": 3.0,
+    "reb": 0.0,
     "stl": 1.0,
     "tov": 6.0
    }
@@ -103,12 +103,45 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 196249,
-  "low": 136376,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.825,
+   "best_euro_signal": 3.16,
+   "blended_production": 3.078,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 220101,
+  "inputs": {
+   "age": 18,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 40.2,
+     "minutes_share": 0.251,
+     "pir_per36": 6.26,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 62.6,
+     "minutes_share": 0.223,
+     "pir_per36": 7.48,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 152952,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 166313
+  "value_eur": 186527
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 152952,
    "model_version": "1.1",
    "value_eur": 186527
-  },
-  {
-   "date": "2026-12-15",
-   "high": 196249,
-   "low": 136376,
-   "model_version": "1.1",
-   "value_eur": 166313
   }
  ]
 }

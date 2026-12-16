@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 55.6,
-   "fg3_pct": 40.0,
+   "fg2_pct": 52.2,
+   "fg3_pct": 40.7,
    "ft_pct": 85.7,
-   "games": 9,
-   "games_started": 6,
+   "games": 8,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 266.6,
+   "minutes": 231.9,
    "per36": {
-    "ast": 3.2,
+    "ast": 3.1,
     "blk": 0.0,
-    "pir": 14.4,
-    "pts": 11.3,
-    "reb": 3.9,
-    "stl": 1.2,
-    "tov": 1.9
+    "pir": 15.1,
+    "pts": 11.6,
+    "reb": 3.7,
+    "stl": 1.4,
+    "tov": 1.4
    },
    "per_game": {
-    "ast": 2.7,
+    "ast": 2.5,
     "blk": 0.0,
-    "minutes": 29.6,
-    "pir": 11.9,
-    "pts": 9.3,
-    "reb": 3.2,
-    "stl": 1.0,
-    "tov": 1.6
+    "minutes": 29.0,
+    "pir": 12.1,
+    "pts": 9.4,
+    "reb": 3.0,
+    "stl": 1.1,
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,25 +46,50 @@
    "team": "Balkan Botevgrad",
    "team_id": "BLK",
    "totals": {
-    "ast": 24.0,
+    "ast": 20.0,
     "blk": 0.0,
-    "pir": 107.0,
-    "pts": 84.0,
-    "reb": 29.0,
+    "pir": 97.0,
+    "pts": 75.0,
+    "reb": 24.0,
     "stl": 9.0,
-    "tov": 14.0
+    "tov": 9.0
    }
   }
  ],
  "team": "Balkan Botevgrad",
  "team_id": "BLK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 995426,
-  "low": 691737,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 6.437,
+   "blended_production": 6.437,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 944060,
+  "inputs": {
+   "age": 24,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 231.9,
+     "minutes_share": 0.725,
+     "pir_per36": 15.06,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 656041,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 843582
+  "value_eur": 800051
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 656041,
    "model_version": "1.1",
    "value_eur": 800051
-  },
-  {
-   "date": "2026-12-15",
-   "high": 995426,
-   "low": 691737,
-   "model_version": "1.1",
-   "value_eur": 843582
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "Latvia",
  "height_cm": 198,
  "id": "006609",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "DERTHONA BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "STRAUTINS, ARTURS",
+   "player_id": "006609",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Roma Basketball",
+   "to_team_id": "BCR",
+   "type": "arrival"
+  }
+ ],
  "name": "STRAUTINS, ARTURS",
  "nba_person_id": null,
  "position": "Forward",
@@ -15,28 +34,28 @@
    "competition": "U",
    "fg2_pct": 52.2,
    "fg3_pct": 33.3,
-   "ft_pct": 65.2,
-   "games": 9,
+   "ft_pct": 66.7,
+   "games": 8,
    "games_started": 8,
    "label": "2026-27",
-   "minutes": 226.8,
+   "minutes": 211.8,
    "per36": {
-    "ast": 1.1,
+    "ast": 1.0,
     "blk": 0.2,
     "pir": 10.2,
-    "pts": 12.4,
-    "reb": 5.4,
-    "stl": 0.6,
+    "pts": 12.6,
+    "reb": 4.9,
+    "stl": 0.7,
     "tov": 1.7
    },
    "per_game": {
     "ast": 0.8,
     "blk": 0.1,
-    "minutes": 25.2,
-    "pir": 7.1,
-    "pts": 8.7,
-    "reb": 3.8,
-    "stl": 0.4,
+    "minutes": 26.5,
+    "pir": 7.5,
+    "pts": 9.2,
+    "reb": 3.6,
+    "stl": 0.5,
     "tov": 1.2
    },
    "provenance": "official",
@@ -46,25 +65,50 @@
    "team": "Roma Basketball",
    "team_id": "BCR",
    "totals": {
-    "ast": 7.0,
+    "ast": 6.0,
     "blk": 1.0,
-    "pir": 64.0,
-    "pts": 78.0,
-    "reb": 34.0,
+    "pir": 60.0,
+    "pts": 74.0,
+    "reb": 29.0,
     "stl": 4.0,
-    "tov": 11.0
+    "tov": 10.0
    }
   }
  ],
  "team": "Roma Basketball",
  "team_id": "BCR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 481576,
-  "low": 334655,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.468,
+   "blended_production": 4.468,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 526284,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 211.8,
+     "minutes_share": 0.662,
+     "pir_per36": 10.2,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 365723,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 408116
+  "value_eur": 446004
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 365723,
    "model_version": "1.1",
    "value_eur": 446004
-  },
-  {
-   "date": "2026-12-15",
-   "high": 481576,
-   "low": 334655,
-   "model_version": "1.1",
-   "value_eur": 408116
   }
  ]
 }

@@ -57,12 +57,37 @@
  "team": "Partizan Mozzart Bet Belgrade",
  "team_id": "PAR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 395802,
-  "low": 275049,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.825,
+   "best_euro_signal": 4.691,
+   "blended_production": 4.691,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2025"
+   ]
+  },
+  "high": 418314,
+  "inputs": {
+   "age": 18,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 12.2,
+     "minutes_share": 0.061,
+     "pir_per36": -17.7,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 290693,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 335426
+  "value_eur": 354504
  },
  "valuation_history": [
   {
@@ -78,13 +103,6 @@
    "low": 290693,
    "model_version": "1.1",
    "value_eur": 354504
-  },
-  {
-   "date": "2026-12-15",
-   "high": 395802,
-   "low": 275049,
-   "model_version": "1.1",
-   "value_eur": 335426
   }
  ]
 }

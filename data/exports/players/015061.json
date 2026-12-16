@@ -14,30 +14,30 @@
   {
    "competition": "U",
    "fg2_pct": 66.7,
-   "fg3_pct": 51.6,
+   "fg3_pct": 53.3,
    "ft_pct": 75.0,
-   "games": 9,
-   "games_started": 7,
+   "games": 8,
+   "games_started": 6,
    "label": "2026-27",
-   "minutes": 175.7,
+   "minutes": 165.1,
    "per36": {
-    "ast": 0.6,
+    "ast": 0.7,
     "blk": 0.0,
-    "pir": 9.4,
-    "pts": 12.1,
-    "reb": 5.1,
+    "pir": 10.0,
+    "pts": 12.9,
+    "reb": 5.5,
     "stl": 0.2,
-    "tov": 1.6
+    "tov": 1.7
    },
    "per_game": {
-    "ast": 0.3,
+    "ast": 0.4,
     "blk": 0.0,
-    "minutes": 19.5,
-    "pir": 5.1,
-    "pts": 6.6,
-    "reb": 2.8,
+    "minutes": 20.6,
+    "pir": 5.8,
+    "pts": 7.4,
+    "reb": 3.1,
     "stl": 0.1,
-    "tov": 0.9
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -59,12 +59,37 @@
  "team": "Siauliai Basketball",
  "team_id": "SIA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 332348,
-  "low": 230953,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.657,
+   "blended_production": 3.657,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 382015,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 165.1,
+     "minutes_share": 0.516,
+     "pir_per36": 10.03,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 265468,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 281651
+  "value_eur": 323742
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 265468,
    "model_version": "1.1",
    "value_eur": 323742
-  },
-  {
-   "date": "2026-12-15",
-   "high": 332348,
-   "low": 230953,
-   "model_version": "1.1",
-   "value_eur": 281651
   }
  ]
 }

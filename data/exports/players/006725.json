@@ -6,7 +6,26 @@
  "country": "Cameroon",
  "height_cm": 203,
  "id": "006725",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LDLC ASVEL VILLURBANNE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EBOUA, PAUL",
+   "player_id": "006725",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  }
+ ],
  "name": "EBOUA, PAUL",
  "nba_person_id": null,
  "position": "Center",
@@ -57,29 +76,29 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 47.6,
+   "fg2_pct": 42.9,
    "fg3_pct": 0.0,
-   "ft_pct": 65.5,
-   "games": 6,
+   "ft_pct": 68.2,
+   "games": 5,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 125.9,
+   "minutes": 102.9,
    "per36": {
     "ast": 1.4,
     "blk": 0.3,
-    "pir": 18.3,
-    "pts": 11.2,
-    "reb": 12.3,
+    "pir": 16.8,
+    "pts": 9.4,
+    "reb": 11.9,
     "stl": 0.3,
     "tov": 1.4
    },
    "per_game": {
     "ast": 0.8,
     "blk": 0.2,
-    "minutes": 21.0,
-    "pir": 10.7,
-    "pts": 6.5,
-    "reb": 7.2,
+    "minutes": 20.6,
+    "pir": 9.6,
+    "pts": 5.4,
+    "reb": 6.8,
     "stl": 0.2,
     "tov": 0.8
    },
@@ -90,25 +109,58 @@
    "team": "Baglietto Derthona Tortona",
    "team_id": "TRT",
    "totals": {
-    "ast": 5.0,
+    "ast": 4.0,
     "blk": 1.0,
-    "pir": 64.0,
-    "pts": 39.0,
-    "reb": 43.0,
+    "pir": 48.0,
+    "pts": 27.0,
+    "reb": 34.0,
     "stl": 1.0,
-    "tov": 5.0
+    "tov": 4.0
    }
   }
  ],
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 999159,
-  "low": 694330,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.75,
+   "blended_production": 6.048,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026",
+    "E2025"
+   ]
+  },
+  "high": 998128,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 102.9,
+     "minutes_share": 0.515,
+     "pir_per36": 16.79,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 337.7,
+     "minutes_share": 0.469,
+     "pir_per36": 14.39,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 693615,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 846745
+  "value_eur": 845872
  },
  "valuation_history": [
   {
@@ -124,13 +176,6 @@
    "low": 693615,
    "model_version": "1.1",
    "value_eur": 845872
-  },
-  {
-   "date": "2026-12-15",
-   "high": 999159,
-   "low": 694330,
-   "model_version": "1.1",
-   "value_eur": 846745
   }
  ]
 }

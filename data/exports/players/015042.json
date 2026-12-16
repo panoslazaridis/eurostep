@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 190,
  "id": "015042",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "RASTA VECHTA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PARSONS, MALIK",
+   "player_id": "015042",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  }
+ ],
  "name": "PARSONS, MALIK",
  "nba_person_id": null,
  "position": "Guard",
@@ -59,12 +78,37 @@
  "team": "Slask Wroclaw",
  "team_id": "WRO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 866773,
-  "low": 602334,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.042,
+   "blended_production": 6.042,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 881200,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 183.6,
+     "minutes_share": 0.574,
+     "pir_per36": 20.98,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 612359,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 734554
+  "value_eur": 746780
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 612359,
    "model_version": "1.1",
    "value_eur": 746780
-  },
-  {
-   "date": "2026-12-15",
-   "high": 866773,
-   "low": 602334,
-   "model_version": "1.1",
-   "value_eur": 734554
   }
  ]
 }

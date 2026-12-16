@@ -1,9 +1,141 @@
 {
  "id": "DAR",
+ "logo_url": null,
  "movements": [],
  "name": "Darussafaka Tekfen Istanbul",
+ "recent_games": [
+  {
+   "away": "Virtus Bologna",
+   "away_score": 106,
+   "away_team_id": "VIR",
+   "game_id": "U2019_161",
+   "gamecode": 161,
+   "home": "Darussafaka Tekfen Istanbul",
+   "home_score": 96,
+   "home_team_id": "DAR",
+   "id": "U2019_161",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2019",
+   "utc_date": "2020-03-05T17:15:00Z"
+  },
+  {
+   "away": "Darussafaka Tekfen Istanbul",
+   "away_score": 95,
+   "away_team_id": "DAR",
+   "game_id": "U2019_153",
+   "gamecode": 153,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 74,
+   "home_team_id": "TRN",
+   "id": "U2019_153",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2019",
+   "utc_date": "2020-02-04T19:00:00Z"
+  },
+  {
+   "away": "Darussafaka Tekfen Istanbul",
+   "away_score": 57,
+   "away_team_id": "DAR",
+   "game_id": "U2019_146",
+   "gamecode": 146,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 69,
+   "home_team_id": "PAR",
+   "id": "U2019_146",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2019",
+   "utc_date": "2020-01-29T19:00:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": 63,
+   "away_team_id": "PAR",
+   "game_id": "U2019_138",
+   "gamecode": 138,
+   "home": "Darussafaka Tekfen Istanbul",
+   "home_score": 65,
+   "home_team_id": "DAR",
+   "id": "U2019_138",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2019",
+   "utc_date": "2020-01-21T17:15:00Z"
+  },
+  {
+   "away": "Darussafaka Tekfen Istanbul",
+   "away_score": 72,
+   "away_team_id": "DAR",
+   "game_id": "U2019_129",
+   "gamecode": 129,
+   "home": "Virtus Bologna",
+   "home_score": 83,
+   "home_team_id": "VIR",
+   "id": "U2019_129",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2019",
+   "utc_date": "2020-01-15T19:45:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 69,
+   "away_team_id": "TRN",
+   "game_id": "U2019_121",
+   "gamecode": 121,
+   "home": "Darussafaka Tekfen Istanbul",
+   "home_score": 73,
+   "home_team_id": "DAR",
+   "id": "U2019_121",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2019",
+   "utc_date": "2020-01-08T17:15:00Z"
+  },
+  {
+   "away": "Darussafaka Tekfen Istanbul",
+   "away_score": 68,
+   "away_team_id": "DAR",
+   "game_id": "U2019_115",
+   "gamecode": 115,
+   "home": "UNICS Kazan",
+   "home_score": 71,
+   "home_team_id": "UNK",
+   "id": "U2019_115",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2019",
+   "utc_date": "2019-12-18T16:30:00Z"
+  },
+  {
+   "away": "Germani Brescia",
+   "away_score": 70,
+   "away_team_id": "BRE",
+   "game_id": "U2019_105",
+   "gamecode": 105,
+   "home": "Darussafaka Tekfen Istanbul",
+   "home_score": 61,
+   "home_team_id": "DAR",
+   "id": "U2019_105",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2019",
+   "utc_date": "2019-12-10T17:15:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1983-11-08",
    "country": "Turkiye",
    "id": "000494",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-03-18",
    "country": "United States of America",
    "id": "000659",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-06-03",
    "country": "Turkiye",
    "id": "002971",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-08-09",
    "country": "Turkiye",
    "id": "003328",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-08-29",
    "country": "Turkiye",
    "id": "004179",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-06-22",
    "country": "United States of America",
    "id": "004997",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-11-06",
    "country": "United States of America",
    "id": "006681",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-07-12",
    "country": "Turkiye",
    "id": "007647",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-02-24",
    "country": "Turkiye",
    "id": "007652",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-03-16",
    "country": "United States of America",
    "id": "008152",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-03-13",
    "country": "Turkiye",
    "id": "ARY",
@@ -99,5 +241,6 @@
   "U2017",
   "U2019"
  ],
- "short_code": "Darussafaka Tekfen Istanbul"
+ "short_code": "Darussafaka Tekfen Istanbul",
+ "upcoming_games": []
 }

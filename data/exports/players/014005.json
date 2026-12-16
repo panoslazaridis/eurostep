@@ -57,27 +57,27 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 50.7,
-   "fg3_pct": 36.5,
-   "ft_pct": 89.4,
-   "games": 16,
-   "games_started": 14,
+   "fg2_pct": 47.5,
+   "fg3_pct": 37.5,
+   "ft_pct": 90.0,
+   "games": 14,
+   "games_started": 13,
    "label": "2026-27",
-   "minutes": 321.5,
+   "minutes": 289.2,
    "per36": {
-    "ast": 2.2,
+    "ast": 2.1,
     "blk": 0.1,
-    "pir": 16.6,
-    "pts": 21.4,
+    "pir": 15.6,
+    "pts": 20.7,
     "reb": 3.1,
-    "stl": 0.8,
+    "stl": 0.7,
     "tov": 2.5
    },
    "per_game": {
     "ast": 1.2,
     "blk": 0.1,
-    "minutes": 20.1,
-    "pir": 9.2,
+    "minutes": 20.7,
+    "pir": 8.9,
     "pts": 11.9,
     "reb": 1.8,
     "stl": 0.4,
@@ -90,25 +90,58 @@
    "team": "Virtus Bologna",
    "team_id": "VIR",
    "totals": {
-    "ast": 20.0,
+    "ast": 17.0,
     "blk": 1.0,
-    "pir": 148.0,
-    "pts": 191.0,
-    "reb": 28.0,
-    "stl": 7.0,
-    "tov": 22.0
+    "pir": 125.0,
+    "pts": 166.0,
+    "reb": 25.0,
+    "stl": 6.0,
+    "tov": 20.0
    }
   }
  ],
  "team": "Virtus Bologna",
  "team_id": "VIR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1374409,
-  "low": 955098,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 7.952,
+   "blended_production": 7.907,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025"
+   ]
+  },
+  "high": 1311893,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 289.2,
+     "minutes_share": 0.516,
+     "pir_per36": 15.56,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 829.9,
+     "minutes_share": 0.561,
+     "pir_per36": 13.97,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 911654,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1164754
+  "value_eur": 1111774
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 911654,
    "model_version": "1.1",
    "value_eur": 1111774
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1374409,
-   "low": 955098,
-   "model_version": "1.1",
-   "value_eur": 1164754
   }
  ]
 }

@@ -6,37 +6,56 @@
  "country": "United States of America",
  "height_cm": 184,
  "id": "014922",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MELBOURNE UNITED",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WALKER, TYSON",
+   "player_id": "014922",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  }
+ ],
  "name": "WALKER, TYSON",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 41.4,
+   "fg2_pct": 37.5,
    "fg3_pct": 41.7,
    "ft_pct": 100.0,
-   "games": 4,
+   "games": 3,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 89.2,
+   "minutes": 79.3,
    "per36": {
-    "ast": 4.0,
-    "blk": 0.4,
-    "pir": 21.4,
-    "pts": 21.8,
-    "reb": 2.0,
-    "stl": 4.0,
-    "tov": 3.2
+    "ast": 3.2,
+    "blk": 0.5,
+    "pir": 20.0,
+    "pts": 20.9,
+    "reb": 2.3,
+    "stl": 4.1,
+    "tov": 2.7
    },
    "per_game": {
-    "ast": 2.5,
-    "blk": 0.2,
-    "minutes": 22.3,
-    "pir": 13.2,
-    "pts": 13.5,
-    "reb": 1.2,
-    "stl": 2.5,
+    "ast": 2.3,
+    "blk": 0.3,
+    "minutes": 26.4,
+    "pir": 14.7,
+    "pts": 15.3,
+    "reb": 1.7,
+    "stl": 3.0,
     "tov": 2.0
    },
    "provenance": "official",
@@ -46,25 +65,50 @@
    "team": "Cosea JL Bourg-en-Bresse",
    "team_id": "BOU",
    "totals": {
-    "ast": 10.0,
+    "ast": 7.0,
     "blk": 1.0,
-    "pir": 53.0,
-    "pts": 54.0,
+    "pir": 44.0,
+    "pts": 46.0,
     "reb": 5.0,
-    "stl": 10.0,
-    "tov": 8.0
+    "stl": 9.0,
+    "tov": 6.0
    }
   }
  ],
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 567427,
-  "low": 394314,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.79,
+   "blended_production": 4.79,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 607657,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 79.3,
+     "minutes_share": 0.661,
+     "pir_per36": 19.97,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 422270,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 480871
+  "value_eur": 514964
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 422270,
    "model_version": "1.1",
    "value_eur": 514964
-  },
-  {
-   "date": "2026-12-15",
-   "high": 567427,
-   "low": 394314,
-   "model_version": "1.1",
-   "value_eur": 480871
   }
  ]
 }

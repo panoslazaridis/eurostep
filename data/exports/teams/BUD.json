@@ -1,204 +1,913 @@
 {
  "id": "BUD",
- "movements": [],
+ "logo_url": "https://media-cdn.incrowdsports.com/47161285-94b3-4266-9d23-b722e8600945.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-01",
+   "fee_eur": null,
+   "from": "ZENIT SAINT PETERSBURG",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MASON, NATE",
+   "player_id": "014035",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-11-23",
+   "fee_eur": null,
+   "from": "Buducnost VOLI Podgorica",
+   "from_team_id": "BUD",
+   "low_confidence": false,
+   "player": "SHAYOK, MARIAL",
+   "player_id": "011202",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SLASK WROCLAW",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DORDEVIC, STEFAN",
+   "player_id": "006977",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "U-BT CLUJ-NAPOCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MOLINAR, IVERSON",
+   "player_id": "013926",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SC DERBI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HADZIBEGOVIC, EMIR",
+   "player_id": "014847",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ALTIRI CHIBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SHAYOK, MARIAL",
+   "player_id": "011202",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "HAPOEL BANK YAHAV JERUSALEM",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SMITH, JUSTIN",
+   "player_id": "013276",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  }
+ ],
  "name": "Buducnost VOLI Podgorica",
+ "recent_games": [
+  {
+   "away": "Slask Wroclaw",
+   "away_score": 88,
+   "away_team_id": "WRO",
+   "game_id": "U2026_121",
+   "gamecode": 121,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 94,
+   "home_team_id": "BUD",
+   "id": "U2026_121",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 68,
+   "away_team_id": "BUD",
+   "game_id": "U2026_108",
+   "gamecode": 108,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 66,
+   "home_team_id": "BOU",
+   "id": "U2026_108",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T18:30:00Z"
+  },
+  {
+   "away": "NINERS Chemnitz",
+   "away_score": 84,
+   "away_team_id": "NIN",
+   "game_id": "U2026_90",
+   "gamecode": 90,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 96,
+   "home_team_id": "BUD",
+   "id": "U2026_90",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-03T18:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 92,
+   "away_team_id": "BUD",
+   "game_id": "U2026_75",
+   "gamecode": 75,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 94,
+   "home_team_id": "TRN",
+   "id": "U2026_75",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-27T19:00:00Z"
+  },
+  {
+   "away": "Neptunas Klaipeda",
+   "away_score": 89,
+   "away_team_id": "KLA",
+   "game_id": "U2026_59",
+   "gamecode": 59,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 104,
+   "home_team_id": "BUD",
+   "id": "U2026_59",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-20T17:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 85,
+   "away_team_id": "BUD",
+   "game_id": "U2026_42",
+   "gamecode": 42,
+   "home": "Tofas Bursa",
+   "home_score": 90,
+   "home_team_id": "BUR",
+   "id": "U2026_42",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T17:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": 93,
+   "away_team_id": "NAP",
+   "game_id": "U2026_28",
+   "gamecode": 28,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 75,
+   "home_team_id": "BUD",
+   "id": "U2026_28",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T17:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 99,
+   "away_team_id": "BUD",
+   "game_id": "U2026_9",
+   "gamecode": 9,
+   "home": "Slask Wroclaw",
+   "home_score": 75,
+   "home_team_id": "WRO",
+   "id": "U2026_9",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1995-04-14",
    "country": "France",
    "id": "003840",
    "name": "BOUTEILLE, AXEL",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 878034,
-    "low": 610159,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 7.266,
+     "blended_production": 6.312,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 857111,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 171.1,
+       "minutes_share": 0.535,
+       "pir_per36": 20.41,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 372.8,
+       "minutes_share": 0.491,
+       "pir_per36": 22.79,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 603.1,
+       "minutes_share": 0.685,
+       "pir_per36": 16.0,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 595620,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 744097
+    "value_eur": 726366
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-02-15",
    "country": "Montenegro",
    "id": "006566",
    "name": "SLAVKOVIC, ANDRIJA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 230242,
-    "low": 159999,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.369,
+     "blended_production": 2.184,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 167447,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 94.2,
+       "minutes_share": 0.236,
+       "pir_per36": 3.06,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 288.7,
+       "minutes_share": 0.401,
+       "pir_per36": 6.86,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 116362,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 195121
+    "value_eur": 141905
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-12-04",
    "country": "Serbia",
    "id": "006977",
    "name": "DORDEVIC, STEFAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1038554,
-    "low": 721707,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 9.018,
+     "blended_production": 6.404,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 1093839,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 76.9,
+       "minutes_share": 0.275,
+       "pir_per36": 22.01,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 299.4,
+       "minutes_share": 0.535,
+       "pir_per36": 25.97,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 760126,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 880131
+    "value_eur": 926983
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-12-16",
    "country": "France",
    "id": "008923",
    "name": "BOUTSIELE, JERRY",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 753211,
-    "low": 523418,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 6.035,
+     "blended_production": 5.842,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 797823,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.0,
+       "minutes_share": 0.516,
+       "pir_per36": 16.58,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 438.3,
+       "minutes_share": 0.577,
+       "pir_per36": 16.1,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 554420,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 638315
+    "value_eur": 676122
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-05-15",
    "country": "Montenegro",
    "id": "010307",
    "name": "JOVANOVIC, DORDIJE",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 259549,
-    "low": 180364,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 4.044,
+     "blended_production": 3.018,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 265379,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 164.4,
+       "minutes_share": 0.514,
+       "pir_per36": 12.7,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 245.2,
+       "minutes_share": 0.323,
+       "pir_per36": 5.87,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 174.3,
+       "minutes_share": 0.291,
+       "pir_per36": 9.71,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 184416,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 219957
+    "value_eur": 224898
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-05-09",
    "country": "United States of America",
    "id": "011281",
    "name": "FERRELL, YOGI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1266713,
-    "low": 880258,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 9.718,
+     "blended_production": 8.1,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 1189928,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 176.1,
+       "minutes_share": 0.55,
+       "pir_per36": 29.44,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 445.9,
+       "minutes_share": 0.619,
+       "pir_per36": 24.14,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 439.1,
+       "minutes_share": 0.61,
+       "pir_per36": 20.0,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 826899,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1073486
+    "value_eur": 1008414
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-11-13",
    "country": "United States of America",
    "id": "012630",
    "name": "MAGEE, FLETCHER",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 408469,
-    "low": 283852,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.434,
+     "blended_production": 3.867,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 417789,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 119.4,
+       "minutes_share": 0.497,
+       "pir_per36": 13.57,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 160.4,
+       "minutes_share": 0.334,
+       "pir_per36": 13.46,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 337.2,
+       "minutes_share": 0.444,
+       "pir_per36": 15.37,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 290328,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 346161
+    "value_eur": 354059
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-06-26",
    "country": "Ukraine",
    "id": "013247",
    "name": "KOVLIAR, OLEKSANDR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 410142,
-    "low": 285013,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 6.825,
+     "blended_production": 3.979,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 423335,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 185.6,
+       "minutes_share": 0.58,
+       "pir_per36": 10.47,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 268.1,
+       "minutes_share": 0.372,
+       "pir_per36": 7.12,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 383.4,
+       "minutes_share": 0.639,
+       "pir_per36": 16.43,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 294182,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 347578
+    "value_eur": 358759
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-04-17",
    "country": "United States of America",
    "id": "013256",
    "name": "MORGAN, JUWAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1037483,
-    "low": 720962,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.446,
+     "blended_production": 6.907,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 1056648,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 149.8,
+       "minutes_share": 0.535,
+       "pir_per36": 25.95,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 353.8,
+       "minutes_share": 0.553,
+       "pir_per36": 23.51,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 351.8,
+       "minutes_share": 0.586,
+       "pir_per36": 18.63,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 734281,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 879223
+    "value_eur": 895465
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-03-01",
    "country": "United States of America",
    "id": "013276",
    "name": "SMITH, JUSTIN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 996545,
-    "low": 692514,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.581,
+     "blended_production": 6.267,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 1056594,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 180.0,
+       "minutes_share": 0.563,
+       "pir_per36": 17.4,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 304.1,
+       "minutes_share": 0.475,
+       "pir_per36": 21.31,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 266.1,
+       "minutes_share": 0.554,
+       "pir_per36": 15.83,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 734243,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 844530
+    "value_eur": 895419
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-12-03",
    "country": "Panama",
    "id": "013926",
    "name": "MOLINAR, IVERSON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 714184,
-    "low": 496297,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 7.089,
+     "blended_production": 5.078,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 667197,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 109.3,
+       "minutes_share": 0.455,
+       "pir_per36": 14.16,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 434.4,
+       "minutes_share": 0.639,
+       "pir_per36": 17.07,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 463646,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 605241
+    "value_eur": 565422
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-07-25",
    "country": "United States of America",
    "id": "014035",
    "name": "MASON, NATE",
    "position": "Guard",
-   "valuation": {
-    "date": "2026-12-15",
-    "high": 336423,
-    "low": 233786,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 285105
-   }
+   "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-08-24",
    "country": "Montenegro",
    "id": "014847",
    "name": "HADZIBEGOVIC, EMIR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 246635,
-    "low": 171390,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 2.929,
+     "blended_production": 2.929,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 259275,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 52.6,
+       "minutes_share": 0.263,
+       "pir_per36": 4.79,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 180174,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 209013
+    "value_eur": 219725
    }
   },
   {
+   "availability": null,
    "birth_date": "2011-10-11",
    "country": "Montenegro",
    "id": "015493",
@@ -221,5 +930,103 @@
   "U2025",
   "U2026"
  ],
- "short_code": "Buducnost VOLI"
+ "short_code": "Buducnost VOLI",
+ "upcoming_games": [
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": null,
+   "away_team_id": "BUD",
+   "game_id": "U2026_140",
+   "gamecode": 140,
+   "home": "Napoli Basketball",
+   "home_score": null,
+   "home_team_id": "NAP",
+   "id": "U2026_140",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": null,
+   "away_team_id": "BUR",
+   "game_id": "U2026_154",
+   "gamecode": 154,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": null,
+   "home_team_id": "BUD",
+   "id": "U2026_154",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": null,
+   "away_team_id": "BUD",
+   "game_id": "U2026_171",
+   "gamecode": 171,
+   "home": "Neptunas Klaipeda",
+   "home_score": null,
+   "home_team_id": "KLA",
+   "id": "U2026_171",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T17:00:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": null,
+   "away_team_id": "TRN",
+   "game_id": "U2026_187",
+   "gamecode": 187,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": null,
+   "home_team_id": "BUD",
+   "id": "U2026_187",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T18:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": null,
+   "away_team_id": "BUD",
+   "game_id": "U2026_202",
+   "gamecode": 202,
+   "home": "NINERS Chemnitz",
+   "home_score": null,
+   "home_team_id": "NIN",
+   "id": "U2026_202",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-05T18:00:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": null,
+   "away_team_id": "BOU",
+   "game_id": "U2026_220",
+   "gamecode": 220,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": null,
+   "home_team_id": "BUD",
+   "id": "U2026_220",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T18:00:00Z"
+  }
+ ]
 }

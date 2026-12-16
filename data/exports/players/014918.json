@@ -6,37 +6,56 @@
  "country": "France",
  "height_cm": 191,
  "id": "014918",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "NANTERRE 92",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FISCHER, LUCAS",
+   "player_id": "014918",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "ratiopharm ulm",
+   "to_team_id": "ULM",
+   "type": "arrival"
+  }
+ ],
  "name": "FISCHER, LUCAS",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 61.1,
+   "fg2_pct": 60.0,
    "fg3_pct": 0.0,
-   "ft_pct": 12.5,
-   "games": 5,
+   "ft_pct": 0.0,
+   "games": 4,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 64.0,
+   "minutes": 52.1,
    "per36": {
-    "ast": 1.7,
-    "blk": 1.7,
-    "pir": 6.2,
-    "pts": 12.9,
-    "reb": 4.5,
-    "stl": 2.3,
-    "tov": 2.3
+    "ast": 2.1,
+    "blk": 2.1,
+    "pir": 5.5,
+    "pts": 12.4,
+    "reb": 2.8,
+    "stl": 2.8,
+    "tov": 2.1
    },
    "per_game": {
-    "ast": 0.6,
-    "blk": 0.6,
-    "minutes": 12.8,
-    "pir": 2.2,
-    "pts": 4.6,
-    "reb": 1.6,
-    "stl": 0.8,
+    "ast": 0.8,
+    "blk": 0.8,
+    "minutes": 13.0,
+    "pir": 2.0,
+    "pts": 4.5,
+    "reb": 1.0,
+    "stl": 1.0,
     "tov": 0.8
    },
    "provenance": "official",
@@ -48,23 +67,48 @@
    "totals": {
     "ast": 3.0,
     "blk": 3.0,
-    "pir": 11.0,
-    "pts": 23.0,
-    "reb": 8.0,
+    "pir": 8.0,
+    "pts": 18.0,
+    "reb": 4.0,
     "stl": 4.0,
-    "tov": 4.0
+    "tov": 3.0
    }
   }
  ],
  "team": "ratiopharm ulm",
  "team_id": "ULM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 309099,
-  "low": 214798,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.045,
+   "best_euro_signal": 3.159,
+   "blended_production": 3.159,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 335004,
+  "inputs": {
+   "age": 22,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 52.1,
+     "minutes_share": 0.326,
+     "pir_per36": 5.52,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 232799,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 261949
+  "value_eur": 283902
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 232799,
    "model_version": "1.1",
    "value_eur": 283902
-  },
-  {
-   "date": "2026-12-15",
-   "high": 309099,
-   "low": 214798,
-   "model_version": "1.1",
-   "value_eur": 261949
   }
  ]
 }

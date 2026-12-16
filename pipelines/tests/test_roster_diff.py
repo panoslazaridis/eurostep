@@ -1,4 +1,14 @@
-from pipelines.roster_diff import DiffContext, Movement, RosterRow, diff_snapshots
+import datetime as dt
+
+from pipelines.roster_diff import (
+    DiffContext,
+    Movement,
+    RosterRow,
+    diff_snapshots,
+    is_season_end_placeholder,
+    movements_from_people_stints,
+    same_club,
+)
 
 
 def ctx(**kwargs) -> DiffContext:
@@ -83,3 +93,62 @@ def test_same_snapshot_twice_is_quiet():
     movements, absent = diff_snapshots(rows, rows, ctx())
     assert movements == []
     assert absent == set()
+
+
+def test_season_end_placeholder():
+    assert is_season_end_placeholder("2027-06-30")
+    assert not is_season_end_placeholder("2026-11-30")
+
+
+def test_same_club_reregistration():
+    assert same_club("OLYMPIACOS", "Olympiacos Piraeus", "OLY")
+    assert not same_club("VALENCIA", "Olympiacos Piraeus", "OLY")
+    assert not same_club("NEW YORK KNICKS", "Olympiacos Piraeus", "OLY")
+
+
+def test_stints_emit_konchar_style_arrival_and_departure():
+    people = [
+        {
+            "type": "J",
+            "active": False,
+            "startDate": "2026-10-28T16:56:35.525",
+            "endDate": "2026-11-30T11:17:38.896",
+            "lastTeam": "NEW YORK KNICKS",
+            "person": {"code": "015402", "name": "KONCHAR, JOHN"},
+        },
+        {
+            "type": "J",
+            "active": True,
+            "startDate": "2026-08-12T08:03:28.09",
+            "endDate": "2027-06-30T00:00:00",
+            "lastTeam": "OLYMPIACOS",
+            "person": {"code": "009849", "name": "DORSEY, TYLER"},
+        },
+        {
+            "type": "J",
+            "active": True,
+            "startDate": "2026-09-15T06:52:59.686",
+            "endDate": "2027-06-30T00:00:00",
+            "lastTeam": "VALENCIA",
+            "person": {"code": "010042", "name": "MONTERO, JEAN"},
+        },
+    ]
+    moves = movements_from_people_stints(
+        people,
+        team_id="OLY",
+        team_name="Olympiacos Piraeus",
+        season_id="E2026",
+        season_start=dt.date(2026, 7, 1),
+        today=dt.date(2026, 12, 8),
+    )
+    by_player = {(m.player_id, m.movement_type): m for m in moves}
+    assert ("015402", "arrival") in by_player
+    assert by_player[("015402", "arrival")].date == "2026-10-28"
+    assert by_player[("015402", "arrival")].from_label == "NEW YORK KNICKS"
+    assert ("015402", "departure") in by_player
+    assert by_player[("015402", "departure")].date == "2026-11-30"
+    # Re-registered Olympiacos player is not an arrival
+    assert ("009849", "arrival") not in by_player
+    # External summer signing is an arrival
+    assert ("010042", "arrival") in by_player
+    assert by_player[("010042", "arrival")].from_label == "VALENCIA"

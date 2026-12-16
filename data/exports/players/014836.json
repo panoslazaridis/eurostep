@@ -6,38 +6,57 @@
  "country": "Canada",
  "height_cm": 208,
  "id": "014836",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SPIROU CHARLEROI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BOAKYE, ENOCH",
+   "player_id": "014836",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "BOAKYE, ENOCH",
  "nba_person_id": null,
  "position": "Center",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 69.0,
+   "fg2_pct": 61.9,
    "fg3_pct": 0.0,
-   "ft_pct": 57.1,
-   "games": 8,
+   "ft_pct": 50.0,
+   "games": 7,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 145.6,
+   "minutes": 123.4,
    "per36": {
-    "ast": 1.2,
-    "blk": 1.2,
-    "pir": 19.0,
-    "pts": 10.9,
-    "reb": 11.9,
-    "stl": 1.0,
-    "tov": 1.5
+    "ast": 1.5,
+    "blk": 1.5,
+    "pir": 13.7,
+    "pts": 8.5,
+    "reb": 9.9,
+    "stl": 0.9,
+    "tov": 1.8
    },
    "per_game": {
-    "ast": 0.6,
-    "blk": 0.6,
-    "minutes": 18.2,
-    "pir": 9.6,
-    "pts": 5.5,
-    "reb": 6.0,
-    "stl": 0.5,
-    "tov": 0.8
+    "ast": 0.7,
+    "blk": 0.7,
+    "minutes": 17.6,
+    "pir": 6.7,
+    "pts": 4.1,
+    "reb": 4.9,
+    "stl": 0.4,
+    "tov": 0.9
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -48,10 +67,10 @@
    "totals": {
     "ast": 5.0,
     "blk": 5.0,
-    "pir": 77.0,
-    "pts": 44.0,
-    "reb": 48.0,
-    "stl": 4.0,
+    "pir": 47.0,
+    "pts": 29.0,
+    "reb": 34.0,
+    "stl": 3.0,
     "tov": 6.0
    }
   }
@@ -59,12 +78,37 @@
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 774254,
-  "low": 538041,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.965,
+   "best_euro_signal": 4.941,
+   "blended_production": 4.941,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 682268,
+  "inputs": {
+   "age": 23,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 123.4,
+     "minutes_share": 0.441,
+     "pir_per36": 13.71,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 474119,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 656148
+  "value_eur": 578194
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 474119,
    "model_version": "1.1",
    "value_eur": 578194
-  },
-  {
-   "date": "2026-12-15",
-   "high": 774254,
-   "low": 538041,
-   "model_version": "1.1",
-   "value_eur": 656148
   }
  ]
 }

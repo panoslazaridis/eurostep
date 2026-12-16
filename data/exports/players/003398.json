@@ -14,28 +14,28 @@
   {
    "competition": "U",
    "fg2_pct": 40.0,
-   "fg3_pct": 29.4,
+   "fg3_pct": 31.2,
    "ft_pct": 100.0,
-   "games": 9,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 101.3,
+   "minutes": 87.9,
    "per36": {
-    "ast": 0.7,
+    "ast": 0.8,
     "blk": 0.0,
-    "pir": 7.1,
-    "pts": 9.9,
-    "reb": 6.4,
-    "stl": 0.7,
+    "pir": 9.0,
+    "pts": 11.5,
+    "reb": 6.1,
+    "stl": 0.8,
     "tov": 0.4
    },
    "per_game": {
     "ast": 0.2,
     "blk": 0.0,
-    "minutes": 11.3,
-    "pir": 2.2,
-    "pts": 3.1,
-    "reb": 2.0,
+    "minutes": 11.0,
+    "pir": 2.8,
+    "pts": 3.5,
+    "reb": 1.9,
     "stl": 0.2,
     "tov": 0.1
    },
@@ -48,9 +48,9 @@
    "totals": {
     "ast": 2.0,
     "blk": 0.0,
-    "pir": 20.0,
+    "pir": 22.0,
     "pts": 28.0,
-    "reb": 18.0,
+    "reb": 15.0,
     "stl": 2.0,
     "tov": 1.0
    }
@@ -59,12 +59,37 @@
  "team": "Riga Zelli",
  "team_id": "RIG",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 188256,
-  "low": 130821,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 2.868,
+   "blended_production": 2.868,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 218802,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 87.9,
+     "minutes_share": 0.275,
+     "pir_per36": 9.01,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 152049,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 159539
+  "value_eur": 185426
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 152049,
    "model_version": "1.1",
    "value_eur": 185426
-  },
-  {
-   "date": "2026-12-15",
-   "high": 188256,
-   "low": 130821,
-   "model_version": "1.1",
-   "value_eur": 159539
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 188,
  "id": "006661",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "FENERBAHCE BEKO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WILBEKIN, SCOTTIE",
+   "player_id": "006661",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Besiktas Fuzul Istanbul",
+   "to_team_id": "BES",
+   "type": "arrival"
+  }
+ ],
  "name": "WILBEKIN, SCOTTIE",
  "nba_person_id": null,
  "position": "Guard",
@@ -450,31 +469,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 52.4,
-   "fg3_pct": 36.0,
-   "ft_pct": 88.9,
-   "games": 16,
-   "games_started": 6,
+   "fg2_pct": 49.2,
+   "fg3_pct": 37.0,
+   "ft_pct": 87.5,
+   "games": 14,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 376.9,
+   "minutes": 327.7,
    "per36": {
     "ast": 5.3,
     "blk": 0.0,
-    "pir": 18.4,
-    "pts": 20.3,
+    "pir": 18.6,
+    "pts": 20.9,
     "reb": 3.2,
-    "stl": 1.2,
-    "tov": 1.7
+    "stl": 1.3,
+    "tov": 1.9
    },
    "per_game": {
     "ast": 3.4,
     "blk": 0.0,
-    "minutes": 23.6,
+    "minutes": 23.4,
     "pir": 12.1,
-    "pts": 13.3,
+    "pts": 13.6,
     "reb": 2.1,
-    "stl": 0.8,
-    "tov": 1.1
+    "stl": 0.9,
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -483,25 +502,66 @@
    "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "totals": {
-    "ast": 55.0,
+    "ast": 48.0,
     "blk": 0.0,
-    "pir": 193.0,
-    "pts": 213.0,
-    "reb": 33.0,
-    "stl": 13.0,
-    "tov": 18.0
+    "pir": 169.0,
+    "pts": 190.0,
+    "reb": 29.0,
+    "stl": 12.0,
+    "tov": 17.0
    }
   }
  ],
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1183128,
-  "low": 822173,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 10.864,
+   "blended_production": 8.142,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1199775,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 327.7,
+     "minutes_share": 0.585,
+     "pir_per36": 18.57,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 89.0,
+     "minutes_share": 0.371,
+     "pir_per36": 14.17,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 2.1,
+     "minutes_share": 0.052,
+     "pir_per36": 0.0,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 833742,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1002651
+  "value_eur": 1016759
  },
  "valuation_history": [
   {
@@ -517,13 +577,6 @@
    "low": 833742,
    "model_version": "1.1",
    "value_eur": 1016759
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1183128,
-   "low": 822173,
-   "model_version": "1.1",
-   "value_eur": 1002651
   }
  ]
 }

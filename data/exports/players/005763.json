@@ -6,7 +6,26 @@
  "country": "Turkiye",
  "height_cm": 202,
  "id": "005763",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-15",
+   "fee_eur": null,
+   "from": "BAHCESEHIR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KORKMAZ, FURKAN",
+   "player_id": "005763",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Besiktas Fuzul Istanbul",
+   "to_team_id": "BES",
+   "type": "arrival"
+  }
+ ],
  "name": "KORKMAZ, FURKAN",
  "nba_person_id": null,
  "position": "Forward",
@@ -147,28 +166,28 @@
    "fg2_pct": 46.2,
    "fg3_pct": 33.3,
    "ft_pct": 77.8,
-   "games": 9,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 108.7,
+   "minutes": 107.3,
    "per36": {
     "ast": 1.0,
     "blk": 0.3,
-    "pir": 11.6,
-    "pts": 11.3,
-    "reb": 6.0,
+    "pir": 11.7,
+    "pts": 11.4,
+    "reb": 5.7,
     "stl": 0.7,
     "tov": 1.0
    },
    "per_game": {
-    "ast": 0.3,
+    "ast": 0.4,
     "blk": 0.1,
-    "minutes": 12.1,
-    "pir": 3.9,
-    "pts": 3.8,
-    "reb": 2.0,
+    "minutes": 13.4,
+    "pir": 4.4,
+    "pts": 4.2,
+    "reb": 2.1,
     "stl": 0.2,
-    "tov": 0.3
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -181,7 +200,7 @@
     "blk": 1.0,
     "pir": 35.0,
     "pts": 34.0,
-    "reb": 18.0,
+    "reb": 17.0,
     "stl": 2.0,
     "tov": 3.0
    }
@@ -190,12 +209,45 @@
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 576815,
-  "low": 400838,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.222,
+   "blended_production": 4.987,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2024"
+   ]
+  },
+  "high": 627604,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 107.3,
+     "minutes_share": 0.335,
+     "pir_per36": 11.75,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 36.0,
+     "minutes_share": 0.3,
+     "pir_per36": 16.02,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 436131,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 488827
+  "value_eur": 531868
  },
  "valuation_history": [
   {
@@ -204,13 +256,6 @@
    "low": 436131,
    "model_version": "1.1",
    "value_eur": 531868
-  },
-  {
-   "date": "2026-12-15",
-   "high": 576815,
-   "low": 400838,
-   "model_version": "1.1",
-   "value_eur": 488827
   }
  ]
 }

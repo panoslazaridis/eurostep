@@ -1,6 +1,31 @@
 ---
 import Base from "../layouts/Base.astro";
-import { COMPETITION_NAMES, getCompetitionSeason, listCompetitionSeasonIds } from "../lib/data";
+import {
+  COMPETITION_NAMES,
+  getCompetitionSeason,
+  listCompetitionSeasonIds,
+  shortTeamName,
+} from "../lib/data";
+
+function seasonPreview(comp: string, id: string) {
+  const data = getCompetitionSeason(comp, id);
+  const regular = data.standings.filter(
+    (s) => !s.group || /regular/i.test(s.group),
+  );
+  const top = [...(regular.length ? regular : data.standings)].sort(
+    (a, b) => a.position - b.position,
+  )[0];
+  if (!top) {
+    return { id, label: data.label, line: "Standings not exported" };
+  }
+  // No dedicated champion / bracket field in exports yet — show RS #1.
+  const name = shortTeamName(top.team_id, top.team);
+  return {
+    id,
+    label: data.label,
+    line: `RS #1 ${name} · ${top.wins}–${top.losses}`,
+  };
+}
 
 const archives = (["E", "U"] as const).map((comp) => {
   const seasonIds = listCompetitionSeasonIds(comp);
@@ -10,10 +35,7 @@ const archives = (["E", "U"] as const).map((comp) => {
     comp,
     current,
     currentLabel: getCompetitionSeason(comp, current).label,
-    past: past.map((id) => ({
-      id,
-      label: getCompetitionSeason(comp, id).label,
-    })),
+    past: past.map((id) => seasonPreview(comp, id)),
   };
 });
 ---
@@ -35,10 +57,11 @@ const archives = (["E", "U"] as const).map((comp) => {
       {past.length === 0 ? (
         <p class="empty card">No prior seasons exported yet.</p>
       ) : (
-        <div class="grid">
+        <div class="list">
           {past.map((s) => (
             <a href={`/competition/${comp}/${s.id}/`} class="card season">
               <span class="display label">{s.label}</span>
+              <span class="preview">{s.line}</span>
               <span class="chev" aria-hidden="true">›</span>
             </a>
           ))}
@@ -50,9 +73,9 @@ const archives = (["E", "U"] as const).map((comp) => {
   <section class="note-block">
     <p class="eyebrow">Playoffs &amp; champions</p>
     <p class="note">
-      Season pages currently carry regular-season standings and statistical leaders.
-      Dedicated playoff brackets and a champions roll will land here once those feeds are
-      wired into the daily pull.
+      Previews above use regular-season standings (top team + W–L). Dedicated playoff
+      brackets and an official champions roll are not in the export yet — season pages
+      still carry RS standings, leaders, and results only.
     </p>
   </section>
 </Base>
@@ -77,22 +100,30 @@ const archives = (["E", "U"] as const).map((comp) => {
     font-size: 24px;
     margin: 0 0 12px;
   }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-    gap: 10px;
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
   .season {
-    display: flex;
+    display: grid;
+    grid-template-columns: 7rem 1fr auto;
     align-items: center;
-    justify-content: space-between;
-    padding: 16px 18px;
+    gap: 12px;
+    padding: 14px 18px;
   }
   .season:hover {
     border-color: var(--accent);
   }
   .label {
     font-size: 20px;
+  }
+  .preview {
+    font-size: 13px;
+    color: var(--text-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .chev {
     color: var(--text-disabled);
@@ -107,5 +138,19 @@ const archives = (["E", "U"] as const).map((comp) => {
   }
   .note-block .eyebrow {
     margin-bottom: 8px;
+  }
+  @media (max-width: 560px) {
+    .season {
+      grid-template-columns: 1fr auto;
+      grid-template-rows: auto auto;
+    }
+    .preview {
+      grid-column: 1 / -1;
+      white-space: normal;
+    }
+    .chev {
+      grid-row: 1;
+      grid-column: 2;
+    }
   }
 </style>

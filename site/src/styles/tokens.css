@@ -1,31 +1,30 @@
 /* ============================================================
-   EUROSTEP — brand tokens
-   Ported from the Buzzer Beater design system (sibling product):
-   deep navy court, buzzer-gold accent, glass surfaces.
+   Basket Index — brand tokens
+   Navy #0D1224, gold #F2B33D, muted #A9B0C3 (brand kit).
    This file is the single place hex values live.
    ============================================================ */
 @theme {
   /* ---- Navy / court base scale (dark → light) ---- */
   --color-navy-950: #070d20;
-  --color-navy-900: #0a1128; /* primary app background */
-  --color-navy-850: #0d1430;
-  --color-navy-800: #111a3d; /* panel base */
-  --color-navy-700: #18224f;
-  --color-navy-600: #212e66;
+  --color-navy-900: #0d1224; /* primary app background (brand) */
+  --color-navy-850: #111833;
+  --color-navy-800: #161e3c; /* panel base */
+  --color-navy-700: #1c264a;
+  --color-navy-600: #24305c;
   --color-navy-500: #2e3d80;
 
   /* ---- Gold / amber accent scale ---- */
   --color-gold-100: #fff1cc;
-  --color-gold-300: #ffd978;
-  --color-gold-400: #ffc94a;
-  --color-gold-500: #ffb627; /* PRIMARY accent */
-  --color-gold-600: #f59e0b;
-  --color-gold-700: #c97c06;
+  --color-gold-300: #f7d089;
+  --color-gold-400: #f5c45a;
+  --color-gold-500: #f2b33d; /* PRIMARY accent (brand) */
+  --color-gold-600: #d99a28;
+  --color-gold-700: #a8700a; /* dark gold for light backgrounds */
 
   /* ---- Neutral / text ramp (on dark) ---- */
   --color-ink-100: #f4f6fc; /* primary text */
   --color-ink-200: #c7cee3; /* secondary */
-  --color-ink-300: #8e98bd; /* tertiary / captions */
+  --color-ink-300: #a9b0c3; /* tertiary / captions (brand muted) */
   --color-ink-400: #5e688f; /* muted / disabled */
   --color-ink-500: #3a4470; /* faint */
 
@@ -44,10 +43,10 @@
   --glass-weak: rgba(255, 255, 255, 0.04);
   --glass-base: rgba(255, 255, 255, 0.06);
   --glass-strong: rgba(255, 255, 255, 0.1);
-  --glass-gold: rgba(255, 182, 39, 0.1);
+  --glass-gold: rgba(242, 179, 61, 0.1);
   --glass-border: rgba(255, 255, 255, 0.12);
   --glass-border-strong: rgba(255, 255, 255, 0.2);
-  --glass-border-gold: rgba(255, 182, 39, 0.45);
+  --glass-border-gold: rgba(242, 179, 61, 0.45);
 
   /* ---- Semantic aliases (components use these, not raw scales) ---- */
   --bg-app: var(--color-navy-900);

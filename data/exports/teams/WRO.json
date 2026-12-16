@@ -1,27 +1,10 @@
 {
  "id": "WRO",
+ "logo_url": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-14",
-   "fee_eur": null,
-   "from": "HESTIA MENORCA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "SLAUGHTER, AJ",
-   "player_id": "003637",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Slask Wroclaw",
-   "to_team_id": "WRO",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "fee_eur": null,
    "from": "GRAN CANARIA",
    "from_team_id": null,
@@ -36,184 +19,865 @@
    "to": "Slask Wroclaw",
    "to_team_id": "WRO",
    "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "GRAN CANARIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "URBANIAK, JAKUB",
+   "player_id": "012777",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
+   "low_confidence": false,
+   "player": "LUC, KYRELL",
+   "player_id": "015167",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-04",
+   "fee_eur": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
+   "low_confidence": false,
+   "player": "MOORE, ISAIH",
+   "player_id": "015220",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-11-09",
+   "fee_eur": null,
+   "from": "PRIEVIDZA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "COLEMAN -JONES, JARED",
+   "player_id": "013925",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-28",
+   "fee_eur": null,
+   "from": "PERISTERI BETSSON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SCRUGGS, PAUL",
+   "player_id": "015245",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "OTTAWA BLACKJACKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MOORE, ISAIH",
+   "player_id": "015220",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "HUNDAY MOBIS PHOEBUS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EGBUNU, JOHN",
+   "player_id": "012730",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "BC IGOKEA  ALEKSANDROVAC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DUNIN-WASOWICZ, LEON",
+   "player_id": "015044",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "NEW MEXICO STATE UNIVERSITY",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WRZESZCZ, ANTHONY",
+   "player_id": "015043",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "CASADEMONT ZARAGOZA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ROBINSON, DEVIN",
+   "player_id": "012042",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "RASTA VECHTA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PARSONS, MALIK",
+   "player_id": "015042",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "OLD WILD WEST UDINE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HICKEY, ANTHONY",
+   "player_id": "015041",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
   }
  ],
  "name": "Slask Wroclaw",
- "roster": [
+ "recent_games": [
   {
-   "birth_date": "1987-08-03",
-   "country": "Poland",
-   "id": "003637",
-   "name": "SLAUGHTER, AJ",
-   "position": "Guard",
-   "valuation": null
+   "away": "Slask Wroclaw",
+   "away_score": 88,
+   "away_team_id": "WRO",
+   "game_id": "U2026_121",
+   "gamecode": 121,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 94,
+   "home_team_id": "BUD",
+   "id": "U2026_121",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:00:00Z"
   },
   {
+   "away": "Slask Wroclaw",
+   "away_score": 82,
+   "away_team_id": "WRO",
+   "game_id": "U2026_105",
+   "gamecode": 105,
+   "home": "Neptunas Klaipeda",
+   "home_score": 90,
+   "home_team_id": "KLA",
+   "id": "U2026_105",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T17:00:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 88,
+   "away_team_id": "BOU",
+   "game_id": "U2026_89",
+   "gamecode": 89,
+   "home": "Slask Wroclaw",
+   "home_score": 84,
+   "home_team_id": "WRO",
+   "id": "U2026_89",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T18:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 90,
+   "away_team_id": "BUR",
+   "game_id": "U2026_73",
+   "gamecode": 73,
+   "home": "Slask Wroclaw",
+   "home_score": 74,
+   "home_team_id": "WRO",
+   "id": "U2026_73",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T17:30:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": 67,
+   "away_team_id": "WRO",
+   "game_id": "U2026_57",
+   "gamecode": 57,
+   "home": "NINERS Chemnitz",
+   "home_score": 95,
+   "home_team_id": "NIN",
+   "id": "U2026_57",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T17:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": 86,
+   "away_team_id": "NAP",
+   "game_id": "U2026_41",
+   "gamecode": 41,
+   "home": "Slask Wroclaw",
+   "home_score": 82,
+   "home_team_id": "WRO",
+   "id": "U2026_41",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T17:00:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": 94,
+   "away_team_id": "WRO",
+   "game_id": "U2026_25",
+   "gamecode": 25,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 81,
+   "home_team_id": "TRN",
+   "id": "U2026_25",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T18:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 99,
+   "away_team_id": "BUD",
+   "game_id": "U2026_9",
+   "gamecode": 9,
+   "home": "Slask Wroclaw",
+   "home_score": 75,
+   "home_team_id": "WRO",
+   "id": "U2026_9",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T17:00:00Z"
+  }
+ ],
+ "roster": [
+  {
+   "availability": null,
    "birth_date": "1996-05-08",
    "country": "Poland",
    "id": "005531",
    "name": "NIZIOL, JAKUB",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 911337,
-    "low": 633302,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 8.066,
+     "blended_production": 6.188,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 858157,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 147.9,
+       "minutes_share": 0.616,
+       "pir_per36": 16.55,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 295.7,
+       "minutes_share": 0.616,
+       "pir_per36": 20.33,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 596346,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 772320
+    "value_eur": 727252
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-06-10",
    "country": "Poland",
    "id": "010285",
    "name": "STERNICKI, TYMOTEUSZ",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 238971,
-    "low": 166064,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 3.315,
+     "blended_production": 3.001,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 250010,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 117.7,
+       "minutes_share": 0.368,
+       "pir_per36": 12.54,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 90.8,
+       "minutes_share": 0.252,
+       "pir_per36": 3.57,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 173735,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 202518
+    "value_eur": 211873
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-03-07",
    "country": "United States of America",
    "id": "012042",
    "name": "ROBINSON, DEVIN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1539133,
-    "low": 1069567,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 8.98,
+     "blended_production": 8.358,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 1343015,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 202.7,
+       "minutes_share": 0.724,
+       "pir_per36": 22.56,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 557.0,
+       "minutes_share": 0.696,
+       "pir_per36": 19.84,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 933282,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1304350
+    "value_eur": 1138149
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-10-31",
    "country": "Nigeria",
    "id": "012730",
    "name": "EGBUNU, JOHN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 605657,
-    "low": 420880,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 5.032,
+     "blended_production": 5.032,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 662127,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 104.2,
+       "minutes_share": 0.434,
+       "pir_per36": 14.52,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 460122,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 513269
+    "value_eur": 561125
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-01-12",
    "country": "Poland",
    "id": "012777",
    "name": "URBANIAK, JAKUB",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 386903,
-    "low": 268864,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 4.745,
+     "blended_production": 4.196,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 449598,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 403.6,
+       "minutes_share": 0.56,
+       "pir_per36": 13.02,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 33.4,
+       "minutes_share": 0.278,
+       "pir_per36": 11.86,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 312433,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 327884
+    "value_eur": 381016
    }
   },
   {
+   "availability": null,
    "birth_date": "2001-01-03",
    "country": "Poland",
    "id": "013918",
    "name": "KULIKOWSKI, BLAZEJ",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 180233,
-    "low": 125246,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 2.656,
+     "blended_production": 2.44,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 203243,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 104.0,
+       "minutes_share": 0.371,
+       "pir_per36": 2.08,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 302.4,
+       "minutes_share": 0.42,
+       "pir_per36": 7.62,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 141236,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 152740
+    "value_eur": 172240
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-09-13",
    "country": "United States of America",
    "id": "013925",
    "name": "COLEMAN -JONES, JARED",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 577284,
-    "low": 401163,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.719,
+     "blended_production": 4.814,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 692885,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 49.1,
+       "minutes_share": 0.614,
+       "pir_per36": 17.6,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 217.0,
+       "minutes_share": 0.339,
+       "pir_per36": 11.28,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 481496,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 489224
+    "value_eur": 587191
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-12-15",
    "country": "Poland",
    "id": "014032",
    "name": "CZERNIEWICZ, BLAZEJ",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 224385,
-    "low": 155928,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 2.942,
+     "blended_production": 2.693,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 228430,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 34.4,
+       "minutes_share": 0.215,
+       "pir_per36": -4.19,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 167.7,
+       "minutes_share": 0.262,
+       "pir_per36": 8.16,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 158739,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 190157
+    "value_eur": 193585
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-11-22",
    "country": "United States of America",
    "id": "015041",
    "name": "HICKEY, ANTHONY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 854285,
-    "low": 593656,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 6.448,
+     "blended_production": 6.448,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 768038,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 236.2,
+       "minutes_share": 0.738,
+       "pir_per36": 14.63,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 533721,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 723971
+    "value_eur": 650880
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-08-17",
    "country": "United States of America",
    "id": "015042",
    "name": "PARSONS, MALIK",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 866773,
-    "low": 602334,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.042,
+     "blended_production": 6.042,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 881200,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 183.6,
+       "minutes_share": 0.574,
+       "pir_per36": 20.98,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 612359,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 734554
+    "value_eur": 746780
    }
   },
   {
+   "availability": null,
    "birth_date": "2004-05-18",
    "country": "Poland",
    "id": "015043",
    "name": "WRZESZCZ, ANTHONY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 167705,
-    "low": 116540,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.045,
+     "best_euro_signal": 2.454,
+     "blended_production": 2.454,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 223641,
+    "inputs": {
+     "age": 22,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 56.6,
+       "minutes_share": 0.202,
+       "pir_per36": -6.99,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 155412,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 142123
+    "value_eur": 189527
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-04-13",
    "country": "Poland",
    "id": "015044",
@@ -222,6 +886,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2010-04-06",
    "country": "Poland",
    "id": "015233",
@@ -230,18 +895,44 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-03-09",
    "country": "United States of America",
    "id": "015245",
    "name": "SCRUGGS, PAUL",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 785141,
-    "low": 545606,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.431,
+     "blended_production": 5.431,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 743018,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 192.2,
+       "minutes_share": 0.601,
+       "pir_per36": 16.3,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 516335,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 665374
+    "value_eur": 629677
    }
   }
  ],
@@ -253,5 +944,103 @@
   "U2025",
   "U2026"
  ],
- "short_code": "Slask"
+ "short_code": "Slask",
+ "upcoming_games": [
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": null,
+   "away_team_id": "TRN",
+   "game_id": "U2026_137",
+   "gamecode": 137,
+   "home": "Slask Wroclaw",
+   "home_score": null,
+   "home_team_id": "WRO",
+   "id": "U2026_137",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T18:00:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": null,
+   "away_team_id": "WRO",
+   "game_id": "U2026_153",
+   "gamecode": 153,
+   "home": "Napoli Basketball",
+   "home_score": null,
+   "home_team_id": "NAP",
+   "id": "U2026_153",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-15T19:00:00Z"
+  },
+  {
+   "away": "NINERS Chemnitz",
+   "away_score": null,
+   "away_team_id": "NIN",
+   "game_id": "U2026_169",
+   "gamecode": 169,
+   "home": "Slask Wroclaw",
+   "home_score": null,
+   "home_team_id": "WRO",
+   "id": "U2026_169",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T18:00:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": null,
+   "away_team_id": "WRO",
+   "game_id": "U2026_185",
+   "gamecode": 185,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_185",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T17:00:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": null,
+   "away_team_id": "WRO",
+   "game_id": "U2026_201",
+   "gamecode": 201,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": null,
+   "home_team_id": "BOU",
+   "id": "U2026_201",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T18:30:00Z"
+  },
+  {
+   "away": "Neptunas Klaipeda",
+   "away_score": null,
+   "away_team_id": "KLA",
+   "game_id": "U2026_217",
+   "gamecode": 217,
+   "home": "Slask Wroclaw",
+   "home_score": null,
+   "home_team_id": "WRO",
+   "id": "U2026_217",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-12T18:00:00Z"
+  }
+ ]
 }

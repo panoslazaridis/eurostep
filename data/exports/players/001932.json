@@ -6,7 +6,26 @@
  "country": "Greece",
  "height_cm": 196,
  "id": "001932",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PARTIZAN MOZZART BET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CALATHES, NICK",
+   "player_id": "001932",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
+   "type": "arrival"
+  }
+ ],
  "name": "CALATHES, NICK",
  "nba_person_id": 201979,
  "position": "Guard",
@@ -453,31 +472,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 51.5,
-   "fg3_pct": 27.3,
+   "fg2_pct": 51.7,
+   "fg3_pct": 23.8,
    "ft_pct": 100.0,
-   "games": 8,
-   "games_started": 6,
+   "games": 7,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 176.4,
+   "minutes": 157.6,
    "per36": {
-    "ast": 11.0,
+    "ast": 10.7,
     "blk": 0.0,
-    "pir": 18.2,
-    "pts": 11.0,
-    "reb": 7.1,
+    "pir": 16.7,
+    "pts": 10.7,
+    "reb": 6.9,
     "stl": 1.8,
-    "tov": 2.9
+    "tov": 2.5
    },
    "per_game": {
-    "ast": 6.8,
+    "ast": 6.7,
     "blk": 0.0,
-    "minutes": 22.1,
-    "pir": 11.1,
-    "pts": 6.8,
-    "reb": 4.4,
+    "minutes": 22.5,
+    "pir": 10.4,
+    "pts": 6.7,
+    "reb": 4.3,
     "stl": 1.1,
-    "tov": 1.8
+    "tov": 1.6
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -486,25 +505,66 @@
    "team": "PAOK Thessaloniki",
    "team_id": "PAO",
    "totals": {
-    "ast": 54.0,
+    "ast": 47.0,
     "blk": 0.0,
-    "pir": 89.0,
-    "pts": 54.0,
-    "reb": 35.0,
-    "stl": 9.0,
-    "tov": 14.0
+    "pir": 73.0,
+    "pts": 47.0,
+    "reb": 30.0,
+    "stl": 8.0,
+    "tov": 11.0
    }
   }
  ],
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 156102,
-  "low": 108477,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.4,
+   "best_euro_signal": 5.342,
+   "blended_production": 4.994,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 149949,
+  "inputs": {
+   "age": 37,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 157.6,
+     "minutes_share": 0.563,
+     "pir_per36": 16.68,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 596.2,
+     "minutes_share": 0.481,
+     "pir_per36": 11.11,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 227.8,
+     "minutes_share": 0.438,
+     "pir_per36": 9.17,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 104202,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 132290
+  "value_eur": 127076
  },
  "valuation_history": [
   {
@@ -520,13 +580,6 @@
    "low": 104202,
    "model_version": "1.1",
    "value_eur": 127076
-  },
-  {
-   "date": "2026-12-15",
-   "high": 156102,
-   "low": 108477,
-   "model_version": "1.1",
-   "value_eur": 132290
   }
  ]
 }

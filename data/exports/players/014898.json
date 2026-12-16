@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 201,
  "id": "014898",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CANTEBURY RAMS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WITHERS, TODD",
+   "player_id": "014898",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Rostock Seawolves",
+   "to_team_id": "RTK",
+   "type": "arrival"
+  }
+ ],
  "name": "WITHERS, TODD",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 42.9,
-   "fg3_pct": 45.8,
+   "fg2_pct": 50.0,
+   "fg3_pct": 47.8,
    "ft_pct": 80.0,
-   "games": 9,
-   "games_started": 1,
+   "games": 8,
+   "games_started": 0,
    "label": "2026-27",
-   "minutes": 177.2,
+   "minutes": 160.1,
    "per36": {
-    "ast": 1.8,
-    "blk": 0.6,
-    "pir": 18.3,
-    "pts": 16.3,
-    "reb": 6.9,
-    "stl": 0.8,
-    "tov": 1.4
+    "ast": 2.0,
+    "blk": 0.7,
+    "pir": 21.4,
+    "pts": 18.0,
+    "reb": 7.2,
+    "stl": 0.7,
+    "tov": 1.1
    },
    "per_game": {
-    "ast": 1.0,
-    "blk": 0.3,
-    "minutes": 19.7,
-    "pir": 10.0,
-    "pts": 8.9,
-    "reb": 3.8,
+    "ast": 1.1,
+    "blk": 0.4,
+    "minutes": 20.0,
+    "pir": 11.9,
+    "pts": 10.0,
+    "reb": 4.0,
     "stl": 0.4,
-    "tov": 0.8
+    "tov": 0.6
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -48,23 +67,48 @@
    "totals": {
     "ast": 9.0,
     "blk": 3.0,
-    "pir": 90.0,
+    "pir": 95.0,
     "pts": 80.0,
-    "reb": 34.0,
-    "stl": 4.0,
-    "tov": 7.0
+    "reb": 32.0,
+    "stl": 3.0,
+    "tov": 5.0
    }
   }
  ],
  "team": "Rostock Seawolves",
  "team_id": "RTK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 566909,
-  "low": 393954,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 5.186,
+   "blended_production": 5.186,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 646827,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 160.1,
+     "minutes_share": 0.5,
+     "pir_per36": 21.36,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 449490,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 480432
+  "value_eur": 548159
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 449490,
    "model_version": "1.1",
    "value_eur": 548159
-  },
-  {
-   "date": "2026-12-15",
-   "high": 566909,
-   "low": 393954,
-   "model_version": "1.1",
-   "value_eur": 480432
   }
  ]
 }

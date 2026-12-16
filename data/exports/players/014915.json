@@ -6,37 +6,56 @@
  "country": "United States of America",
  "height_cm": 194,
  "id": "014915",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BAMBERG BASKETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WATSON, IBI",
+   "player_id": "014915",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "ratiopharm ulm",
+   "to_team_id": "ULM",
+   "type": "arrival"
+  }
+ ],
  "name": "WATSON, IBI",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 50.0,
-   "fg3_pct": 39.2,
-   "ft_pct": 78.3,
-   "games": 9,
-   "games_started": 9,
+   "fg2_pct": 51.6,
+   "fg3_pct": 37.0,
+   "ft_pct": 73.3,
+   "games": 8,
+   "games_started": 8,
    "label": "2026-27",
-   "minutes": 256.7,
+   "minutes": 227.1,
    "per36": {
-    "ast": 4.3,
+    "ast": 4.6,
     "blk": 0.0,
-    "pir": 14.6,
-    "pts": 16.3,
-    "reb": 4.5,
-    "stl": 0.8,
-    "tov": 2.8
+    "pir": 13.8,
+    "pts": 14.9,
+    "reb": 4.6,
+    "stl": 1.0,
+    "tov": 2.9
    },
    "per_game": {
-    "ast": 3.4,
+    "ast": 3.6,
     "blk": 0.0,
-    "minutes": 28.5,
-    "pir": 11.6,
-    "pts": 12.9,
+    "minutes": 28.4,
+    "pir": 10.9,
+    "pts": 11.8,
     "reb": 3.6,
-    "stl": 0.7,
+    "stl": 0.8,
     "tov": 2.2
    },
    "provenance": "official",
@@ -46,25 +65,50 @@
    "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
-    "ast": 31.0,
+    "ast": 29.0,
     "blk": 0.0,
-    "pir": 104.0,
-    "pts": 116.0,
-    "reb": 32.0,
+    "pir": 87.0,
+    "pts": 94.0,
+    "reb": 29.0,
     "stl": 6.0,
-    "tov": 20.0
+    "tov": 18.0
    }
   }
  ],
  "team": "ratiopharm ulm",
  "team_id": "ULM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 961554,
-  "low": 668199,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.891,
+   "blended_production": 5.891,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 846041,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 227.1,
+     "minutes_share": 0.71,
+     "pir_per36": 13.79,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 587926,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 814877
+  "value_eur": 716984
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 587926,
    "model_version": "1.1",
    "value_eur": 716984
-  },
-  {
-   "date": "2026-12-15",
-   "high": 961554,
-   "low": 668199,
-   "model_version": "1.1",
-   "value_eur": 814877
   }
  ]
 }

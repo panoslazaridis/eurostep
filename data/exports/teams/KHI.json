@@ -1,9 +1,141 @@
 {
  "id": "KHI",
+ "logo_url": null,
  "movements": [],
  "name": "Khimki Moscow Region",
+ "recent_games": [
+  {
+   "away": "Khimki Moscow Region",
+   "away_score": 75,
+   "away_team_id": "KHI",
+   "game_id": "E2020_304",
+   "gamecode": 304,
+   "home": "Olympiacos Piraeus",
+   "home_score": 82,
+   "home_team_id": "OLY",
+   "id": "E2020_304",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 34,
+   "season_id": "E2020",
+   "utc_date": "2021-04-09T18:00:00Z"
+  },
+  {
+   "away": "Khimki Moscow Region",
+   "away_score": 62,
+   "away_team_id": "KHI",
+   "game_id": "E2020_209",
+   "gamecode": 209,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": 92,
+   "home_team_id": "TEL",
+   "id": "E2020_209",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 24,
+   "season_id": "E2020",
+   "utc_date": "2021-04-06T15:00:00Z"
+  },
+  {
+   "away": "Khimki Moscow Region",
+   "away_score": 72,
+   "away_team_id": "KHI",
+   "game_id": "E2020_292",
+   "gamecode": 292,
+   "home": "CSKA Moscow",
+   "home_score": 97,
+   "home_team_id": "CSK",
+   "id": "E2020_292",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 33,
+   "season_id": "E2020",
+   "utc_date": "2021-04-02T17:00:00Z"
+  },
+  {
+   "away": "LDLC ASVEL Villeurbanne",
+   "away_score": 85,
+   "away_team_id": "ASV",
+   "game_id": "E2020_285",
+   "gamecode": 285,
+   "home": "Khimki Moscow Region",
+   "home_score": 87,
+   "home_team_id": "KHI",
+   "id": "E2020_285",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 32,
+   "season_id": "E2020",
+   "utc_date": "2021-03-31T17:00:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 91,
+   "away_team_id": "DYR",
+   "game_id": "E2020_275",
+   "gamecode": 275,
+   "home": "Khimki Moscow Region",
+   "home_score": 70,
+   "home_team_id": "KHI",
+   "id": "E2020_275",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 31,
+   "season_id": "E2020",
+   "utc_date": "2021-03-26T17:00:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": 77,
+   "away_team_id": "PAM",
+   "game_id": "E2020_266",
+   "gamecode": 266,
+   "home": "Khimki Moscow Region",
+   "home_score": 68,
+   "home_team_id": "KHI",
+   "id": "E2020_266",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 30,
+   "season_id": "E2020",
+   "utc_date": "2021-03-19T17:00:00Z"
+  },
+  {
+   "away": "Khimki Moscow Region",
+   "away_score": 81,
+   "away_team_id": "KHI",
+   "game_id": "E2020_255",
+   "gamecode": 255,
+   "home": "Crvena Zvezda Meridianbet Belgrade",
+   "home_score": 92,
+   "home_team_id": "RED",
+   "id": "E2020_255",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 29,
+   "season_id": "E2020",
+   "utc_date": "2021-03-11T19:45:00Z"
+  },
+  {
+   "away": "ALBA Berlin",
+   "away_score": 100,
+   "away_team_id": "BER",
+   "game_id": "E2020_248",
+   "gamecode": 248,
+   "home": "Khimki Moscow Region",
+   "home_score": 81,
+   "home_team_id": "KHI",
+   "id": "E2020_248",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 28,
+   "season_id": "E2020",
+   "utc_date": "2021-03-05T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1989-09-09",
    "country": "Latvia",
    "id": "000436",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-05-07",
    "country": "Russian Federation",
    "id": "001389",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-04-19",
    "country": "Montenegro",
    "id": "001612",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-05-03",
    "country": "Russian Federation",
    "id": "001954",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-01-16",
    "country": "Russian Federation",
    "id": "004628",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-04-25",
    "country": "Russian Federation",
    "id": "004804",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-07-15",
    "country": "United States of America",
    "id": "005800",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-05-04",
    "country": "Russian Federation",
    "id": "005909",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-04-21",
    "country": "United States of America",
    "id": "006196",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-03-08",
    "country": "United States of America",
    "id": "006462",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-10-17",
    "country": "United States of America",
    "id": "008001",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-02-14",
    "country": "Russian Federation",
    "id": "008137",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-03-22",
    "country": "Russian Federation",
    "id": "008140",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-11",
    "country": "United States of America",
    "id": "009037",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-10-28",
    "country": "United States of America",
    "id": "009473",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-03-02",
    "country": "Sweden",
    "id": "009748",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-06-04",
    "country": "United States of America",
    "id": "009835",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-07-10",
    "country": "Russian Federation",
    "id": "009923",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-11-17",
    "country": "Russian Federation",
    "id": "010653",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-03-26",
    "country": "Russian Federation",
    "id": "010654",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-04-15",
    "country": "Russian Federation",
    "id": "BFX",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-10-10",
    "country": "Russian Federation",
    "id": "BGV",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-04-23",
    "country": "Russian Federation",
    "id": "JAN",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-04-03",
    "country": "Russian Federation",
    "id": "KLS",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-01-21",
    "country": "Russian Federation",
    "id": "LTF",
@@ -212,5 +368,6 @@
   "E2020",
   "U2016"
  ],
- "short_code": "Khimki"
+ "short_code": "Khimki",
+ "upcoming_games": []
 }

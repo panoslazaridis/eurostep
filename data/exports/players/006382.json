@@ -410,29 +410,29 @@
   {
    "competition": "U",
    "fg2_pct": 100.0,
-   "fg3_pct": 55.6,
-   "games": 7,
+   "fg3_pct": 40.0,
+   "games": 6,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 63.7,
+   "minutes": 56.4,
    "per36": {
-    "ast": 2.8,
+    "ast": 3.2,
     "blk": 0.0,
-    "pir": 11.3,
-    "pts": 13.0,
-    "reb": 2.8,
-    "stl": 2.3,
-    "tov": 1.1
+    "pir": 7.0,
+    "pts": 8.9,
+    "reb": 1.9,
+    "stl": 1.9,
+    "tov": 0.6
    },
    "per_game": {
-    "ast": 0.7,
+    "ast": 0.8,
     "blk": 0.0,
-    "minutes": 9.1,
-    "pir": 2.9,
-    "pts": 3.3,
-    "reb": 0.7,
-    "stl": 0.6,
-    "tov": 0.3
+    "minutes": 9.4,
+    "pir": 1.8,
+    "pts": 2.3,
+    "reb": 0.5,
+    "stl": 0.5,
+    "tov": 0.2
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -443,19 +443,60 @@
    "totals": {
     "ast": 5.0,
     "blk": 0.0,
-    "pir": 20.0,
-    "pts": 23.0,
-    "reb": 5.0,
-    "stl": 4.0,
-    "tov": 2.0
+    "pir": 11.0,
+    "pts": 14.0,
+    "reb": 3.0,
+    "stl": 3.0,
+    "tov": 1.0
    }
   }
  ],
  "team": "Dolomiti Energia Trento",
  "team_id": "TRN",
  "valuation": {
-  "date": "2026-12-15",
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.22,
+   "best_euro_signal": 3.005,
+   "blended_production": 2.644,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2025",
+    "U2024"
+   ]
+  },
   "high": 59000,
+  "inputs": {
+   "age": 40,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 56.4,
+     "minutes_share": 0.235,
+     "pir_per36": 7.02,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 106.4,
+     "minutes_share": 0.242,
+     "pir_per36": 5.07,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 248.8,
+     "minutes_share": 0.346,
+     "pir_per36": 7.38,
+     "season_id": "U2024"
+    }
+   ]
+  },
   "low": 41000,
   "model_version": "1.1",
   "provenance": "model",
@@ -471,13 +512,6 @@
   },
   {
    "date": "2026-12-07",
-   "high": 59000,
-   "low": 41000,
-   "model_version": "1.1",
-   "value_eur": 50000
-  },
-  {
-   "date": "2026-12-15",
    "high": 59000,
    "low": 41000,
    "model_version": "1.1",

@@ -1,12 +1,48 @@
 {
  "availability": null,
  "birth_date": "1995-07-25",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 16.9282356834926,
+   "published_at": "2026-11-21",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9URlZscHFKaUZoQkV2QVA0bWVOb0oxaEs4T0ZOZU5fSkVUMFV6WmFLNk4yQ3RxTmhET2x2ckZzSWdPQjcwMWJ2RGRPb3FIdkpWckVYdVAtUGJJaFgwSTY3RkRmSjgxcGFJU2VvdEdwNEkyR2djeTBMM0pFU3Y?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9URlZscHFKaUZoQkV2QVA0bWVOb0oxaEs4T0ZOZU5fSkVUMFV6WmFLNk4yQ3RxTmhET2x2ckZzSWdPQjcwMWJ2RGRPb3FIdkpWckVYdVAtUGJJaFgwSTY3RkRmSjgxcGFJU2VvdEdwNEkyR2djeTBMM0pFU3Y?oc=5"
+    }
+   ],
+   "status": "reported",
+   "summary": "Budućnost signs Nate Mason",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "United States of America",
  "height_cm": 186,
  "id": "014035",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-01",
+   "fee_eur": null,
+   "from": "ZENIT SAINT PETERSBURG",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MASON, NATE",
+   "player_id": "014035",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  }
+ ],
  "name": "MASON, NATE",
  "nba_person_id": null,
  "position": "Guard",

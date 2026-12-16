@@ -1,9 +1,141 @@
 {
  "id": "OLD",
+ "logo_url": null,
  "movements": [],
  "name": "EWE Baskets Oldenburg",
+ "recent_games": [
+  {
+   "away": "Promitheas Patras",
+   "away_score": 97,
+   "away_team_id": "PAT",
+   "game_id": "U2019_164",
+   "gamecode": 164,
+   "home": "EWE Baskets Oldenburg",
+   "home_score": 72,
+   "home_team_id": "OLD",
+   "id": "U2019_164",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2019",
+   "utc_date": "2020-03-03T19:00:00Z"
+  },
+  {
+   "away": "EWE Baskets Oldenburg",
+   "away_score": 78,
+   "away_team_id": "OLD",
+   "game_id": "U2019_156",
+   "gamecode": 156,
+   "home": "Umana Reyer Venice",
+   "home_score": 82,
+   "home_team_id": "VNC",
+   "id": "U2019_156",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2019",
+   "utc_date": "2020-02-05T19:15:00Z"
+  },
+  {
+   "away": "Germani Brescia",
+   "away_score": 84,
+   "away_team_id": "BRE",
+   "game_id": "U2019_148",
+   "gamecode": 148,
+   "home": "EWE Baskets Oldenburg",
+   "home_score": 89,
+   "home_team_id": "OLD",
+   "id": "U2019_148",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2019",
+   "utc_date": "2020-01-29T18:15:00Z"
+  },
+  {
+   "away": "EWE Baskets Oldenburg",
+   "away_score": 67,
+   "away_team_id": "OLD",
+   "game_id": "U2019_140",
+   "gamecode": 140,
+   "home": "Germani Brescia",
+   "home_score": 70,
+   "home_team_id": "BRE",
+   "id": "U2019_140",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2019",
+   "utc_date": "2020-01-22T19:30:00Z"
+  },
+  {
+   "away": "EWE Baskets Oldenburg",
+   "away_score": 70,
+   "away_team_id": "OLD",
+   "game_id": "U2019_132",
+   "gamecode": 132,
+   "home": "Promitheas Patras",
+   "home_score": 81,
+   "home_team_id": "PAT",
+   "id": "U2019_132",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2019",
+   "utc_date": "2020-01-15T17:30:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 87,
+   "away_team_id": "VNC",
+   "game_id": "U2019_124",
+   "gamecode": 124,
+   "home": "EWE Baskets Oldenburg",
+   "home_score": 98,
+   "home_team_id": "OLD",
+   "id": "U2019_124",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2019",
+   "utc_date": "2020-01-08T19:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 99,
+   "away_team_id": "BUD",
+   "game_id": "U2019_119",
+   "gamecode": 119,
+   "home": "EWE Baskets Oldenburg",
+   "home_score": 102,
+   "home_team_id": "OLD",
+   "id": "U2019_119",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2019",
+   "utc_date": "2019-12-18T19:45:00Z"
+  },
+  {
+   "away": "EWE Baskets Oldenburg",
+   "away_score": 68,
+   "away_team_id": "OLD",
+   "game_id": "U2019_106",
+   "gamecode": 106,
+   "home": "Unicaja Malaga",
+   "home_score": 108,
+   "home_team_id": "MAL",
+   "id": "U2019_106",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2019",
+   "utc_date": "2019-12-10T19:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1988-11-02",
    "country": "Germany",
    "id": "000118",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-05-17",
    "country": "United States of America",
    "id": "005128",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-01-02",
    "country": "Germany",
    "id": "005429",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-12-31",
    "country": "United States of America",
    "id": "009273",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-11-16",
    "country": "United States of America",
    "id": "009761",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-01-03",
    "country": "United Kingdom",
    "id": "009762",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-10-21",
    "country": "Germany",
    "id": "009763",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-02-03",
    "country": "United States of America",
    "id": "009764",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-11-11",
    "country": "Germany",
    "id": "009873",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-10-23",
    "country": "United States of America",
    "id": "JFX",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-05-01",
    "country": "Germany",
    "id": "LHL",
@@ -96,5 +238,6 @@
  "season_ids": [
   "U2019"
  ],
- "short_code": "EWE Baskets Oldenburg"
+ "short_code": "EWE Baskets Oldenburg",
+ "upcoming_games": []
 }

@@ -9,7 +9,7 @@
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "fee_eur": null,
    "from": "ANTWERP GIANTS",
    "from_team_id": null,
@@ -29,68 +29,9 @@
  "name": "CHEEKS, ENOCH",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [
-  {
-   "competition": "U",
-   "fg2_pct": 100.0,
-   "fg3_pct": 0.0,
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 16.1,
-   "per36": {
-    "ast": 2.2,
-    "blk": 0.0,
-    "pir": 2.2,
-    "pts": 4.5,
-    "reb": 6.7,
-    "stl": 0.0,
-    "tov": 0.0
-   },
-   "per_game": {
-    "ast": 1.0,
-    "blk": 0.0,
-    "minutes": 16.1,
-    "pir": 1.0,
-    "pts": 2.0,
-    "reb": 3.0,
-    "stl": 0.0,
-    "tov": 0.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Aris Thessaloniki",
-   "team_id": "ARI",
-   "totals": {
-    "ast": 1.0,
-    "blk": 0.0,
-    "pir": 1.0,
-    "pts": 2.0,
-    "reb": 3.0,
-    "stl": 0.0,
-    "tov": 0.0
-   }
-  }
- ],
- "team": "Aris Thessaloniki",
- "team_id": "ARI",
- "valuation": {
-  "date": "2026-12-15",
-  "high": 335431,
-  "low": 233096,
-  "model_version": "1.1",
-  "provenance": "model",
-  "value_eur": 284264
- },
- "valuation_history": [
-  {
-   "date": "2026-12-15",
-   "high": 335431,
-   "low": 233096,
-   "model_version": "1.1",
-   "value_eur": 284264
-  }
- ]
+ "seasons": [],
+ "team": null,
+ "team_id": null,
+ "valuation": null,
+ "valuation_history": []
 }

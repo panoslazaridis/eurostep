@@ -6,7 +6,62 @@
  "country": "Romania",
  "height_cm": 180,
  "id": "013943",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "ANADOLU EFES ISTANBUL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RUSSELL, DARON",
+   "player_id": "013943",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-01",
+   "fee_eur": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
+   "low_confidence": false,
+   "player": "RUSSELL, DARON",
+   "player_id": "013943",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-02",
+   "fee_eur": null,
+   "from": "AS MONACO BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RUSSELL, DARON",
+   "player_id": "013943",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  }
+ ],
  "name": "RUSSELL, DARON",
  "nba_person_id": null,
  "position": "Guard",
@@ -98,60 +153,50 @@
     "stl": 5.0,
     "tov": 3.0
    }
-  },
-  {
-   "competition": "U",
-   "fg2_pct": 20.0,
-   "fg3_pct": 20.0,
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 16.6,
-   "per36": {
-    "ast": 13.0,
-    "blk": 0.0,
-    "pir": 19.5,
-    "pts": 10.8,
-    "reb": 8.7,
-    "stl": 2.2,
-    "tov": 0.0
-   },
-   "per_game": {
-    "ast": 6.0,
-    "blk": 0.0,
-    "minutes": 16.6,
-    "pir": 9.0,
-    "pts": 5.0,
-    "reb": 4.0,
-    "stl": 1.0,
-    "tov": 0.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Maxima Roma",
-   "team_id": "MRO",
-   "totals": {
-    "ast": 6.0,
-    "blk": 0.0,
-    "pir": 9.0,
-    "pts": 5.0,
-    "reb": 4.0,
-    "stl": 1.0,
-    "tov": 0.0
-   }
   }
  ],
- "team": "Maxima Roma",
- "team_id": "MRO",
+ "team": "Anadolu Efes Istanbul",
+ "team_id": "IST",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1208443,
-  "low": 839766,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 12.008,
+   "blended_production": 7.436,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "U2025"
+   ]
+  },
+  "high": 1228251,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 56.2,
+     "minutes_share": 0.201,
+     "pir_per36": 10.26,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 524.4,
+     "minutes_share": 0.69,
+     "pir_per36": 26.77,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 853530,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1024105
+  "value_eur": 1040891
  },
  "valuation_history": [
   {
@@ -167,13 +212,6 @@
    "low": 853530,
    "model_version": "1.1",
    "value_eur": 1040891
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1208443,
-   "low": 839766,
-   "model_version": "1.1",
-   "value_eur": 1024105
   }
  ]
 }

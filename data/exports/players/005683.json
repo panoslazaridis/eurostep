@@ -146,12 +146,37 @@
  "team": null,
  "team_id": "MUN;PAR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 410711,
-  "low": 285410,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.86,
+   "blended_production": 3.86,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2025"
+   ]
+  },
+  "high": 430143,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 68.3,
+     "minutes_share": 0.171,
+     "pir_per36": 1.05,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 298912,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 348061
+  "value_eur": 364528
  },
  "valuation_history": [
   {
@@ -167,13 +192,6 @@
    "low": 298912,
    "model_version": "1.1",
    "value_eur": 364528
-  },
-  {
-   "date": "2026-12-15",
-   "high": 410711,
-   "low": 285410,
-   "model_version": "1.1",
-   "value_eur": 348061
   }
  ]
 }

@@ -1,0 +1,29 @@
+---
+import { getFreshness } from "../lib/data";
+
+const f = getFreshness();
+
+const lines: string[] = [];
+if (f.rosters) lines.push(`Rosters as of ${f.rosters}`);
+if (f.values) lines.push(`Values as of ${f.values}`);
+if (f.euroleague && f.euroleague !== f.rosters) {
+  lines.push(`Results/stats as of ${f.euroleague}`);
+}
+if (f.injuries) lines.push(`Injuries as of ${f.injuries}`);
+
+const primary = lines.length > 0 ? lines.join(" · ") : "Pipeline dates unavailable";
+---
+
+<p class="freshness" title={`Freshness source: ${f.source}`}>
+  {primary}
+  <span class="build"> · site built {f.build_date}</span>
+</p>
+
+<style>
+  .freshness {
+    margin: 4px 0;
+  }
+  .build {
+    color: var(--text-disabled);
+  }
+</style>

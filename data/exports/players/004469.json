@@ -6,7 +6,26 @@
  "country": "Bosnia and Herzegovina",
  "height_cm": 205,
  "id": "004469",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "COVIRAN GRANADA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ALIBEGOVIC, AMAR",
+   "player_id": "004469",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  }
+ ],
  "name": "ALIBEGOVIC, AMAR",
  "nba_person_id": null,
  "position": "Forward",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 43.9,
-   "fg3_pct": 26.1,
-   "ft_pct": 64.7,
-   "games": 9,
+   "fg2_pct": 44.1,
+   "fg3_pct": 27.3,
+   "ft_pct": 54.5,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 171.0,
+   "minutes": 150.6,
    "per36": {
-    "ast": 2.1,
-    "blk": 0.4,
-    "pir": 8.8,
-    "pts": 13.7,
-    "reb": 6.7,
-    "stl": 0.6,
-    "tov": 2.3
+    "ast": 2.2,
+    "blk": 0.5,
+    "pir": 7.4,
+    "pts": 12.9,
+    "reb": 6.9,
+    "stl": 0.5,
+    "tov": 2.6
    },
    "per_game": {
     "ast": 1.1,
     "blk": 0.2,
-    "minutes": 19.0,
-    "pir": 4.7,
-    "pts": 7.2,
+    "minutes": 18.8,
+    "pir": 3.9,
+    "pts": 6.8,
     "reb": 3.6,
-    "stl": 0.3,
-    "tov": 1.2
+    "stl": 0.2,
+    "tov": 1.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -178,12 +197,12 @@
    "team": "Baglietto Derthona Tortona",
    "team_id": "TRT",
    "totals": {
-    "ast": 10.0,
+    "ast": 9.0,
     "blk": 2.0,
-    "pir": 42.0,
-    "pts": 65.0,
-    "reb": 32.0,
-    "stl": 3.0,
+    "pir": 31.0,
+    "pts": 54.0,
+    "reb": 29.0,
+    "stl": 2.0,
     "tov": 11.0
    }
   }
@@ -191,12 +210,37 @@
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 290759,
-  "low": 202052,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 3.129,
+   "blended_production": 3.129,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 278880,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 150.6,
+     "minutes_share": 0.471,
+     "pir_per36": 7.41,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 193797,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 246406
+  "value_eur": 236339
  },
  "valuation_history": [
   {
@@ -205,13 +249,6 @@
    "low": 193797,
    "model_version": "1.1",
    "value_eur": 236339
-  },
-  {
-   "date": "2026-12-15",
-   "high": 290759,
-   "low": 202052,
-   "model_version": "1.1",
-   "value_eur": 246406
   }
  ]
 }

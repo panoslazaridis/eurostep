@@ -6,38 +6,57 @@
  "country": "Croatia",
  "height_cm": 207,
  "id": "003112",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "DETROIT PISTONS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SARIC, DARIO",
+   "player_id": "003112",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  }
+ ],
  "name": "SARIC, DARIO",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 49.5,
-   "fg3_pct": 35.3,
-   "ft_pct": 86.4,
-   "games": 17,
-   "games_started": 17,
+   "fg2_pct": 50.0,
+   "fg3_pct": 30.8,
+   "ft_pct": 87.3,
+   "games": 14,
+   "games_started": 14,
    "label": "2026-27",
-   "minutes": 437.9,
+   "minutes": 352.9,
    "per36": {
     "ast": 3.2,
     "blk": 0.0,
-    "pir": 21.2,
-    "pts": 16.9,
-    "reb": 9.1,
-    "stl": 0.8,
-    "tov": 2.6
+    "pir": 21.4,
+    "pts": 16.7,
+    "reb": 9.2,
+    "stl": 0.7,
+    "tov": 2.3
    },
    "per_game": {
-    "ast": 2.3,
+    "ast": 2.2,
     "blk": 0.0,
-    "minutes": 25.8,
-    "pir": 15.2,
-    "pts": 12.1,
-    "reb": 6.5,
-    "stl": 0.6,
-    "tov": 1.9
+    "minutes": 25.2,
+    "pir": 15.0,
+    "pts": 11.7,
+    "reb": 6.4,
+    "stl": 0.5,
+    "tov": 1.6
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,25 +65,50 @@
    "team": "Anadolu Efes Istanbul",
    "team_id": "IST",
    "totals": {
-    "ast": 39.0,
+    "ast": 31.0,
     "blk": 0.0,
-    "pir": 258.0,
-    "pts": 205.0,
-    "reb": 111.0,
-    "stl": 10.0,
-    "tov": 32.0
+    "pir": 210.0,
+    "pts": 164.0,
+    "reb": 90.0,
+    "stl": 7.0,
+    "tov": 23.0
    }
   }
  ],
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2658093,
-  "low": 1847150,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.93,
+   "best_euro_signal": 13.5,
+   "blended_production": 13.5,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 2749158,
+  "inputs": {
+   "age": 32,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 352.9,
+     "minutes_share": 0.63,
+     "pir_per36": 21.42,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 1910431,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 2252622
+  "value_eur": 2329795
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 1910431,
    "model_version": "1.1",
    "value_eur": 2329795
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2658093,
-   "low": 1847150,
-   "model_version": "1.1",
-   "value_eur": 2252622
   }
  ]
 }

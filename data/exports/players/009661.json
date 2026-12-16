@@ -6,7 +6,26 @@
  "country": "France",
  "height_cm": 196,
  "id": "009661",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-18",
+   "fee_eur": null,
+   "from": "SACRAMENTO KINGS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HAYES, KILLIAN",
+   "player_id": "009661",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  }
+ ],
  "name": "HAYES, KILLIAN",
  "nba_person_id": null,
  "position": "Guard",

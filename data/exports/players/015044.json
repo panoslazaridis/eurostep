@@ -6,7 +6,26 @@
  "country": "Poland",
  "height_cm": 210,
  "id": "015044",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "BC IGOKEA  ALEKSANDROVAC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DUNIN-WASOWICZ, LEON",
+   "player_id": "015044",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  }
+ ],
  "name": "DUNIN-WASOWICZ, LEON",
  "nba_person_id": null,
  "position": "Center",

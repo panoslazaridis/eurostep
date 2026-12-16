@@ -1,0 +1,90 @@
+---
+import Base from "../../layouts/Base.astro";
+import MarketSubnav from "../../components/MarketSubnav.astro";
+import PlayerCard from "../../components/PlayerCard.astro";
+import { displayName, getMarket } from "../../lib/data";
+
+const market = getMarket();
+---
+
+<Base title="Values" description="Estimated market values, risers, and fallers.">
+  <p class="eyebrow">The Market</p>
+  <h1>Values</h1>
+  <MarketSubnav active="values" />
+
+  {(market.risers.length > 0 || market.fallers.length > 0) && (
+    <section class="values">
+      <p class="eyebrow">Heat Check · 90-day movers</p>
+      <div class="movers">
+        {market.risers.slice(0, 5).map((p) => (
+          <a href={`/player/${p.id}/`} class="card mover">
+            <span class="delta up tabular">▲ {p.change_90d_pct}%</span>
+            <span>{displayName(p.name)}</span>
+          </a>
+        ))}
+        {market.fallers.slice(0, 5).map((p) => (
+          <a href={`/player/${p.id}/`} class="card mover">
+            <span class="delta down tabular">▼ {Math.abs(p.change_90d_pct ?? 0)}%</span>
+            <span>{displayName(p.name)}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {market.values.length > 0 ? (
+    <section class="values">
+      <p class="eyebrow">Top estimated values</p>
+      <div class="stack">
+        {market.values.slice(0, 25).map((p) => <PlayerCard player={p} />)}
+      </div>
+    </section>
+  ) : (
+    <p class="empty card">No estimated values in this export yet.</p>
+  )}
+</Base>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .values {
+    margin-bottom: 40px;
+  }
+  .movers {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+  }
+  .mover {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  .delta {
+    font-weight: 600;
+    flex: none;
+  }
+  .delta.up {
+    color: var(--color-positive);
+  }
+  .delta.down {
+    color: var(--color-negative);
+  }
+  .empty {
+    padding: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+</style>

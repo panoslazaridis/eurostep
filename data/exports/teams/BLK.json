@@ -1,15 +1,268 @@
 {
  "id": "BLK",
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/ba6e2d99-3ea9-4730-a0ce-830cccca4657.png",
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-14",
+   "date": "2026-12-02",
    "fee_eur": null,
-   "from": "BC SLOVAN",
+   "from": "Balkan Botevgrad",
+   "from_team_id": "BLK",
+   "low_confidence": false,
+   "player": "MATHON, SUKHMAIL",
+   "player_id": "015254",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-11-02",
+   "fee_eur": null,
+   "from": "Balkan Botevgrad",
+   "from_team_id": "BLK",
+   "low_confidence": false,
+   "player": "MELIKYAN, YURA",
+   "player_id": "015243",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-10-05",
+   "fee_eur": null,
+   "from": "KK KRKA",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "POT, STEFAN",
-   "player_id": "003306",
+   "player": "MATHON, SUKHMAIL",
+   "player_id": "015254",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-28",
+   "fee_eur": null,
+   "from": "NBAGL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MELIKYAN, YURA",
+   "player_id": "015243",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "SPARTAK PLEVEN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SOTIROV , MARTIN",
+   "player_id": "015158",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "CLEVELAND STATE UNIVERSITY",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SPIROV, IVAN",
+   "player_id": "015040",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "RINASCITA BASKET RIMINI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ALIPIEV, IVAN",
+   "player_id": "015039",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "NBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CHOMCHE, ULRICH",
+   "player_id": "015036",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "ELITZUR NETANYA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MCCOY, JAVANTE",
+   "player_id": "015035",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "SPARTAK PLEVEN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "IVANOV, PAVLIN",
+   "player_id": "001692",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "BRISBANE BULLETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DUCAS, ALEX",
+   "player_id": "015034",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "KK VOJVODINA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "STOIMENOV, ALEKSANDAR",
+   "player_id": "015033",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "NBAGL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BONILLA, GAEL",
+   "player_id": "009056",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "DZIKI WARSZAWA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EDGE, DARNELL",
+   "player_id": "015032",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "PERTH WILDCATS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OKWERA, DAVID",
+   "player_id": "015031",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
@@ -21,208 +274,709 @@
   }
  ],
  "name": "Balkan Botevgrad",
+ "recent_games": [
+  {
+   "away": "ratiopharm ulm",
+   "away_score": 78,
+   "away_team_id": "ULM",
+   "game_id": "U2026_127",
+   "gamecode": 127,
+   "home": "Balkan Botevgrad",
+   "home_score": 86,
+   "home_team_id": "BLK",
+   "id": "U2026_127",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-17T17:00:00Z"
+  },
+  {
+   "away": "PAOK Thessaloniki",
+   "away_score": 79,
+   "away_team_id": "PAO",
+   "game_id": "U2026_111",
+   "gamecode": 111,
+   "home": "Balkan Botevgrad",
+   "home_score": 56,
+   "home_team_id": "BLK",
+   "id": "U2026_111",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T17:00:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": 78,
+   "away_team_id": "BLK",
+   "game_id": "U2026_94",
+   "gamecode": 94,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 69,
+   "home_team_id": "BOS",
+   "id": "U2026_94",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T18:30:00Z"
+  },
+  {
+   "away": "Kids&Us Manresa",
+   "away_score": 76,
+   "away_team_id": "MAN",
+   "game_id": "U2026_80",
+   "gamecode": 80,
+   "home": "Balkan Botevgrad",
+   "home_score": 65,
+   "home_team_id": "BLK",
+   "id": "U2026_80",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-27T17:00:00Z"
+  },
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 64,
+   "away_team_id": "LKB",
+   "game_id": "U2026_61",
+   "gamecode": 61,
+   "home": "Balkan Botevgrad",
+   "home_score": 57,
+   "home_team_id": "BLK",
+   "id": "U2026_61",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-20T16:00:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": 72,
+   "away_team_id": "BLK",
+   "game_id": "U2026_48",
+   "gamecode": 48,
+   "home": "Roma Basketball",
+   "home_score": 77,
+   "home_team_id": "BCR",
+   "id": "U2026_48",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-13T18:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 100,
+   "away_team_id": "BAH",
+   "game_id": "U2026_30",
+   "gamecode": 30,
+   "home": "Balkan Botevgrad",
+   "home_score": 61,
+   "home_team_id": "BLK",
+   "id": "U2026_30",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-07T16:00:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": 84,
+   "away_team_id": "BLK",
+   "game_id": "U2026_15",
+   "gamecode": 15,
+   "home": "ratiopharm ulm",
+   "home_score": 98,
+   "home_team_id": "ULM",
+   "id": "U2026_15",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1993-03-28",
    "country": "Bulgaria",
    "id": "001692",
    "name": "IVANOV, PAVLIN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 228720,
-    "low": 158941,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 3.132,
+     "blended_production": 3.132,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 260120,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 114.3,
+       "minutes_share": 0.408,
+       "pir_per36": 7.56,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 180761,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 193831
+    "value_eur": 220441
    }
   },
   {
-   "birth_date": "1994-07-15",
-   "country": "Serbia",
-   "id": "003306",
-   "name": "POT, STEFAN",
-   "position": "Guard",
-   "valuation": null
-  },
-  {
+   "availability": null,
    "birth_date": "2003-02-26",
    "country": "Mexico",
    "id": "009056",
    "name": "BONILLA, GAEL",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 617118,
-    "low": 428845,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 5.074,
+     "blended_production": 5.074,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 609485,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 139.0,
+       "minutes_share": 0.695,
+       "pir_per36": 14.51,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 423540,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 522982
+    "value_eur": 516513
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-07-31",
    "country": "Australia",
    "id": "015031",
    "name": "OKWERA, DAVID",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 168690,
-    "low": 117225,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 2.678,
+     "blended_production": 2.678,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 224716,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 152.9,
+       "minutes_share": 0.478,
+       "pir_per36": 3.77,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 156159,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 142958
+    "value_eur": 190438
    }
   },
   {
+   "availability": null,
+   "birth_date": "1997-08-12",
+   "country": "United States of America",
+   "id": "015032",
+   "name": "EDGE, DARNELL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.852,
+     "blended_production": 4.852,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 620257,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 92.6,
+       "minutes_share": 0.772,
+       "pir_per36": 13.61,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 431026,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 525642
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2001-10-26",
    "country": "Bulgaria",
    "id": "015033",
    "name": "STOIMENOV, ALEKSANDAR",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 263686,
-    "low": 183239,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 2.909,
+     "blended_production": 2.909,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 269270,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.8,
+       "minutes_share": 0.518,
+       "pir_per36": 4.56,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 187119,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 223463
+    "value_eur": 228195
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-12-11",
    "country": "Australia",
    "id": "015034",
    "name": "DUCAS, ALEX",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 192965,
-    "low": 134094,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 2.629,
+     "blended_production": 2.629,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 221657,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 113.1,
+       "minutes_share": 0.404,
+       "pir_per36": 2.55,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 154032,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 163530
+    "value_eur": 187845
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-01-24",
    "country": "United States of America",
    "id": "015035",
    "name": "MCCOY, JAVANTE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1572866,
-    "low": 1093009,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 7.841,
+     "blended_production": 7.841,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 1336889,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 172.0,
+       "minutes_share": 0.717,
+       "pir_per36": 25.54,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 929024,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1332938
+    "value_eur": 1132957
    }
   },
   {
+   "availability": null,
    "birth_date": "2005-12-30",
    "country": "Cameroon",
    "id": "015036",
    "name": "CHOMCHE, ULRICH",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 761064,
-    "low": 528875,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 5.331,
+     "blended_production": 5.331,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 732581,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 127.4,
+       "minutes_share": 0.398,
+       "pir_per36": 20.63,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 509082,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 644970
+    "value_eur": 620832
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-02-14",
    "country": "Bulgaria",
    "id": "015037",
    "name": "TOSHKOV, KONSTANTIN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 995426,
-    "low": 691737,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 6.437,
+     "blended_production": 6.437,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 944060,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 231.9,
+       "minutes_share": 0.725,
+       "pir_per36": 15.06,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 656041,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 843582
+    "value_eur": 800051
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-03-01",
    "country": "Bulgaria",
    "id": "015038",
    "name": "DIMITROV, DIMITAR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 196340,
-    "low": 136439,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 3.005,
+     "blended_production": 3.005,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 235778,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 67.7,
+       "minutes_share": 0.423,
+       "pir_per36": 2.13,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 163845,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 166390
+    "value_eur": 199812
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-07-28",
    "country": "Bulgaria",
    "id": "015039",
    "name": "ALIPIEV, IVAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 333321,
-    "low": 231630,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.466,
+     "blended_production": 3.466,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 350552,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 9.1,
+       "minutes_share": 0.227,
+       "pir_per36": 27.74,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 243603,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 282476
+    "value_eur": 297078
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-10-10",
    "country": "Bulgaria",
    "id": "015040",
    "name": "SPIROV, IVAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 258399,
-    "low": 179566,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 3.07,
+     "blended_production": 3.07,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 272767,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 17.2,
+       "minutes_share": 0.143,
+       "pir_per36": -6.29,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 189550,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 218983
+    "value_eur": 231159
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-02-17",
    "country": "Bulgaria",
    "id": "015157",
    "name": "GROZEV, NIKOLAY",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 187986,
-    "low": 130635,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 2.742,
+     "blended_production": 2.742,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 214535,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 60.5,
+       "minutes_share": 0.252,
+       "pir_per36": 2.38,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 149084,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 159311
+    "value_eur": 181810
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-11-07",
    "country": "Bulgaria",
    "id": "015158",
    "name": "SOTIROV , MARTIN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 247824,
-    "low": 172217,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.018,
+     "blended_production": 3.018,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 280895,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 42.4,
+       "minutes_share": 0.177,
+       "pir_per36": 9.34,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 195198,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 210021
+    "value_eur": 238047
    }
   }
  ],
@@ -230,5 +984,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "Balkan"
+ "short_code": "Balkan",
+ "upcoming_games": [
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": null,
+   "away_team_id": "BLK",
+   "game_id": "U2026_142",
+   "gamecode": 142,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": null,
+   "home_team_id": "BAH",
+   "id": "U2026_142",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T16:00:00Z"
+  },
+  {
+   "away": "Roma Basketball",
+   "away_score": null,
+   "away_team_id": "BCR",
+   "game_id": "U2026_160",
+   "gamecode": 160,
+   "home": "Balkan Botevgrad",
+   "home_score": null,
+   "home_team_id": "BLK",
+   "id": "U2026_160",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-15T17:00:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": null,
+   "away_team_id": "BLK",
+   "game_id": "U2026_173",
+   "gamecode": 173,
+   "home": "Lietkabelis Panevezys",
+   "home_score": null,
+   "home_team_id": "LKB",
+   "id": "U2026_173",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T17:00:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": null,
+   "away_team_id": "BLK",
+   "game_id": "U2026_192",
+   "gamecode": 192,
+   "home": "Kids&Us Manresa",
+   "home_score": null,
+   "home_team_id": "MAN",
+   "id": "U2026_192",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": null,
+   "away_team_id": "BOS",
+   "game_id": "U2026_206",
+   "gamecode": 206,
+   "home": "Balkan Botevgrad",
+   "home_score": null,
+   "home_team_id": "BLK",
+   "id": "U2026_206",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T17:00:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": null,
+   "away_team_id": "BLK",
+   "game_id": "U2026_223",
+   "gamecode": 223,
+   "home": "PAOK Thessaloniki",
+   "home_score": null,
+   "home_team_id": "PAO",
+   "id": "U2026_223",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T17:30:00Z"
+  }
+ ]
 }

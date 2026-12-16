@@ -1,114 +1,649 @@
 {
  "id": "BUR",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/72e5c4e0-abe1-43ce-bfb7-dcb025bb4adc.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-03",
+   "fee_eur": null,
+   "from": "DORADOS DE CHIHUAHUA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RANDLE, CHASSON",
+   "player_id": "008038",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-11-07",
+   "fee_eur": null,
+   "from": "ZALGRIS KAUNAS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RUBSTAVICIUS, MANTAS",
+   "player_id": "009299",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "XINJIANG FLYING TIGERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "NUTALL, ZACH",
+   "player_id": "015111",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MERSIN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "APAYDIN, LEON",
+   "player_id": "007666",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SIG STRASBOURG",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROWN, GABRIEL",
+   "player_id": "014945",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LONDON LIONS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "REYNOLDS JR, SHAVAR",
+   "player_id": "014097",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ARIS THESSALONIKI BETSSON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JONES, BRYCE",
+   "player_id": "012621",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "EROKSPOR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "THURMAN, TRE'SHAWN",
+   "player_id": "012577",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CHOLET BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MCNEACE, JAMUNI",
+   "player_id": "014942",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PARMA PERI-PERM",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CARTER II, TERRELL",
+   "player_id": "014940",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  }
+ ],
  "name": "Tofas Bursa",
+ "recent_games": [
+  {
+   "away": "Tofas Bursa",
+   "away_score": 94,
+   "away_team_id": "BUR",
+   "game_id": "U2026_123",
+   "gamecode": 123,
+   "home": "NINERS Chemnitz",
+   "home_score": 85,
+   "home_team_id": "NIN",
+   "id": "U2026_123",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 96,
+   "away_team_id": "BUR",
+   "game_id": "U2026_106",
+   "gamecode": 106,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 86,
+   "home_team_id": "TRN",
+   "id": "U2026_106",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T19:00:00Z"
+  },
+  {
+   "away": "Neptunas Klaipeda",
+   "away_score": 79,
+   "away_team_id": "KLA",
+   "game_id": "U2026_92",
+   "gamecode": 92,
+   "home": "Tofas Bursa",
+   "home_score": 94,
+   "home_team_id": "BUR",
+   "id": "U2026_92",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-03T17:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 90,
+   "away_team_id": "BUR",
+   "game_id": "U2026_73",
+   "gamecode": 73,
+   "home": "Slask Wroclaw",
+   "home_score": 74,
+   "home_team_id": "WRO",
+   "id": "U2026_73",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T17:30:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 101,
+   "away_team_id": "BUR",
+   "game_id": "U2026_60",
+   "gamecode": 60,
+   "home": "Napoli Basketball",
+   "home_score": 105,
+   "home_team_id": "NAP",
+   "id": "U2026_60",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T18:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 85,
+   "away_team_id": "BUD",
+   "game_id": "U2026_42",
+   "gamecode": 42,
+   "home": "Tofas Bursa",
+   "home_score": 90,
+   "home_team_id": "BUR",
+   "id": "U2026_42",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T17:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 89,
+   "away_team_id": "BUR",
+   "game_id": "U2026_27",
+   "gamecode": 27,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 82,
+   "home_team_id": "BOU",
+   "id": "U2026_27",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T17:30:00Z"
+  },
+  {
+   "away": "NINERS Chemnitz",
+   "away_score": 69,
+   "away_team_id": "NIN",
+   "game_id": "U2026_11",
+   "gamecode": 11,
+   "home": "Tofas Bursa",
+   "home_score": 82,
+   "home_team_id": "BUR",
+   "id": "U2026_11",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-29T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1999-02-27",
    "country": "Turkiye",
    "id": "006693",
    "name": "SAYBIR, YIGITCAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 448256,
-    "low": 311499,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.001,
+     "blended_production": 4.001,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 441065,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 74.3,
+       "minutes_share": 0.619,
+       "pir_per36": 12.12,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 306502,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 379878
+    "value_eur": 373784
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-01-01",
    "country": "Turkiye",
    "id": "007666",
    "name": "APAYDIN, LEON",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 267784,
-    "low": 186087,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.019,
+     "blended_production": 3.019,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 281073,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 53.1,
+       "minutes_share": 0.266,
+       "pir_per36": 7.46,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 195322,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 226936
+    "value_eur": 238198
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-02-05",
    "country": "United States of America",
    "id": "008038",
    "name": "RANDLE, CHASSON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 236079,
-    "low": 164054,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 2.421,
+     "blended_production": 2.421,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 172351,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 117.7,
+       "minutes_share": 0.327,
+       "pir_per36": 2.45,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 119770,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 200067
+    "value_eur": 146061
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-05-06",
    "country": "Lithuania",
    "id": "009299",
    "name": "RUBSTAVICIUS, MANTAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 439270,
-    "low": 305255,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 6.39,
+     "blended_production": 4.224,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 465820,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 36.4,
+       "minutes_share": 0.455,
+       "pir_per36": 15.83,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 73.5,
+       "minutes_share": 0.108,
+       "pir_per36": 7.35,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 328.2,
+       "minutes_share": 0.631,
+       "pir_per36": 15.57,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 323705,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 372263
+    "value_eur": 394763
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-12-15",
    "country": "United States of America",
    "id": "012577",
    "name": "THURMAN, TRE'SHAWN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 760446,
-    "low": 528445,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 6.404,
+     "blended_production": 5.983,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 813096,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 182.0,
+       "minutes_share": 0.569,
+       "pir_per36": 19.98,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 415.7,
+       "minutes_share": 0.547,
+       "pir_per36": 18.01,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 565033,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 644446
+    "value_eur": 689065
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-10-12",
    "country": "United States of America",
    "id": "012621",
    "name": "JONES, BRYCE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 2001440,
-    "low": 1390831,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 11.375,
+     "blended_production": 10.876,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 2009230,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 245.8,
+       "minutes_share": 0.768,
+       "pir_per36": 25.04,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 445.9,
+       "minutes_share": 0.619,
+       "pir_per36": 28.25,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 1396245,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1696136
+    "value_eur": 1702738
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-05-11",
    "country": "United States of America",
    "id": "014097",
    "name": "REYNOLDS JR, SHAVAR",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1480643,
-    "low": 1028922,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.164,
+     "blended_production": 8.138,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 1418898,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 232.7,
+       "minutes_share": 0.727,
+       "pir_per36": 20.27,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 248.4,
+       "minutes_share": 0.69,
+       "pir_per36": 20.58,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 986013,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1254783
+    "value_eur": 1202456
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-06-22",
    "country": "Turkiye",
    "id": "014938",
@@ -117,138 +652,372 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2008-03-28",
    "country": "Turkiye",
    "id": "014939",
    "name": "CORUMLULAR, KEREM",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 240223,
-    "low": 166934,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 3.348,
+     "blended_production": 3.348,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 251789,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 10.7,
+       "minutes_share": 0.133,
+       "pir_per36": 0.0,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 174972,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 203579
+    "value_eur": 213381
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-01-06",
    "country": "United States of America",
    "id": "014940",
    "name": "CARTER II, TERRELL",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 948514,
-    "low": 659137,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.876,
+     "blended_production": 5.876,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 922676,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 154.5,
+       "minutes_share": 0.483,
+       "pir_per36": 19.57,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 641181,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 803826
+    "value_eur": 781929
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-12-13",
    "country": "Turkiye",
    "id": "014941",
    "name": "KABACA, SADIK",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 401197,
-    "low": 278798,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.907,
+     "blended_production": 3.907,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 417819,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 132.8,
+       "minutes_share": 0.415,
+       "pir_per36": 16.54,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 290348,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 339998
+    "value_eur": 354084
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-03-25",
    "country": "United States of America",
    "id": "014942",
    "name": "MCNEACE, JAMUNI",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 727846,
-    "low": 505791,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.346,
+     "blended_production": 5.346,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 793297,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 111.2,
+       "minutes_share": 0.397,
+       "pir_per36": 21.04,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 551274,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 616819
+    "value_eur": 672286
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-06-03",
    "country": "Turkiye",
    "id": "014943",
    "name": "POSTEL, EFE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 220147,
-    "low": 152984,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 2.941,
+     "blended_production": 2.941,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 250062,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 62.6,
+       "minutes_share": 0.224,
+       "pir_per36": 7.48,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 173771,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 186566
+    "value_eur": 211917
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-03-17",
    "country": "Turkiye",
    "id": "014944",
    "name": "SERBEST, EMIRHAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 532246,
-    "low": 369865,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 4.988,
+     "blended_production": 4.988,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 597754,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 6.0,
+       "minutes_share": 0.075,
+       "pir_per36": 0.0,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 415389,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 451056
+    "value_eur": 506572
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-03-05",
    "country": "United States of America",
    "id": "014945",
    "name": "BROWN, GABRIEL",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 519562,
-    "low": 361051,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.141,
+     "blended_production": 4.141,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 466082,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 156.1,
+       "minutes_share": 0.557,
+       "pir_per36": 11.99,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 323887,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 440307
+    "value_eur": 394985
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-12-16",
    "country": "United States of America",
    "id": "015111",
    "name": "NUTALL, ZACH",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 630298,
-    "low": 438003,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.295,
+     "blended_production": 5.295,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 713300,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 166.8,
+       "minutes_share": 0.596,
+       "pir_per36": 17.06,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 495683,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 534151
+    "value_eur": 604492
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-01-04",
    "country": "Turkiye",
    "id": "015112",
    "name": "PASAOGLU, POYRAZ",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 240039,
-    "low": 166806,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 3.427,
+     "blended_production": 3.427,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 253084,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 0.2,
+       "minutes_share": 0.005,
+       "pir_per36": 0.0,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 175871,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 203423
+    "value_eur": 214478
    }
   }
  ],
@@ -259,5 +1028,103 @@
   "U2019",
   "U2026"
  ],
- "short_code": "Tofas Bursa"
+ "short_code": "Tofas Bursa",
+ "upcoming_games": [
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": null,
+   "away_team_id": "BOU",
+   "game_id": "U2026_139",
+   "gamecode": 139,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_139",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T17:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": null,
+   "away_team_id": "BUR",
+   "game_id": "U2026_154",
+   "gamecode": 154,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": null,
+   "home_team_id": "BUD",
+   "id": "U2026_154",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": null,
+   "away_team_id": "NAP",
+   "game_id": "U2026_172",
+   "gamecode": 172,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_172",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T17:00:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": null,
+   "away_team_id": "WRO",
+   "game_id": "U2026_185",
+   "gamecode": 185,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_185",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T17:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": null,
+   "away_team_id": "BUR",
+   "game_id": "U2026_204",
+   "gamecode": 204,
+   "home": "Neptunas Klaipeda",
+   "home_score": null,
+   "home_team_id": "KLA",
+   "id": "U2026_204",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-05T17:00:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": null,
+   "away_team_id": "TRN",
+   "game_id": "U2026_218",
+   "gamecode": 218,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_218",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-12T17:00:00Z"
+  }
+ ]
 }

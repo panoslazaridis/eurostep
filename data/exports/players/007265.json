@@ -6,7 +6,26 @@
  "country": "Latvia",
  "height_cm": 190,
  "id": "007265",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CB BREOGAN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KURUCS, ARTURS",
+   "player_id": "007265",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  }
+ ],
  "name": "KURUCS, ARTURS",
  "nba_person_id": null,
  "position": "Guard",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 33.3,
-   "fg3_pct": 33.3,
+   "fg2_pct": 50.0,
+   "fg3_pct": 28.6,
    "ft_pct": 50.0,
-   "games": 7,
+   "games": 6,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 78.2,
+   "minutes": 67.4,
    "per36": {
-    "ast": 1.4,
+    "ast": 1.6,
     "blk": 0.0,
-    "pir": 3.7,
-    "pts": 5.5,
-    "reb": 7.4,
+    "pir": 2.7,
+    "pts": 4.8,
+    "reb": 6.9,
     "stl": 0.5,
-    "tov": 0.9
+    "tov": 0.5
    },
    "per_game": {
-    "ast": 0.4,
+    "ast": 0.5,
     "blk": 0.0,
     "minutes": 11.2,
-    "pir": 1.1,
-    "pts": 1.7,
-    "reb": 2.3,
-    "stl": 0.1,
-    "tov": 0.3
+    "pir": 0.8,
+    "pts": 1.5,
+    "reb": 2.2,
+    "stl": 0.2,
+    "tov": 0.2
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -180,23 +199,48 @@
    "totals": {
     "ast": 3.0,
     "blk": 0.0,
-    "pir": 8.0,
-    "pts": 12.0,
-    "reb": 16.0,
+    "pir": 5.0,
+    "pts": 9.0,
+    "reb": 13.0,
     "stl": 1.0,
-    "tov": 2.0
+    "tov": 1.0
    }
   }
  ],
  "team": "La Laguna Tenerife",
  "team_id": "TNF",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 239974,
-  "low": 166761,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 2.821,
+   "blended_production": 2.821,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 260501,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 67.4,
+     "minutes_share": 0.281,
+     "pir_per36": 2.67,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 181026,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 203368
+  "value_eur": 220764
  },
  "valuation_history": [
   {
@@ -205,13 +249,6 @@
    "low": 181026,
    "model_version": "1.1",
    "value_eur": 220764
-  },
-  {
-   "date": "2026-12-15",
-   "high": 239974,
-   "low": 166761,
-   "model_version": "1.1",
-   "value_eur": 203368
   }
  ]
 }

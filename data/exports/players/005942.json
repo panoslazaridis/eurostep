@@ -6,7 +6,44 @@
  "country": "Serbia",
  "height_cm": 204,
  "id": "005942",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
+   "low_confidence": false,
+   "player": "DANGUBIC, NEMANJA",
+   "player_id": "005942",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-08-12",
+   "fee_eur": null,
+   "from": null,
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DANGUBIC, NEMANJA",
+   "player_id": "005942",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
+   "type": "arrival"
+  }
+ ],
  "name": "DANGUBIC, NEMANJA",
  "nba_person_id": null,
  "position": "Forward",
@@ -367,12 +404,45 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 365414,
-  "low": 253931,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 4.593,
+   "blended_production": 4.072,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025"
+   ]
+  },
+  "high": 383262,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 56.8,
+     "minutes_share": 0.236,
+     "pir_per36": 8.88,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 107.4,
+     "minutes_share": 0.192,
+     "pir_per36": 2.68,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 266335,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 309673
+  "value_eur": 324799
  },
  "valuation_history": [
   {
@@ -388,13 +458,6 @@
    "low": 266335,
    "model_version": "1.1",
    "value_eur": 324799
-  },
-  {
-   "date": "2026-12-15",
-   "high": 365414,
-   "low": 253931,
-   "model_version": "1.1",
-   "value_eur": 309673
   }
  ]
 }

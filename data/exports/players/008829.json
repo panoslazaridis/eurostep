@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 206,
  "id": "008829",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-02",
+   "fee_eur": null,
+   "from": "OLYMPIACOS PIRAEUS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PETERS, ALEC",
+   "player_id": "008829",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Armani Olimpia Milan",
+   "to_team_id": "MIL",
+   "type": "arrival"
+  }
+ ],
  "name": "PETERS, ALEC",
  "nba_person_id": null,
  "position": "Forward",
@@ -411,12 +430,53 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1206131,
-  "low": 838158,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 8.1,
+   "blended_production": 7.83,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1209839,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 270.8,
+     "minutes_share": 0.564,
+     "pir_per36": 14.23,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 652.9,
+     "minutes_share": 0.38,
+     "pir_per36": 20.13,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 657.3,
+     "minutes_share": 0.411,
+     "pir_per36": 19.72,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 840736,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1022145
+  "value_eur": 1025288
  },
  "valuation_history": [
   {
@@ -432,13 +492,6 @@
    "low": 840736,
    "model_version": "1.1",
    "value_eur": 1025288
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1206131,
-   "low": 838158,
-   "model_version": "1.1",
-   "value_eur": 1022145
   }
  ]
 }

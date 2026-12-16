@@ -1,24 +1,39 @@
 """DB -> data/exports/*.json, the only thing the site build reads.
 
 Deterministic by construction: sorted keys, sorted lists, fixed formatting,
-no timestamps in payloads. A pull that changed nothing produces
-byte-identical exports, so `git diff --quiet -- data/exports` is the
-commit gate.
+no timestamps in entity payloads. A pull that changed nothing produces
+byte-identical entity exports, so `git diff --quiet -- data/exports` is the
+commit gate (meta/freshness.json is the intentional exception).
 
 Run: python -m pipelines.export
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
+import re
 import shutil
 from pathlib import Path
 
 from pipelines.lib import db
+from pipelines.lib.health import HEALTH_PATH, PIPELINES as HEALTH_PIPELINES
 from pipelines.euroleague_pull import current_season_year
 
 LEADER_CATEGORIES = ("pts", "reb", "ast", "pir")
 LEADER_MIN_GAMES = 5
 LEADER_TOP_N = 10
+
+# Non-regular-season phases that may feed a future bracket UI. Never invent a champion.
+PLAYOFF_PHASES = (
+    "Play-In",
+    "Playoffs",
+    "Eighthfinals",
+    "Quarterfinals",
+    "Semifinals",
+    "Final Four",
+    "Finals",
+    "Top 16",
+)
 
 
 def write_json(path: Path, obj) -> None:
@@ -28,6 +43,61 @@ def write_json(path: Path, obj) -> None:
 
 def round1(value, digits: int = 1):
     return None if value is None else round(value, digits)
+
+
+def make_game_id(row: dict) -> str:
+    """Stable game id. Prefer season+gamecode (DB PK); else date/home/away."""
+    season_id = row.get("season_id") or "UNK"
+    gamecode = row.get("gamecode")
+    if gamecode is not None:
+        return f"{season_id}_{gamecode}"
+    date = (row.get("utc_date") or "undated")[:10]
+    home = row.get("home_team_id") or "UNK"
+    away = row.get("away_team_id") or "UNK"
+    return f"{season_id}_{date}_{home}_{away}"
+
+
+def parse_health_table(path: Path = HEALTH_PATH) -> dict[str, str]:
+    """Parse HEALTH.md pipeline table -> {pipeline: last_data_change}."""
+    out = {name: "never" for name in HEALTH_PIPELINES}
+    if not path.exists():
+        return out
+    for line in path.read_text().splitlines():
+        m = re.match(r"^\|\s*([a-z_]+)\s*\|\s*(.+?)\s*\|$", line)
+        if not m or m.group(1) == "pipeline":
+            continue
+        name = m.group(1)
+        if name in out:
+            out[name] = m.group(2).strip()
+    return out
+
+
+def write_freshness(out_dir: Path) -> None:
+    """data/exports/meta/freshness.json — last data change per pipeline + export time.
+
+    Shape matches site getFreshness(): pipelines map (null when never) plus
+    convenience aliases for footer copy (rosters/values/euroleague/injuries).
+    """
+    exported_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    raw = parse_health_table()
+
+    def as_of(name: str) -> str | None:
+        val = raw.get(name, "never")
+        return None if val in ("never", "—", "-", "") else val
+
+    pipelines = {name: as_of(name) for name in HEALTH_PIPELINES}
+    write_json(
+        out_dir / "meta" / "freshness.json",
+        {
+            "exported_at": exported_at,
+            "pipelines": pipelines,
+            "rosters": pipelines.get("rosters"),
+            "values": pipelines.get("valuation"),
+            "valuation": pipelines.get("valuation"),
+            "euroleague": pipelines.get("euroleague"),
+            "injuries": pipelines.get("injuries"),
+        },
+    )
 
 
 def per_game(row: dict) -> dict:
@@ -85,22 +155,126 @@ def season_stat_entry(row: dict, seasons: dict, teams: dict) -> dict:
     }
 
 
+def _inputs_summary(inputs: dict) -> dict:
+    """Compact, UI-friendly slice of stored valuation inputs (not full dump)."""
+    seasons = []
+    for s in (inputs.get("seasons") or [])[:3]:
+        seasons.append({
+            "season_id": s.get("season_id"),
+            "competition": s.get("competition"),
+            "pir_per36": round1(s.get("pir_per36"), 2),
+            "minutes": round1(s.get("minutes"), 1),
+            "minutes_share": round1(s.get("minutes_share"), 3),
+        })
+    return {
+        "age": inputs.get("age"),
+        "position": inputs.get("position"),
+        "nba_career_minutes": round1(inputs.get("nba_career_minutes"), 1),
+        "seasons": seasons,
+    }
+
+
 def latest_valuation(conn, player_id: str) -> dict | None:
     row = conn.execute(
-        """SELECT valuation_date, value_eur, value_low, value_high, model_version
+        """SELECT valuation_date, value_eur, value_low, value_high, model_version, inputs_json
            FROM valuations WHERE player_id = ?
            ORDER BY valuation_date DESC, model_version DESC LIMIT 1""",
         (player_id,),
     ).fetchone()
     if not row:
         return None
-    return {
+    out = {
         "date": row["valuation_date"],
         "value_eur": row["value_eur"],
         "low": row["value_low"],
         "high": row["value_high"],
         "model_version": row["model_version"],
         "provenance": "model",
+    }
+    raw = row["inputs_json"]
+    if raw:
+        try:
+            payload = json.loads(raw)
+        except (TypeError, json.JSONDecodeError):
+            payload = {}
+        factors = payload.get("factors")
+        if factors:
+            out["factors"] = factors
+        inputs = payload.get("inputs")
+        if inputs:
+            out["inputs"] = _inputs_summary(inputs)
+    return out
+
+
+def claim_sources(rows: list) -> list[dict]:
+    """Deduped [{source_outlet, source_url}] from claim rows, sorted for determinism."""
+    seen: set[str] = set()
+    sources = []
+    for r in sorted(rows, key=lambda x: (x["source_outlet"] or "", x["source_url"] or "")):
+        url = r["source_url"] or ""
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        sources.append({"source_outlet": r["source_outlet"], "source_url": url})
+    return sources
+
+
+def game_entry(r, teams: dict) -> dict:
+    row = dict(r)
+    gid = make_game_id(row)
+    return {
+        "id": gid,
+        "game_id": gid,
+        "season_id": row["season_id"],
+        "gamecode": row["gamecode"],
+        "round": row["round"],
+        "phase": row.get("phase"),
+        "utc_date": row["utc_date"],
+        "home_team_id": row["home_team_id"],
+        "home": teams.get(row["home_team_id"], {}).get("name"),
+        "away_team_id": row["away_team_id"],
+        "away": teams.get(row["away_team_id"], {}).get("name"),
+        "home_score": row["home_score"],
+        "away_score": row["away_score"],
+        "played": bool(row["played"]),
+    }
+
+
+def build_playoffs(conn, season_id: str, teams: dict) -> dict:
+    """Schema hook for bracket UI. Empty when pull has no postseason games yet."""
+    rows = [
+        dict(r)
+        for r in conn.execute(
+            """SELECT * FROM games
+               WHERE season_id = ? AND phase IS NOT NULL AND phase != 'Regular Season'
+               ORDER BY utc_date IS NULL, utc_date, gamecode""",
+            (season_id,),
+        )
+    ]
+    if not rows:
+        return {
+            "status": "unavailable",
+            "note": "Playoff bracket not yet available for this season; no champion is inferred.",
+            "rounds": [],
+            "champion_team_id": None,
+        }
+
+    by_phase: dict[str, list] = {}
+    for r in rows:
+        by_phase.setdefault(r["phase"] or "Unknown", []).append(game_entry(r, teams))
+
+    # Preserve a stable, meaningful order; unknown phases append alphabetically.
+    ordered_phases = [p for p in PLAYOFF_PHASES if p in by_phase]
+    ordered_phases += sorted(p for p in by_phase if p not in PLAYOFF_PHASES)
+
+    return {
+        "status": "partial",
+        "note": "Postseason games listed by phase when present; champion is never inferred.",
+        "rounds": [
+            {"phase": phase, "games": by_phase[phase]}
+            for phase in ordered_phases
+        ],
+        "champion_team_id": None,
     }
 
 
@@ -199,23 +373,33 @@ def main() -> None:
                ORDER BY contract_end_year DESC, confidence DESC LIMIT 1""",
             (player_id,),
         ).fetchone()
-        player_claims = [
-            {
-                "claim_type": r["claim_type"],
-                "summary": r["summary"],
-                "status": r["status"],
-                "source_outlet": r["source_outlet"],
-                "source_url": r["source_url"],
-                "published_at": r["published_at"],
-                "confidence": r["confidence"],
-                "trending": bool(r["trending"]),
-            }
+        claim_rows = [
+            dict(r)
             for r in conn.execute(
                 """SELECT * FROM claims WHERE player_id = ?
                    ORDER BY published_at DESC LIMIT 20""",
                 (player_id,),
             )
         ]
+        # Dual-source enrichment: for each claim, attach sibling outlets
+        # (same player + claim_type within the exported window).
+        by_type: dict[str, list] = {}
+        for r in claim_rows:
+            by_type.setdefault(r["claim_type"], []).append(r)
+        player_claims = []
+        for r in claim_rows:
+            sources = claim_sources(by_type.get(r["claim_type"], [r]))
+            player_claims.append({
+                "claim_type": r["claim_type"],
+                "summary": r["summary"],
+                "status": r["status"],
+                "source_outlet": r["source_outlet"],
+                "source_url": r["source_url"],
+                "sources": sources,
+                "published_at": r["published_at"],
+                "confidence": r["confidence"],
+                "trending": bool(r["trending"]),
+            })
         write_json(out / "players" / f"{player_id}.json", {
             "id": player_id,
             "name": player["full_name"],
@@ -247,6 +431,23 @@ def main() -> None:
 
     # --- teams -----------------------------------------------------------
     current_year = current_season_year()
+    # Latest availability status per player (join onto roster entries below).
+    availability_by_player = {
+        r["player_id"]: {
+            "status": r["status"],
+            "as_of": r["as_of"],
+            "provenance": r["provenance"],
+            "source_url": r["source_url"],
+            "source_outlet": r["source_outlet"],
+            "round": r["round"],
+        }
+        for r in conn.execute(
+            """SELECT i.* FROM injury_status i
+               INNER JOIN (
+                 SELECT player_id, MAX(as_of) AS as_of FROM injury_status GROUP BY player_id
+               ) latest ON latest.player_id = i.player_id AND latest.as_of = i.as_of"""
+        )
+    }
     for team_id, team in teams.items():
         season_ids = [
             r["season_id"]
@@ -284,6 +485,7 @@ def main() -> None:
                 "country": players[pid]["country"],
                 "birth_date": players[pid]["birth_date"],
                 "valuation": latest_valuation(conn, pid),
+                "availability": availability_by_player.get(pid),
             }
             for pid in roster_ids if pid in players
         ]
@@ -296,18 +498,45 @@ def main() -> None:
                 (team_id, team_id),
             )
         ]
+        recent_team_games = [
+            game_entry(r, teams)
+            for r in conn.execute(
+                """SELECT * FROM games
+                   WHERE (home_team_id = ? OR away_team_id = ?) AND played = 1
+                   ORDER BY utc_date DESC, gamecode DESC LIMIT 8""",
+                (team_id, team_id),
+            )
+        ]
+        upcoming_team_games = [
+            game_entry(r, teams)
+            for r in conn.execute(
+                """SELECT * FROM games
+                   WHERE (home_team_id = ? OR away_team_id = ?)
+                     AND played = 0 AND utc_date >= date('now')
+                   ORDER BY utc_date ASC, gamecode ASC LIMIT 8""",
+                (team_id, team_id),
+            )
+        ]
         write_json(out / "teams" / f"{team_id}.json", {
             "id": team_id,
             "name": team["name"],
             "short_code": team["short_code"],
+            "logo_url": team.get("logo_url"),
             "season_ids": season_ids,
             "roster": roster,
             "roster_source": roster_source,
             "movements": ins_outs,
+            "recent_games": recent_team_games,
+            "upcoming_games": upcoming_team_games,
         })
     write_json(out / "index" / "teams.json", sorted(
         (
-            {"id": t["team_id"], "name": t["name"], "short_code": t["short_code"]}
+            {
+                "id": t["team_id"],
+                "name": t["name"],
+                "short_code": t["short_code"],
+                "logo_url": t.get("logo_url"),
+            }
             for t in teams.values()
         ),
         key=lambda t: t["id"],
@@ -361,24 +590,9 @@ def main() -> None:
                 }
                 for r in ranked
             ]
-        def game_entry(r) -> dict:
-            return {
-                "season_id": r["season_id"],
-                "gamecode": r["gamecode"],
-                "round": r["round"],
-                "utc_date": r["utc_date"],
-                "home_team_id": r["home_team_id"],
-                "home": teams.get(r["home_team_id"], {}).get("name"),
-                "away_team_id": r["away_team_id"],
-                "away": teams.get(r["away_team_id"], {}).get("name"),
-                "home_score": r["home_score"],
-                "away_score": r["away_score"],
-                "played": bool(r["played"]),
-            }
-
         # Full season slate for League / Historical views (cap keeps JSON lean).
         season_games = [
-            game_entry(r)
+            game_entry(r, teams)
             for r in conn.execute(
                 """SELECT * FROM games WHERE season_id = ?
                    ORDER BY utc_date IS NULL, utc_date, gamecode""",
@@ -393,6 +607,8 @@ def main() -> None:
             "standings": standings,
             "leaders": leaders,
             "games": season_games,
+            # Empty/partial until brackets exist — UI can branch on status.
+            "playoffs": build_playoffs(conn, season_id, teams),
         })
 
     # --- teams by estimated roster value (current-season clubs) ----------
@@ -429,6 +645,7 @@ def main() -> None:
             "id": team_id,
             "name": team["name"],
             "short_code": team["short_code"],
+            "logo_url": team.get("logo_url"),
             "competitions": sorted(set(comps)),
             "roster_size": len(roster_ids),
             "valued_players": len(valued),
@@ -441,19 +658,7 @@ def main() -> None:
 
     # --- home page feeds --------------------------------------------------
     recent = [
-        {
-            "season_id": r["season_id"],
-            "gamecode": r["gamecode"],
-            "round": r["round"],
-            "utc_date": r["utc_date"],
-            "home_team_id": r["home_team_id"],
-            "home": teams.get(r["home_team_id"], {}).get("name"),
-            "away_team_id": r["away_team_id"],
-            "away": teams.get(r["away_team_id"], {}).get("name"),
-            "home_score": r["home_score"],
-            "away_score": r["away_score"],
-            "played": bool(r["played"]),
-        }
+        game_entry(r, teams)
         for r in conn.execute(
             """SELECT * FROM (
                  SELECT * FROM games WHERE played = 1 ORDER BY utc_date DESC LIMIT 10
@@ -467,12 +672,16 @@ def main() -> None:
     ]
     write_json(out / "games_recent.json", recent)
 
+    # Keep the full current-season window (from 1 July), not just 90 days —
+    # summer + in-season arrivals/departures all belong on The Market.
+    season_floor = f"{current_year}-07-01"
     write_json(out / "movements.json", [
         movement_entry(dict(r), teams, players)
         for r in conn.execute(
             """SELECT * FROM movements
-               WHERE date_detected >= date('now', '-90 days')
-               ORDER BY date_detected DESC, movement_id LIMIT 500"""
+               WHERE date_detected >= ?
+               ORDER BY date_detected DESC, movement_id LIMIT 1000""",
+            (season_floor,),
         )
     ])
 
@@ -499,14 +708,36 @@ def main() -> None:
         (p for p in values if p["change_90d_pct"] is not None),
         key=lambda p: p["change_90d_pct"],
     )
-    # Trending claims (two-source gated in claims_pull)
+    # Rumour feed: one row per article (not collapsed to one per player),
+    # so competing reports (e.g. Dorsey→PAOK + Olympiacos denial) both show.
+    # Sibling outlets for the same player still attach on `sources`.
+    trending_rows = [
+        dict(r)
+        for r in conn.execute(
+            """SELECT c.*, p.full_name AS player
+               FROM claims c JOIN players p ON p.player_id = c.player_id
+               WHERE c.trending = 1
+               ORDER BY c.published_at DESC, c.confidence DESC"""
+        )
+    ]
+    by_player_all: dict[str, list] = {}
+    for r in trending_rows:
+        by_player_all.setdefault(r["player_id"], []).append(r)
+
     trending_claims = []
-    for r in conn.execute(
-        """SELECT c.*, p.full_name AS player
-           FROM claims c JOIN players p ON p.player_id = c.player_id
-           WHERE c.trending = 1
-           ORDER BY c.confidence DESC, c.published_at DESC LIMIT 40"""
-    ):
+    seen_urls: set[str] = set()
+    seen_story: set[tuple[str, str]] = set()  # (player_id, summary) across mirror URLs
+    for r in trending_rows:
+        url = r["source_url"] or ""
+        if url in seen_urls:
+            continue
+        story_key = (r["player_id"], (r["summary"] or "").strip().lower())
+        if story_key in seen_story:
+            continue
+        seen_urls.add(url)
+        seen_story.add(story_key)
+        siblings = by_player_all.get(r["player_id"], [r])
+        sources = claim_sources(siblings)
         trending_claims.append({
             "player_id": r["player_id"],
             "player": r["player"],
@@ -515,9 +746,12 @@ def main() -> None:
             "status": r["status"],
             "source_outlet": r["source_outlet"],
             "source_url": r["source_url"],
+            "sources": sources,
             "published_at": r["published_at"],
             "confidence": r["confidence"],
+            "outlet_count": len(sources),
         })
+    trending_claims = trending_claims[:80]
 
     write_json(out / "market.json", {
         "values": values[:200],
@@ -550,6 +784,8 @@ def main() -> None:
         )
     ]
     write_json(out / "availability.json", availability)
+
+    write_freshness(out)
 
     print(f"ok: exports written to {out} (current season year {current_year})")
 

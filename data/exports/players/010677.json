@@ -6,7 +6,26 @@
  "country": "Guinea",
  "height_cm": 185,
  "id": "010677",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-02",
+   "fee_eur": null,
+   "from": "PROMITHEAS PATRAS BC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EVANS, SHANNON",
+   "player_id": "010677",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Recoletas Salud San Pablo Burgos",
+   "to_team_id": "BGS",
+   "type": "arrival"
+  }
+ ],
  "name": "EVANS, SHANNON",
  "nba_person_id": null,
  "position": "Guard",

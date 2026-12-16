@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 203,
  "id": "014185",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "U-BT CLUJ-NAPOCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CEASER, NIGHAEL",
+   "player_id": "014185",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "NINERS Chemnitz",
+   "to_team_id": "NIN",
+   "type": "arrival"
+  }
+ ],
  "name": "CEASER, NIGHAEL",
  "nba_person_id": null,
  "position": "Center",
@@ -57,30 +76,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 65.2,
+   "fg2_pct": 65.9,
    "ft_pct": 75.0,
-   "games": 8,
-   "games_started": 7,
+   "games": 7,
+   "games_started": 6,
    "label": "2026-27",
-   "minutes": 188.1,
+   "minutes": 173.9,
    "per36": {
-    "ast": 1.5,
+    "ast": 1.7,
     "blk": 0.6,
-    "pir": 19.5,
+    "pir": 21.1,
     "pts": 14.9,
-    "reb": 8.4,
+    "reb": 8.9,
     "stl": 1.0,
-    "tov": 2.3
+    "tov": 2.1
    },
    "per_game": {
-    "ast": 1.0,
+    "ast": 1.1,
     "blk": 0.4,
-    "minutes": 23.5,
-    "pir": 12.8,
-    "pts": 9.8,
-    "reb": 5.5,
-    "stl": 0.6,
-    "tov": 1.5
+    "minutes": 24.8,
+    "pir": 14.6,
+    "pts": 10.3,
+    "reb": 6.1,
+    "stl": 0.7,
+    "tov": 1.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -92,22 +111,55 @@
     "ast": 8.0,
     "blk": 3.0,
     "pir": 102.0,
-    "pts": 78.0,
-    "reb": 44.0,
+    "pts": 72.0,
+    "reb": 43.0,
     "stl": 5.0,
-    "tov": 12.0
+    "tov": 10.0
    }
   }
  ],
  "team": "NINERS Chemnitz",
  "team_id": "NIN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1035225,
-  "low": 719394,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 7.388,
+   "blended_production": 6.672,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 1167901,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 173.9,
+     "minutes_share": 0.621,
+     "pir_per36": 21.11,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 219.0,
+     "minutes_share": 0.456,
+     "pir_per36": 18.08,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 811592,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 877310
+  "value_eur": 989747
  },
  "valuation_history": [
   {
@@ -123,13 +175,6 @@
    "low": 811592,
    "model_version": "1.1",
    "value_eur": 989747
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1035225,
-   "low": 719394,
-   "model_version": "1.1",
-   "value_eur": 877310
   }
  ]
 }

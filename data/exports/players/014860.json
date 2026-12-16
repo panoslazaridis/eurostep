@@ -6,38 +6,57 @@
  "country": "France",
  "height_cm": 193,
  "id": "014860",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SAINT CHAMOND",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BEAUFORT, LUCAS",
+   "player_id": "014860",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Kids&Us Manresa",
+   "to_team_id": "MAN",
+   "type": "arrival"
+  }
+ ],
  "name": "BEAUFORT, LUCAS",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 40.0,
-   "fg3_pct": 16.7,
+   "fg2_pct": 41.7,
+   "fg3_pct": 20.0,
    "ft_pct": 50.0,
-   "games": 8,
+   "games": 7,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 95.8,
+   "minutes": 84.5,
    "per36": {
-    "ast": 4.5,
+    "ast": 4.7,
     "blk": 0.0,
-    "pir": 2.6,
+    "pir": 4.7,
     "pts": 6.8,
-    "reb": 1.9,
-    "stl": 2.3,
-    "tov": 3.0
+    "reb": 2.1,
+    "stl": 2.1,
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 1.5,
+    "ast": 1.6,
     "blk": 0.0,
-    "minutes": 12.0,
-    "pir": 0.9,
-    "pts": 2.2,
-    "reb": 0.6,
-    "stl": 0.8,
-    "tov": 1.0
+    "minutes": 12.1,
+    "pir": 1.6,
+    "pts": 2.3,
+    "reb": 0.7,
+    "stl": 0.7,
+    "tov": 0.9
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,25 +65,50 @@
    "team": "Kids&Us Manresa",
    "team_id": "MAN",
    "totals": {
-    "ast": 12.0,
+    "ast": 11.0,
     "blk": 0.0,
-    "pir": 7.0,
-    "pts": 18.0,
+    "pir": 11.0,
+    "pts": 16.0,
     "reb": 5.0,
-    "stl": 6.0,
-    "tov": 8.0
+    "stl": 5.0,
+    "tov": 6.0
    }
   }
  ],
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 208172,
-  "low": 144661,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 2.805,
+   "blended_production": 2.805,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 249972,
+  "inputs": {
+   "age": 24,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 84.5,
+     "minutes_share": 0.302,
+     "pir_per36": 4.68,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 173709,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 176417
+  "value_eur": 211841
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 173709,
    "model_version": "1.1",
    "value_eur": 211841
-  },
-  {
-   "date": "2026-12-15",
-   "high": 208172,
-   "low": 144661,
-   "model_version": "1.1",
-   "value_eur": 176417
   }
  ]
 }

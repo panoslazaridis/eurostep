@@ -448,30 +448,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 59.6,
-   "ft_pct": 66.7,
-   "games": 16,
+   "fg2_pct": 60.4,
+   "ft_pct": 67.6,
+   "games": 14,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 351.4,
+   "minutes": 312.9,
    "per36": {
-    "ast": 2.6,
-    "blk": 1.1,
-    "pir": 26.6,
-    "pts": 17.2,
-    "reb": 10.2,
-    "stl": 1.7,
-    "tov": 2.3
+    "ast": 2.4,
+    "blk": 1.2,
+    "pir": 27.8,
+    "pts": 17.9,
+    "reb": 10.1,
+    "stl": 2.0,
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 1.6,
+    "ast": 1.5,
     "blk": 0.7,
-    "minutes": 22.0,
-    "pir": 16.2,
-    "pts": 10.5,
-    "reb": 6.2,
-    "stl": 1.1,
-    "tov": 1.4
+    "minutes": 22.4,
+    "pir": 17.3,
+    "pts": 11.1,
+    "reb": 6.3,
+    "stl": 1.2,
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -480,25 +480,66 @@
    "team": "Panathinaikos AKTOR Athens",
    "team_id": "PAN",
    "totals": {
-    "ast": 25.0,
-    "blk": 11.0,
-    "pir": 260.0,
-    "pts": 168.0,
-    "reb": 100.0,
+    "ast": 21.0,
+    "blk": 10.0,
+    "pir": 242.0,
+    "pts": 156.0,
+    "reb": 88.0,
     "stl": 17.0,
-    "tov": 22.0
+    "tov": 17.0
    }
   }
  ],
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 3663796,
-  "low": 2546027,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 18.047,
+   "blended_production": 14.667,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 3858078,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 312.9,
+     "minutes_share": 0.559,
+     "pir_per36": 27.84,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 317.2,
+     "minutes_share": 0.567,
+     "pir_per36": 19.29,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 483.6,
+     "minutes_share": 0.636,
+     "pir_per36": 28.36,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 2681037,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 3104912
+  "value_eur": 3269558
  },
  "valuation_history": [
   {
@@ -514,13 +555,6 @@
    "low": 2681037,
    "model_version": "1.1",
    "value_eur": 3269558
-  },
-  {
-   "date": "2026-12-15",
-   "high": 3663796,
-   "low": 2546027,
-   "model_version": "1.1",
-   "value_eur": 3104912
   }
  ]
 }

@@ -48,12 +48,37 @@
  "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 381380,
-  "low": 265027,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 3.528,
+   "blended_production": 3.528,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2025"
+   ]
+  },
+  "high": 366616,
+  "inputs": {
+   "age": 21,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 0.6,
+     "minutes_share": 0.014,
+     "pir_per36": 0.0,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 254767,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 323204
+  "value_eur": 310692
  },
  "valuation_history": [
   {
@@ -69,13 +94,6 @@
    "low": 254767,
    "model_version": "1.1",
    "value_eur": 310692
-  },
-  {
-   "date": "2026-12-15",
-   "high": 381380,
-   "low": 265027,
-   "model_version": "1.1",
-   "value_eur": 323204
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "Serbia",
  "height_cm": 215,
  "id": "006240",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BORDO SPORTIF ANONIM SIRKETI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PLAVSIC, UROS",
+   "player_id": "006240",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  }
+ ],
  "name": "PLAVSIC, UROS",
  "nba_person_id": null,
  "position": "Center",
@@ -189,12 +208,53 @@
  "team": "U-BT Cluj-Napoca",
  "team_id": "CLU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1224342,
-  "low": 850813,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 7.878,
+   "blended_production": 7.215,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1323801,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 142.3,
+     "minutes_share": 0.593,
+     "pir_per36": 28.84,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 35.5,
+     "minutes_share": 0.127,
+     "pir_per36": 4.05,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 114.3,
+     "minutes_share": 0.286,
+     "pir_per36": 13.86,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 919930,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1037578
+  "value_eur": 1121866
  },
  "valuation_history": [
   {
@@ -210,13 +270,6 @@
    "low": 919930,
    "model_version": "1.1",
    "value_eur": 1121866
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1224342,
-   "low": 850813,
-   "model_version": "1.1",
-   "value_eur": 1037578
   }
  ]
 }

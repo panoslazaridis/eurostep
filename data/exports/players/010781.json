@@ -1,11 +1,11 @@
 {
  "availability": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-07",
   "provenance": "reported",
-  "round": 16,
+  "round": 15,
   "season_id": "E2026",
   "source_outlet": "Eurohoops",
-  "source_url": "https://www.eurohoops.net/en/euroleague/2047821/round-16-injury-report-euroleague/",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
   "status": "out"
  },
  "birth_date": "1994-12-04",
@@ -331,12 +331,53 @@
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1185740,
-  "low": 823989,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.93,
+   "best_euro_signal": 11.137,
+   "blended_production": 7.882,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1200465,
+  "inputs": {
+   "age": 32,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 138.2,
+     "minutes_share": 0.576,
+     "pir_per36": 11.46,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 390.2,
+     "minutes_share": 0.61,
+     "pir_per36": 18.27,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 647.7,
+     "minutes_share": 0.623,
+     "pir_per36": 10.62,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 834222,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1004865
+  "value_eur": 1017344
  },
  "valuation_history": [
   {
@@ -352,13 +393,6 @@
    "low": 834222,
    "model_version": "1.1",
    "value_eur": 1017344
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1185740,
-   "low": 823989,
-   "model_version": "1.1",
-   "value_eur": 1004865
   }
  ]
 }

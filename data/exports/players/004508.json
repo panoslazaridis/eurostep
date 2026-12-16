@@ -321,30 +321,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 37.5,
-   "fg3_pct": 41.1,
-   "ft_pct": 87.5,
-   "games": 16,
-   "games_started": 16,
+   "fg2_pct": 39.0,
+   "fg3_pct": 41.2,
+   "ft_pct": 85.7,
+   "games": 14,
+   "games_started": 14,
    "label": "2026-27",
-   "minutes": 415.8,
+   "minutes": 359.6,
    "per36": {
-    "ast": 3.7,
+    "ast": 3.6,
     "blk": 0.0,
     "pir": 11.3,
-    "pts": 15.2,
+    "pts": 15.5,
     "reb": 1.9,
-    "stl": 0.7,
-    "tov": 2.3
+    "stl": 0.8,
+    "tov": 2.4
    },
    "per_game": {
-    "ast": 2.7,
+    "ast": 2.6,
     "blk": 0.0,
-    "minutes": 26.0,
+    "minutes": 25.7,
     "pir": 8.1,
-    "pts": 10.9,
+    "pts": 11.1,
     "reb": 1.4,
-    "stl": 0.5,
+    "stl": 0.6,
     "tov": 1.7
    },
    "provenance": "official",
@@ -354,25 +354,66 @@
    "team": "FC Bayern Munich",
    "team_id": "MUN",
    "totals": {
-    "ast": 43.0,
+    "ast": 36.0,
     "blk": 0.0,
-    "pir": 130.0,
-    "pts": 175.0,
-    "reb": 22.0,
+    "pir": 113.0,
+    "pts": 155.0,
+    "reb": 19.0,
     "stl": 8.0,
-    "tov": 27.0
+    "tov": 24.0
    }
   }
  ],
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1379458,
-  "low": 958607,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 10.826,
+   "blended_production": 8.135,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1372944,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 359.6,
+     "minutes_share": 0.642,
+     "pir_per36": 11.31,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 930.5,
+     "minutes_share": 0.665,
+     "pir_per36": 16.29,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 859.1,
+     "minutes_share": 0.597,
+     "pir_per36": 10.52,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 954079,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1169033
+  "value_eur": 1163512
  },
  "valuation_history": [
   {
@@ -388,13 +429,6 @@
    "low": 954079,
    "model_version": "1.1",
    "value_eur": 1163512
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1379458,
-   "low": 958607,
-   "model_version": "1.1",
-   "value_eur": 1169033
   }
  ]
 }

@@ -57,30 +57,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 20.0,
-   "ft_pct": 80.0,
-   "games": 12,
+   "fg2_pct": 48.1,
+   "fg3_pct": 33.3,
+   "ft_pct": 75.0,
+   "games": 10,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 129.5,
+   "minutes": 105.9,
    "per36": {
-    "ast": 1.7,
+    "ast": 1.4,
     "blk": 0.3,
-    "pir": 12.5,
-    "pts": 12.5,
-    "reb": 7.2,
-    "stl": 0.3,
+    "pir": 10.2,
+    "pts": 10.9,
+    "reb": 7.5,
+    "stl": 0.0,
     "tov": 1.7
    },
    "per_game": {
-    "ast": 0.5,
+    "ast": 0.4,
     "blk": 0.1,
-    "minutes": 10.8,
-    "pir": 3.8,
-    "pts": 3.8,
+    "minutes": 10.6,
+    "pir": 3.0,
+    "pts": 3.2,
     "reb": 2.2,
-    "stl": 0.1,
+    "stl": 0.0,
     "tov": 0.5
    },
    "provenance": "official",
@@ -90,25 +90,58 @@
    "team": "Maccabi Rapyd Tel Aviv",
    "team_id": "TEL",
    "totals": {
-    "ast": 6.0,
+    "ast": 4.0,
     "blk": 1.0,
-    "pir": 45.0,
-    "pts": 45.0,
-    "reb": 26.0,
-    "stl": 1.0,
-    "tov": 6.0
+    "pir": 30.0,
+    "pts": 32.0,
+    "reb": 22.0,
+    "stl": 0.0,
+    "tov": 5.0
    }
   }
  ],
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1063954,
-  "low": 739357,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 11.287,
+   "blended_production": 6.926,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025"
+   ]
+  },
+  "high": 1061346,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 105.9,
+     "minutes_share": 0.265,
+     "pir_per36": 10.2,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 436.9,
+     "minutes_share": 0.455,
+     "pir_per36": 24.8,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 737545,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 901656
+  "value_eur": 899446
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 737545,
    "model_version": "1.1",
    "value_eur": 899446
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1063954,
-   "low": 739357,
-   "model_version": "1.1",
-   "value_eur": 901656
   }
  ]
 }

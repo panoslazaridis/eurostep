@@ -9,7 +9,25 @@
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-09",
+   "date": "2026-12-08",
+   "fee_eur": null,
+   "from": "KEILA COOLBET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "TILLMON, JORDAN",
+   "player_id": "015562",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
    "fee_eur": null,
    "from": "KEILA COOLBET",
    "from_team_id": null,
@@ -29,67 +47,9 @@
  "name": "TILLMON, JORDAN",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [
-  {
-   "competition": "U",
-   "fg2_pct": 0.0,
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 7.7,
-   "per36": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": -4.7,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 4.7,
-    "tov": 0.0
-   },
-   "per_game": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "minutes": 7.7,
-    "pir": -1.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 1.0,
-    "tov": 0.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Riga Zelli",
-   "team_id": "RIG",
-   "totals": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": -1.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 1.0,
-    "tov": 0.0
-   }
-  }
- ],
- "team": "Riga Zelli",
- "team_id": "RIG",
- "valuation": {
-  "date": "2026-12-15",
-  "high": 323473,
-  "low": 224786,
-  "model_version": "1.1",
-  "provenance": "model",
-  "value_eur": 274130
- },
- "valuation_history": [
-  {
-   "date": "2026-12-15",
-   "high": 323473,
-   "low": 224786,
-   "model_version": "1.1",
-   "value_eur": 274130
-  }
- ]
+ "seasons": [],
+ "team": null,
+ "team_id": null,
+ "valuation": null,
+ "valuation_history": []
 }

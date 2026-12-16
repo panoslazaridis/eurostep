@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 189,
  "id": "015244",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-28",
+   "fee_eur": null,
+   "from": "SOUTH BAY LAKERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SMITH JR, NICK",
+   "player_id": "015244",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Real Madrid",
+   "to_team_id": "MAD",
+   "type": "arrival"
+  }
+ ],
  "name": "SMITH JR, NICK",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 43.9,
-   "fg3_pct": 37.5,
-   "ft_pct": 87.5,
-   "games": 13,
-   "games_started": 6,
+   "fg2_pct": 50.0,
+   "fg3_pct": 40.7,
+   "ft_pct": 86.7,
+   "games": 11,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 165.6,
+   "minutes": 137.3,
    "per36": {
-    "ast": 3.3,
-    "blk": 0.2,
-    "pir": 10.9,
-    "pts": 18.7,
-    "reb": 4.3,
-    "stl": 1.1,
-    "tov": 3.5
+    "ast": 2.9,
+    "blk": 0.3,
+    "pir": 13.6,
+    "pts": 20.5,
+    "reb": 4.5,
+    "stl": 1.0,
+    "tov": 2.9
    },
    "per_game": {
-    "ast": 1.2,
+    "ast": 1.0,
     "blk": 0.1,
-    "minutes": 12.7,
-    "pir": 3.8,
-    "pts": 6.6,
+    "minutes": 12.5,
+    "pir": 4.7,
+    "pts": 7.1,
     "reb": 1.5,
     "stl": 0.4,
-    "tov": 1.2
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,25 +65,50 @@
    "team": "Real Madrid",
    "team_id": "MAD",
    "totals": {
-    "ast": 15.0,
+    "ast": 11.0,
     "blk": 1.0,
-    "pir": 50.0,
-    "pts": 86.0,
-    "reb": 20.0,
-    "stl": 5.0,
-    "tov": 16.0
+    "pir": 52.0,
+    "pts": 78.0,
+    "reb": 17.0,
+    "stl": 4.0,
+    "tov": 11.0
    }
   }
  ],
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 516799,
-  "low": 359132,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.045,
+   "best_euro_signal": 4.822,
+   "blended_production": 4.822,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 638055,
+  "inputs": {
+   "age": 22,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 137.3,
+     "minutes_share": 0.312,
+     "pir_per36": 13.64,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 443394,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 437966
+  "value_eur": 540725
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 443394,
    "model_version": "1.1",
    "value_eur": 540725
-  },
-  {
-   "date": "2026-12-15",
-   "high": 516799,
-   "low": 359132,
-   "model_version": "1.1",
-   "value_eur": 437966
   }
  ]
 }

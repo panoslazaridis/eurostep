@@ -6,7 +6,26 @@
  "country": "Greece",
  "height_cm": 206,
  "id": "015126",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-15",
+   "fee_eur": null,
+   "from": null,
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KARAGIANNIDIS, ANTONIS",
+   "player_id": "015126",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "arrival"
+  }
+ ],
  "name": "KARAGIANNIDIS, ANTONIS",
  "nba_person_id": null,
  "position": "Center",

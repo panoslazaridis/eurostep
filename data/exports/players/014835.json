@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 193,
  "id": "014835",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ANDORRA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RICE, SIR'JABARI",
+   "player_id": "014835",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "RICE, SIR'JABARI",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 40.0,
+   "fg2_pct": 50.0,
    "fg3_pct": 0.0,
    "ft_pct": 87.5,
-   "games": 2,
-   "games_started": 1,
+   "games": 1,
+   "games_started": 0,
    "label": "2026-27",
-   "minutes": 18.9,
+   "minutes": 15.6,
    "per36": {
-    "ast": 3.8,
+    "ast": 0.0,
     "blk": 0.0,
-    "pir": 15.2,
-    "pts": 21.0,
-    "reb": 9.5,
+    "pir": 18.5,
+    "pts": 25.5,
+    "reb": 11.6,
     "stl": 0.0,
-    "tov": 9.5
+    "tov": 11.6
    },
    "per_game": {
-    "ast": 1.0,
+    "ast": 0.0,
     "blk": 0.0,
-    "minutes": 9.4,
-    "pir": 4.0,
-    "pts": 5.5,
-    "reb": 2.5,
+    "minutes": 15.6,
+    "pir": 8.0,
+    "pts": 11.0,
+    "reb": 5.0,
     "stl": 0.0,
-    "tov": 2.5
+    "tov": 5.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,7 +65,7 @@
    "team": "Umana Reyer Venice",
    "team_id": "VNC",
    "totals": {
-    "ast": 2.0,
+    "ast": 0.0,
     "blk": 0.0,
     "pir": 8.0,
     "pts": 11.0,
@@ -59,12 +78,37 @@
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 345088,
-  "low": 239807,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.599,
+   "blended_production": 3.599,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 384576,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 15.6,
+     "minutes_share": 0.389,
+     "pir_per36": 18.52,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 267247,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 292448
+  "value_eur": 325912
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 267247,
    "model_version": "1.1",
    "value_eur": 325912
-  },
-  {
-   "date": "2026-12-15",
-   "high": 345088,
-   "low": 239807,
-   "model_version": "1.1",
-   "value_eur": 292448
   }
  ]
 }

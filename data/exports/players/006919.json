@@ -6,7 +6,26 @@
  "country": "Germany",
  "height_cm": 205,
  "id": "006919",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MANRESA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OLINDE, LOUIS",
+   "player_id": "006919",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "OLINDE, LOUIS",
  "nba_person_id": null,
  "position": "Forward",
@@ -364,29 +383,29 @@
   {
    "competition": "U",
    "fg2_pct": 52.4,
-   "fg3_pct": 70.0,
+   "fg3_pct": 75.0,
    "ft_pct": 100.0,
-   "games": 6,
+   "games": 5,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 106.0,
+   "minutes": 94.6,
    "per36": {
-    "ast": 1.4,
-    "blk": 0.3,
-    "pir": 21.7,
-    "pts": 17.0,
-    "reb": 11.5,
-    "stl": 0.7,
-    "tov": 2.4
+    "ast": 1.5,
+    "blk": 0.0,
+    "pir": 24.3,
+    "pts": 17.9,
+    "reb": 12.9,
+    "stl": 0.8,
+    "tov": 2.3
    },
    "per_game": {
-    "ast": 0.7,
-    "blk": 0.2,
-    "minutes": 17.7,
-    "pir": 10.7,
-    "pts": 8.3,
-    "reb": 5.7,
-    "stl": 0.3,
+    "ast": 0.8,
+    "blk": 0.0,
+    "minutes": 18.9,
+    "pir": 12.8,
+    "pts": 9.4,
+    "reb": 6.8,
+    "stl": 0.4,
     "tov": 1.2
    },
    "provenance": "official",
@@ -397,24 +416,65 @@
    "team_id": "VNC",
    "totals": {
     "ast": 4.0,
-    "blk": 1.0,
+    "blk": 0.0,
     "pir": 64.0,
-    "pts": 50.0,
+    "pts": 47.0,
     "reb": 34.0,
     "stl": 2.0,
-    "tov": 7.0
+    "tov": 6.0
    }
   }
  ],
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 626150,
-  "low": 435121,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.435,
+   "blended_production": 5.127,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2025",
+    "E2024"
+   ]
+  },
+  "high": 656055,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 94.6,
+     "minutes_share": 0.473,
+     "pir_per36": 24.35,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 356.8,
+     "minutes_share": 0.558,
+     "pir_per36": 17.76,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 438.5,
+     "minutes_share": 0.477,
+     "pir_per36": 9.69,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 455902,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 530636
+  "value_eur": 555979
  },
  "valuation_history": [
   {
@@ -430,13 +490,6 @@
    "low": 455902,
    "model_version": "1.1",
    "value_eur": 555979
-  },
-  {
-   "date": "2026-12-15",
-   "high": 626150,
-   "low": 435121,
-   "model_version": "1.1",
-   "value_eur": 530636
   }
  ]
 }

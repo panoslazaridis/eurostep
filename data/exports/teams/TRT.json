@@ -1,189 +1,804 @@
 {
  "id": "TRT",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONv/4976fa46-8eb4-471c-b6dd-4704866c5769.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-09",
+   "fee_eur": null,
+   "from": "ZHEJIANG GOLDEN BULLS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VITAL, CHRISTIAN",
+   "player_id": "015409",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-22",
+   "fee_eur": null,
+   "from": "GRAN TORINO BASKETBALL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ZUMSTEIN, BRAYDEN",
+   "player_id": "015205",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANOLI CREMONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DURHAM, ALJAMI",
+   "player_id": "012582",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VIRTUS BOLOGNA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JALLOW, KARIM",
+   "player_id": "005422",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PALLACANESTRO FORLI 2.015",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GAZZOTTI, GIULIO",
+   "player_id": "001506",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PHILADELPHIA 76ERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MADDOX JR, DANTE",
+   "player_id": "014902",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "EA7 EMPORIO ARMANI MILANO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BORTOLANI, GIORDANO",
+   "player_id": "006701",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "COVIRAN GRANADA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ALIBEGOVIC, AMAR",
+   "player_id": "004469",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LDLC ASVEL VILLURBANNE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EBOUA, PAUL",
+   "player_id": "006725",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  }
+ ],
  "name": "Baglietto Derthona Tortona",
+ "recent_games": [
+  {
+   "away": "Riga Zelli",
+   "away_score": 96,
+   "away_team_id": "RIG",
+   "game_id": "U2026_115",
+   "gamecode": 115,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": 92,
+   "home_team_id": "TRT",
+   "id": "U2026_115",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T16:30:00Z"
+  },
+  {
+   "away": "Hapoel Midtown Jerusalem",
+   "away_score": 91,
+   "away_team_id": "JER",
+   "game_id": "U2026_99",
+   "gamecode": 99,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": 77,
+   "home_team_id": "TRT",
+   "id": "U2026_99",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-11T18:30:00Z"
+  },
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": 71,
+   "away_team_id": "TRT",
+   "game_id": "U2026_82",
+   "gamecode": 82,
+   "home": "Cedevita Olimpija Ljubljana",
+   "home_score": 73,
+   "home_team_id": "LJU",
+   "id": "U2026_82",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T17:30:00Z"
+  },
+  {
+   "away": "Rostock Seawolves",
+   "away_score": 83,
+   "away_team_id": "RTK",
+   "game_id": "U2026_68",
+   "gamecode": 68,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": 86,
+   "home_team_id": "TRT",
+   "id": "U2026_68",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T18:30:00Z"
+  },
+  {
+   "away": "Recoletas Salud San Pablo Burgos",
+   "away_score": 79,
+   "away_team_id": "BGS",
+   "game_id": "U2026_49",
+   "gamecode": 49,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": 89,
+   "home_team_id": "TRT",
+   "id": "U2026_49",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T17:00:00Z"
+  },
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": 68,
+   "away_team_id": "TRT",
+   "game_id": "U2026_36",
+   "gamecode": 36,
+   "home": "Aris Thessaloniki",
+   "home_score": 88,
+   "home_team_id": "ARI",
+   "id": "U2026_36",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T17:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 83,
+   "away_team_id": "LEM",
+   "game_id": "U2026_18",
+   "gamecode": 18,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": 89,
+   "home_team_id": "TRT",
+   "id": "U2026_18",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-07T17:30:00Z"
+  },
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": 84,
+   "away_team_id": "TRT",
+   "game_id": "U2026_3",
+   "gamecode": 3,
+   "home": "Riga Zelli",
+   "home_score": 86,
+   "home_team_id": "RIG",
+   "id": "U2026_3",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T16:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-09-23",
    "country": "Italy",
    "id": "001506",
    "name": "GAZZOTTI, GIULIO",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 173324,
-    "low": 120445,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 3.204,
+     "blended_production": 3.204,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 182813,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 10.6,
+       "minutes_share": 0.089,
+       "pir_per36": -3.39,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 127040,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 146885
+    "value_eur": 154927
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-03-31",
    "country": "Bosnia and Herzegovina",
    "id": "004469",
    "name": "ALIBEGOVIC, AMAR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 290759,
-    "low": 202052,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 3.129,
+     "blended_production": 3.129,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 278880,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 150.6,
+       "minutes_share": 0.471,
+       "pir_per36": 7.41,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 193797,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 246406
+    "value_eur": 236339
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-04-13",
    "country": "Germany",
    "id": "005422",
    "name": "JALLOW, KARIM",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 581633,
-    "low": 404186,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.255,
+     "blended_production": 4.929,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 615877,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 179.4,
+       "minutes_share": 0.561,
+       "pir_per36": 13.04,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 777.4,
+       "minutes_share": 0.525,
+       "pir_per36": 9.35,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 357.7,
+       "minutes_share": 0.688,
+       "pir_per36": 13.99,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 427982,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 492910
+    "value_eur": 521930
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-11-16",
    "country": "Italy",
    "id": "005438",
    "name": "PECCHIA, ANDREA",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 293178,
-    "low": 203733,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.544,
+     "blended_production": 3.08,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 299743,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 119.2,
+       "minutes_share": 0.372,
+       "pir_per36": 14.19,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 326.3,
+       "minutes_share": 0.48,
+       "pir_per36": 7.39,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 208296,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 248456
+    "value_eur": 254020
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-07-01",
    "country": "Poland",
    "id": "005542",
    "name": "OLEJNICZAK, DOMINIK",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 733322,
-    "low": 509597,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.193,
+     "blended_production": 5.193,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 757188,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 153.6,
+       "minutes_share": 0.48,
+       "pir_per36": 14.54,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 526181,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 621460
+    "value_eur": 641685
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-12-02",
    "country": "Italy",
    "id": "006701",
    "name": "BORTOLANI, GIORDANO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 547584,
-    "low": 380525,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.29,
+     "blended_production": 4.49,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "E2024"
+     ]
+    },
+    "high": 547836,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 163.6,
+       "minutes_share": 0.511,
+       "pir_per36": 12.11,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 31.4,
+       "minutes_share": 0.196,
+       "pir_per36": 19.48,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 380699,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 464055
+    "value_eur": 464268
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-02-15",
    "country": "Cameroon",
    "id": "006725",
    "name": "EBOUA, PAUL",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 999159,
-    "low": 694330,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.75,
+     "blended_production": 6.048,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "E2025"
+     ]
+    },
+    "high": 998128,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 102.9,
+       "minutes_share": 0.515,
+       "pir_per36": 16.79,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 337.7,
+       "minutes_share": 0.469,
+       "pir_per36": 14.39,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 693615,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 846745
+    "value_eur": 845872
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-09-30",
    "country": "United States of America",
    "id": "012582",
    "name": "DURHAM, ALJAMI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 354569,
-    "low": 246396,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.527,
+     "blended_production": 3.527,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 372332,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 136.3,
+       "minutes_share": 0.426,
+       "pir_per36": 11.62,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 258739,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 300483
+    "value_eur": 315536
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-03-19",
    "country": "United States of America",
    "id": "012595",
    "name": "HUBB, PRENTISS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 823065,
-    "low": 571960,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.276,
+     "blended_production": 5.276,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 709347,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 173.3,
+       "minutes_share": 0.542,
+       "pir_per36": 18.7,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 492936,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 697513
+    "value_eur": 601142
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-08-06",
    "country": "United States of America",
    "id": "014900",
    "name": "GORHAM, JUSTIN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1028004,
-    "low": 714375,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.759,
+     "blended_production": 6.759,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 1020770,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 213.7,
+       "minutes_share": 0.668,
+       "pir_per36": 18.87,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 709349,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 871190
+    "value_eur": 865060
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-05-12",
    "country": "Italy",
    "id": "014901",
    "name": "DI MEO, EDOARDO",
    "position": "Guard",
-   "valuation": {
-    "date": "2026-12-15",
-    "high": 254864,
-    "low": 177109,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 215987
-   }
+   "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-01-15",
    "country": "United States of America",
    "id": "014902",
    "name": "MADDOX JR, DANTE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 672970,
-    "low": 467657,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.187,
+     "blended_production": 5.187,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 668302,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 185.1,
+       "minutes_share": 0.578,
+       "pir_per36": 16.14,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 464413,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 570314
+    "value_eur": 566358
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-07-07",
    "country": "Switzerland",
    "id": "015205",
@@ -192,18 +807,44 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-03-21",
    "country": "United States of America",
    "id": "015409",
    "name": "VITAL, CHRISTIAN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 591886,
-    "low": 411311,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.18,
+     "blended_production": 4.18,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 488728,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 36.7,
+       "minutes_share": 0.458,
+       "pir_per36": 34.36,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 339625,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 501599
+    "value_eur": 414177
    }
   }
  ],
@@ -211,5 +852,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "Derthona"
+ "short_code": "Derthona",
+ "upcoming_games": [
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": null,
+   "away_team_id": "TRT",
+   "game_id": "U2026_130",
+   "gamecode": 130,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": null,
+   "home_team_id": "LEM",
+   "id": "U2026_130",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T19:00:00Z"
+  },
+  {
+   "away": "Aris Thessaloniki",
+   "away_score": null,
+   "away_team_id": "ARI",
+   "game_id": "U2026_148",
+   "gamecode": 148,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": null,
+   "home_team_id": "TRT",
+   "id": "U2026_148",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-15T18:30:00Z"
+  },
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": null,
+   "away_team_id": "TRT",
+   "game_id": "U2026_161",
+   "gamecode": 161,
+   "home": "Recoletas Salud San Pablo Burgos",
+   "home_score": null,
+   "home_team_id": "BGS",
+   "id": "U2026_161",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T19:30:00Z"
+  },
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": null,
+   "away_team_id": "TRT",
+   "game_id": "U2026_180",
+   "gamecode": 180,
+   "home": "Rostock Seawolves",
+   "home_score": null,
+   "home_team_id": "RTK",
+   "id": "U2026_180",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:00:00Z"
+  },
+  {
+   "away": "Cedevita Olimpija Ljubljana",
+   "away_score": null,
+   "away_team_id": "LJU",
+   "game_id": "U2026_194",
+   "gamecode": 194,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": null,
+   "home_team_id": "TRT",
+   "id": "U2026_194",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T18:30:00Z"
+  },
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": null,
+   "away_team_id": "TRT",
+   "game_id": "U2026_211",
+   "gamecode": 211,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": null,
+   "home_team_id": "JER",
+   "id": "U2026_211",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T19:00:00Z"
+  }
+ ]
 }

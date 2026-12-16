@@ -134,31 +134,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 33.3,
-   "fg3_pct": 55.6,
+   "fg2_pct": 27.3,
+   "fg3_pct": 66.7,
    "ft_pct": 75.0,
-   "games": 7,
-   "games_started": 4,
+   "games": 6,
+   "games_started": 3,
    "label": "2026-27",
-   "minutes": 101.3,
+   "minutes": 87.8,
    "per36": {
-    "ast": 0.4,
-    "blk": 1.1,
-    "pir": 7.1,
-    "pts": 9.2,
-    "reb": 5.7,
+    "ast": 0.0,
+    "blk": 0.8,
+    "pir": 5.3,
+    "pts": 8.6,
+    "reb": 4.5,
     "stl": 0.0,
-    "tov": 1.1
+    "tov": 0.8
    },
    "per_game": {
-    "ast": 0.1,
-    "blk": 0.4,
-    "minutes": 14.5,
-    "pir": 2.9,
-    "pts": 3.7,
-    "reb": 2.3,
+    "ast": 0.0,
+    "blk": 0.3,
+    "minutes": 14.6,
+    "pir": 2.2,
+    "pts": 3.5,
+    "reb": 1.8,
     "stl": 0.0,
-    "tov": 0.4
+    "tov": 0.3
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -167,25 +167,58 @@
    "team": "PAOK Thessaloniki",
    "team_id": "PAO",
    "totals": {
-    "ast": 1.0,
-    "blk": 3.0,
-    "pir": 20.0,
-    "pts": 26.0,
-    "reb": 16.0,
+    "ast": 0.0,
+    "blk": 2.0,
+    "pir": 13.0,
+    "pts": 21.0,
+    "reb": 11.0,
     "stl": 0.0,
-    "tov": 3.0
+    "tov": 2.0
    }
   }
  ],
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 331640,
-  "low": 230461,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.258,
+   "blended_production": 3.414,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 342174,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 87.8,
+     "minutes_share": 0.366,
+     "pir_per36": 5.33,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 129.5,
+     "minutes_share": 0.539,
+     "pir_per36": 14.46,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 237781,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 281051
+  "value_eur": 289978
  },
  "valuation_history": [
   {
@@ -201,13 +234,6 @@
    "low": 237781,
    "model_version": "1.1",
    "value_eur": 289978
-  },
-  {
-   "date": "2026-12-15",
-   "high": 331640,
-   "low": 230461,
-   "model_version": "1.1",
-   "value_eur": 281051
   }
  ]
 }

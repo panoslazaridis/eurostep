@@ -16,9 +16,11 @@ const STATUS_LABELS: Record<string, string> = {
 
 const fee = m.fee_eur ? `€${(m.fee_eur / 1_000_000).toFixed(1)}M fee` : null;
 const contract = m.contract_years ? `${m.contract_years}yr` : null;
+const lowConfidenceTitle =
+  "Low confidence: roster snapshots were too far apart to match this change cleanly. Treat as uncertain until confirmed.";
 ---
 
-<div class="card move">
+<div class:list={["card", "move", { muted: m.low_confidence }]}>
   <span class="date tabular">{m.date}</span>
   <span class="what">
     {showPlayer && m.player && (
@@ -35,7 +37,10 @@ const contract = m.contract_years ? `${m.contract_years}yr` : null;
   </span>
   <span class="chips">
     <span class:list={["chip", "status", m.status]}>{STATUS_LABELS[m.status]}</span>
-    <ProvenanceChip kind={m.status === "confirmed_roster" ? "derived" : "derived"} />
+    {m.low_confidence && (
+      <span class="chip low-conf" title={lowConfidenceTitle}>low confidence</span>
+    )}
+    <ProvenanceChip kind="derived" />
   </span>
 </div>
 
@@ -95,6 +100,16 @@ const contract = m.contract_years ? `${m.contract_years}yr` : null;
     color: var(--accent);
   }
   .status.rumour {
+    color: var(--text-muted);
+    border-style: dashed;
+  }
+  .move.muted {
+    opacity: 0.72;
+  }
+  .low-conf {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
     color: var(--text-muted);
     border-style: dashed;
   }

@@ -6,38 +6,57 @@
  "country": "Spain",
  "height_cm": 192,
  "id": "011706",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "UNICAJA MALAGA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SAINT-SUPERY, MARIO",
+   "player_id": "011706",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  }
+ ],
  "name": "SAINT-SUPERY, MARIO",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 41.4,
-   "fg3_pct": 30.4,
+   "fg2_pct": 37.5,
+   "fg3_pct": 26.3,
    "ft_pct": 100.0,
-   "games": 13,
-   "games_started": 11,
+   "games": 11,
+   "games_started": 9,
    "label": "2026-27",
-   "minutes": 179.1,
+   "minutes": 149.4,
    "per36": {
-    "ast": 2.2,
+    "ast": 2.7,
     "blk": 0.0,
-    "pir": 7.2,
-    "pts": 9.8,
-    "reb": 3.8,
-    "stl": 1.6,
-    "tov": 2.6
+    "pir": 5.8,
+    "pts": 8.7,
+    "reb": 3.6,
+    "stl": 1.4,
+    "tov": 2.4
    },
    "per_game": {
-    "ast": 0.8,
+    "ast": 1.0,
     "blk": 0.0,
-    "minutes": 13.8,
-    "pir": 2.8,
-    "pts": 3.8,
-    "reb": 1.5,
-    "stl": 0.6,
-    "tov": 1.0
+    "minutes": 13.6,
+    "pir": 2.2,
+    "pts": 3.3,
+    "reb": 1.4,
+    "stl": 0.5,
+    "tov": 0.9
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -48,23 +67,48 @@
    "totals": {
     "ast": 11.0,
     "blk": 0.0,
-    "pir": 36.0,
-    "pts": 49.0,
-    "reb": 19.0,
-    "stl": 8.0,
-    "tov": 13.0
+    "pir": 24.0,
+    "pts": 36.0,
+    "reb": 15.0,
+    "stl": 6.0,
+    "tov": 10.0
    }
   }
  ],
  "team": "Valencia Basket",
  "team_id": "PAM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 365833,
-  "low": 254222,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.935,
+   "best_euro_signal": 3.835,
+   "blended_production": 3.835,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 382299,
+  "inputs": {
+   "age": 20,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 149.4,
+     "minutes_share": 0.34,
+     "pir_per36": 5.78,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 265666,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 310028
+  "value_eur": 323983
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 265666,
    "model_version": "1.1",
    "value_eur": 323983
-  },
-  {
-   "date": "2026-12-15",
-   "high": 365833,
-   "low": 254222,
-   "model_version": "1.1",
-   "value_eur": 310028
   }
  ]
 }

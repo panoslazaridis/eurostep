@@ -1,201 +1,831 @@
 {
  "id": "SIA",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/55a49aa3-e91f-45cc-88d0-670896ce5825.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-28",
+   "fee_eur": null,
+   "from": "ROSTOCK SEAWOLVES GERMANY BBL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "NICHOLSON, KASSIM",
+   "player_id": "015239",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "VOLUNTARI ROMANIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CAFFEY, MICHAEL",
+   "player_id": "015064",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "OSTROVO STAL POLAND",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "REID, EFTON",
+   "player_id": "015063",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "VALBZYCHO GORNIK ZAMEK POLAND",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JOGELA, TAURAS",
+   "player_id": "001487",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "JUVENTUS UTENA LITHUANIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VENSKUS, ERIKAS",
+   "player_id": "007524",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "VIENNA AUSTRIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JARUMBAUSKAS, SIMAS",
+   "player_id": "007604",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "LONDON LIONS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LUKOSIUNAS, KAROLIS",
+   "player_id": "006158",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "KLAIPEDOS NEPTUNAS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PACEVICIUS, MARTYNAS",
+   "player_id": "013883",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  }
+ ],
  "name": "Siauliai Basketball",
+ "recent_games": [
+  {
+   "away": "Siauliai Basketball",
+   "away_score": 55,
+   "away_team_id": "SIA",
+   "game_id": "U2026_120",
+   "gamecode": 120,
+   "home": "London Lions",
+   "home_score": 68,
+   "home_team_id": "LLI",
+   "id": "U2026_120",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-17T19:30:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": 86,
+   "away_team_id": "TNF",
+   "game_id": "U2026_101",
+   "gamecode": 101,
+   "home": "Siauliai Basketball",
+   "home_score": 71,
+   "home_team_id": "SIA",
+   "id": "U2026_101",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-11T16:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": 77,
+   "away_team_id": "SIA",
+   "game_id": "U2026_88",
+   "gamecode": 88,
+   "home": "Umana Reyer Venice",
+   "home_score": 98,
+   "home_team_id": "VNC",
+   "id": "U2026_88",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T19:00:00Z"
+  },
+  {
+   "away": "Maxima Roma",
+   "away_score": 93,
+   "away_team_id": "MRO",
+   "game_id": "U2026_70",
+   "gamecode": 70,
+   "home": "Siauliai Basketball",
+   "home_score": 98,
+   "home_team_id": "SIA",
+   "id": "U2026_70",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T16:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": 94,
+   "away_team_id": "SIA",
+   "game_id": "U2026_55",
+   "gamecode": 55,
+   "home": "Turk Telekom Ankara",
+   "home_score": 84,
+   "home_team_id": "TTK",
+   "id": "U2026_55",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-20T16:30:00Z"
+  },
+  {
+   "away": "U-BT Cluj-Napoca",
+   "away_score": 94,
+   "away_team_id": "CLU",
+   "game_id": "U2026_39",
+   "gamecode": 39,
+   "home": "Siauliai Basketball",
+   "home_score": 75,
+   "home_team_id": "SIA",
+   "id": "U2026_39",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T15:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": 71,
+   "away_team_id": "SIA",
+   "game_id": "U2026_22",
+   "gamecode": 22,
+   "home": "Skyliners Frankfurt",
+   "home_score": 79,
+   "home_team_id": "FRA",
+   "id": "U2026_22",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T17:30:00Z"
+  },
+  {
+   "away": "London Lions",
+   "away_score": 71,
+   "away_team_id": "LLI",
+   "game_id": "U2026_8",
+   "gamecode": 8,
+   "home": "Siauliai Basketball",
+   "home_score": 74,
+   "home_team_id": "SIA",
+   "id": "U2026_8",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T15:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1993-05-02",
    "country": "Lithuania",
    "id": "001487",
    "name": "JOGELA, TAURAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 295106,
-    "low": 205073,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 3.547,
+     "blended_production": 3.547,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 307342,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 73.1,
+       "minutes_share": 0.366,
+       "pir_per36": 16.24,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 213577,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 250090
+    "value_eur": 260460
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-08-04",
    "country": "Lithuania",
    "id": "006158",
    "name": "LUKOSIUNAS, KAROLIS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 211325,
-    "low": 146852,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.629,
+     "blended_production": 2.521,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 217542,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 106.6,
+       "minutes_share": 0.381,
+       "pir_per36": 1.69,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 304.0,
+       "minutes_share": 0.447,
+       "pir_per36": 8.05,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 151173,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 179089
+    "value_eur": 184358
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-05-28",
    "country": "Lithuania",
    "id": "007524",
    "name": "VENSKUS, ERIKAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 276864,
-    "low": 192397,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.235,
+     "blended_production": 3.235,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 313916,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 115.8,
+       "minutes_share": 0.362,
+       "pir_per36": 11.81,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 218145,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 234631
+    "value_eur": 266031
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-07-01",
    "country": "Lithuania",
    "id": "007604",
    "name": "JARUMBAUSKAS, SIMAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 580568,
-    "low": 403445,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.201,
+     "blended_production": 4.201,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 476968,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 133.1,
+       "minutes_share": 0.475,
+       "pir_per36": 16.51,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 331453,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 492007
+    "value_eur": 404211
    }
   },
   {
+   "availability": null,
    "birth_date": "2005-10-23",
    "country": "Lithuania",
    "id": "011646",
    "name": "CIVILIS, ROKAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 310996,
-    "low": 216115,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.357,
+     "blended_production": 3.357,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 327775,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 4.8,
+       "minutes_share": 0.06,
+       "pir_per36": 7.53,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 227776,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 263556
+    "value_eur": 277776
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-07-19",
    "country": "Lithuania",
    "id": "013883",
    "name": "PACEVICIUS, MARTYNAS",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 833699,
-    "low": 579350,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.801,
+     "blended_production": 5.585,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 878610,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 162.7,
+       "minutes_share": 0.508,
+       "pir_per36": 17.48,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 108.3,
+       "minutes_share": 0.387,
+       "pir_per36": 20.27,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 610559,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 706525
+    "value_eur": 744585
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-07-08",
    "country": "Switzerland",
    "id": "015059",
    "name": "FOFANA, SELIM",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 286414,
-    "low": 199033,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.484,
+     "blended_production": 3.484,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 365210,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 181.5,
+       "minutes_share": 0.567,
+       "pir_per36": 7.34,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 253790,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 242724
+    "value_eur": 309500
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-03-03",
    "country": "United States of America",
    "id": "015060",
    "name": "HENDERSON JR, CEDRIC",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 991625,
-    "low": 689096,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.486,
+     "blended_production": 5.486,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 755056,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 128.4,
+       "minutes_share": 0.642,
+       "pir_per36": 19.9,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 524699,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 840361
+    "value_eur": 639878
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-06-01",
    "country": "Lithuania",
    "id": "015061",
    "name": "ROMANCENKO, DOVYDAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 332348,
-    "low": 230953,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.657,
+     "blended_production": 3.657,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 382015,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.1,
+       "minutes_share": 0.516,
+       "pir_per36": 10.03,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 265468,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 281651
+    "value_eur": 323742
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-07-02",
    "country": "United States of America",
    "id": "015062",
    "name": "MCKNIGHT, DAYVION",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 998676,
-    "low": 693995,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.916,
+     "blended_production": 5.916,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 824824,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 193.6,
+       "minutes_share": 0.605,
+       "pir_per36": 18.41,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 573183,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 846336
+    "value_eur": 699004
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-02-03",
    "country": "United States of America",
    "id": "015063",
    "name": "REID, EFTON",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 674065,
-    "low": 468418,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.352,
+     "blended_production": 5.352,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 794637,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 88.3,
+       "minutes_share": 0.441,
+       "pir_per36": 18.35,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 552206,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 571242
+    "value_eur": 673422
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-02-17",
    "country": "United States of America",
    "id": "015064",
    "name": "CAFFEY, MICHAEL",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 363935,
-    "low": 252904,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 4.097,
+     "blended_production": 4.097,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 399843,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 111.6,
+       "minutes_share": 0.399,
+       "pir_per36": 19.68,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 277857,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 308420
+    "value_eur": 338850
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-05-28",
    "country": "United States of America",
    "id": "015239",
    "name": "NICHOLSON, KASSIM",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 283368,
-    "low": 196917,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.299,
+     "blended_production": 3.299,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 323972,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 135.5,
+       "minutes_share": 0.484,
+       "pir_per36": 7.97,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 225133,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 240143
+    "value_eur": 274553
    }
   }
  ],
@@ -203,5 +833,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "Siauliai "
+ "short_code": "Siauliai ",
+ "upcoming_games": [
+  {
+   "away": "Skyliners Frankfurt",
+   "away_score": null,
+   "away_team_id": "FRA",
+   "game_id": "U2026_134",
+   "gamecode": 134,
+   "home": "Siauliai Basketball",
+   "home_score": null,
+   "home_team_id": "SIA",
+   "id": "U2026_134",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T16:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": null,
+   "away_team_id": "SIA",
+   "game_id": "U2026_151",
+   "gamecode": 151,
+   "home": "U-BT Cluj-Napoca",
+   "home_score": null,
+   "home_team_id": "CLU",
+   "id": "U2026_151",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T17:00:00Z"
+  },
+  {
+   "away": "Turk Telekom Ankara",
+   "away_score": null,
+   "away_team_id": "TTK",
+   "game_id": "U2026_167",
+   "gamecode": 167,
+   "home": "Siauliai Basketball",
+   "home_score": null,
+   "home_team_id": "SIA",
+   "id": "U2026_167",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T16:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": null,
+   "away_team_id": "SIA",
+   "game_id": "U2026_182",
+   "gamecode": 182,
+   "home": "Maxima Roma",
+   "home_score": null,
+   "home_team_id": "MRO",
+   "id": "U2026_182",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": null,
+   "away_team_id": "VNC",
+   "game_id": "U2026_200",
+   "gamecode": 200,
+   "home": "Siauliai Basketball",
+   "home_score": null,
+   "home_team_id": "SIA",
+   "id": "U2026_200",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T16:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": null,
+   "away_team_id": "SIA",
+   "game_id": "U2026_213",
+   "gamecode": 213,
+   "home": "La Laguna Tenerife",
+   "home_score": null,
+   "home_team_id": "TNF",
+   "id": "U2026_213",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T20:00:00Z"
+  }
+ ]
 }

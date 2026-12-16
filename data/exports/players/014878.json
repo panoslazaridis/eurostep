@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 70.3,
-   "ft_pct": 32.3,
-   "games": 9,
-   "games_started": 8,
+   "fg2_pct": 74.1,
+   "ft_pct": 22.2,
+   "games": 8,
+   "games_started": 7,
    "label": "2026-27",
-   "minutes": 204.8,
+   "minutes": 180.3,
    "per36": {
-    "ast": 2.3,
-    "blk": 2.6,
-    "pir": 22.3,
-    "pts": 17.6,
-    "reb": 8.1,
-    "stl": 0.9,
-    "tov": 2.1
+    "ast": 2.0,
+    "blk": 2.4,
+    "pir": 21.8,
+    "pts": 17.2,
+    "reb": 7.8,
+    "stl": 0.8,
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 1.4,
-    "blk": 1.7,
-    "minutes": 22.8,
-    "pir": 14.1,
-    "pts": 11.1,
-    "reb": 5.1,
-    "stl": 0.6,
-    "tov": 1.3
+    "ast": 1.2,
+    "blk": 1.5,
+    "minutes": 22.5,
+    "pir": 13.6,
+    "pts": 10.8,
+    "reb": 4.9,
+    "stl": 0.5,
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -45,25 +45,50 @@
    "team": "Le Mans Sarthe Basket",
    "team_id": "LEM",
    "totals": {
-    "ast": 13.0,
-    "blk": 15.0,
-    "pir": 127.0,
-    "pts": 100.0,
-    "reb": 46.0,
-    "stl": 5.0,
-    "tov": 12.0
+    "ast": 10.0,
+    "blk": 12.0,
+    "pir": 109.0,
+    "pts": 86.0,
+    "reb": 39.0,
+    "stl": 4.0,
+    "tov": 10.0
    }
   }
  ],
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 903255,
-  "low": 627686,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.965,
+   "best_euro_signal": 5.989,
+   "blended_production": 5.989,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 794524,
+  "inputs": {
+   "age": 23,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 180.3,
+     "minutes_share": 0.564,
+     "pir_per36": 21.76,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 552127,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 765471
+  "value_eur": 673326
  },
  "valuation_history": [
   {
@@ -72,13 +97,6 @@
    "low": 552127,
    "model_version": "1.1",
    "value_eur": 673326
-  },
-  {
-   "date": "2026-12-15",
-   "high": 903255,
-   "low": 627686,
-   "model_version": "1.1",
-   "value_eur": 765471
   }
  ]
 }

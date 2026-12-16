@@ -1,9 +1,141 @@
 {
  "id": "WOL",
+ "logo_url": null,
  "movements": [],
  "name": "Wolves Twinsbet Vilnius",
+ "recent_games": [
+  {
+   "away": "U-BT Cluj-Napoca",
+   "away_score": 100,
+   "away_team_id": "CLU",
+   "game_id": "U2024_184",
+   "gamecode": 184,
+   "home": "Wolves Twinsbet Vilnius",
+   "home_score": 99,
+   "home_team_id": "WOL",
+   "id": "U2024_184",
+   "phase": "Eighthfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2024",
+   "utc_date": "2025-03-04T17:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 82,
+   "away_team_id": "BUD",
+   "game_id": "U2024_173",
+   "gamecode": 173,
+   "home": "Wolves Twinsbet Vilnius",
+   "home_score": 91,
+   "home_team_id": "WOL",
+   "id": "U2024_173",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2024",
+   "utc_date": "2025-02-05T17:00:00Z"
+  },
+  {
+   "away": "Wolves Twinsbet Vilnius",
+   "away_score": 96,
+   "away_team_id": "WOL",
+   "game_id": "U2024_164",
+   "gamecode": 164,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 70,
+   "home_team_id": "TRN",
+   "id": "U2024_164",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2024",
+   "utc_date": "2025-01-28T19:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 76,
+   "away_team_id": "CAN",
+   "game_id": "U2024_152",
+   "gamecode": 152,
+   "home": "Wolves Twinsbet Vilnius",
+   "home_score": 88,
+   "home_team_id": "WOL",
+   "id": "U2024_152",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2024",
+   "utc_date": "2025-01-22T17:00:00Z"
+  },
+  {
+   "away": "Wolves Twinsbet Vilnius",
+   "away_score": 77,
+   "away_team_id": "WOL",
+   "game_id": "U2024_145",
+   "gamecode": 145,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": 79,
+   "home_team_id": "BES",
+   "id": "U2024_145",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2024",
+   "utc_date": "2025-01-14T17:00:00Z"
+  },
+  {
+   "away": "Trefl Sopot",
+   "away_score": 97,
+   "away_team_id": "TSO",
+   "game_id": "U2024_131",
+   "gamecode": 131,
+   "home": "Wolves Twinsbet Vilnius",
+   "home_score": 74,
+   "home_team_id": "WOL",
+   "id": "U2024_131",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2024",
+   "utc_date": "2025-01-08T17:00:00Z"
+  },
+  {
+   "away": "Joventut Badalona",
+   "away_score": 80,
+   "away_team_id": "JOV",
+   "game_id": "U2024_125",
+   "gamecode": 125,
+   "home": "Wolves Twinsbet Vilnius",
+   "home_score": 91,
+   "home_team_id": "WOL",
+   "id": "U2024_125",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2024",
+   "utc_date": "2025-01-03T17:00:00Z"
+  },
+  {
+   "away": "Wolves Twinsbet Vilnius",
+   "away_score": 91,
+   "away_team_id": "WOL",
+   "game_id": "U2024_112",
+   "gamecode": 112,
+   "home": "ratiopharm ulm",
+   "home_score": 114,
+   "home_team_id": "ULM",
+   "id": "U2024_112",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2024",
+   "utc_date": "2024-12-18T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1993-11-16",
    "country": "Lithuania",
    "id": "003212",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-03-14",
    "country": "Lithuania",
    "id": "004645",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-02-10",
    "country": "Lithuania",
    "id": "006897",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-05-25",
    "country": "United States of America",
    "id": "011248",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-03-17",
    "country": "Nigeria",
    "id": "012576",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-06-29",
    "country": "United States of America",
    "id": "012789",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-01-03",
    "country": "Lithuania",
    "id": "LCT",
@@ -65,5 +203,6 @@
   "U2023",
   "U2024"
  ],
- "short_code": "Wolves"
+ "short_code": "Wolves",
+ "upcoming_games": []
 }

@@ -6,7 +6,26 @@
  "country": "France",
  "height_cm": 201,
  "id": "010357",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "CHICAGO BULLS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "YABUSELE, GUERSCHON",
+   "player_id": "010357",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  }
+ ],
  "name": "YABUSELE, GUERSCHON",
  "nba_person_id": 1627824,
  "position": "Forward",
@@ -232,29 +251,29 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 31.7,
-   "ft_pct": 61.1,
-   "games": 16,
-   "games_started": 13,
+   "fg2_pct": 48.9,
+   "fg3_pct": 33.3,
+   "ft_pct": 63.6,
+   "games": 14,
+   "games_started": 11,
    "label": "2026-27",
-   "minutes": 366.6,
+   "minutes": 333.4,
    "per36": {
-    "ast": 1.9,
+    "ast": 1.7,
     "blk": 0.6,
-    "pir": 14.4,
-    "pts": 12.9,
-    "reb": 7.2,
+    "pir": 15.2,
+    "pts": 12.7,
+    "reb": 7.6,
     "stl": 1.0,
-    "tov": 1.0
+    "tov": 0.9
    },
    "per_game": {
-    "ast": 1.2,
+    "ast": 1.1,
     "blk": 0.4,
-    "minutes": 22.9,
-    "pir": 9.2,
-    "pts": 8.2,
-    "reb": 4.6,
+    "minutes": 23.8,
+    "pir": 10.1,
+    "pts": 8.4,
+    "reb": 5.0,
     "stl": 0.6,
     "tov": 0.6
    },
@@ -265,25 +284,50 @@
    "team": "Panathinaikos AKTOR Athens",
    "team_id": "PAN",
    "totals": {
-    "ast": 19.0,
+    "ast": 16.0,
     "blk": 6.0,
-    "pir": 147.0,
-    "pts": 131.0,
-    "reb": 73.0,
-    "stl": 10.0,
-    "tov": 10.0
+    "pir": 141.0,
+    "pts": 118.0,
+    "reb": 70.0,
+    "stl": 9.0,
+    "tov": 8.0
    }
   }
  ],
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1947440,
-  "low": 1353305,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 9.064,
+   "blended_production": 9.064,
+   "nba_adapter": 1.295,
+   "nba_career_minutes": 2500.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 2391352,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 2500.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 333.4,
+     "minutes_share": 0.595,
+     "pir_per36": 15.22,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 1661787,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1650373
+  "value_eur": 2026570
  },
  "valuation_history": [
   {
@@ -292,13 +336,6 @@
    "low": 1661787,
    "model_version": "1.1",
    "value_eur": 2026570
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1947440,
-   "low": 1353305,
-   "model_version": "1.1",
-   "value_eur": 1650373
   }
  ]
 }

@@ -142,31 +142,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 73.3,
-   "fg3_pct": 56.2,
+   "fg2_pct": 69.2,
+   "fg3_pct": 69.2,
    "ft_pct": 100.0,
-   "games": 8,
+   "games": 7,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 115.8,
+   "minutes": 102.0,
    "per36": {
-    "ast": 0.9,
-    "blk": 0.3,
-    "pir": 13.1,
-    "pts": 16.2,
-    "reb": 6.2,
+    "ast": 1.1,
+    "blk": 0.4,
+    "pir": 14.8,
+    "pts": 16.9,
+    "reb": 6.4,
     "stl": 0.0,
-    "tov": 1.2
+    "tov": 1.1
    },
    "per_game": {
     "ast": 0.4,
     "blk": 0.1,
-    "minutes": 14.5,
-    "pir": 5.2,
-    "pts": 6.5,
-    "reb": 2.5,
+    "minutes": 14.6,
+    "pir": 6.0,
+    "pts": 6.9,
+    "reb": 2.6,
     "stl": 0.0,
-    "tov": 0.5
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -178,22 +178,55 @@
     "ast": 3.0,
     "blk": 1.0,
     "pir": 42.0,
-    "pts": 52.0,
-    "reb": 20.0,
+    "pts": 48.0,
+    "reb": 18.0,
     "stl": 0.0,
-    "tov": 4.0
+    "tov": 3.0
    }
   }
  ],
  "team": "Hapoel Midtown Jerusalem",
  "team_id": "JER",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 261454,
-  "low": 181689,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 3.484,
+   "blended_production": 3.169,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 284610,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 102.0,
+     "minutes_share": 0.364,
+     "pir_per36": 14.82,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 130.4,
+     "minutes_share": 0.326,
+     "pir_per36": 7.18,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 197779,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 221572
+  "value_eur": 241195
  },
  "valuation_history": [
   {
@@ -209,13 +242,6 @@
    "low": 197779,
    "model_version": "1.1",
    "value_eur": 241195
-  },
-  {
-   "date": "2026-12-15",
-   "high": 261454,
-   "low": 181689,
-   "model_version": "1.1",
-   "value_eur": 221572
   }
  ]
 }

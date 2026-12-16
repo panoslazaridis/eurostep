@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 191,
  "id": "013261",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "BESIKTAS ISTANBUL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LEMAR, BRYNTON",
+   "player_id": "013261",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  }
+ ],
  "name": "LEMAR, BRYNTON",
  "nba_person_id": null,
  "position": "Guard",
@@ -147,12 +166,53 @@
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 718880,
-  "low": 499561,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 7.814,
+   "blended_production": 5.584,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2025",
+    "U2024"
+   ]
+  },
+  "high": 727655,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 106.7,
+     "minutes_share": 0.534,
+     "pir_per36": 23.95,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 407.4,
+     "minutes_share": 0.485,
+     "pir_per36": 15.91,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 339.6,
+     "minutes_share": 0.606,
+     "pir_per36": 19.82,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 505658,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 609221
+  "value_eur": 616657
  },
  "valuation_history": [
   {
@@ -168,13 +228,6 @@
    "low": 505658,
    "model_version": "1.1",
    "value_eur": 616657
-  },
-  {
-   "date": "2026-12-15",
-   "high": 718880,
-   "low": 499561,
-   "model_version": "1.1",
-   "value_eur": 609221
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "France",
  "height_cm": 203,
  "id": "010316",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LYON VILLEURBANNE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AJINCA, MELVIN",
+   "player_id": "010316",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  }
+ ],
  "name": "AJINCA, MELVIN",
  "nba_person_id": null,
  "position": "Forward",
@@ -101,31 +120,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 22.2,
-   "fg3_pct": 32.3,
+   "fg2_pct": 25.0,
+   "fg3_pct": 35.7,
    "ft_pct": 82.4,
-   "games": 8,
+   "games": 7,
    "games_started": 3,
    "label": "2026-27",
-   "minutes": 165.5,
+   "minutes": 146.1,
    "per36": {
-    "ast": 1.1,
-    "blk": 0.4,
-    "pir": 6.3,
-    "pts": 11.3,
-    "reb": 4.1,
-    "stl": 0.7,
-    "tov": 2.0
+    "ast": 1.2,
+    "blk": 0.2,
+    "pir": 7.6,
+    "pts": 12.8,
+    "reb": 3.7,
+    "stl": 0.5,
+    "tov": 1.7
    },
    "per_game": {
-    "ast": 0.6,
-    "blk": 0.2,
-    "minutes": 20.7,
-    "pir": 3.6,
-    "pts": 6.5,
-    "reb": 2.4,
-    "stl": 0.4,
-    "tov": 1.1
+    "ast": 0.7,
+    "blk": 0.1,
+    "minutes": 20.9,
+    "pir": 4.4,
+    "pts": 7.4,
+    "reb": 2.1,
+    "stl": 0.3,
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -135,24 +154,65 @@
    "team_id": "LEM",
    "totals": {
     "ast": 5.0,
-    "blk": 2.0,
-    "pir": 29.0,
+    "blk": 1.0,
+    "pir": 31.0,
     "pts": 52.0,
-    "reb": 19.0,
-    "stl": 3.0,
-    "tov": 9.0
+    "reb": 15.0,
+    "stl": 2.0,
+    "tov": 7.0
    }
   }
  ],
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 285547,
-  "low": 198430,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.045,
+   "best_euro_signal": 3.38,
+   "blended_production": 3.091,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 313275,
+  "inputs": {
+   "age": 22,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 146.1,
+     "minutes_share": 0.522,
+     "pir_per36": 7.64,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 549.3,
+     "minutes_share": 0.443,
+     "pir_per36": 6.88,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 389.6,
+     "minutes_share": 0.361,
+     "pir_per36": 6.75,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 217700,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 241989
+  "value_eur": 265488
  },
  "valuation_history": [
   {
@@ -168,13 +228,6 @@
    "low": 217700,
    "model_version": "1.1",
    "value_eur": 265488
-  },
-  {
-   "date": "2026-12-15",
-   "high": 285547,
-   "low": 198430,
-   "model_version": "1.1",
-   "value_eur": 241989
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "Germany",
  "height_cm": 203,
  "id": "006760",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "PARTIZAN BELGRADE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BONGA, ISAAC",
+   "player_id": "006760",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  }
+ ],
  "name": "BONGA, ISAAC",
  "nba_person_id": null,
  "position": "Forward",
@@ -189,31 +208,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 51.6,
-   "fg3_pct": 53.8,
+   "fg2_pct": 50.0,
+   "fg3_pct": 40.0,
    "ft_pct": 100.0,
-   "games": 14,
-   "games_started": 6,
+   "games": 12,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 262.1,
+   "minutes": 210.9,
    "per36": {
-    "ast": 1.4,
+    "ast": 1.2,
     "blk": 1.2,
-    "pir": 14.6,
-    "pts": 12.6,
-    "reb": 5.5,
-    "stl": 1.6,
-    "tov": 1.0
+    "pir": 10.2,
+    "pts": 10.6,
+    "reb": 4.8,
+    "stl": 1.4,
+    "tov": 1.2
    },
    "per_game": {
-    "ast": 0.7,
+    "ast": 0.6,
     "blk": 0.6,
-    "minutes": 18.7,
-    "pir": 7.6,
-    "pts": 6.6,
-    "reb": 2.9,
-    "stl": 0.9,
-    "tov": 0.5
+    "minutes": 17.6,
+    "pir": 5.0,
+    "pts": 5.2,
+    "reb": 2.3,
+    "stl": 0.7,
+    "tov": 0.6
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -222,12 +241,12 @@
    "team": "Panathinaikos AKTOR Athens",
    "team_id": "PAN",
    "totals": {
-    "ast": 10.0,
-    "blk": 9.0,
-    "pir": 106.0,
-    "pts": 92.0,
-    "reb": 40.0,
-    "stl": 12.0,
+    "ast": 7.0,
+    "blk": 7.0,
+    "pir": 60.0,
+    "pts": 62.0,
+    "reb": 28.0,
+    "stl": 8.0,
     "tov": 7.0
    }
   }
@@ -235,12 +254,53 @@
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1598337,
-  "low": 1110708,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 12.884,
+   "blended_production": 8.096,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1362463,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 210.9,
+     "minutes_share": 0.439,
+     "pir_per36": 10.24,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 1055.8,
+     "minutes_share": 0.695,
+     "pir_per36": 18.55,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 749.4,
+     "minutes_share": 0.625,
+     "pir_per36": 14.08,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 946796,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1354523
+  "value_eur": 1154630
  },
  "valuation_history": [
   {
@@ -256,13 +316,6 @@
    "low": 946796,
    "model_version": "1.1",
    "value_eur": 1154630
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1598337,
-   "low": 1110708,
-   "model_version": "1.1",
-   "value_eur": 1354523
   }
  ]
 }

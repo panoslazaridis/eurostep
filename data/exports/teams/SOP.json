@@ -1,9 +1,141 @@
 {
  "id": "SOP",
+ "logo_url": null,
  "movements": [],
  "name": "Asseco Arka Gdynia",
+ "recent_games": [
+  {
+   "away": "Asseco Arka Gdynia",
+   "away_score": 73,
+   "away_team_id": "SOP",
+   "game_id": "U2019_118",
+   "gamecode": 118,
+   "home": "Galatasaray Doga Sigorta Istanbul",
+   "home_score": 92,
+   "home_team_id": "GAL",
+   "id": "U2019_118",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2019",
+   "utc_date": "2019-12-18T17:00:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 85,
+   "away_team_id": "TRN",
+   "game_id": "U2019_108",
+   "gamecode": 108,
+   "home": "Asseco Arka Gdynia",
+   "home_score": 78,
+   "home_team_id": "SOP",
+   "id": "U2019_108",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2019",
+   "utc_date": "2019-12-11T19:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 78,
+   "away_team_id": "BUD",
+   "game_id": "U2019_94",
+   "gamecode": 94,
+   "home": "Asseco Arka Gdynia",
+   "home_score": 61,
+   "home_team_id": "SOP",
+   "id": "U2019_94",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2019",
+   "utc_date": "2019-11-20T19:00:00Z"
+  },
+  {
+   "away": "Asseco Arka Gdynia",
+   "away_score": 69,
+   "away_team_id": "SOP",
+   "game_id": "U2019_83",
+   "gamecode": 83,
+   "home": "Unicaja Malaga",
+   "home_score": 91,
+   "home_team_id": "MAL",
+   "id": "U2019_83",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2019",
+   "utc_date": "2019-11-13T19:45:00Z"
+  },
+  {
+   "away": "EWE Baskets Oldenburg",
+   "away_score": 73,
+   "away_team_id": "OLD",
+   "game_id": "U2019_71",
+   "gamecode": 71,
+   "home": "Asseco Arka Gdynia",
+   "home_score": 61,
+   "home_team_id": "SOP",
+   "id": "U2019_71",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2019",
+   "utc_date": "2019-11-05T19:00:00Z"
+  },
+  {
+   "away": "Galatasaray Doga Sigorta Istanbul",
+   "away_score": 83,
+   "away_team_id": "GAL",
+   "game_id": "U2019_60",
+   "gamecode": 60,
+   "home": "Asseco Arka Gdynia",
+   "home_score": 78,
+   "home_team_id": "SOP",
+   "id": "U2019_60",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2019",
+   "utc_date": "2019-10-30T19:00:00Z"
+  },
+  {
+   "away": "Asseco Arka Gdynia",
+   "away_score": 91,
+   "away_team_id": "SOP",
+   "game_id": "U2019_46",
+   "gamecode": 46,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 80,
+   "home_team_id": "TRN",
+   "id": "U2019_46",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2019",
+   "utc_date": "2019-10-23T17:30:00Z"
+  },
+  {
+   "away": "Asseco Arka Gdynia",
+   "away_score": 62,
+   "away_team_id": "SOP",
+   "game_id": "U2019_36",
+   "gamecode": 36,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 59,
+   "home_team_id": "BUD",
+   "id": "U2019_36",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2019",
+   "utc_date": "2019-10-16T17:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1984-03-15",
    "country": "Poland",
    "id": "001210",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-03-21",
    "country": "Lithuania",
    "id": "004167",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-05-12",
    "country": "United States of America",
    "id": "005139",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-08-28",
    "country": "Poland",
    "id": "005292",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-07-01",
    "country": "Poland",
    "id": "008788",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-07-05",
    "country": "Poland",
    "id": "008789",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-05-14",
    "country": "Poland",
    "id": "008791",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-03-17",
    "country": "Poland",
    "id": "008792",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-01-05",
    "country": "United States of America",
    "id": "008793",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-03-16",
    "country": "Poland",
    "id": "008794",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-12-03",
    "country": "Poland",
    "id": "008795",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-05-31",
    "country": "United States of America",
    "id": "008803",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-10-24",
    "country": "United States of America",
    "id": "009581",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-24",
    "country": "United States of America",
    "id": "009583",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-23",
    "country": "United States of America",
    "id": "009585",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-11-16",
    "country": "Poland",
    "id": "009746",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1980-01-25",
    "country": "Poland",
    "id": "CLQ",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-11-09",
    "country": "Poland",
    "id": "JHV",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-08-09",
    "country": "Poland",
    "id": "KPU",
@@ -161,5 +311,6 @@
   "U2018",
   "U2019"
  ],
- "short_code": "Asseco Arka Gdynia"
+ "short_code": "Asseco Arka Gdynia",
+ "upcoming_games": []
 }

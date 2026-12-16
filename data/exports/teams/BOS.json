@@ -1,84 +1,589 @@
 {
  "id": "BOS",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOJl/0024f0d4-55d9-4ed0-be41-68c0e90c41d5.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-24",
+   "fee_eur": null,
+   "from": "BOSNA BH Telecom Sarajevo",
+   "from_team_id": "BOS",
+   "low_confidence": false,
+   "player": "MANDZUKIC, ADIN",
+   "player_id": "015048",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "VAQUEROS DE BAYAMON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROWNE, GARY",
+   "player_id": "009911",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "BEJING ROYAL FIGHTERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PERRY, REGINALD",
+   "player_id": "015181",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-16",
+   "fee_eur": null,
+   "from": "IRONI KIRYAT ATA B.C.",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BANKS, JAMES",
+   "player_id": "013248",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "CHOLET BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GHOLSTON, DEANDRE",
+   "player_id": "015107",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "FILOU OOSTENDE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DOMASK, MARCUS",
+   "player_id": "015106",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "SKYLINERS GMBH",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HAWKINS, RYAN",
+   "player_id": "015052",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "MORNAR BAR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ISLAMOVIC, ALIJA",
+   "player_id": "015051",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "KK IGOKEA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "POPOVIC, NIKOLA",
+   "player_id": "006230",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "BORAC BANJA LUKA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "TALIC, DARKO",
+   "player_id": "015049",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "BOSNJAK HADZICI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MANDZUKIC, ADIN",
+   "player_id": "015048",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "OURENSE BALLONCESTO SAD",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VRABAC, ADIN",
+   "player_id": "003704",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "BUYUKCEKMECE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PIPES JR, SHAWN",
+   "player_id": "015047",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  }
+ ],
  "name": "BOSNA BH Telecom Sarajevo",
+ "recent_games": [
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 84,
+   "away_team_id": "LKB",
+   "game_id": "U2026_125",
+   "gamecode": 125,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 91,
+   "home_team_id": "BOS",
+   "id": "U2026_125",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": 82,
+   "away_team_id": "BOS",
+   "game_id": "U2026_112",
+   "gamecode": 112,
+   "home": "Kids&Us Manresa",
+   "home_score": 86,
+   "home_team_id": "MAN",
+   "id": "U2026_112",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T19:30:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": 78,
+   "away_team_id": "BLK",
+   "game_id": "U2026_94",
+   "gamecode": 94,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 69,
+   "home_team_id": "BOS",
+   "id": "U2026_94",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T18:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": 85,
+   "away_team_id": "BOS",
+   "game_id": "U2026_79",
+   "gamecode": 79,
+   "home": "Roma Basketball",
+   "home_score": 80,
+   "home_team_id": "BCR",
+   "id": "U2026_79",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-27T19:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 77,
+   "away_team_id": "BAH",
+   "game_id": "U2026_63",
+   "gamecode": 63,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 86,
+   "home_team_id": "BOS",
+   "id": "U2026_63",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T17:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": 93,
+   "away_team_id": "BOS",
+   "game_id": "U2026_46",
+   "gamecode": 46,
+   "home": "ratiopharm ulm",
+   "home_score": 102,
+   "home_team_id": "ULM",
+   "id": "U2026_46",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T16:30:00Z"
+  },
+  {
+   "away": "PAOK Thessaloniki",
+   "away_score": 75,
+   "away_team_id": "PAO",
+   "game_id": "U2026_32",
+   "gamecode": 32,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 72,
+   "home_team_id": "BOS",
+   "id": "U2026_32",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T17:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": 72,
+   "away_team_id": "BOS",
+   "game_id": "U2026_13",
+   "gamecode": 13,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 75,
+   "home_team_id": "LKB",
+   "id": "U2026_13",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T16:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1994-01-27",
    "country": "Bosnia and Herzegovina",
    "id": "003704",
    "name": "VRABAC, ADIN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 336912,
-    "low": 234125,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 3.355,
+     "blended_production": 3.355,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 306047,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 161.5,
+       "minutes_share": 0.505,
+       "pir_per36": 7.8,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 212676,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 285519
+    "value_eur": 259362
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-01-19",
    "country": "Bosnia and Herzegovina",
    "id": "004716",
    "name": "ATIC, EDIN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 529606,
-    "low": 368031,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.68,
+     "blended_production": 4.68,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 585472,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.7,
+       "minutes_share": 0.518,
+       "pir_per36": 16.29,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 406853,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 448819
+    "value_eur": 496163
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-07-19",
    "country": "Bosnia and Herzegovina",
    "id": "006230",
    "name": "POPOVIC, NIKOLA",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 913315,
-    "low": 634676,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.581,
+     "blended_production": 5.581,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 877829,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 97.0,
+       "minutes_share": 0.404,
+       "pir_per36": 24.12,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 610016,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 773996
+    "value_eur": 743923
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-03-24",
    "country": "United States of America",
    "id": "009911",
    "name": "BROWNE, GARY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 238716,
-    "low": 165887,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 3.034,
+     "blended_production": 3.034,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 247302,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 122.8,
+       "minutes_share": 0.384,
+       "pir_per36": 7.92,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 171853,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 202302
+    "value_eur": 209578
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-01-16",
    "country": "United States of America",
    "id": "013248",
    "name": "BANKS, JAMES",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 471557,
-    "low": 327692,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.586,
+     "blended_production": 4.221,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 561423,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 39.8,
+       "minutes_share": 0.249,
+       "pir_per36": 8.14,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 137.4,
+       "minutes_share": 0.286,
+       "pir_per36": 9.95,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 390142,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 399625
+    "value_eur": 475783
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-06-28",
    "country": "Bosnia and Herzegovina",
    "id": "015046",
@@ -87,123 +592,299 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-03-20",
    "country": "United States of America",
    "id": "015047",
    "name": "PIPES JR, SHAWN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1014625,
-    "low": 705078,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.786,
+     "blended_production": 6.786,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 1061106,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 198.1,
+       "minutes_share": 0.619,
+       "pir_per36": 21.63,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 737379,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 859852
+    "value_eur": 899243
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-02-23",
    "country": "Bosnia and Herzegovina",
    "id": "015049",
    "name": "TALIC, DARKO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 496712,
-    "low": 345173,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.445,
+     "blended_production": 4.445,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 539230,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 180.2,
+       "minutes_share": 0.563,
+       "pir_per36": 12.79,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 374719,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 420943
+    "value_eur": 456975
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-08-28",
    "country": "Bosnia and Herzegovina",
    "id": "015050",
    "name": "LIVADIC, DAUT",
    "position": "Center",
-   "valuation": {
-    "date": "2026-12-15",
-    "high": 557087,
-    "low": 387128,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 472108
-   }
+   "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-05-10",
    "country": "Bosnia and Herzegovina",
    "id": "015051",
    "name": "ISLAMOVIC, ALIJA",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 646925,
-    "low": 449558,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.995,
+     "blended_production": 4.995,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 723342,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 15.4,
+       "minutes_share": 0.193,
+       "pir_per36": 18.64,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 502661,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 548242
+    "value_eur": 613002
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-05-12",
    "country": "United States of America",
    "id": "015052",
    "name": "HAWKINS, RYAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 308548,
-    "low": 214415,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.474,
+     "blended_production": 3.474,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 351936,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 153.7,
+       "minutes_share": 0.48,
+       "pir_per36": 9.84,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 244565,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 261482
+    "value_eur": 298251
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-06-09",
    "country": "United States of America",
    "id": "015106",
    "name": "DOMASK, MARCUS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 435638,
-    "low": 302731,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.112,
+     "blended_production": 4.112,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 475988,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 109.9,
+       "minutes_share": 0.393,
+       "pir_per36": 20.31,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 330771,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 369185
+    "value_eur": 403380
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-07-08",
    "country": "United States of America",
    "id": "015107",
    "name": "GHOLSTON, DEANDRE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 431206,
-    "low": 299651,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.056,
+     "blended_production": 4.056,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 465707,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.6,
+       "minutes_share": 0.518,
+       "pir_per36": 12.17,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 323626,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 365429
+    "value_eur": 394667
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-03-21",
    "country": "United States of America",
    "id": "015181",
    "name": "PERRY, REGINALD",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1820847,
-    "low": 1265334,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.23,
+     "blended_production": 8.23,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 1634073,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 190.2,
+       "minutes_share": 0.594,
+       "pir_per36": 25.74,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 1135542,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1543091
+    "value_eur": 1384808
    }
   }
  ],
@@ -211,5 +892,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "BOSNA"
+ "short_code": "BOSNA",
+ "upcoming_games": [
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": null,
+   "away_team_id": "BOS",
+   "game_id": "U2026_144",
+   "gamecode": 144,
+   "home": "PAOK Thessaloniki",
+   "home_score": null,
+   "home_team_id": "PAO",
+   "id": "U2026_144",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T18:00:00Z"
+  },
+  {
+   "away": "ratiopharm ulm",
+   "away_score": null,
+   "away_team_id": "ULM",
+   "game_id": "U2026_158",
+   "gamecode": 158,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": null,
+   "home_team_id": "BOS",
+   "id": "U2026_158",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": null,
+   "away_team_id": "BOS",
+   "game_id": "U2026_175",
+   "gamecode": 175,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": null,
+   "home_team_id": "BAH",
+   "id": "U2026_175",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T16:00:00Z"
+  },
+  {
+   "away": "Roma Basketball",
+   "away_score": null,
+   "away_team_id": "BCR",
+   "game_id": "U2026_191",
+   "gamecode": 191,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": null,
+   "home_team_id": "BOS",
+   "id": "U2026_191",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T18:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": null,
+   "away_team_id": "BOS",
+   "game_id": "U2026_206",
+   "gamecode": 206,
+   "home": "Balkan Botevgrad",
+   "home_score": null,
+   "home_team_id": "BLK",
+   "id": "U2026_206",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T17:00:00Z"
+  },
+  {
+   "away": "Kids&Us Manresa",
+   "away_score": null,
+   "away_team_id": "MAN",
+   "game_id": "U2026_224",
+   "gamecode": 224,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": null,
+   "home_team_id": "BOS",
+   "id": "U2026_224",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T18:30:00Z"
+  }
+ ]
 }

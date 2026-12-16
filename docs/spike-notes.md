@@ -16,7 +16,7 @@ All methods return pandas DataFrames unless noted.
 | Per-game player box scores | `BoxScoreData(competition).get_players_boxscore_stats(season, gamecode)` |
 | Gamecodes per season | any class: `.get_gamecodes_season(season)` |
 
-Player stat rows key on `player.code` (canonical EUROSTEP player id) and
+Player stat rows key on `player.code` (canonical Basket Index player id) and
 `player.team.code`. Season stats do NOT include birth date / position /
 country — those come from the people feed below.
 

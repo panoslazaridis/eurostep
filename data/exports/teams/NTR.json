@@ -1,9 +1,141 @@
 {
  "id": "NTR",
+ "logo_url": null,
  "movements": [],
  "name": "Nanterre 92",
+ "recent_games": [
+  {
+   "away": "Joventut Badalona",
+   "away_score": 95,
+   "away_team_id": "JOV",
+   "game_id": "U2020_162",
+   "gamecode": 162,
+   "home": "Nanterre 92",
+   "home_score": 88,
+   "home_team_id": "NTR",
+   "id": "U2020_162",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2020",
+   "utc_date": "2021-03-09T19:00:00Z"
+  },
+  {
+   "away": "Nanterre 92",
+   "away_score": 94,
+   "away_team_id": "NTR",
+   "game_id": "U2020_154",
+   "gamecode": 154,
+   "home": "AS Monaco",
+   "home_score": 98,
+   "home_team_id": "MCO",
+   "id": "U2020_154",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2020",
+   "utc_date": "2021-03-02T18:00:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 74,
+   "away_team_id": "MAL",
+   "game_id": "U2020_146",
+   "gamecode": 146,
+   "home": "Nanterre 92",
+   "home_score": 80,
+   "home_team_id": "NTR",
+   "id": "U2020_146",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2020",
+   "utc_date": "2021-02-03T19:00:00Z"
+  },
+  {
+   "away": "Nanterre 92",
+   "away_score": 92,
+   "away_team_id": "NTR",
+   "game_id": "U2020_138",
+   "gamecode": 138,
+   "home": "Unicaja Malaga",
+   "home_score": 83,
+   "home_team_id": "MAL",
+   "id": "U2020_138",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2020",
+   "utc_date": "2021-01-27T17:45:00Z"
+  },
+  {
+   "away": "Nanterre 92",
+   "away_score": 90,
+   "away_team_id": "NTR",
+   "game_id": "U2020_130",
+   "gamecode": 130,
+   "home": "Joventut Badalona",
+   "home_score": 95,
+   "home_team_id": "JOV",
+   "id": "U2020_130",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2020",
+   "utc_date": "2021-01-20T19:45:00Z"
+  },
+  {
+   "away": "AS Monaco",
+   "away_score": 93,
+   "away_team_id": "MCO",
+   "game_id": "U2020_122",
+   "gamecode": 122,
+   "home": "Nanterre 92",
+   "home_score": 65,
+   "home_team_id": "NTR",
+   "id": "U2020_122",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2020",
+   "utc_date": "2021-01-13T19:45:00Z"
+  },
+  {
+   "away": "Nanterre 92",
+   "away_score": 92,
+   "away_team_id": "NTR",
+   "game_id": "U2020_120",
+   "gamecode": 120,
+   "home": "Frutti Extra Bursaspor",
+   "home_score": 102,
+   "home_team_id": "BBU",
+   "id": "U2020_120",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2020",
+   "utc_date": "2020-12-23T17:00:00Z"
+  },
+  {
+   "away": "Frutti Extra Bursaspor",
+   "away_score": 91,
+   "away_team_id": "BBU",
+   "game_id": "U2020_58",
+   "gamecode": 58,
+   "home": "Nanterre 92",
+   "home_score": 90,
+   "home_team_id": "NTR",
+   "id": "U2020_58",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2020",
+   "utc_date": "2020-12-22T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1994-06-19",
    "country": "France",
    "id": "005706",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-03-06",
    "country": "United States of America",
    "id": "005859",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-10-22",
    "country": "United States of America",
    "id": "006549",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-07-02",
    "country": "United States of America",
    "id": "007290",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-09-05",
    "country": "United States of America",
    "id": "007821",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-10-11",
    "country": "United States of America",
    "id": "007834",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-05-26",
    "country": "France",
    "id": "008246",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-05-16",
    "country": "France",
    "id": "009550",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-07-15",
    "country": "Senegal",
    "id": "009586",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-02-06",
    "country": "France",
    "id": "010462",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-08",
    "country": "United States of America",
    "id": "010463",
@@ -97,5 +239,6 @@
   "U2019",
   "U2020"
  ],
- "short_code": "Nanterre 92"
+ "short_code": "Nanterre 92",
+ "upcoming_games": []
 }

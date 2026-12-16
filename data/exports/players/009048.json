@@ -6,7 +6,26 @@
  "country": "Bulgaria",
  "height_cm": 191,
  "id": "009048",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-11",
+   "fee_eur": null,
+   "from": "CRVENA ZVEZDA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MILLER-MCINTYRE, CODI",
+   "player_id": "009048",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "arrival"
+  }
+ ],
  "name": "MILLER-MCINTYRE, CODI",
  "nba_person_id": null,
  "position": "Guard",
@@ -321,31 +340,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 53.2,
-   "fg3_pct": 32.7,
-   "ft_pct": 66.7,
-   "games": 15,
+   "fg2_pct": 53.5,
+   "fg3_pct": 32.0,
+   "ft_pct": 85.7,
+   "games": 13,
    "games_started": 10,
    "label": "2026-27",
-   "minutes": 339.1,
+   "minutes": 292.3,
    "per36": {
-    "ast": 8.4,
+    "ast": 8.1,
     "blk": 0.0,
-    "pir": 13.3,
-    "pts": 11.7,
-    "reb": 4.0,
+    "pir": 13.9,
+    "pts": 12.3,
+    "reb": 4.4,
     "stl": 0.7,
-    "tov": 3.2
+    "tov": 3.4
    },
    "per_game": {
-    "ast": 5.3,
+    "ast": 5.1,
     "blk": 0.0,
-    "minutes": 22.6,
-    "pir": 8.3,
-    "pts": 7.3,
-    "reb": 2.5,
+    "minutes": 22.5,
+    "pir": 8.7,
+    "pts": 7.7,
+    "reb": 2.8,
     "stl": 0.5,
-    "tov": 2.0
+    "tov": 2.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -354,25 +373,66 @@
    "team": "Olympiacos Piraeus",
    "team_id": "OLY",
    "totals": {
-    "ast": 79.0,
+    "ast": 66.0,
     "blk": 0.0,
-    "pir": 125.0,
-    "pts": 110.0,
-    "reb": 38.0,
-    "stl": 7.0,
-    "tov": 30.0
+    "pir": 113.0,
+    "pts": 100.0,
+    "reb": 36.0,
+    "stl": 6.0,
+    "tov": 28.0
    }
   }
  ],
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1644241,
-  "low": 1142608,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.93,
+   "best_euro_signal": 13.5,
+   "blended_production": 9.74,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1684175,
+  "inputs": {
+   "age": 32,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 292.3,
+     "minutes_share": 0.562,
+     "pir_per36": 13.92,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 1206.5,
+     "minutes_share": 0.773,
+     "pir_per36": 17.46,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 888.1,
+     "minutes_share": 0.634,
+     "pir_per36": 14.15,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1170358,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1393425
+  "value_eur": 1427267
  },
  "valuation_history": [
   {
@@ -388,13 +448,6 @@
    "low": 1170358,
    "model_version": "1.1",
    "value_eur": 1427267
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1644241,
-   "low": 1142608,
-   "model_version": "1.1",
-   "value_eur": 1393425
   }
  ]
 }

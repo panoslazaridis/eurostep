@@ -6,37 +6,56 @@
  "country": "Italy",
  "height_cm": 197,
  "id": "015012",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "VANOLI CREMONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VERONESI, GIOVANNI",
+   "player_id": "015012",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  }
+ ],
  "name": "VERONESI, GIOVANNI",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 36.8,
-   "fg3_pct": 40.9,
-   "ft_pct": 75.0,
-   "games": 9,
+   "fg2_pct": 33.3,
+   "fg3_pct": 39.0,
+   "ft_pct": 83.3,
+   "games": 8,
    "games_started": 5,
    "label": "2026-27",
-   "minutes": 195.7,
+   "minutes": 176.2,
    "per36": {
-    "ast": 1.7,
+    "ast": 1.6,
     "blk": 0.0,
-    "pir": 8.1,
-    "pts": 13.6,
+    "pir": 7.4,
+    "pts": 13.3,
     "reb": 2.9,
     "stl": 0.6,
-    "tov": 1.5
+    "tov": 1.4
    },
    "per_game": {
     "ast": 1.0,
     "blk": 0.0,
-    "minutes": 21.7,
-    "pir": 4.9,
-    "pts": 8.2,
+    "minutes": 22.0,
+    "pir": 4.5,
+    "pts": 8.1,
     "reb": 1.8,
-    "stl": 0.3,
+    "stl": 0.4,
     "tov": 0.9
    },
    "provenance": "official",
@@ -46,25 +65,50 @@
    "team": "Maxima Roma",
    "team_id": "MRO",
    "totals": {
-    "ast": 9.0,
+    "ast": 8.0,
     "blk": 0.0,
-    "pir": 44.0,
-    "pts": 74.0,
-    "reb": 16.0,
+    "pir": 36.0,
+    "pts": 65.0,
+    "reb": 14.0,
     "stl": 3.0,
-    "tov": 8.0
+    "tov": 7.0
    }
   }
  ],
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 330522,
-  "low": 229685,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.367,
+   "blended_production": 3.367,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 334671,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 176.2,
+     "minutes_share": 0.551,
+     "pir_per36": 7.35,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 232568,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 280104
+  "value_eur": 283620
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 232568,
    "model_version": "1.1",
    "value_eur": 283620
-  },
-  {
-   "date": "2026-12-15",
-   "high": 330522,
-   "low": 229685,
-   "model_version": "1.1",
-   "value_eur": 280104
   }
  ]
 }

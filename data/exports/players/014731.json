@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 195,
  "id": "014731",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-03",
+   "fee_eur": null,
+   "from": "WURZBURG BASKETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MINTZ, DAVION",
+   "player_id": "014731",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
+   "type": "arrival"
+  }
+ ],
  "name": "MINTZ, DAVION",
  "nba_person_id": null,
  "position": "Guard",
@@ -14,30 +33,30 @@
   {
    "competition": "E",
    "fg2_pct": 50.0,
-   "fg3_pct": 21.1,
+   "fg3_pct": 22.2,
    "ft_pct": 100.0,
-   "games": 10,
+   "games": 9,
    "games_started": 4,
    "label": "2026-27",
-   "minutes": 121.3,
+   "minutes": 118.3,
    "per36": {
     "ast": 2.7,
     "blk": 0.6,
-    "pir": 5.0,
-    "pts": 6.8,
-    "reb": 4.5,
+    "pir": 5.8,
+    "pts": 7.0,
+    "reb": 4.6,
     "stl": 0.9,
     "tov": 1.5
    },
    "per_game": {
-    "ast": 0.9,
+    "ast": 1.0,
     "blk": 0.2,
-    "minutes": 12.1,
-    "pir": 1.7,
-    "pts": 2.3,
-    "reb": 1.5,
+    "minutes": 13.1,
+    "pir": 2.1,
+    "pts": 2.6,
+    "reb": 1.7,
     "stl": 0.3,
-    "tov": 0.5
+    "tov": 0.6
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -48,7 +67,7 @@
    "totals": {
     "ast": 9.0,
     "blk": 2.0,
-    "pir": 17.0,
+    "pir": 19.0,
     "pts": 23.0,
     "reb": 15.0,
     "stl": 3.0,
@@ -59,12 +78,37 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 415872,
-  "low": 288995,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.133,
+   "blended_production": 4.133,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 479937,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 118.3,
+     "minutes_share": 0.329,
+     "pir_per36": 5.78,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 333516,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 352434
+  "value_eur": 406727
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 333516,
    "model_version": "1.1",
    "value_eur": 406727
-  },
-  {
-   "date": "2026-12-15",
-   "high": 415872,
-   "low": 288995,
-   "model_version": "1.1",
-   "value_eur": 352434
   }
  ]
 }

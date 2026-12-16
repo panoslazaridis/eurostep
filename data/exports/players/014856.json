@@ -6,7 +6,26 @@
  "country": "Italy",
  "height_cm": 194,
  "id": "014856",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PISTOIA BASKET 2000",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FLAUTO, COSIMO",
+   "player_id": "014856",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  }
+ ],
  "name": "FLAUTO, COSIMO",
  "nba_person_id": null,
  "position": "Guard",

@@ -6,7 +6,26 @@
  "country": "Greece",
  "height_cm": 200,
  "id": "007865",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "MILWAUKEE BUCKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ANTETOKOUNMPO, THANASIS",
+   "player_id": "007865",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Aris Thessaloniki",
+   "to_team_id": "ARI",
+   "type": "arrival"
+  }
+ ],
  "name": "ANTETOKOUNMPO, THANASIS",
  "nba_person_id": null,
  "position": "Forward",
@@ -101,29 +120,29 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 50.0,
+   "fg2_pct": 57.1,
    "ft_pct": 31.2,
-   "games": 9,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 68.9,
+   "minutes": 65.2,
    "per36": {
-    "ast": 1.6,
+    "ast": 1.7,
     "blk": 0.0,
-    "pir": 5.7,
-    "pts": 6.8,
-    "reb": 6.8,
-    "stl": 3.7,
-    "tov": 1.0
+    "pir": 6.6,
+    "pts": 7.2,
+    "reb": 6.6,
+    "stl": 3.9,
+    "tov": 1.1
    },
    "per_game": {
-    "ast": 0.3,
+    "ast": 0.4,
     "blk": 0.0,
-    "minutes": 7.7,
-    "pir": 1.2,
-    "pts": 1.4,
-    "reb": 1.4,
-    "stl": 0.8,
+    "minutes": 8.2,
+    "pir": 1.5,
+    "pts": 1.6,
+    "reb": 1.5,
+    "stl": 0.9,
     "tov": 0.2
    },
    "provenance": "official",
@@ -135,9 +154,9 @@
    "totals": {
     "ast": 3.0,
     "blk": 0.0,
-    "pir": 11.0,
+    "pir": 12.0,
     "pts": 13.0,
-    "reb": 13.0,
+    "reb": 12.0,
     "stl": 7.0,
     "tov": 2.0
    }
@@ -146,12 +165,37 @@
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 171833,
-  "low": 119410,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 2.759,
+   "blended_production": 2.759,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 191234,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 65.2,
+     "minutes_share": 0.204,
+     "pir_per36": 6.62,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 132891,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 145622
+  "value_eur": 162063
  },
  "valuation_history": [
   {
@@ -160,13 +204,6 @@
    "low": 132891,
    "model_version": "1.1",
    "value_eur": 162063
-  },
-  {
-   "date": "2026-12-15",
-   "high": 171833,
-   "low": 119410,
-   "model_version": "1.1",
-   "value_eur": 145622
   }
  ]
 }

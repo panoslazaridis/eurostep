@@ -1,9 +1,141 @@
 {
  "id": "REG",
+ "logo_url": null,
  "movements": [],
  "name": "Grissin Bon Reggio Emilia",
+ "recent_games": [
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 79,
+   "away_team_id": "TIV",
+   "game_id": "U2017_182",
+   "gamecode": 182,
+   "home": "Grissin Bon Reggio Emilia",
+   "home_score": 69,
+   "home_team_id": "REG",
+   "id": "U2017_182",
+   "phase": "Semifinals",
+   "played": true,
+   "round": 21,
+   "season_id": "U2017",
+   "utc_date": "2018-03-23T19:45:00Z"
+  },
+  {
+   "away": "Grissin Bon Reggio Emilia",
+   "away_score": 65,
+   "away_team_id": "REG",
+   "game_id": "U2017_180",
+   "gamecode": 180,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 82,
+   "home_team_id": "TIV",
+   "id": "U2017_180",
+   "phase": "Semifinals",
+   "played": true,
+   "round": 20,
+   "season_id": "U2017",
+   "utc_date": "2018-03-20T16:30:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 99,
+   "away_team_id": "DYR",
+   "game_id": "U2017_178",
+   "gamecode": 178,
+   "home": "Grissin Bon Reggio Emilia",
+   "home_score": 105,
+   "home_team_id": "REG",
+   "id": "U2017_178",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2017",
+   "utc_date": "2018-03-14T19:30:00Z"
+  },
+  {
+   "away": "Grissin Bon Reggio Emilia",
+   "away_score": 77,
+   "away_team_id": "REG",
+   "game_id": "U2017_176",
+   "gamecode": 176,
+   "home": "Zenit St Petersburg",
+   "home_score": 91,
+   "home_team_id": "DYR",
+   "id": "U2017_176",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 18,
+   "season_id": "U2017",
+   "utc_date": "2018-03-09T15:00:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 61,
+   "away_team_id": "DYR",
+   "game_id": "U2017_172",
+   "gamecode": 172,
+   "home": "Grissin Bon Reggio Emilia",
+   "home_score": 75,
+   "home_team_id": "REG",
+   "id": "U2017_172",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 17,
+   "season_id": "U2017",
+   "utc_date": "2018-03-06T19:30:00Z"
+  },
+  {
+   "away": "LDLC ASVEL Villeurbanne",
+   "away_score": 68,
+   "away_team_id": "ASV",
+   "game_id": "U2017_168",
+   "gamecode": 168,
+   "home": "Grissin Bon Reggio Emilia",
+   "home_score": 75,
+   "home_team_id": "REG",
+   "id": "U2017_168",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2017",
+   "utc_date": "2018-02-06T19:30:00Z"
+  },
+  {
+   "away": "Grissin Bon Reggio Emilia",
+   "away_score": 71,
+   "away_team_id": "REG",
+   "game_id": "U2017_160",
+   "gamecode": 160,
+   "home": "Limoges CSP",
+   "home_score": 80,
+   "home_team_id": "LMG",
+   "id": "U2017_160",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2017",
+   "utc_date": "2018-01-30T19:30:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 75,
+   "away_team_id": "UNK",
+   "game_id": "U2017_152",
+   "gamecode": 152,
+   "home": "Grissin Bon Reggio Emilia",
+   "home_score": 76,
+   "home_team_id": "REG",
+   "id": "U2017_152",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2017",
+   "utc_date": "2018-01-24T19:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-06-19",
    "country": "Italy",
    "id": "001521",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-07-19",
    "country": "Italy",
    "id": "002587",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-11-04",
    "country": "United States of America",
    "id": "005261",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-03-12",
    "country": "Italy",
    "id": "005405",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-05-20",
    "country": "United States of America",
    "id": "005954",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-11-26",
    "country": "United States of America",
    "id": "007922",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-11-17",
    "country": "Georgia",
    "id": "BED",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-01-09",
    "country": "Spain",
    "id": "CQU",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-10-21",
    "country": "United States of America",
    "id": "THC",
@@ -80,5 +220,6 @@
  "season_ids": [
   "U2017"
  ],
- "short_code": "Grissin Bon Reggio Emilia"
+ "short_code": "Grissin Bon Reggio Emilia",
+ "upcoming_games": []
 }

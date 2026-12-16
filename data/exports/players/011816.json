@@ -6,7 +6,26 @@
  "country": "Italy",
  "height_cm": 203,
  "id": "011816",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "VIRTUS BOLOGNA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AKELE, NICOLA",
+   "player_id": "011816",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Armani Olimpia Milan",
+   "to_team_id": "MIL",
+   "type": "arrival"
+  }
+ ],
  "name": "AKELE, NICOLA",
  "nba_person_id": null,
  "position": "Forward",
@@ -179,12 +198,53 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 455564,
-  "low": 316579,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 5.27,
+   "blended_production": 4.357,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 473570,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 0.3,
+     "minutes_share": 0.007,
+     "pir_per36": 0.0,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 267.3,
+     "minutes_share": 0.247,
+     "pir_per36": 11.58,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 165.2,
+     "minutes_share": 0.243,
+     "pir_per36": 12.42,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 329091,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 386072
+  "value_eur": 401331
  },
  "valuation_history": [
   {
@@ -200,13 +260,6 @@
    "low": 329091,
    "model_version": "1.1",
    "value_eur": 401331
-  },
-  {
-   "date": "2026-12-15",
-   "high": 455564,
-   "low": 316579,
-   "model_version": "1.1",
-   "value_eur": 386072
   }
  ]
 }

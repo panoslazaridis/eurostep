@@ -1,9 +1,141 @@
 {
  "id": "BAM",
+ "logo_url": null,
  "movements": [],
  "name": "Brose Bamberg",
+ "recent_games": [
+  {
+   "away": "Brose Bamberg",
+   "away_score": 86,
+   "away_team_id": "BAM",
+   "game_id": "E2017_239",
+   "gamecode": 239,
+   "home": "Real Madrid",
+   "home_score": 106,
+   "home_team_id": "MAD",
+   "id": "E2017_239",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 30,
+   "season_id": "E2017",
+   "utc_date": "2018-04-06T19:00:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
+   "away_score": 83,
+   "away_team_id": "MIL",
+   "game_id": "E2017_227",
+   "gamecode": 227,
+   "home": "Brose Bamberg",
+   "home_score": 78,
+   "home_team_id": "BAM",
+   "id": "E2017_227",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 29,
+   "season_id": "E2017",
+   "utc_date": "2018-03-29T18:00:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 88,
+   "away_team_id": "MAL",
+   "game_id": "E2017_221",
+   "gamecode": 221,
+   "home": "Brose Bamberg",
+   "home_score": 93,
+   "home_team_id": "BAM",
+   "id": "E2017_221",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 28,
+   "season_id": "E2017",
+   "utc_date": "2018-03-23T18:00:00Z"
+  },
+  {
+   "away": "Brose Bamberg",
+   "away_score": 79,
+   "away_team_id": "BAM",
+   "game_id": "E2017_214",
+   "gamecode": 214,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 103,
+   "home_team_id": "BAS",
+   "id": "E2017_214",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 27,
+   "season_id": "E2017",
+   "utc_date": "2018-03-21T19:30:00Z"
+  },
+  {
+   "away": "Anadolu Efes Istanbul",
+   "away_score": 79,
+   "away_team_id": "IST",
+   "game_id": "E2017_202",
+   "gamecode": 202,
+   "home": "Brose Bamberg",
+   "home_score": 88,
+   "home_team_id": "BAM",
+   "id": "E2017_202",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 26,
+   "season_id": "E2017",
+   "utc_date": "2018-03-15T19:00:00Z"
+  },
+  {
+   "away": "Brose Bamberg",
+   "away_score": 79,
+   "away_team_id": "BAM",
+   "game_id": "E2017_199",
+   "gamecode": 199,
+   "home": "Olympiacos Piraeus",
+   "home_score": 87,
+   "home_team_id": "OLY",
+   "id": "E2017_199",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 25,
+   "season_id": "E2017",
+   "utc_date": "2018-03-09T19:00:00Z"
+  },
+  {
+   "away": "Brose Bamberg",
+   "away_score": 70,
+   "away_team_id": "BAM",
+   "game_id": "E2017_192",
+   "gamecode": 192,
+   "home": "Valencia Basket",
+   "home_score": 86,
+   "home_team_id": "PAM",
+   "id": "E2017_192",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 24,
+   "season_id": "E2017",
+   "utc_date": "2018-03-01T19:30:00Z"
+  },
+  {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": 62,
+   "away_team_id": "RED",
+   "game_id": "E2017_182",
+   "gamecode": 182,
+   "home": "Brose Bamberg",
+   "home_score": 86,
+   "home_team_id": "BAM",
+   "id": "E2017_182",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 23,
+   "season_id": "E2017",
+   "utc_date": "2018-02-23T19:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1986-09-27",
    "country": "United States of America",
    "id": "001988",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-06-14",
    "country": "Germany",
    "id": "002506",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-09-01",
    "country": "United States of America",
    "id": "004159",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-06-01",
    "country": "United States of America",
    "id": "006338",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-03-21",
    "country": "United States of America",
    "id": "006421",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-07-21",
    "country": "Russian Federation",
    "id": "LLM",
@@ -57,5 +194,6 @@
   "E2016",
   "E2017"
  ],
- "short_code": "Brose Bamberg"
+ "short_code": "Brose Bamberg",
+ "upcoming_games": []
 }

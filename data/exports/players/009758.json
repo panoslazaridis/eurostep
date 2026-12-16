@@ -57,30 +57,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 35.3,
-   "fg3_pct": 20.0,
+   "fg2_pct": 32.3,
+   "fg3_pct": 23.1,
    "ft_pct": 50.0,
-   "games": 9,
-   "games_started": 3,
+   "games": 8,
+   "games_started": 2,
    "label": "2026-27",
-   "minutes": 143.7,
+   "minutes": 121.5,
    "per36": {
-    "ast": 6.3,
+    "ast": 5.6,
     "blk": 0.0,
-    "pir": 4.5,
-    "pts": 8.8,
-    "reb": 3.3,
-    "stl": 2.3,
-    "tov": 2.8
+    "pir": 4.1,
+    "pts": 9.2,
+    "reb": 3.6,
+    "stl": 2.7,
+    "tov": 3.0
    },
    "per_game": {
-    "ast": 2.8,
+    "ast": 2.4,
     "blk": 0.0,
-    "minutes": 16.0,
-    "pir": 2.0,
+    "minutes": 15.2,
+    "pir": 1.8,
     "pts": 3.9,
-    "reb": 1.4,
-    "stl": 1.0,
+    "reb": 1.5,
+    "stl": 1.1,
     "tov": 1.2
    },
    "provenance": "official",
@@ -90,21 +90,46 @@
    "team": "Rostock Seawolves",
    "team_id": "RTK",
    "totals": {
-    "ast": 25.0,
+    "ast": 19.0,
     "blk": 0.0,
-    "pir": 18.0,
-    "pts": 35.0,
-    "reb": 13.0,
+    "pir": 14.0,
+    "pts": 31.0,
+    "reb": 12.0,
     "stl": 9.0,
-    "tov": 11.0
+    "tov": 10.0
    }
   }
  ],
  "team": "Rostock Seawolves",
  "team_id": "RTK",
  "valuation": {
-  "date": "2026-12-15",
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.4,
+   "best_euro_signal": 2.696,
+   "blended_production": 2.696,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
   "high": 59000,
+  "inputs": {
+   "age": 37,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 121.5,
+     "minutes_share": 0.38,
+     "pir_per36": 4.15,
+     "season_id": "U2026"
+    }
+   ]
+  },
   "low": 41000,
   "model_version": "1.1",
   "provenance": "model",
@@ -113,13 +138,6 @@
  "valuation_history": [
   {
    "date": "2026-12-07",
-   "high": 59000,
-   "low": 41000,
-   "model_version": "1.1",
-   "value_eur": 50000
-  },
-  {
-   "date": "2026-12-15",
    "high": 59000,
    "low": 41000,
    "model_version": "1.1",

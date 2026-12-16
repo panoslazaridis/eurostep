@@ -6,7 +6,26 @@
  "country": "Italy",
  "height_cm": 193,
  "id": "010579",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "GALATASARAY SPOR KULUBU DERNEGI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PETRUCELLI, JOHN",
+   "player_id": "010579",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  }
+ ],
  "name": "PETRUCELLI, JOHN",
  "nba_person_id": null,
  "position": "Guard",
@@ -147,12 +166,37 @@
  "team": "Napoli Basketball",
  "team_id": "NAP",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 441291,
-  "low": 306660,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 4.62,
+   "blended_production": 4.62,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 450574,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 196.1,
+     "minutes_share": 0.613,
+     "pir_per36": 11.93,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 313111,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 373976
+  "value_eur": 381843
  },
  "valuation_history": [
   {
@@ -161,13 +205,6 @@
    "low": 313111,
    "model_version": "1.1",
    "value_eur": 381843
-  },
-  {
-   "date": "2026-12-15",
-   "high": 441291,
-   "low": 306660,
-   "model_version": "1.1",
-   "value_eur": 373976
   }
  ]
 }

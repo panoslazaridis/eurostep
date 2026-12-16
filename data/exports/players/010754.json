@@ -6,7 +6,26 @@
  "country": "Spain",
  "height_cm": 198,
  "id": "010754",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "VERMONT CATAMOUNTS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MARI, LUCAS",
+   "player_id": "010754",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  }
+ ],
  "name": "MARI, LUCAS",
  "nba_person_id": null,
  "position": "Guard",

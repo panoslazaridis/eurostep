@@ -6,7 +6,26 @@
  "country": "Switzerland",
  "height_cm": 203,
  "id": "015205",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-22",
+   "fee_eur": null,
+   "from": "GRAN TORINO BASKETBALL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ZUMSTEIN, BRAYDEN",
+   "player_id": "015205",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  }
+ ],
  "name": "ZUMSTEIN, BRAYDEN",
  "nba_person_id": null,
  "position": "Forward",

@@ -6,7 +6,26 @@
  "country": "Spain",
  "height_cm": 203,
  "id": "012501",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "PALMER BASKET MALLORCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ENABULELE , MICHAEL",
+   "player_id": "012501",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Kids&Us Manresa",
+   "to_team_id": "MAN",
+   "type": "arrival"
+  }
+ ],
  "name": "ENABULELE , MICHAEL",
  "nba_person_id": null,
  "position": "Center",
@@ -57,12 +76,37 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 613105,
-  "low": 426056,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.935,
+   "best_euro_signal": 5.118,
+   "blended_production": 5.118,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 686316,
+  "inputs": {
+   "age": 20,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 8.6,
+     "minutes_share": 0.214,
+     "pir_per36": 25.21,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 476931,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 519581
+  "value_eur": 581624
  },
  "valuation_history": [
   {
@@ -71,13 +115,6 @@
    "low": 476931,
    "model_version": "1.1",
    "value_eur": 581624
-  },
-  {
-   "date": "2026-12-15",
-   "high": 613105,
-   "low": 426056,
-   "model_version": "1.1",
-   "value_eur": 519581
   }
  ]
 }

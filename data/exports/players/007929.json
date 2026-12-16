@@ -230,50 +230,50 @@
     "stl": 11.0,
     "tov": 11.0
    }
-  },
-  {
-   "competition": "E",
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 0.1,
-   "per36": {},
-   "per_game": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "minutes": 0.1,
-    "pir": 0.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 0.0,
-    "tov": 0.0
-   },
-   "provenance": "official",
-   "season_id": "E2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Fenerbahce Tarfin Istanbul",
-   "team_id": "ULK",
-   "totals": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": 0.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 0.0,
-    "tov": 0.0
-   }
   }
  ],
  "team": "Fenerbahce Tarfin Istanbul",
  "team_id": "ULK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 420172,
-  "low": 291983,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.492,
+   "blended_production": 2.667,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 230556,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 307.6,
+     "minutes_share": 0.265,
+     "pir_per36": 8.19,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 102.3,
+     "minutes_share": 0.213,
+     "pir_per36": 3.87,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 160217,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 356078
+  "value_eur": 195387
  },
  "valuation_history": [
   {
@@ -289,13 +289,6 @@
    "low": 160217,
    "model_version": "1.1",
    "value_eur": 195387
-  },
-  {
-   "date": "2026-12-15",
-   "high": 420172,
-   "low": 291983,
-   "model_version": "1.1",
-   "value_eur": 356078
   }
  ]
 }

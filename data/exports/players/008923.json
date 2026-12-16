@@ -186,31 +186,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 45.5,
+   "fg2_pct": 45.0,
    "fg3_pct": 0.0,
-   "ft_pct": 72.0,
-   "games": 9,
-   "games_started": 8,
+   "ft_pct": 73.9,
+   "games": 8,
+   "games_started": 7,
    "label": "2026-27",
-   "minutes": 182.5,
+   "minutes": 165.0,
    "per36": {
-    "ast": 1.6,
-    "blk": 1.4,
-    "pir": 16.2,
-    "pts": 7.5,
-    "reb": 8.7,
+    "ast": 1.7,
+    "blk": 1.5,
+    "pir": 16.6,
+    "pts": 7.6,
+    "reb": 8.5,
     "stl": 0.2,
-    "tov": 2.2
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 0.9,
-    "blk": 0.8,
-    "minutes": 20.3,
-    "pir": 9.1,
-    "pts": 4.2,
+    "ast": 1.0,
+    "blk": 0.9,
+    "minutes": 20.6,
+    "pir": 9.5,
+    "pts": 4.4,
     "reb": 4.9,
     "stl": 0.1,
-    "tov": 1.2
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -221,23 +221,56 @@
    "totals": {
     "ast": 8.0,
     "blk": 7.0,
-    "pir": 82.0,
-    "pts": 38.0,
-    "reb": 44.0,
+    "pir": 76.0,
+    "pts": 35.0,
+    "reb": 39.0,
     "stl": 1.0,
-    "tov": 11.0
+    "tov": 9.0
    }
   }
  ],
  "team": "Buducnost VOLI Podgorica",
  "team_id": "BUD",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 753211,
-  "low": 523418,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 6.035,
+   "blended_production": 5.842,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 797823,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 165.0,
+     "minutes_share": 0.516,
+     "pir_per36": 16.58,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 438.3,
+     "minutes_share": 0.577,
+     "pir_per36": 16.1,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 554420,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 638315
+  "value_eur": 676122
  },
  "valuation_history": [
   {
@@ -253,13 +286,6 @@
    "low": 554420,
    "model_version": "1.1",
    "value_eur": 676122
-  },
-  {
-   "date": "2026-12-15",
-   "high": 753211,
-   "low": 523418,
-   "model_version": "1.1",
-   "value_eur": 638315
   }
  ]
 }

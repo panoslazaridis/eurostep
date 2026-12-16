@@ -6,7 +6,44 @@
  "country": "United States of America",
  "height_cm": 191,
  "id": "005159",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-12",
+   "fee_eur": null,
+   "from": "Umana Reyer Venice",
+   "from_team_id": "VNC",
+   "low_confidence": false,
+   "player": "GREEN, ERICK",
+   "player_id": "005159",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "PALLACANESTRO CANTU",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GREEN, ERICK",
+   "player_id": "005159",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "GREEN, ERICK",
  "nba_person_id": null,
  "position": "Guard",
@@ -279,12 +316,37 @@
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 309827,
-  "low": 215304,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 3.733,
+   "blended_production": 3.733,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 320394,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 79.9,
+     "minutes_share": 0.333,
+     "pir_per36": 19.82,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 222647,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 262566
+  "value_eur": 271521
  },
  "valuation_history": [
   {
@@ -293,13 +355,6 @@
    "low": 222647,
    "model_version": "1.1",
    "value_eur": 271521
-  },
-  {
-   "date": "2026-12-15",
-   "high": 309827,
-   "low": 215304,
-   "model_version": "1.1",
-   "value_eur": 262566
   }
  ]
 }

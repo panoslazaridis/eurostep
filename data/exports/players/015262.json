@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 180,
  "id": "015262",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-12",
+   "fee_eur": null,
+   "from": "HAPOEL HOLON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CAMPBELL, TYGER",
+   "player_id": "015262",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  }
+ ],
  "name": "CAMPBELL, TYGER",
  "nba_person_id": null,
  "position": "Guard",
@@ -59,12 +78,37 @@
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 578400,
-  "low": 401939,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.729,
+   "blended_production": 4.729,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 595339,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 108.1,
+     "minutes_share": 0.541,
+     "pir_per36": 19.98,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 413710,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 490170
+  "value_eur": 504525
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 413710,
    "model_version": "1.1",
    "value_eur": 504525
-  },
-  {
-   "date": "2026-12-15",
-   "high": 578400,
-   "low": 401939,
-   "model_version": "1.1",
-   "value_eur": 490170
   }
  ]
 }

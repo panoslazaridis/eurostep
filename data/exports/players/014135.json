@@ -57,31 +57,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 57.1,
-   "fg3_pct": 31.6,
-   "ft_pct": 66.7,
-   "games": 9,
-   "games_started": 1,
+   "fg2_pct": 61.1,
+   "fg3_pct": 37.5,
+   "ft_pct": 57.1,
+   "games": 8,
+   "games_started": 0,
    "label": "2026-27",
-   "minutes": 129.0,
+   "minutes": 110.2,
    "per36": {
     "ast": 2.0,
-    "blk": 0.8,
-    "pir": 10.6,
-    "pts": 13.4,
-    "reb": 7.3,
-    "stl": 0.6,
-    "tov": 2.5
+    "blk": 1.0,
+    "pir": 10.8,
+    "pts": 14.4,
+    "reb": 6.9,
+    "stl": 0.7,
+    "tov": 2.9
    },
    "per_game": {
     "ast": 0.8,
-    "blk": 0.3,
-    "minutes": 14.3,
-    "pir": 4.2,
-    "pts": 5.3,
-    "reb": 2.9,
+    "blk": 0.4,
+    "minutes": 13.8,
+    "pir": 4.1,
+    "pts": 5.5,
+    "reb": 2.6,
     "stl": 0.2,
-    "tov": 1.0
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -90,11 +90,11 @@
    "team": "London Lions",
    "team_id": "LLI",
    "totals": {
-    "ast": 7.0,
+    "ast": 6.0,
     "blk": 3.0,
-    "pir": 38.0,
-    "pts": 48.0,
-    "reb": 26.0,
+    "pir": 33.0,
+    "pts": 44.0,
+    "reb": 21.0,
     "stl": 2.0,
     "tov": 9.0
    }
@@ -103,12 +103,45 @@
  "team": "London Lions",
  "team_id": "LLI",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 289449,
-  "low": 201142,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 3.292,
+   "blended_production": 3.174,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 299691,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 110.2,
+     "minutes_share": 0.345,
+     "pir_per36": 10.78,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 218.1,
+     "minutes_share": 0.341,
+     "pir_per36": 14.53,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 208260,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 245296
+  "value_eur": 253976
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 208260,
    "model_version": "1.1",
    "value_eur": 253976
-  },
-  {
-   "date": "2026-12-15",
-   "high": 289449,
-   "low": 201142,
-   "model_version": "1.1",
-   "value_eur": 245296
   }
  ]
 }

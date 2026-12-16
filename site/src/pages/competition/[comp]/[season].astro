@@ -1,11 +1,14 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import InitialsTile from "../../../components/InitialsTile.astro";
+import TeamLogo from "../../../components/TeamLogo.astro";
 import {
   COMPETITION_NAMES,
   displayName,
+  gameHref,
   getCompetitionSeason,
+  getTeamNameIndex,
   listCompetitionSeasonIds,
+  shortTeamName,
 } from "../../../lib/data";
 
 export function getStaticPaths() {
@@ -25,6 +28,7 @@ const groups = [...new Set(data.standings.map((s) => s.group))];
 const games = data.games ?? [];
 const recent = games.filter((g) => g.played).slice(-10).reverse();
 const upcoming = games.filter((g) => !g.played).slice(0, 10);
+const names = getTeamNameIndex();
 
 const LEADER_LABELS: Record<string, string> = {
   pts: "Points",
@@ -55,9 +59,25 @@ const LEADER_LABELS: Record<string, string> = {
         <div class="stack">
           {recent.map((g) => (
             <div class="card game tabular">
-              <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
-              <span class="line"><span>{g.home}</span><strong>{g.home_score}</strong></span>
-              <span class="line"><span>{g.away}</span><strong>{g.away_score}</strong></span>
+              <a href={gameHref(g)} class="when">
+                {(g.utc_date ?? "").slice(0, 10)} · box score
+              </a>
+              <span class="line">
+                {g.home_team_id ? (
+                  <a href={`/team/${g.home_team_id}/`}>{shortTeamName(g.home_team_id, g.home, names)}</a>
+                ) : (
+                  <span>{shortTeamName(g.home_team_id, g.home, names)}</span>
+                )}
+                <strong>{g.home_score}</strong>
+              </span>
+              <span class="line">
+                {g.away_team_id ? (
+                  <a href={`/team/${g.away_team_id}/`}>{shortTeamName(g.away_team_id, g.away, names)}</a>
+                ) : (
+                  <span>{shortTeamName(g.away_team_id, g.away, names)}</span>
+                )}
+                <strong>{g.away_score}</strong>
+              </span>
             </div>
           ))}
         </div>
@@ -70,9 +90,23 @@ const LEADER_LABELS: Record<string, string> = {
           ) : (
             upcoming.map((g) => (
               <div class="card game tabular">
-                <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
-                <span class="line">{g.home}</span>
-                <span class="line muted">{g.away}</span>
+                <a href={gameHref(g)} class="when">
+                  {(g.utc_date ?? "").slice(0, 10)} · preview
+                </a>
+                <span class="line">
+                  {g.home_team_id ? (
+                    <a href={`/team/${g.home_team_id}/`}>{shortTeamName(g.home_team_id, g.home, names)}</a>
+                  ) : (
+                    <span>{shortTeamName(g.home_team_id, g.home, names)}</span>
+                  )}
+                </span>
+                <span class="line muted">
+                  {g.away_team_id ? (
+                    <a href={`/team/${g.away_team_id}/`}>{shortTeamName(g.away_team_id, g.away, names)}</a>
+                  ) : (
+                    <span>{shortTeamName(g.away_team_id, g.away, names)}</span>
+                  )}
+                </span>
               </div>
             ))
           )}
@@ -106,8 +140,8 @@ const LEADER_LABELS: Record<string, string> = {
                       <td class="pos">{s.position}</td>
                       <td class="left">
                         <a href={`/team/${s.team_id}/`} class="team">
-                          <InitialsTile name={s.team} id={s.team_id} size={22} />
-                          {s.team}
+                          <TeamLogo name={s.team} id={s.team_id} size={22} />
+                          {shortTeamName(s.team_id, s.team, names)}
                         </a>
                       </td>
                       <td>{s.wins}</td>
@@ -194,6 +228,9 @@ const LEADER_LABELS: Record<string, string> = {
     font-size: 11px;
     color: var(--text-muted);
   }
+  a.when:hover {
+    color: var(--accent);
+  }
   .line {
     display: flex;
     justify-content: space-between;
@@ -201,6 +238,9 @@ const LEADER_LABELS: Record<string, string> = {
   }
   .line.muted {
     color: var(--text-secondary);
+  }
+  .line a:hover {
+    color: var(--accent);
   }
   .empty {
     padding: 14px;

@@ -1,4 +1,4 @@
-# EUROSTEP data sources: contracts, fees, budgets, rumours, injuries, fantasy, NBA
+# Basket Index data sources: contracts, fees, budgets, rumours, injuries, fantasy, NBA
 
 Dec 7, 2026 · @Panos
 
@@ -152,7 +152,7 @@ How this most likely fails: tier-1 outlets relay each other within minutes, so n
 ## 6. Open questions to answer before building
 
 1. **EuroLeague relationship.** We already depend on unofficial EuroLeague endpoints. Will EuroLeague license (or at least approve) use of its stats feed, injury report and Fantasy Challenge prices? One conversation could unlock three layers or kill one.
-2. **Is EUROSTEP commercial?** Ads, subscriptions or affiliate links change the answer for Reddit, X, Sports Reference and fantasy data.
+2. **Is Basket Index commercial?** Ads, subscriptions or affiliate links change the answer for Reddit, X, Sports Reference and fantasy data.
 3. **Health data.** Injury information about identifiable people is special-category data under UK/EU GDPR. We need a lawful basis and a retention rule (e.g. delete injury detail at season end, keep only "missed N games") before storing it.
 4. **Press publishers' right.** EU copyright rules give publishers rights over online use of their articles beyond very short extracts. Confirm with counsel that headline + link + our own one-line summary is acceptable in the markets we serve.
 5. **Does EuroCup publish an official injury report?** Not verified.

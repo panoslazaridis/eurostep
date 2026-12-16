@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 203,
  "id": "010588",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "SANTEROS DE AGUADA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROWN III, JOHN",
+   "player_id": "010588",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  }
+ ],
  "name": "BROWN III, JOHN",
  "nba_person_id": null,
  "position": "Center",
@@ -232,30 +251,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 47.9,
+   "fg2_pct": 46.3,
    "ft_pct": 73.7,
-   "games": 9,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 184.9,
+   "minutes": 167.3,
    "per36": {
-    "ast": 2.7,
+    "ast": 2.8,
     "blk": 0.0,
-    "pir": 18.3,
-    "pts": 11.7,
-    "reb": 8.2,
-    "stl": 2.7,
-    "tov": 1.6
+    "pir": 17.6,
+    "pts": 11.2,
+    "reb": 7.5,
+    "stl": 2.8,
+    "tov": 1.7
    },
    "per_game": {
     "ast": 1.6,
     "blk": 0.0,
-    "minutes": 20.5,
-    "pir": 10.4,
-    "pts": 6.7,
-    "reb": 4.7,
+    "minutes": 20.9,
+    "pir": 10.2,
+    "pts": 6.5,
+    "reb": 4.4,
     "stl": 1.6,
-    "tov": 0.9
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -264,12 +283,12 @@
    "team": "Maxima Roma",
    "team_id": "MRO",
    "totals": {
-    "ast": 14.0,
+    "ast": 13.0,
     "blk": 0.0,
-    "pir": 94.0,
-    "pts": 60.0,
-    "reb": 42.0,
-    "stl": 14.0,
+    "pir": 82.0,
+    "pts": 52.0,
+    "reb": 35.0,
+    "stl": 13.0,
     "tov": 8.0
    }
   }
@@ -277,12 +296,45 @@
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 736721,
-  "low": 511958,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 5.946,
+   "blended_production": 5.937,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026",
+    "E2024"
+   ]
+  },
+  "high": 761154,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 167.3,
+     "minutes_share": 0.523,
+     "pir_per36": 17.65,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 252.0,
+     "minutes_share": 0.371,
+     "pir_per36": 14.57,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 528937,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 624340
+  "value_eur": 645046
  },
  "valuation_history": [
   {
@@ -291,13 +343,6 @@
    "low": 528937,
    "model_version": "1.1",
    "value_eur": 645046
-  },
-  {
-   "date": "2026-12-15",
-   "high": 736721,
-   "low": 511958,
-   "model_version": "1.1",
-   "value_eur": 624340
   }
  ]
 }

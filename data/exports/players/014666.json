@@ -6,7 +6,26 @@
  "country": "Latvia",
  "height_cm": 202,
  "id": "014666",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "BK LIEPAJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FEIERBERGS, KRISTIANS",
+   "player_id": "014666",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  }
+ ],
  "name": "FEIERBERGS, KRISTIANS",
  "nba_person_id": null,
  "position": "Forward",

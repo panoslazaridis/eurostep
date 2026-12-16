@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 184,
  "id": "015143",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "LONG ISLAND NETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ETIENNE, TYSON",
+   "player_id": "015143",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Paris Basketball",
+   "to_team_id": "PRS",
+   "type": "arrival"
+  }
+ ],
  "name": "ETIENNE, TYSON",
  "nba_person_id": null,
  "position": "Guard",
@@ -59,12 +78,37 @@
  "team": "Paris Basketball",
  "team_id": "PRS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 940799,
-  "low": 653776,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.345,
+   "blended_production": 6.345,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 952893,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 236.2,
+     "minutes_share": 0.492,
+     "pir_per36": 12.95,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 662180,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 797288
+  "value_eur": 807537
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 662180,
    "model_version": "1.1",
    "value_eur": 807537
-  },
-  {
-   "date": "2026-12-15",
-   "high": 940799,
-   "low": 653776,
-   "model_version": "1.1",
-   "value_eur": 797288
   }
  ]
 }

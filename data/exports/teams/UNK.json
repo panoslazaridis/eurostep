@@ -1,9 +1,141 @@
 {
  "id": "UNK",
+ "logo_url": null,
  "movements": [],
  "name": "UNICS Kazan",
+ "recent_games": [
+  {
+   "away": "UNICS Kazan",
+   "away_score": 76,
+   "away_team_id": "UNK",
+   "game_id": "E2021_175",
+   "gamecode": 175,
+   "home": "AS Monaco",
+   "home_score": 79,
+   "home_team_id": "MCO",
+   "id": "E2021_175",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2021",
+   "utc_date": "2022-02-22T19:00:00Z"
+  },
+  {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": 84,
+   "away_team_id": "RED",
+   "game_id": "E2021_231",
+   "gamecode": 231,
+   "home": "UNICS Kazan",
+   "home_score": 77,
+   "home_team_id": "UNK",
+   "id": "E2021_231",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 26,
+   "season_id": "E2021",
+   "utc_date": "2022-02-11T16:00:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 76,
+   "away_team_id": "UNK",
+   "game_id": "E2021_223",
+   "gamecode": 223,
+   "home": "Zalgiris Kaunas",
+   "home_score": 67,
+   "home_team_id": "ZAL",
+   "id": "E2021_223",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 25,
+   "season_id": "E2021",
+   "utc_date": "2022-02-04T18:00:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 53,
+   "away_team_id": "UNK",
+   "game_id": "E2021_215",
+   "gamecode": 215,
+   "home": "ALBA Berlin",
+   "home_score": 81,
+   "home_team_id": "BER",
+   "id": "E2021_215",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 24,
+   "season_id": "E2021",
+   "utc_date": "2022-02-02T19:00:00Z"
+  },
+  {
+   "away": "CSKA Moscow",
+   "away_score": 86,
+   "away_team_id": "CSK",
+   "game_id": "E2021_203",
+   "gamecode": 203,
+   "home": "UNICS Kazan",
+   "home_score": 75,
+   "home_team_id": "UNK",
+   "id": "E2021_203",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 23,
+   "season_id": "E2021",
+   "utc_date": "2022-01-28T16:00:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 68,
+   "away_team_id": "UNK",
+   "game_id": "E2021_166",
+   "gamecode": 166,
+   "home": "Real Madrid",
+   "home_score": 85,
+   "home_team_id": "MAD",
+   "id": "E2021_166",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2021",
+   "utc_date": "2022-01-25T19:45:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": 64,
+   "away_team_id": "BAR",
+   "game_id": "E2021_190",
+   "gamecode": 190,
+   "home": "UNICS Kazan",
+   "home_score": 70,
+   "home_team_id": "UNK",
+   "id": "E2021_190",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 22,
+   "season_id": "E2021",
+   "utc_date": "2022-01-20T16:00:00Z"
+  },
+  {
+   "away": "Anadolu Efes Istanbul",
+   "away_score": 67,
+   "away_team_id": "IST",
+   "game_id": "E2021_158",
+   "gamecode": 158,
+   "home": "UNICS Kazan",
+   "home_score": 75,
+   "home_team_id": "UNK",
+   "id": "E2021_158",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2021",
+   "utc_date": "2021-12-30T16:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1987-07-28",
    "country": "Russian Federation",
    "id": "000175",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-08-28",
    "country": "Russian Federation",
    "id": "001792",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-19",
    "country": "Russian Federation",
    "id": "002026",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-12-26",
    "country": "Russian Federation",
    "id": "002028",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-06-01",
    "country": "Russian Federation",
    "id": "002279",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-02-25",
    "country": "Russian Federation",
    "id": "004685",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-04-07",
    "country": "United States of America",
    "id": "005002",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-07-02",
    "country": "Latvia",
    "id": "005718",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-03-11",
    "country": "United States of America",
    "id": "005815",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-01-10",
    "country": "Russian Federation",
    "id": "006360",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-05-06",
    "country": "Russian Federation",
    "id": "006594",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-07-13",
    "country": "Russian Federation",
    "id": "007338",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-10-10",
    "country": "Russian Federation",
    "id": "007339",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-01-15",
    "country": "United States of America",
    "id": "008797",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-11-21",
    "country": "United States of America",
    "id": "008975",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-06-07",
    "country": "United States of America",
    "id": "011243",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-11-05",
    "country": "United States of America",
    "id": "011264",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-10-23",
    "country": "Russian Federation",
    "id": "JAV",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-03-15",
    "country": "Greece",
    "id": "JUP",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-01-04",
    "country": "Russian Federation",
    "id": "KLN",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-07-17",
    "country": "Russian Federation",
    "id": "LHI",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-06-10",
    "country": "Russian Federation",
    "id": "LKZ",
@@ -189,5 +342,6 @@
   "U2019",
   "U2020"
  ],
- "short_code": "UNICS Kazan"
+ "short_code": "UNICS Kazan",
+ "upcoming_games": []
 }

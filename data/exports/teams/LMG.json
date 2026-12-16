@@ -1,9 +1,141 @@
 {
  "id": "LMG",
+ "logo_url": null,
  "movements": [],
  "name": "Limoges CSP",
+ "recent_games": [
+  {
+   "away": "Limoges CSP",
+   "away_score": 58,
+   "away_team_id": "LMG",
+   "game_id": "U2019_112",
+   "gamecode": 112,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 77,
+   "home_team_id": "PAR",
+   "id": "U2019_112",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2019",
+   "utc_date": "2019-12-18T19:30:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 78,
+   "away_team_id": "VNC",
+   "game_id": "U2019_102",
+   "gamecode": 102,
+   "home": "Limoges CSP",
+   "home_score": 71,
+   "home_team_id": "LMG",
+   "id": "U2019_102",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2019",
+   "utc_date": "2019-12-10T19:00:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 92,
+   "away_team_id": "TIV",
+   "game_id": "U2019_88",
+   "gamecode": 88,
+   "home": "Limoges CSP",
+   "home_score": 77,
+   "home_team_id": "LMG",
+   "id": "U2019_88",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2019",
+   "utc_date": "2019-11-20T19:45:00Z"
+  },
+  {
+   "away": "Limoges CSP",
+   "away_score": 78,
+   "away_team_id": "LMG",
+   "game_id": "U2019_77",
+   "gamecode": 77,
+   "home": "Rytas Vilnius",
+   "home_score": 92,
+   "home_team_id": "LIE",
+   "id": "U2019_77",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2019",
+   "utc_date": "2019-11-13T17:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 82,
+   "away_team_id": "BUR",
+   "game_id": "U2019_65",
+   "gamecode": 65,
+   "home": "Limoges CSP",
+   "home_score": 91,
+   "home_team_id": "LMG",
+   "id": "U2019_65",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2019",
+   "utc_date": "2019-11-06T19:00:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": 82,
+   "away_team_id": "PAR",
+   "game_id": "U2019_54",
+   "gamecode": 54,
+   "home": "Limoges CSP",
+   "home_score": 60,
+   "home_team_id": "LMG",
+   "id": "U2019_54",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2019",
+   "utc_date": "2019-10-30T18:15:00Z"
+  },
+  {
+   "away": "Limoges CSP",
+   "away_score": 85,
+   "away_team_id": "LMG",
+   "game_id": "U2019_40",
+   "gamecode": 40,
+   "home": "Umana Reyer Venice",
+   "home_score": 93,
+   "home_team_id": "VNC",
+   "id": "U2019_40",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2019",
+   "utc_date": "2019-10-22T18:30:00Z"
+  },
+  {
+   "away": "Limoges CSP",
+   "away_score": 75,
+   "away_team_id": "LMG",
+   "game_id": "U2019_30",
+   "gamecode": 30,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 86,
+   "home_team_id": "TIV",
+   "id": "U2019_30",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2019",
+   "utc_date": "2019-10-16T16:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-02-23",
    "country": "Lithuania",
    "id": "000889",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-04-02",
    "country": "Ivory Coast",
    "id": "001401",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-11-20",
    "country": "United States of America",
    "id": "001910",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-01-07",
    "country": "France",
    "id": "002535",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-05-01",
    "country": "France",
    "id": "004192",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-10-13",
    "country": "Lithuania",
    "id": "004797",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-01-29",
    "country": "United States of America",
    "id": "004809",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-02-07",
    "country": "France",
    "id": "004981",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-01-09",
    "country": "Jamaica",
    "id": "005269",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-12-31",
    "country": "Senegal",
    "id": "005327",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-12-02",
    "country": "United States of America",
    "id": "006575",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-05-15",
    "country": "France",
    "id": "006828",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-01-05",
    "country": "France",
    "id": "006829",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-04-05",
    "country": "France",
    "id": "007787",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-07-10",
    "country": "United States of America",
    "id": "007822",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-01-28",
    "country": "Cameroon",
    "id": "007823",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-04-16",
    "country": "United States of America",
    "id": "007824",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-05-30",
    "country": "France",
    "id": "007825",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-11-12",
    "country": "France",
    "id": "007903",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-10-20",
    "country": "France",
    "id": "008924",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-10-03",
    "country": "United States of America",
    "id": "008965",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-07-13",
    "country": "Cameroon",
    "id": "009886",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-05-08",
    "country": "United States of America",
    "id": "009887",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-09-05",
    "country": "France",
    "id": "009889",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-12-05",
    "country": "United States of America",
    "id": "009891",
@@ -204,6 +360,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-03-27",
    "country": "France",
    "id": "010011",
@@ -218,5 +375,6 @@
   "U2018",
   "U2019"
  ],
- "short_code": "Limoges CSP"
+ "short_code": "Limoges CSP",
+ "upcoming_games": []
 }

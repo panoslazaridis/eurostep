@@ -1,9 +1,141 @@
 {
  "id": "PMT",
+ "logo_url": null,
  "movements": [],
  "name": "Prometey Slobozhanske",
+ "recent_games": [
+  {
+   "away": "Prometey Slobozhanske",
+   "away_score": 82,
+   "away_team_id": "PMT",
+   "game_id": "U2023_187",
+   "gamecode": 187,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 95,
+   "home_team_id": "BOU",
+   "id": "U2023_187",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 20,
+   "season_id": "U2023",
+   "utc_date": "2024-03-12T18:30:00Z"
+  },
+  {
+   "away": "Aris Thessaloniki",
+   "away_score": 67,
+   "away_team_id": "ARI",
+   "game_id": "U2023_184",
+   "gamecode": 184,
+   "home": "Prometey Slobozhanske",
+   "home_score": 95,
+   "home_team_id": "PMT",
+   "id": "U2023_184",
+   "phase": "Eighthfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2023",
+   "utc_date": "2024-03-06T17:00:00Z"
+  },
+  {
+   "away": "Joventut Badalona",
+   "away_score": 80,
+   "away_team_id": "JOV",
+   "game_id": "U2023_171",
+   "gamecode": 171,
+   "home": "Prometey Slobozhanske",
+   "home_score": 94,
+   "home_team_id": "PMT",
+   "id": "U2023_171",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2023",
+   "utc_date": "2024-02-07T17:00:00Z"
+  },
+  {
+   "away": "Prometey Slobozhanske",
+   "away_score": 92,
+   "away_team_id": "PMT",
+   "game_id": "U2023_161",
+   "gamecode": 161,
+   "home": "Umana Reyer Venice",
+   "home_score": 108,
+   "home_team_id": "VNC",
+   "id": "U2023_161",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2023",
+   "utc_date": "2024-01-30T19:00:00Z"
+  },
+  {
+   "away": "Prometey Slobozhanske",
+   "away_score": 113,
+   "away_team_id": "PMT",
+   "game_id": "U2023_151",
+   "gamecode": 151,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 105,
+   "home_team_id": "HTA",
+   "id": "U2023_151",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2023",
+   "utc_date": "2024-01-24T17:30:00Z"
+  },
+  {
+   "away": "Wolves Twinsbet Vilnius",
+   "away_score": 64,
+   "away_team_id": "WOL",
+   "game_id": "U2023_141",
+   "gamecode": 141,
+   "home": "Prometey Slobozhanske",
+   "home_score": 91,
+   "home_team_id": "PMT",
+   "id": "U2023_141",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2023",
+   "utc_date": "2024-01-17T17:00:00Z"
+  },
+  {
+   "away": "Prometey Slobozhanske",
+   "away_score": 72,
+   "away_team_id": "PMT",
+   "game_id": "U2023_131",
+   "gamecode": 131,
+   "home": "Paris Basketball",
+   "home_score": 93,
+   "home_team_id": "PRS",
+   "id": "U2023_131",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2023",
+   "utc_date": "2024-01-10T19:30:00Z"
+  },
+  {
+   "away": "Cedevita Olimpija Ljubljana",
+   "away_score": 100,
+   "away_team_id": "LJU",
+   "game_id": "U2023_121",
+   "gamecode": 121,
+   "home": "Prometey Slobozhanske",
+   "home_score": 105,
+   "home_team_id": "PMT",
+   "id": "U2023_121",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2023",
+   "utc_date": "2023-12-27T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-10-09",
    "country": "Ukraine",
    "id": "001686",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-09-19",
    "country": "Ukraine",
    "id": "002020",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-09-20",
    "country": "Czech Republic",
    "id": "002644",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-04-30",
    "country": "Ukraine",
    "id": "002691",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-11-05",
    "country": "United States of America",
    "id": "005301",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-12-19",
    "country": "United States of America",
    "id": "005982",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-08-22",
    "country": "United States of America",
    "id": "009559",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-04-03",
    "country": "United States of America",
    "id": "010549",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-05-06",
    "country": "United States of America",
    "id": "011066",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-11-26",
    "country": "United States of America",
    "id": "011942",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-08-31",
    "country": "Canada",
    "id": "011944",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-05-19",
    "country": "Ukraine",
    "id": "011945",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-08-13",
    "country": "Ukraine",
    "id": "011946",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-12-04",
    "country": "Ukraine",
    "id": "011966",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-06-11",
    "country": "United States of America",
    "id": "012599",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-07-24",
    "country": "United States of America",
    "id": "012600",
@@ -137,5 +284,6 @@
   "U2022",
   "U2023"
  ],
- "short_code": "Prometey"
+ "short_code": "Prometey",
+ "upcoming_games": []
 }

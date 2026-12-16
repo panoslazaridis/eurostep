@@ -6,7 +6,26 @@
  "country": "Nigeria",
  "height_cm": 211,
  "id": "014121",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-17",
+   "fee_eur": null,
+   "from": "PAOK Thessaloniki",
+   "from_team_id": "PAO",
+   "low_confidence": false,
+   "player": "OMORUYI, CLIFFORD",
+   "player_id": "014121",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  }
+ ],
  "name": "OMORUYI, CLIFFORD",
  "nba_person_id": null,
  "position": "Center",
@@ -58,12 +77,37 @@
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1211222,
-  "low": 841697,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 7.405,
+   "blended_production": 7.405,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2025"
+   ]
+  },
+  "high": 1357984,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 16.1,
+     "minutes_share": 0.134,
+     "pir_per36": 6.71,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 943683,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1026460
+  "value_eur": 1150834
  },
  "valuation_history": [
   {
@@ -79,13 +123,6 @@
    "low": 943683,
    "model_version": "1.1",
    "value_eur": 1150834
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1211222,
-   "low": 841697,
-   "model_version": "1.1",
-   "value_eur": 1026460
   }
  ]
 }

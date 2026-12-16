@@ -57,31 +57,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 42.9,
-   "fg3_pct": 37.7,
-   "ft_pct": 85.7,
-   "games": 14,
+   "fg2_pct": 41.3,
+   "fg3_pct": 35.7,
+   "ft_pct": 90.9,
+   "games": 13,
    "games_started": 3,
    "label": "2026-27",
-   "minutes": 234.1,
+   "minutes": 213.2,
    "per36": {
-    "ast": 5.8,
+    "ast": 6.1,
     "blk": 0.5,
-    "pir": 16.3,
-    "pts": 23.5,
-    "reb": 3.1,
-    "stl": 0.8,
-    "tov": 3.1
+    "pir": 15.2,
+    "pts": 22.3,
+    "reb": 3.2,
+    "stl": 0.5,
+    "tov": 2.7
    },
    "per_game": {
-    "ast": 2.7,
+    "ast": 2.8,
     "blk": 0.2,
-    "minutes": 16.7,
-    "pir": 7.6,
-    "pts": 10.9,
-    "reb": 1.4,
-    "stl": 0.4,
-    "tov": 1.4
+    "minutes": 16.4,
+    "pir": 6.9,
+    "pts": 10.2,
+    "reb": 1.5,
+    "stl": 0.2,
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -90,25 +90,58 @@
    "team": "Crvena Zvezda Meridianbet Belgrade",
    "team_id": "RED",
    "totals": {
-    "ast": 38.0,
+    "ast": 36.0,
     "blk": 3.0,
-    "pir": 106.0,
-    "pts": 153.0,
-    "reb": 20.0,
-    "stl": 5.0,
-    "tov": 20.0
+    "pir": 90.0,
+    "pts": 132.0,
+    "reb": 19.0,
+    "stl": 3.0,
+    "tov": 16.0
    }
   }
  ],
  "team": "Crvena Zvezda Meridianbet Belgrade",
  "team_id": "RED",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1302892,
-  "low": 905399,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 9.731,
+   "blended_production": 7.444,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025"
+   ]
+  },
+  "high": 1230219,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 213.2,
+     "minutes_share": 0.41,
+     "pir_per36": 15.2,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 640.1,
+     "minutes_share": 0.5,
+     "pir_per36": 19.46,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 854898,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1104146
+  "value_eur": 1042559
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 854898,
    "model_version": "1.1",
    "value_eur": 1042559
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1302892,
-   "low": 905399,
-   "model_version": "1.1",
-   "value_eur": 1104146
   }
  ]
 }

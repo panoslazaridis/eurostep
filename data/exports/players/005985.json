@@ -1,11 +1,11 @@
 {
  "availability": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-07",
   "provenance": "reported",
-  "round": 16,
+  "round": 15,
   "season_id": "E2026",
   "source_outlet": "Eurohoops",
-  "source_url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
   "status": "out"
  },
  "birth_date": "1990-08-18",
@@ -14,7 +14,26 @@
  "country": "United States of America",
  "height_cm": 185,
  "id": "005985",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "AS MONACO BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JAMES, MIKE",
+   "player_id": "005985",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  }
+ ],
  "name": "JAMES, MIKE",
  "nba_person_id": null,
  "position": "Guard",
@@ -507,12 +526,53 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 813029,
-  "low": 564986,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.48,
+   "best_euro_signal": 17.146,
+   "blended_production": 12.049,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 821584,
+  "inputs": {
+   "age": 36,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 85.7,
+     "minutes_share": 0.714,
+     "pir_per36": 17.65,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 1167.5,
+     "minutes_share": 0.748,
+     "pir_per36": 22.91,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 1203.0,
+     "minutes_share": 0.734,
+     "pir_per36": 21.4,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 570931,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 689008
+  "value_eur": 696258
  },
  "valuation_history": [
   {
@@ -528,13 +588,6 @@
    "low": 570931,
    "model_version": "1.1",
    "value_eur": 696258
-  },
-  {
-   "date": "2026-12-15",
-   "high": 813029,
-   "low": 564986,
-   "model_version": "1.1",
-   "value_eur": 689008
   }
  ]
 }

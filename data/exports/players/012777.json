@@ -9,7 +9,25 @@
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-09",
+   "date": "2026-12-08",
+   "fee_eur": null,
+   "from": "GRAN CANARIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "URBANIAK, JAKUB",
+   "player_id": "012777",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
    "fee_eur": null,
    "from": "GRAN CANARIA",
    "from_team_id": null,
@@ -117,61 +135,50 @@
     "stl": 16.0,
     "tov": 21.0
    }
-  },
-  {
-   "competition": "U",
-   "fg2_pct": 62.5,
-   "fg3_pct": 0.0,
-   "ft_pct": 100.0,
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 23.7,
-   "per36": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": 13.7,
-    "pts": 16.7,
-    "reb": 7.6,
-    "stl": 0.0,
-    "tov": 1.5
-   },
-   "per_game": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "minutes": 23.7,
-    "pir": 9.0,
-    "pts": 11.0,
-    "reb": 5.0,
-    "stl": 0.0,
-    "tov": 1.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Slask Wroclaw",
-   "team_id": "WRO",
-   "totals": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": 9.0,
-    "pts": 11.0,
-    "reb": 5.0,
-    "stl": 0.0,
-    "tov": 1.0
-   }
   }
  ],
  "team": "Slask Wroclaw",
  "team_id": "WRO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 386903,
-  "low": 268864,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.965,
+   "best_euro_signal": 4.745,
+   "blended_production": 4.196,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2025",
+    "U2024"
+   ]
+  },
+  "high": 449598,
+  "inputs": {
+   "age": 23,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 403.6,
+     "minutes_share": 0.56,
+     "pir_per36": 13.02,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 33.4,
+     "minutes_share": 0.278,
+     "pir_per36": 11.86,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 312433,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 327884
+  "value_eur": 381016
  },
  "valuation_history": [
   {
@@ -187,13 +194,6 @@
    "low": 312433,
    "model_version": "1.1",
    "value_eur": 381016
-  },
-  {
-   "date": "2026-12-15",
-   "high": 386903,
-   "low": 268864,
-   "model_version": "1.1",
-   "value_eur": 327884
   }
  ]
 }

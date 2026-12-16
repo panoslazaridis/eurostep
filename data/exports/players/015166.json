@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 195,
  "id": "015166",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "VAQUEROS DE BAYAMON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CROWDER, JAE",
+   "player_id": "015166",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
+   "type": "arrival"
+  }
+ ],
  "name": "CROWDER, JAE",
  "nba_person_id": null,
  "position": "Forward",
@@ -59,12 +78,37 @@
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 449119,
-  "low": 312100,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.48,
+   "best_euro_signal": 8.456,
+   "blended_production": 8.456,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 451420,
+  "inputs": {
+   "age": 36,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 274.2,
+     "minutes_share": 0.571,
+     "pir_per36": 15.23,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 313699,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 380610
+  "value_eur": 382560
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 313699,
    "model_version": "1.1",
    "value_eur": 382560
-  },
-  {
-   "date": "2026-12-15",
-   "high": 449119,
-   "low": 312100,
-   "model_version": "1.1",
-   "value_eur": 380610
   }
  ]
 }

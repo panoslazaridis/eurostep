@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 193,
  "id": "013503",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "WUERZBURG BASKETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "STOVE, JOHNATHAN",
+   "player_id": "013503",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Rostock Seawolves",
+   "to_team_id": "RTK",
+   "type": "arrival"
+  }
+ ],
  "name": "STOVE, JOHNATHAN",
  "nba_person_id": null,
  "position": "Guard",
@@ -57,30 +76,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 34.2,
-   "fg3_pct": 26.1,
-   "ft_pct": 78.9,
-   "games": 9,
-   "games_started": 5,
+   "fg2_pct": 30.0,
+   "fg3_pct": 25.0,
+   "ft_pct": 75.0,
+   "games": 8,
+   "games_started": 4,
    "label": "2026-27",
-   "minutes": 195.3,
+   "minutes": 166.9,
    "per36": {
-    "ast": 4.6,
-    "blk": 0.2,
-    "pir": 6.8,
-    "pts": 10.9,
+    "ast": 4.5,
+    "blk": 0.0,
+    "pir": 5.2,
+    "pts": 9.7,
     "reb": 5.0,
-    "stl": 0.7,
-    "tov": 3.7
+    "stl": 0.9,
+    "tov": 3.9
    },
    "per_game": {
-    "ast": 2.8,
-    "blk": 0.1,
-    "minutes": 21.7,
-    "pir": 4.1,
-    "pts": 6.6,
-    "reb": 3.0,
-    "stl": 0.4,
+    "ast": 2.6,
+    "blk": 0.0,
+    "minutes": 20.9,
+    "pir": 3.0,
+    "pts": 5.6,
+    "reb": 2.9,
+    "stl": 0.5,
     "tov": 2.2
    },
    "provenance": "official",
@@ -90,25 +109,58 @@
    "team": "Rostock Seawolves",
    "team_id": "RTK",
    "totals": {
-    "ast": 25.0,
-    "blk": 1.0,
-    "pir": 37.0,
-    "pts": 59.0,
-    "reb": 27.0,
+    "ast": 21.0,
+    "blk": 0.0,
+    "pir": 24.0,
+    "pts": 45.0,
+    "reb": 23.0,
     "stl": 4.0,
-    "tov": 20.0
+    "tov": 18.0
    }
   }
  ],
  "team": "Rostock Seawolves",
  "team_id": "RTK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 500581,
-  "low": 347862,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 6.332,
+   "blended_production": 4.255,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2024"
+   ]
+  },
+  "high": 486755,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 166.9,
+     "minutes_share": 0.522,
+     "pir_per36": 5.18,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 241.9,
+     "minutes_share": 0.672,
+     "pir_per36": 15.77,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 338254,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 424222
+  "value_eur": 412505
  },
  "valuation_history": [
   {
@@ -117,13 +169,6 @@
    "low": 338254,
    "model_version": "1.1",
    "value_eur": 412505
-  },
-  {
-   "date": "2026-12-15",
-   "high": 500581,
-   "low": 347862,
-   "model_version": "1.1",
-   "value_eur": 424222
   }
  ]
 }

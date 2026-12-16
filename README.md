@@ -1,10 +1,12 @@
-# EUROSTEP
+# Basket Index
 
 A Transfermarkt-style reference site for European basketball (EuroLeague +
 EuroCup): player profiles, career stats including NBA history, an automated
 movement tracker, and algorithmic market values. Built for near-zero
 maintenance — GitHub Actions pulls data on a schedule, commits it to this
 repo, and the static site rebuilds automatically.
+
+Product name: **Basket Index** (repo folder may still say eurostep).
 
 Not affiliated with Euroleague Basketball or the NBA.
 

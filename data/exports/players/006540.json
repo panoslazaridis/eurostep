@@ -319,29 +319,29 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 33.3,
-   "ft_pct": 80.0,
-   "games": 9,
+   "fg2_pct": 44.4,
+   "fg3_pct": 25.0,
+   "ft_pct": 80.8,
+   "games": 7,
    "games_started": 6,
    "label": "2026-27",
-   "minutes": 169.9,
+   "minutes": 132.2,
    "per36": {
-    "ast": 5.7,
-    "blk": 0.6,
-    "pir": 20.3,
-    "pts": 17.2,
-    "reb": 5.1,
+    "ast": 5.4,
+    "blk": 0.5,
+    "pir": 19.3,
+    "pts": 15.0,
+    "reb": 6.0,
     "stl": 1.1,
-    "tov": 2.1
+    "tov": 2.2
    },
    "per_game": {
-    "ast": 3.0,
+    "ast": 2.9,
     "blk": 0.3,
     "minutes": 18.9,
-    "pir": 10.7,
-    "pts": 9.0,
-    "reb": 2.7,
+    "pir": 10.1,
+    "pts": 7.9,
+    "reb": 3.1,
     "stl": 0.6,
     "tov": 1.1
    },
@@ -352,25 +352,66 @@
    "team": "Dubai Basketball",
    "team_id": "DUB",
    "totals": {
-    "ast": 27.0,
-    "blk": 3.0,
-    "pir": 96.0,
-    "pts": 81.0,
-    "reb": 24.0,
-    "stl": 5.0,
-    "tov": 10.0
+    "ast": 20.0,
+    "blk": 2.0,
+    "pir": 71.0,
+    "pts": 55.0,
+    "reb": 22.0,
+    "stl": 4.0,
+    "tov": 8.0
    }
   }
  ],
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2059267,
-  "low": 1431016,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 14.05,
+   "blended_production": 9.972,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1964216,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 132.2,
+     "minutes_share": 0.472,
+     "pir_per36": 19.34,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 480.4,
+     "minutes_share": 0.667,
+     "pir_per36": 21.06,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 762.5,
+     "minutes_share": 0.545,
+     "pir_per36": 20.63,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1364963,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1745142
+  "value_eur": 1664590
  },
  "valuation_history": [
   {
@@ -386,13 +427,6 @@
    "low": 1364963,
    "model_version": "1.1",
    "value_eur": 1664590
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2059267,
-   "low": 1431016,
-   "model_version": "1.1",
-   "value_eur": 1745142
   }
  ]
 }

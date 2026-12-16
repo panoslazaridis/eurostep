@@ -6,7 +6,26 @@
  "country": "Germany",
  "height_cm": 208,
  "id": "006251",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "IBARAKI ROBOTS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SCHNEIDER, TIM",
+   "player_id": "006251",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Turk Telekom Ankara",
+   "to_team_id": "TTK",
+   "type": "arrival"
+  }
+ ],
  "name": "SCHNEIDER, TIM",
  "nba_person_id": null,
  "position": "Forward",
@@ -407,29 +426,29 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 50.0,
-   "fg3_pct": 38.1,
+   "fg2_pct": 45.5,
+   "fg3_pct": 33.3,
    "ft_pct": 56.2,
-   "games": 6,
+   "games": 5,
    "games_started": 4,
    "label": "2026-27",
-   "minutes": 95.5,
+   "minutes": 88.2,
    "per36": {
-    "ast": 1.1,
+    "ast": 0.8,
     "blk": 0.4,
-    "pir": 12.8,
-    "pts": 17.0,
-    "reb": 5.3,
+    "pir": 10.6,
+    "pts": 15.1,
+    "reb": 5.7,
     "stl": 0.0,
     "tov": 0.4
    },
    "per_game": {
-    "ast": 0.5,
+    "ast": 0.4,
     "blk": 0.2,
-    "minutes": 15.9,
-    "pir": 5.7,
-    "pts": 7.5,
-    "reb": 2.3,
+    "minutes": 17.6,
+    "pir": 5.2,
+    "pts": 7.4,
+    "reb": 2.8,
     "stl": 0.0,
     "tov": 0.2
    },
@@ -440,10 +459,10 @@
    "team": "Turk Telekom Ankara",
    "team_id": "TTK",
    "totals": {
-    "ast": 3.0,
+    "ast": 2.0,
     "blk": 1.0,
-    "pir": 34.0,
-    "pts": 45.0,
+    "pir": 26.0,
+    "pts": 37.0,
     "reb": 14.0,
     "stl": 0.0,
     "tov": 1.0
@@ -453,12 +472,45 @@
  "team": "Turk Telekom Ankara",
  "team_id": "TTK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 375586,
-  "low": 261001,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.022,
+   "blended_production": 3.664,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "E2024"
+   ]
+  },
+  "high": 383220,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 88.2,
+     "minutes_share": 0.441,
+     "pir_per36": 10.62,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 627.7,
+     "minutes_share": 0.49,
+     "pir_per36": 8.2,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 266305,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 318294
+  "value_eur": 324763
  },
  "valuation_history": [
   {
@@ -467,13 +519,6 @@
    "low": 266305,
    "model_version": "1.1",
    "value_eur": 324763
-  },
-  {
-   "date": "2026-12-15",
-   "high": 375586,
-   "low": 261001,
-   "model_version": "1.1",
-   "value_eur": 318294
   }
  ]
 }

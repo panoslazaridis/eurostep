@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 210,
  "id": "015103",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-12",
+   "fee_eur": null,
+   "from": "VAQUEROS DE BAYAMON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JONES, DAMIAN",
+   "player_id": "015103",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Real Madrid",
+   "to_team_id": "MAD",
+   "type": "arrival"
+  }
+ ],
  "name": "JONES, DAMIAN",
  "nba_person_id": null,
  "position": "Center",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 77.8,
-   "fg3_pct": 39.1,
+   "fg2_pct": 79.1,
+   "fg3_pct": 42.9,
    "ft_pct": 66.7,
-   "games": 16,
+   "games": 14,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 214.4,
+   "minutes": 190.8,
    "per36": {
-    "ast": 0.5,
-    "blk": 0.7,
-    "pir": 17.0,
-    "pts": 17.3,
-    "reb": 7.9,
-    "stl": 1.0,
-    "tov": 2.2
+    "ast": 0.6,
+    "blk": 0.8,
+    "pir": 18.7,
+    "pts": 19.1,
+    "reb": 7.7,
+    "stl": 0.9,
+    "tov": 2.5
    },
    "per_game": {
     "ast": 0.2,
-    "blk": 0.2,
-    "minutes": 13.4,
-    "pir": 6.3,
-    "pts": 6.4,
+    "blk": 0.3,
+    "minutes": 13.6,
+    "pir": 7.1,
+    "pts": 7.2,
     "reb": 2.9,
     "stl": 0.4,
-    "tov": 0.8
+    "tov": 0.9
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -48,10 +67,10 @@
    "totals": {
     "ast": 3.0,
     "blk": 4.0,
-    "pir": 101.0,
-    "pts": 103.0,
-    "reb": 47.0,
-    "stl": 6.0,
+    "pir": 99.0,
+    "pts": 101.0,
+    "reb": 41.0,
+    "stl": 5.0,
     "tov": 13.0
    }
   }
@@ -59,12 +78,37 @@
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 979120,
-  "low": 680405,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 7.015,
+   "blended_production": 7.015,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 1185543,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 190.8,
+     "minutes_share": 0.341,
+     "pir_per36": 18.68,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 823852,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 829763
+  "value_eur": 1004698
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 823852,
    "model_version": "1.1",
    "value_eur": 1004698
-  },
-  {
-   "date": "2026-12-15",
-   "high": 979120,
-   "low": 680405,
-   "model_version": "1.1",
-   "value_eur": 829763
   }
  ]
 }

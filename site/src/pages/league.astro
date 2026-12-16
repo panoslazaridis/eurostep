@@ -1,16 +1,20 @@
 ---
 import Base from "../layouts/Base.astro";
-import InitialsTile from "../components/InitialsTile.astro";
+import TeamLogo from "../components/TeamLogo.astro";
 import {
   COMPETITION_NAMES,
   displayName,
+  gameHref,
   getAvailability,
   getCompetitionSeason,
+  getTeamNameIndex,
   listCompetitionSeasonIds,
+  shortTeamName,
   type Game,
 } from "../lib/data";
 
 const availability = getAvailability().slice(0, 24);
+const names = getTeamNameIndex();
 
 const boards = (["E", "U"] as const).map((comp) => {
   const seasonId = listCompetitionSeasonIds(comp)[0];
@@ -27,11 +31,15 @@ function splitGames(games: Game[] = []) {
 
 <Base title="League" description="Current EuroLeague and EuroCup standings and fixtures.">
   <p class="eyebrow">This season</p>
-  <h1>League</h1>
+  <div class="title-row head">
+    <h1>League</h1>
+    <a class="chip chip-gold" href="/ffp/">FFP ›</a>
+  </div>
   <p class="lede">
     Live standings and fixtures. Past seasons live under
-    <a href="/historical/">Historical</a>. League FFP context:
-    <a href="/ffp/">Financial Fair Play</a>.
+    <a href="/historical/">Historical</a>. For league-wide Financial Fair Play
+    thresholds (not per-club budgets), see
+    <a href="/ffp/">FFP</a>.
   </p>
 
   {availability.length > 0 && (
@@ -42,7 +50,7 @@ function splitGames(games: Game[] = []) {
           <a href={`/player/${a.player_id}/`} class="avail-row">
             <span class:list={["chip", a.status]}>{a.status}</span>
             <span>{displayName(a.player ?? a.player_id)}</span>
-            <span class="muted">{a.team ?? ""}</span>
+            <span class="muted">{a.team ? shortTeamName(a.team_id, a.team, names) : ""}</span>
           </a>
         ))}
       </div>
@@ -89,8 +97,8 @@ function splitGames(games: Game[] = []) {
                             <td class="pos">{s.position}</td>
                             <td class="left">
                               <a href={`/team/${s.team_id}/`} class="team">
-                                <InitialsTile name={s.team} id={s.team_id} size={22} />
-                                {s.team}
+                                <TeamLogo name={s.team} id={s.team_id} size={22} />
+                                {shortTeamName(s.team_id, s.team, names)}
                               </a>
                             </td>
                             <td>{s.wins}</td>
@@ -115,13 +123,27 @@ function splitGames(games: Game[] = []) {
               <div class="stack">
                 {played.map((g) => (
                   <div class="card game tabular">
-                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                    <a href={gameHref(g)} class="when">
+                      {(g.utc_date ?? "").slice(0, 10)} · box score
+                    </a>
                     <span class="line">
-                      <a href={g.home_team_id ? `/team/${g.home_team_id}/` : "#"}>{g.home}</a>
+                      {g.home_team_id ? (
+                        <a href={`/team/${g.home_team_id}/`}>
+                          {shortTeamName(g.home_team_id, g.home, names)}
+                        </a>
+                      ) : (
+                        <span>{shortTeamName(g.home_team_id, g.home, names)}</span>
+                      )}
                       <strong>{g.home_score}</strong>
                     </span>
                     <span class="line">
-                      <a href={g.away_team_id ? `/team/${g.away_team_id}/` : "#"}>{g.away}</a>
+                      {g.away_team_id ? (
+                        <a href={`/team/${g.away_team_id}/`}>
+                          {shortTeamName(g.away_team_id, g.away, names)}
+                        </a>
+                      ) : (
+                        <span>{shortTeamName(g.away_team_id, g.away, names)}</span>
+                      )}
                       <strong>{g.away_score}</strong>
                     </span>
                   </div>
@@ -137,12 +159,26 @@ function splitGames(games: Game[] = []) {
               <div class="stack">
                 {upcoming.map((g) => (
                   <div class="card game tabular">
-                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                    <a href={gameHref(g)} class="when">
+                      {(g.utc_date ?? "").slice(0, 10)} · preview
+                    </a>
                     <span class="line">
-                      <a href={g.home_team_id ? `/team/${g.home_team_id}/` : "#"}>{g.home}</a>
+                      {g.home_team_id ? (
+                        <a href={`/team/${g.home_team_id}/`}>
+                          {shortTeamName(g.home_team_id, g.home, names)}
+                        </a>
+                      ) : (
+                        <span>{shortTeamName(g.home_team_id, g.home, names)}</span>
+                      )}
                     </span>
                     <span class="line muted">
-                      <a href={g.away_team_id ? `/team/${g.away_team_id}/` : "#"}>{g.away}</a>
+                      {g.away_team_id ? (
+                        <a href={`/team/${g.away_team_id}/`}>
+                          {shortTeamName(g.away_team_id, g.away, names)}
+                        </a>
+                      ) : (
+                        <span>{shortTeamName(g.away_team_id, g.away, names)}</span>
+                      )}
                     </span>
                   </div>
                 ))}
@@ -158,7 +194,11 @@ function splitGames(games: Game[] = []) {
 <style>
   h1 {
     font-size: 40px;
+    margin: 0;
+  }
+  .title-row.head {
     margin: 4px 0 8px;
+    align-items: center;
   }
   .lede {
     color: var(--text-secondary);
@@ -266,6 +306,9 @@ function splitGames(games: Game[] = []) {
     font-size: 11px;
     color: var(--text-muted);
   }
+  a.when:hover {
+    color: var(--accent);
+  }
   .line {
     display: flex;
     justify-content: space-between;
@@ -273,6 +316,9 @@ function splitGames(games: Game[] = []) {
   }
   .line.muted {
     color: var(--text-secondary);
+  }
+  .line a:hover {
+    color: var(--accent);
   }
   .empty {
     padding: 16px;

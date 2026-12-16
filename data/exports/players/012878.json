@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 207,
  "id": "012878",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-02",
+   "fee_eur": null,
+   "from": "ZALGIRIS KAUNAS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WRIGHT, MOSES",
+   "player_id": "012878",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Armani Olimpia Milan",
+   "to_team_id": "MIL",
+   "type": "arrival"
+  }
+ ],
  "name": "WRIGHT, MOSES",
  "nba_person_id": null,
  "position": "Center",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 69.3,
-   "fg3_pct": 6.7,
-   "ft_pct": 73.4,
-   "games": 16,
-   "games_started": 16,
+   "fg2_pct": 67.0,
+   "fg3_pct": 7.1,
+   "ft_pct": 76.4,
+   "games": 14,
+   "games_started": 14,
    "label": "2026-27",
-   "minutes": 381.1,
+   "minutes": 328.8,
    "per36": {
-    "ast": 1.5,
-    "blk": 1.3,
-    "pir": 27.6,
-    "pts": 21.3,
+    "ast": 1.6,
+    "blk": 0.9,
+    "pir": 25.4,
+    "pts": 20.5,
     "reb": 9.0,
     "stl": 1.4,
-    "tov": 3.2
+    "tov": 3.7
    },
    "per_game": {
-    "ast": 1.0,
-    "blk": 0.9,
-    "minutes": 23.8,
-    "pir": 18.2,
-    "pts": 14.1,
+    "ast": 1.1,
+    "blk": 0.6,
+    "minutes": 23.5,
+    "pir": 16.6,
+    "pts": 13.4,
     "reb": 5.9,
     "stl": 0.9,
-    "tov": 2.1
+    "tov": 2.4
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -178,12 +197,12 @@
    "team": "Armani Olimpia Milan",
    "team_id": "MIL",
    "totals": {
-    "ast": 16.0,
-    "blk": 14.0,
-    "pir": 292.0,
-    "pts": 226.0,
-    "reb": 95.0,
-    "stl": 15.0,
+    "ast": 15.0,
+    "blk": 8.0,
+    "pir": 232.0,
+    "pts": 187.0,
+    "reb": 82.0,
+    "stl": 13.0,
     "tov": 34.0
    }
   }
@@ -191,12 +210,53 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 3851137,
-  "low": 2676214,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 15.429,
+   "blended_production": 13.336,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 3537008,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 328.8,
+     "minutes_share": 0.587,
+     "pir_per36": 25.41,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 992.8,
+     "minutes_share": 0.591,
+     "pir_per36": 26.11,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 230.9,
+     "minutes_share": 0.321,
+     "pir_per36": 17.77,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 2457921,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 3263676
+  "value_eur": 2997465
  },
  "valuation_history": [
   {
@@ -212,13 +272,6 @@
    "low": 2457921,
    "model_version": "1.1",
    "value_eur": 2997465
-  },
-  {
-   "date": "2026-12-15",
-   "high": 3851137,
-   "low": 2676214,
-   "model_version": "1.1",
-   "value_eur": 3263676
   }
  ]
 }

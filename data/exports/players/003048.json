@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 203,
  "id": "003048",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-28",
+   "fee_eur": null,
+   "from": "OLIMPIA MILANO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DUNSTON, BRYANT",
+   "player_id": "003048",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "arrival"
+  }
+ ],
  "name": "DUNSTON, BRYANT",
  "nba_person_id": null,
  "position": "Center",
@@ -454,30 +473,29 @@
   {
    "competition": "E",
    "fg2_pct": 71.4,
-   "fg3_pct": 100.0,
    "ft_pct": 0.0,
-   "games": 4,
+   "games": 3,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 53.3,
+   "minutes": 43.0,
    "per36": {
-    "ast": 2.0,
-    "blk": 0.7,
-    "pir": 10.1,
-    "pts": 10.8,
-    "reb": 4.7,
+    "ast": 2.5,
+    "blk": 0.8,
+    "pir": 7.5,
+    "pts": 8.4,
+    "reb": 4.2,
     "stl": 0.0,
-    "tov": 1.4
+    "tov": 1.7
    },
    "per_game": {
-    "ast": 0.8,
-    "blk": 0.2,
-    "minutes": 13.3,
-    "pir": 3.8,
-    "pts": 4.0,
-    "reb": 1.8,
+    "ast": 1.0,
+    "blk": 0.3,
+    "minutes": 14.3,
+    "pir": 3.0,
+    "pts": 3.3,
+    "reb": 1.7,
     "stl": 0.0,
-    "tov": 0.5
+    "tov": 0.7
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -488,9 +506,9 @@
    "totals": {
     "ast": 3.0,
     "blk": 1.0,
-    "pir": 15.0,
-    "pts": 16.0,
-    "reb": 7.0,
+    "pir": 9.0,
+    "pts": 10.0,
+    "reb": 5.0,
     "stl": 0.0,
     "tov": 2.0
    }
@@ -499,12 +517,53 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 86407,
-  "low": 60046,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.22,
+   "best_euro_signal": 7.333,
+   "blended_production": 6.309,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 94707,
+  "inputs": {
+   "age": 40,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 43.0,
+     "minutes_share": 0.358,
+     "pir_per36": 7.54,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 186.1,
+     "minutes_share": 0.274,
+     "pir_per36": 15.47,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 533.8,
+     "minutes_share": 0.392,
+     "pir_per36": 12.34,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 65814,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 73227
+  "value_eur": 80261
  },
  "valuation_history": [
   {
@@ -520,13 +579,6 @@
    "low": 65814,
    "model_version": "1.1",
    "value_eur": 80261
-  },
-  {
-   "date": "2026-12-15",
-   "high": 86407,
-   "low": 60046,
-   "model_version": "1.1",
-   "value_eur": 73227
   }
  ]
 }

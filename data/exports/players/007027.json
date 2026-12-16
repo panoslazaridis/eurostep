@@ -231,31 +231,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 38.2,
-   "ft_pct": 91.6,
-   "games": 13,
-   "games_started": 10,
+   "fg2_pct": 49.4,
+   "fg3_pct": 36.7,
+   "ft_pct": 91.1,
+   "games": 12,
+   "games_started": 9,
    "label": "2026-27",
-   "minutes": 298.9,
+   "minutes": 276.4,
    "per36": {
-    "ast": 7.2,
+    "ast": 7.7,
     "blk": 0.5,
-    "pir": 32.6,
-    "pts": 27.0,
+    "pir": 32.7,
+    "pts": 26.2,
     "reb": 6.1,
     "stl": 0.7,
-    "tov": 4.5
+    "tov": 4.2
    },
    "per_game": {
-    "ast": 4.6,
+    "ast": 4.9,
     "blk": 0.3,
     "minutes": 23.0,
-    "pir": 20.8,
-    "pts": 17.2,
+    "pir": 20.9,
+    "pts": 16.8,
     "reb": 3.9,
-    "stl": 0.5,
-    "tov": 2.8
+    "stl": 0.4,
+    "tov": 2.7
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -264,25 +264,66 @@
    "team": "Real Madrid",
    "team_id": "MAD",
    "totals": {
-    "ast": 60.0,
+    "ast": 59.0,
     "blk": 4.0,
-    "pir": 271.0,
-    "pts": 224.0,
-    "reb": 51.0,
-    "stl": 6.0,
-    "tov": 37.0
+    "pir": 251.0,
+    "pts": 201.0,
+    "reb": 47.0,
+    "stl": 5.0,
+    "tov": 32.0
    }
   }
  ],
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 4151700,
-  "low": 2885079,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 18.518,
+   "blended_production": 15.473,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 3903576,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 276.4,
+     "minutes_share": 0.576,
+     "pir_per36": 32.69,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 646.5,
+     "minutes_share": 0.425,
+     "pir_per36": 23.72,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 910.6,
+     "minutes_share": 0.69,
+     "pir_per36": 26.84,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 2712655,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 3518390
+  "value_eur": 3308116
  },
  "valuation_history": [
   {
@@ -298,13 +339,6 @@
    "low": 2712655,
    "model_version": "1.1",
    "value_eur": 3308116
-  },
-  {
-   "date": "2026-12-15",
-   "high": 4151700,
-   "low": 2885079,
-   "model_version": "1.1",
-   "value_eur": 3518390
   }
  ]
 }

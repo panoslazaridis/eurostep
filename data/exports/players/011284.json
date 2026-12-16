@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 203,
  "id": "011284",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "CANGREJEROS DE SANTURCE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FARIED, KENNETH",
+   "player_id": "011284",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Kosner Baskonia Vitoria-Gasteiz",
+   "to_team_id": "BAS",
+   "type": "arrival"
+  }
+ ],
  "name": "FARIED, KENNETH",
  "nba_person_id": null,
  "position": "Center",
@@ -147,12 +166,45 @@
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 495155,
-  "low": 344090,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.4,
+   "best_euro_signal": 11.717,
+   "blended_production": 9.869,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025"
+   ]
+  },
+  "high": 504339,
+  "inputs": {
+   "age": 37,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 241.8,
+     "minutes_share": 0.55,
+     "pir_per36": 22.63,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 460.1,
+     "minutes_share": 0.329,
+     "pir_per36": 20.66,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 350472,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 419623
+  "value_eur": 427406
  },
  "valuation_history": [
   {
@@ -168,13 +220,6 @@
    "low": 350472,
    "model_version": "1.1",
    "value_eur": 427406
-  },
-  {
-   "date": "2026-12-15",
-   "high": 495155,
-   "low": 344090,
-   "model_version": "1.1",
-   "value_eur": 419623
   }
  ]
 }

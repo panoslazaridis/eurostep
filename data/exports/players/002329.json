@@ -453,31 +453,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 38.7,
-   "fg3_pct": 38.9,
-   "ft_pct": 73.2,
-   "games": 17,
+   "fg2_pct": 40.9,
+   "fg3_pct": 46.2,
+   "ft_pct": 69.7,
+   "games": 14,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 260.6,
+   "minutes": 218.8,
    "per36": {
-    "ast": 2.8,
-    "blk": 0.3,
-    "pir": 14.0,
-    "pts": 10.4,
-    "reb": 6.4,
-    "stl": 0.4,
-    "tov": 1.2
+    "ast": 2.5,
+    "blk": 0.2,
+    "pir": 12.8,
+    "pts": 9.7,
+    "reb": 5.4,
+    "stl": 0.5,
+    "tov": 1.5
    },
    "per_game": {
-    "ast": 1.2,
+    "ast": 1.1,
     "blk": 0.1,
-    "minutes": 15.3,
-    "pir": 5.9,
-    "pts": 4.4,
-    "reb": 2.7,
+    "minutes": 15.6,
+    "pir": 5.6,
+    "pts": 4.2,
+    "reb": 2.4,
     "stl": 0.2,
-    "tov": 0.5
+    "tov": 0.6
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -486,11 +486,11 @@
    "team": "Zalgiris Kaunas",
    "team_id": "ZAL",
    "totals": {
-    "ast": 20.0,
-    "blk": 2.0,
-    "pir": 101.0,
-    "pts": 75.0,
-    "reb": 46.0,
+    "ast": 15.0,
+    "blk": 1.0,
+    "pir": 78.0,
+    "pts": 59.0,
+    "reb": 33.0,
     "stl": 3.0,
     "tov": 9.0
    }
@@ -499,12 +499,53 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 647508,
-  "low": 449963,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 7.359,
+   "blended_production": 5.851,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 636582,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 218.8,
+     "minutes_share": 0.391,
+     "pir_per36": 12.83,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 779.2,
+     "minutes_share": 0.464,
+     "pir_per36": 12.89,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 760.5,
+     "minutes_share": 0.559,
+     "pir_per36": 13.16,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 442371,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 548736
+  "value_eur": 539477
  },
  "valuation_history": [
   {
@@ -520,13 +561,6 @@
    "low": 442371,
    "model_version": "1.1",
    "value_eur": 539477
-  },
-  {
-   "date": "2026-12-15",
-   "high": 647508,
-   "low": 449963,
-   "model_version": "1.1",
-   "value_eur": 548736
   }
  ]
 }

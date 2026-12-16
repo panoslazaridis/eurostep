@@ -21,10 +21,16 @@ Detection rules (movements are *detected*, never editorially verified):
 Noise filter: movements are only recorded for players with a birth date
 and either prior EL/EC minutes or a squad number (dorsal) — this drops
 junior-team placeholders.
+
+Stint bootstrap (people feed): each club's people list includes startDate /
+endDate / lastTeam even for inactive leavers (e.g. John Konchar at OLY).
+We derive arrivals/departures from those stints every run so the market is
+not empty when only one daily snapshot exists yet.
 """
 from __future__ import annotations
 
 import datetime as dt
+import re
 import sys
 from dataclasses import dataclass, field
 
@@ -34,6 +40,141 @@ from pipelines.lib.qa_gates import run_gates
 from pipelines.euroleague_pull import current_season_year
 
 MATCHING_WINDOW_DAYS = 21
+
+
+def _date_only(value: str | None) -> str | None:
+    if not value:
+        return None
+    return value[:10]
+
+
+def _norm_club(text: str | None) -> str:
+    if not text:
+        return ""
+    t = re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+    # Drop common legal / city noise for same-club re-registration checks.
+    for noise in (
+        " bc",
+        " basketball",
+        " club",
+        " sk",
+        " kk",
+        " piraeus",
+        " istanbul",
+        " athens",
+        " milano",
+        " munich",
+    ):
+        t = t.replace(noise.strip(), " ")
+    return " ".join(t.split())
+
+
+def is_season_end_placeholder(end: str | None) -> bool:
+    """Active contracts usually end 30 June — not a real departure day."""
+    d = _date_only(end)
+    if not d:
+        return True
+    try:
+        parsed = dt.date.fromisoformat(d)
+    except ValueError:
+        return True
+    return parsed.month == 6 and parsed.day == 30
+
+
+def same_club(last_team: str | None, club_name: str | None, club_code: str) -> bool:
+    lt = _norm_club(last_team)
+    if not lt or lt in {"", "--", "-"}:
+        return False
+    if lt == _norm_club(club_code):
+        return True
+    cn = _norm_club(club_name)
+    if cn and (lt in cn or cn in lt):
+        return True
+    # Shared tokens (e.g. "olympiacos" vs "olympiacos piraeus")
+    lt_toks = set(lt.split())
+    cn_toks = set(cn.split())
+    return bool(lt_toks & cn_toks) and len(lt_toks & cn_toks) >= 1
+
+
+def movements_from_people_stints(
+    entries: list[dict],
+    *,
+    team_id: str,
+    team_name: str,
+    season_id: str,
+    season_start: dt.date,
+    today: dt.date,
+) -> list[Movement]:
+    """Derive arrivals/departures from one club's people feed (incl. inactive)."""
+    out: list[Movement] = []
+    for entry in entries:
+        if entry.get("type") != "J":
+            continue
+        person = entry.get("person") or {}
+        code = person.get("code")
+        if not code:
+            continue
+        start = _date_only(entry.get("startDate"))
+        end = _date_only(entry.get("endDate"))
+        last_team = entry.get("lastTeam")
+        active = bool(entry.get("active", True))
+
+        if start:
+            try:
+                start_d = dt.date.fromisoformat(start)
+            except ValueError:
+                start_d = None
+            if (
+                start_d
+                and season_start <= start_d <= today
+                and not same_club(last_team, team_name, team_id)
+            ):
+                out.append(
+                    Movement(
+                        player_id=code,
+                        movement_type="arrival",
+                        to_team_id=team_id,
+                        from_label=last_team if last_team not in (None, "", "--") else None,
+                        low_confidence=False,
+                        date=start,
+                    )
+                )
+
+        if end and not is_season_end_placeholder(end) and not active:
+            try:
+                end_d = dt.date.fromisoformat(end)
+            except ValueError:
+                end_d = None
+            if end_d and season_start <= end_d <= today:
+                out.append(
+                    Movement(
+                        player_id=code,
+                        movement_type="departure",
+                        from_team_id=team_id,
+                        low_confidence=False,
+                        date=end,
+                    )
+                )
+    return out
+
+
+def persist_movement(conn, m: Movement, *, season_id: str, fallback_date: str) -> None:
+    conn.execute(
+        """INSERT OR IGNORE INTO movements
+           (player_id, date_detected, season_id, from_team_id, to_team_id,
+            from_label, movement_type, status, low_confidence)
+           VALUES (?, ?, ?, ?, ?, ?, ?, 'confirmed_roster', ?)""",
+        (
+            m.player_id,
+            m.date or fallback_date,
+            season_id,
+            m.from_team_id,
+            m.to_team_id,
+            m.from_label,
+            m.movement_type,
+            int(m.low_confidence),
+        ),
+    )
 
 
 @dataclass(frozen=True)
@@ -52,6 +193,8 @@ class Movement:
     to_team_id: str | None = None
     from_label: str | None = None
     low_confidence: bool = False
+    # When set (stint bootstrap), used as date_detected instead of "today".
+    date: str | None = None
 
 
 @dataclass
@@ -129,13 +272,29 @@ def diff_snapshots(
 # ---- IO / orchestration ---------------------------------------------------
 
 
-def snapshot_competition(conn, client: EuroleagueClient, year: int, today: str) -> list[RosterRow]:
-    """Pull every club's people feed, write today's roster_snapshots, and
-    backfill bios for players the stats pull has never seen."""
+def snapshot_competition(
+    conn, client: EuroleagueClient, year: int, today: str
+) -> tuple[list[RosterRow], list[Movement]]:
+    """Pull every club's people feed, write today's roster_snapshots, backfill
+    bios, and derive stint-based movements (incl. inactive leavers)."""
     season_id = client.season_id(year)
+    season_start = dt.date(year, 7, 1)
+    today_d = dt.date.fromisoformat(today)
     rows: list[RosterRow] = []
+    stint_moves: list[Movement] = []
     for club in client.get_clubs(year):
-        for entry in client.get_people(year, club["code"]):
+        people = client.get_people(year, club["code"])
+        stint_moves.extend(
+            movements_from_people_stints(
+                people,
+                team_id=club["code"],
+                team_name=club.get("name") or club["code"],
+                season_id=season_id,
+                season_start=season_start,
+                today=today_d,
+            )
+        )
+        for entry in people:
             if entry.get("type") != "J" or not entry.get("active", True):
                 continue
             person = entry.get("person") or {}
@@ -165,16 +324,32 @@ def snapshot_competition(conn, client: EuroleagueClient, year: int, today: str) 
                     "last_team": row.last_team,
                 },
             )
-            if not conn.execute("SELECT 1 FROM players WHERE player_id = ?", (code,)).fetchone():
-                db.upsert(conn, "players", ["player_id"], {
-                    "player_id": code,
-                    "full_name": person.get("name") or code,
-                    "birth_date": (person.get("birthDate") or "")[:10] or None,
-                    "country": (person.get("country") or {}).get("name"),
-                    "position": entry.get("positionName"),
-                    "height_cm": person.get("height") or None,
-                })
-    return rows
+            # Always refresh bios for leavers still on the people feed
+            db.upsert(conn, "players", ["player_id"], {
+                "player_id": code,
+                "full_name": person.get("name") or code,
+                "birth_date": (person.get("birthDate") or "")[:10] or None,
+                "country": (person.get("country") or {}).get("name"),
+                "position": entry.get("positionName"),
+                "height_cm": person.get("height") or None,
+            })
+        # Inactive players (leavers) — still upsert into players for movement links
+        for entry in people:
+            if entry.get("type") != "J" or entry.get("active", True):
+                continue
+            person = entry.get("person") or {}
+            code = person.get("code")
+            if not code:
+                continue
+            db.upsert(conn, "players", ["player_id"], {
+                "player_id": code,
+                "full_name": person.get("name") or code,
+                "birth_date": (person.get("birthDate") or "")[:10] or None,
+                "country": (person.get("country") or {}).get("name"),
+                "position": entry.get("positionName"),
+                "height_cm": person.get("height") or None,
+            })
+    return rows, stint_moves
 
 
 def is_eligible(conn, row: RosterRow) -> bool:
@@ -258,7 +433,7 @@ def main() -> None:
         prev_rows = load_snapshot(conn, season_id, prev_date) if prev_date else []
         pending = pending_absent(conn, season_id, today)
 
-        curr_rows = snapshot_competition(conn, client, year, today)
+        curr_rows, stint_moves = snapshot_competition(conn, client, year, today)
 
         ctx = DiffContext(
             prev_date=prev_date,
@@ -272,15 +447,13 @@ def main() -> None:
         movements, _ = diff_snapshots(prev_rows, curr_rows, ctx)
 
         for m in movements:
-            conn.execute(
-                """INSERT OR IGNORE INTO movements
-                   (player_id, date_detected, season_id, from_team_id, to_team_id,
-                    from_label, movement_type, status, low_confidence)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, 'confirmed_roster', ?)""",
-                (m.player_id, today, season_id, m.from_team_id, m.to_team_id,
-                 m.from_label, m.movement_type, int(m.low_confidence)),
-            )
-        print(f"{season_id}: {len(curr_rows)} roster rows, {len(movements)} movements")
+            persist_movement(conn, m, season_id=season_id, fallback_date=today)
+        for m in stint_moves:
+            persist_movement(conn, m, season_id=season_id, fallback_date=today)
+        print(
+            f"{season_id}: {len(curr_rows)} roster rows, "
+            f"{len(movements)} snapshot diffs, {len(stint_moves)} stint moves"
+        )
 
     conn.commit()
     failures = run_gates(conn, movement_date=today, baseline_path=db.DB_PATH)

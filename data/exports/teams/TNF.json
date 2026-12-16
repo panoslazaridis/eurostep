@@ -1,47 +1,401 @@
 {
  "id": "TNF",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/59bf7582-6c0b-4e14-bce6-1380aad90f34.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-16",
+   "fee_eur": null,
+   "from": "La Laguna Tenerife",
+   "from_team_id": "TNF",
+   "low_confidence": false,
+   "player": "HUERTAS, MARCELINHO",
+   "player_id": "JUJ",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-11-09",
+   "fee_eur": null,
+   "from": "PABLO LASO ACADEMY",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SEGUI, JAUME",
+   "player_id": "015410",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CB BREOGAN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KURUCS, ARTURS",
+   "player_id": "007265",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LOKOMOTIV KUBAN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HUNTER, VINCE",
+   "player_id": "007018",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SAN PABLO BURGOS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HAPP, ETHAN",
+   "player_id": "009864",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VALENCIA BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LOPEZ-AROSTEGUI, XABI",
+   "player_id": "005356",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SHANXI LOONGS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GUY, KYLE",
+   "player_id": "011826",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "DENVER NUGGETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "TJ , BAMBA",
+   "player_id": "014863",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  }
+ ],
  "name": "La Laguna Tenerife",
+ "recent_games": [
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": 91,
+   "away_team_id": "TNF",
+   "game_id": "U2026_117",
+   "gamecode": 117,
+   "home": "Turk Telekom Ankara",
+   "home_score": 88,
+   "home_team_id": "TTK",
+   "id": "U2026_117",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-17T16:30:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": 86,
+   "away_team_id": "TNF",
+   "game_id": "U2026_101",
+   "gamecode": 101,
+   "home": "Siauliai Basketball",
+   "home_score": 71,
+   "home_team_id": "SIA",
+   "id": "U2026_101",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-11T16:30:00Z"
+  },
+  {
+   "away": "U-BT Cluj-Napoca",
+   "away_score": 73,
+   "away_team_id": "CLU",
+   "game_id": "U2026_85",
+   "gamecode": 85,
+   "home": "La Laguna Tenerife",
+   "home_score": 113,
+   "home_team_id": "TNF",
+   "id": "U2026_85",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-05T20:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 80,
+   "away_team_id": "VNC",
+   "game_id": "U2026_69",
+   "gamecode": 69,
+   "home": "La Laguna Tenerife",
+   "home_score": 82,
+   "home_team_id": "TNF",
+   "id": "U2026_69",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T20:00:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": 104,
+   "away_team_id": "TNF",
+   "game_id": "U2026_53",
+   "gamecode": 53,
+   "home": "Skyliners Frankfurt",
+   "home_score": 94,
+   "home_team_id": "FRA",
+   "id": "U2026_53",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T17:30:00Z"
+  },
+  {
+   "away": "Maxima Roma",
+   "away_score": 71,
+   "away_team_id": "MRO",
+   "game_id": "U2026_37",
+   "gamecode": 37,
+   "home": "La Laguna Tenerife",
+   "home_score": 96,
+   "home_team_id": "TNF",
+   "id": "U2026_37",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T19:00:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": 77,
+   "away_team_id": "TNF",
+   "game_id": "U2026_21",
+   "gamecode": 21,
+   "home": "London Lions",
+   "home_score": 89,
+   "home_team_id": "LLI",
+   "id": "U2026_21",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T18:30:00Z"
+  },
+  {
+   "away": "Turk Telekom Ankara",
+   "away_score": 75,
+   "away_team_id": "TTK",
+   "game_id": "U2026_5",
+   "gamecode": 5,
+   "home": "La Laguna Tenerife",
+   "home_score": 82,
+   "home_team_id": "TNF",
+   "id": "U2026_5",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T19:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1989-04-02",
    "country": "Georgia",
    "id": "001386",
    "name": "SHERMADINI, GIORGI",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 255631,
-    "low": 177642,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.4,
+     "best_euro_signal": 6.351,
+     "blended_production": 6.351,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 249160,
+    "inputs": {
+     "age": 37,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 100.0,
+       "minutes_share": 0.357,
+       "pir_per36": 38.89,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 173145,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 216637
+    "value_eur": 211153
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-06-04",
    "country": "Spain",
    "id": "002364",
    "name": "FERNANDEZ, JAIME",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 529388,
-    "low": 367879,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 4.75,
+     "blended_production": 4.75,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 506631,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 149.4,
+       "minutes_share": 0.467,
+       "pir_per36": 20.0,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 352066,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 448634
+    "value_eur": 429349
    }
   },
   {
+   "availability": null,
    "birth_date": "1985-12-05",
    "country": "Netherlands",
    "id": "002763",
    "name": "DOORNEKAMP, AARON",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.22,
+     "best_euro_signal": 3.405,
+     "blended_production": 3.405,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
     "high": 59000,
+    "inputs": {
+     "age": 41,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 122.6,
+       "minutes_share": 0.383,
+       "pir_per36": 12.92,
+       "season_id": "U2026"
+      }
+     ]
+    },
     "low": 41000,
     "model_version": "1.1",
     "provenance": "model",
@@ -49,171 +403,442 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1989-09-17",
    "country": "United States of America",
    "id": "005199",
    "name": "ABROMAITIS, TIM",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 162174,
-    "low": 112697,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.4,
+     "best_euro_signal": 5.379,
+     "blended_production": 5.379,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 191013,
+    "inputs": {
+     "age": 37,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 162.2,
+       "minutes_share": 0.507,
+       "pir_per36": 14.64,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 132738,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 137436
+    "value_eur": 161876
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-05-19",
    "country": "Spain",
    "id": "005356",
    "name": "LOPEZ-AROSTEGUI, XABI",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 518886,
-    "low": 360581,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.044,
+     "blended_production": 5.249,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 681177,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 84.7,
+       "minutes_share": 0.212,
+       "pir_per36": 1.27,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 332.4,
+       "minutes_share": 0.416,
+       "pir_per36": 29.78,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 473360,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 439734
+    "value_eur": 577269
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-08-05",
    "country": "United States of America",
    "id": "007018",
    "name": "HUNTER, VINCE",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1038142,
-    "low": 721421,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 6.714,
+     "blended_production": 6.714,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 1050308,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 135.2,
+       "minutes_share": 0.422,
+       "pir_per36": 32.22,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 729875,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 879782
+    "value_eur": 890092
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-01-19",
    "country": "Latvia",
    "id": "007265",
    "name": "KURUCS, ARTURS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 239974,
-    "low": 166761,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.821,
+     "blended_production": 2.821,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 260501,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 67.4,
+       "minutes_share": 0.281,
+       "pir_per36": 2.67,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 181026,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 203368
+    "value_eur": 220764
    }
   },
   {
+   "availability": null,
    "birth_date": "1991-08-02",
    "country": "Italy",
    "id": "007595",
    "name": "FITIPALDO , BRUNO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 259941,
-    "low": 180636,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 3.985,
+     "blended_production": 3.985,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 267602,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 140.7,
+       "minutes_share": 0.502,
+       "pir_per36": 12.54,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 185961,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 220289
+    "value_eur": 226782
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-03-06",
    "country": "Spain",
    "id": "007723",
    "name": "ALDERETE, HECTOR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 224827,
-    "low": 156236,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 2.798,
+     "blended_production": 2.798,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 241058,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 57.4,
+       "minutes_share": 0.287,
+       "pir_per36": 1.26,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 167515,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 190532
+    "value_eur": 204287
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-05-07",
    "country": "North Macedonia",
    "id": "009864",
    "name": "HAPP, ETHAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 661733,
-    "low": 459848,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.391,
+     "blended_production": 5.062,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 726915,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 72.0,
+       "minutes_share": 0.36,
+       "pir_per36": 25.99,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 58.3,
+       "minutes_share": 0.291,
+       "pir_per36": 9.88,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 505144,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 560791
+    "value_eur": 616030
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-08-11",
    "country": "United States of America",
    "id": "011826",
    "name": "GUY, KYLE",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 807741,
-    "low": 561312,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.646,
+     "blended_production": 5.646,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 765437,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 170.8,
+       "minutes_share": 0.534,
+       "pir_per36": 21.92,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 531914,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 684527
+    "value_eur": 648676
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-02-16",
    "country": "Lithuania",
    "id": "012975",
    "name": "PREKEVICIUS, EMILIS",
    "position": "Forward",
-   "valuation": {
-    "date": "2026-12-15",
-    "high": 234425,
-    "low": 162906,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 198666
-   }
+   "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-01-06",
    "country": "Senegal",
    "id": "014863",
    "name": "TJ , BAMBA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 567043,
-    "low": 394046,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.676,
+     "blended_production": 4.676,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 557052,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 181.3,
+       "minutes_share": 0.566,
+       "pir_per36": 14.3,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 387103,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 480545
+    "value_eur": 472078
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-01-22",
    "country": "Azerbaijan",
    "id": "014864",
    "name": "VAN BECK , WESLEY",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 440967,
-    "low": 306434,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.668,
+     "blended_production": 3.668,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 371642,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 128.9,
+       "minutes_share": 0.403,
+       "pir_per36": 14.81,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 258259,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 373701
+    "value_eur": 314951
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-04-16",
    "country": "Spain",
    "id": "015410",
@@ -222,18 +847,44 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2007-04-07",
    "country": "Mali",
    "id": "015411",
    "name": "SANGARE , MOHAMED",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 259601,
-    "low": 180400,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 3.375,
+     "blended_production": 3.375,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 273810,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 1.6,
+       "minutes_share": 0.039,
+       "pir_per36": -22.98,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 190275,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 220001
+    "value_eur": 232043
    }
   }
  ],
@@ -241,5 +892,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "LL Tenerife"
+ "short_code": "LL Tenerife",
+ "upcoming_games": [
+  {
+   "away": "London Lions",
+   "away_score": null,
+   "away_team_id": "LLI",
+   "game_id": "U2026_133",
+   "gamecode": 133,
+   "home": "La Laguna Tenerife",
+   "home_score": null,
+   "home_team_id": "TNF",
+   "id": "U2026_133",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": null,
+   "away_team_id": "TNF",
+   "game_id": "U2026_149",
+   "gamecode": 149,
+   "home": "Maxima Roma",
+   "home_score": null,
+   "home_team_id": "MRO",
+   "id": "U2026_149",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T19:30:00Z"
+  },
+  {
+   "away": "Skyliners Frankfurt",
+   "away_score": null,
+   "away_team_id": "FRA",
+   "game_id": "U2026_165",
+   "gamecode": 165,
+   "home": "La Laguna Tenerife",
+   "home_score": null,
+   "home_team_id": "TNF",
+   "id": "U2026_165",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T20:00:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": null,
+   "away_team_id": "TNF",
+   "game_id": "U2026_181",
+   "gamecode": 181,
+   "home": "Umana Reyer Venice",
+   "home_score": null,
+   "home_team_id": "VNC",
+   "id": "U2026_181",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:00:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": null,
+   "away_team_id": "TNF",
+   "game_id": "U2026_197",
+   "gamecode": 197,
+   "home": "U-BT Cluj-Napoca",
+   "home_score": null,
+   "home_team_id": "CLU",
+   "id": "U2026_197",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-05T17:00:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": null,
+   "away_team_id": "SIA",
+   "game_id": "U2026_213",
+   "gamecode": 213,
+   "home": "La Laguna Tenerife",
+   "home_score": null,
+   "home_team_id": "TNF",
+   "id": "U2026_213",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T20:00:00Z"
+  }
+ ]
 }

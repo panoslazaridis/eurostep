@@ -1,11 +1,11 @@
 {
  "availability": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-07",
   "provenance": "reported",
-  "round": 16,
+  "round": 15,
   "season_id": "E2026",
   "source_outlet": "Eurohoops",
-  "source_url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
   "status": "out"
  },
  "birth_date": "2000-08-17",
@@ -286,12 +286,53 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 389385,
-  "low": 270590,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.423,
+   "blended_production": 3.701,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 402131,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 38.8,
+     "minutes_share": 0.194,
+     "pir_per36": -2.78,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 249.7,
+     "minutes_share": 0.312,
+     "pir_per36": 5.19,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 720.4,
+     "minutes_share": 0.6,
+     "pir_per36": 6.7,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 279446,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 329988
+  "value_eur": 340789
  },
  "valuation_history": [
   {
@@ -307,13 +348,6 @@
    "low": 279446,
    "model_version": "1.1",
    "value_eur": 340789
-  },
-  {
-   "date": "2026-12-15",
-   "high": 389385,
-   "low": 270590,
-   "model_version": "1.1",
-   "value_eur": 329988
   }
  ]
 }

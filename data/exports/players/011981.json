@@ -186,29 +186,29 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 67.6,
+   "fg2_pct": 66.7,
    "fg3_pct": 100.0,
-   "ft_pct": 75.0,
-   "games": 16,
-   "games_started": 7,
+   "ft_pct": 77.8,
+   "games": 14,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 226.2,
+   "minutes": 197.7,
    "per36": {
-    "ast": 3.0,
+    "ast": 2.9,
     "blk": 0.0,
-    "pir": 22.1,
-    "pts": 18.1,
-    "reb": 9.4,
+    "pir": 21.3,
+    "pts": 18.4,
+    "reb": 8.7,
     "stl": 1.1,
-    "tov": 1.9
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 1.2,
+    "ast": 1.1,
     "blk": 0.0,
     "minutes": 14.1,
-    "pir": 8.7,
-    "pts": 7.1,
-    "reb": 3.7,
+    "pir": 8.4,
+    "pts": 7.2,
+    "reb": 3.4,
     "stl": 0.4,
     "tov": 0.8
    },
@@ -219,25 +219,66 @@
    "team": "Olympiacos Piraeus",
    "team_id": "OLY",
    "totals": {
-    "ast": 19.0,
+    "ast": 16.0,
     "blk": 0.0,
-    "pir": 139.0,
-    "pts": 114.0,
-    "reb": 59.0,
-    "stl": 7.0,
-    "tov": 12.0
+    "pir": 117.0,
+    "pts": 101.0,
+    "reb": 48.0,
+    "stl": 6.0,
+    "tov": 11.0
    }
   }
  ],
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2339823,
-  "low": 1625978,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 14.4,
+   "blended_production": 10.296,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 2338069,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 197.7,
+     "minutes_share": 0.353,
+     "pir_per36": 21.31,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 640.8,
+     "minutes_share": 0.485,
+     "pir_per36": 24.38,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 724.3,
+     "minutes_share": 0.566,
+     "pir_per36": 25.45,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1624760,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1982901
+  "value_eur": 1981415
  },
  "valuation_history": [
   {
@@ -253,13 +294,6 @@
    "low": 1624760,
    "model_version": "1.1",
    "value_eur": 1981415
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2339823,
-   "low": 1625978,
-   "model_version": "1.1",
-   "value_eur": 1982901
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "Lithuania",
  "height_cm": 191,
  "id": "005516",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "NAPOLI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ZEMAITIS, KRISTUPAS",
+   "player_id": "005516",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Neptunas Klaipeda",
+   "to_team_id": "KLA",
+   "type": "arrival"
+  }
+ ],
  "name": "ZEMAITIS, KRISTUPAS",
  "nba_person_id": null,
  "position": "Guard",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 43.8,
-   "fg3_pct": 10.0,
-   "ft_pct": 66.7,
-   "games": 9,
+   "fg2_pct": 46.2,
+   "fg3_pct": 11.1,
+   "ft_pct": 80.0,
+   "games": 8,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 138.2,
+   "minutes": 126.1,
    "per36": {
-    "ast": 7.3,
-    "blk": 0.3,
-    "pir": 12.2,
-    "pts": 7.3,
-    "reb": 5.7,
-    "stl": 0.5,
-    "tov": 2.9
+    "ast": 7.7,
+    "blk": 0.0,
+    "pir": 13.7,
+    "pts": 7.4,
+    "reb": 6.0,
+    "stl": 0.6,
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 3.1,
-    "blk": 0.1,
-    "minutes": 15.4,
-    "pir": 5.2,
-    "pts": 3.1,
-    "reb": 2.4,
+    "ast": 3.4,
+    "blk": 0.0,
+    "minutes": 15.8,
+    "pir": 6.0,
+    "pts": 3.2,
+    "reb": 2.6,
     "stl": 0.2,
-    "tov": 1.2
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -178,25 +197,58 @@
    "team": "Neptunas Klaipeda",
    "team_id": "KLA",
    "totals": {
-    "ast": 28.0,
-    "blk": 1.0,
-    "pir": 47.0,
-    "pts": 28.0,
-    "reb": 22.0,
+    "ast": 27.0,
+    "blk": 0.0,
+    "pir": 48.0,
+    "pts": 26.0,
+    "reb": 21.0,
     "stl": 2.0,
-    "tov": 11.0
+    "tov": 9.0
    }
   }
  ],
  "team": "Neptunas Klaipeda",
  "team_id": "KLA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 345619,
-  "low": 240176,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 3.602,
+   "blended_production": 3.597,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2024"
+   ]
+  },
+  "high": 372076,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 126.1,
+     "minutes_share": 0.394,
+     "pir_per36": 13.71,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 421.7,
+     "minutes_share": 0.555,
+     "pir_per36": 9.99,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 258561,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 292898
+  "value_eur": 315319
  },
  "valuation_history": [
   {
@@ -205,13 +257,6 @@
    "low": 258561,
    "model_version": "1.1",
    "value_eur": 315319
-  },
-  {
-   "date": "2026-12-15",
-   "high": 345619,
-   "low": 240176,
-   "model_version": "1.1",
-   "value_eur": 292898
   }
  ]
 }

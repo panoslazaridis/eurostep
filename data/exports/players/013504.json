@@ -57,31 +57,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 30.4,
-   "fg3_pct": 47.4,
+   "fg2_pct": 35.0,
+   "fg3_pct": 50.0,
    "ft_pct": 100.0,
-   "games": 9,
-   "games_started": 5,
+   "games": 8,
+   "games_started": 4,
    "label": "2026-27",
-   "minutes": 168.8,
+   "minutes": 148.7,
    "per36": {
-    "ast": 2.3,
+    "ast": 2.7,
     "blk": 0.0,
-    "pir": 9.2,
-    "pts": 9.6,
-    "reb": 3.2,
-    "stl": 0.6,
-    "tov": 0.9
+    "pir": 10.7,
+    "pts": 10.9,
+    "reb": 2.9,
+    "stl": 0.7,
+    "tov": 1.0
    },
    "per_game": {
-    "ast": 1.2,
+    "ast": 1.4,
     "blk": 0.0,
-    "minutes": 18.8,
-    "pir": 4.8,
-    "pts": 5.0,
-    "reb": 1.7,
-    "stl": 0.3,
-    "tov": 0.4
+    "minutes": 18.6,
+    "pir": 5.5,
+    "pts": 5.6,
+    "reb": 1.5,
+    "stl": 0.4,
+    "tov": 0.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -92,9 +92,9 @@
    "totals": {
     "ast": 11.0,
     "blk": 0.0,
-    "pir": 43.0,
+    "pir": 44.0,
     "pts": 45.0,
-    "reb": 15.0,
+    "reb": 12.0,
     "stl": 3.0,
     "tov": 4.0
    }
@@ -103,12 +103,45 @@
  "team": "Skyliners Frankfurt",
  "team_id": "FRA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 321250,
-  "low": 223241,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 3.581,
+   "blended_production": 3.424,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2024"
+   ]
+  },
+  "high": 349519,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 148.7,
+     "minutes_share": 0.465,
+     "pir_per36": 10.65,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 290.0,
+     "minutes_share": 0.725,
+     "pir_per36": 6.45,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 242886,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 272246
+  "value_eur": 296203
  },
  "valuation_history": [
   {
@@ -117,13 +150,6 @@
    "low": 242886,
    "model_version": "1.1",
    "value_eur": 296203
-  },
-  {
-   "date": "2026-12-15",
-   "high": 321250,
-   "low": 223241,
-   "model_version": "1.1",
-   "value_eur": 272246
   }
  ]
 }

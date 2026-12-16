@@ -1,9 +1,141 @@
 {
  "id": "LIE",
+ "logo_url": null,
  "movements": [],
  "name": "Rytas Vilnius",
+ "recent_games": [
+  {
+   "away": "Galatasaray Doga Sigorta Istanbul",
+   "away_score": 75,
+   "away_team_id": "GAL",
+   "game_id": "U2019_165",
+   "gamecode": 165,
+   "home": "Rytas Vilnius",
+   "home_score": 83,
+   "home_team_id": "LIE",
+   "id": "U2019_165",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2019",
+   "utc_date": "2020-03-03T17:00:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 69,
+   "away_team_id": "LIE",
+   "game_id": "U2019_157",
+   "gamecode": 157,
+   "home": "UNICS Kazan",
+   "home_score": 82,
+   "home_team_id": "UNK",
+   "id": "U2019_157",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2019",
+   "utc_date": "2020-02-05T16:30:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 61,
+   "away_team_id": "LIE",
+   "game_id": "U2019_150",
+   "gamecode": 150,
+   "home": "AS Monaco",
+   "home_score": 86,
+   "home_team_id": "MCO",
+   "id": "U2019_150",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2019",
+   "utc_date": "2020-01-29T18:30:00Z"
+  },
+  {
+   "away": "AS Monaco",
+   "away_score": 75,
+   "away_team_id": "MCO",
+   "game_id": "U2019_142",
+   "gamecode": 142,
+   "home": "Rytas Vilnius",
+   "home_score": 80,
+   "home_team_id": "LIE",
+   "id": "U2019_142",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2019",
+   "utc_date": "2020-01-22T17:00:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 89,
+   "away_team_id": "LIE",
+   "game_id": "U2019_133",
+   "gamecode": 133,
+   "home": "Galatasaray Doga Sigorta Istanbul",
+   "home_score": 73,
+   "home_team_id": "GAL",
+   "id": "U2019_133",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2019",
+   "utc_date": "2020-01-15T17:00:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 91,
+   "away_team_id": "UNK",
+   "game_id": "U2019_125",
+   "gamecode": 125,
+   "home": "Rytas Vilnius",
+   "home_score": 86,
+   "home_team_id": "LIE",
+   "id": "U2019_125",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2019",
+   "utc_date": "2020-01-08T17:00:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 74,
+   "away_team_id": "LIE",
+   "game_id": "U2019_114",
+   "gamecode": 114,
+   "home": "Umana Reyer Venice",
+   "home_score": 76,
+   "home_team_id": "VNC",
+   "id": "U2019_114",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2019",
+   "utc_date": "2019-12-18T19:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 83,
+   "away_team_id": "BUR",
+   "game_id": "U2019_100",
+   "gamecode": 100,
+   "home": "Rytas Vilnius",
+   "home_score": 99,
+   "home_team_id": "LIE",
+   "id": "U2019_100",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2019",
+   "utc_date": "2019-12-10T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1982-12-26",
    "country": "United States of America",
    "id": "000541",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-10-11",
    "country": "Lithuania",
    "id": "000895",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-04-26",
    "country": "Lithuania",
    "id": "002009",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-10-20",
    "country": "Lithuania",
    "id": "002928",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-04-23",
    "country": "Lithuania",
    "id": "004168",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-04-21",
    "country": "United States of America",
    "id": "004244",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-05-23",
    "country": "United States of America",
    "id": "004322",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-06-06",
    "country": "Lithuania",
    "id": "004647",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-05-22",
    "country": "United States of America",
    "id": "005217",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-04-08",
    "country": "Lithuania",
    "id": "005502",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-05-18",
    "country": "United States of America",
    "id": "006351",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-10-20",
    "country": "United States of America",
    "id": "006387",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-10-03",
    "country": "Mexico",
    "id": "007154",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-08-05",
    "country": "United States of America",
    "id": "007286",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-04-08",
    "country": "United States of America",
    "id": "007345",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-02-07",
    "country": "Australia",
    "id": "007369",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-02-10",
    "country": "United States of America",
    "id": "007394",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-01-24",
    "country": "Lithuania",
    "id": "007599",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-04-04",
    "country": "United States of America",
    "id": "007986",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-08-21",
    "country": "United States of America",
    "id": "009899",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-12-07",
    "country": "Australia",
    "id": "009904",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1979-05-19",
    "country": "Lithuania",
    "id": "BUU",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-05-20",
    "country": "Croatia",
    "id": "DGX",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-05-04",
    "country": "Lithuania",
    "id": "KNS",
@@ -203,5 +358,6 @@
   "U2018",
   "U2019"
  ],
- "short_code": "Rytas Vilnius"
+ "short_code": "Rytas Vilnius",
+ "upcoming_games": []
 }

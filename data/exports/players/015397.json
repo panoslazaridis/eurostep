@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 196,
  "id": "015397",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-26",
+   "fee_eur": null,
+   "from": "MINNESOTA TIMBERWOLVES - NBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "REEVES, ANTONIO",
+   "player_id": "015397",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  }
+ ],
  "name": "REEVES, ANTONIO",
  "nba_person_id": null,
  "position": "Guard",
@@ -59,12 +78,37 @@
  "team": "Partizan Mozzart Bet Belgrade",
  "team_id": "PAR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 510147,
-  "low": 354508,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.405,
+   "blended_production": 4.405,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 531444,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 111.9,
+     "minutes_share": 0.4,
+     "pir_per36": 4.5,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 369309,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 432328
+  "value_eur": 450377
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 369309,
    "model_version": "1.1",
    "value_eur": 450377
-  },
-  {
-   "date": "2026-12-15",
-   "high": 510147,
-   "low": 354508,
-   "model_version": "1.1",
-   "value_eur": 432328
   }
  ]
 }

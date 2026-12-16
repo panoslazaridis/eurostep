@@ -1,12 +1,66 @@
 {
  "availability": null,
  "birth_date": "1996-10-12",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 52.0,
+   "published_at": "2026-12-07",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/girona-officially-brings-back-otis-livingston-ii-from-cluj/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/girona-officially-brings-back-otis-livingston-ii-from-cluj/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Girona officially brings back Otis Livingston II from Cluj",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "United States of America",
  "height_cm": 177,
  "id": "014838",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-02",
+   "fee_eur": null,
+   "from": "U-BT Cluj-Napoca",
+   "from_team_id": "CLU",
+   "low_confidence": false,
+   "player": "LIVINGSTON II, OTIS",
+   "player_id": "014838",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CLUB BASQUET GIRONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LIVINGSTON II, OTIS",
+   "player_id": "014838",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  }
+ ],
  "name": "LIVINGSTON II, OTIS",
  "nba_person_id": null,
  "position": "Guard",
@@ -59,12 +113,37 @@
  "team": "U-BT Cluj-Napoca",
  "team_id": "CLU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 546486,
-  "low": 379761,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 4.653,
+   "blended_production": 4.653,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 561632,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 140.8,
+     "minutes_share": 0.586,
+     "pir_per36": 14.58,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 390287,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 463124
+  "value_eur": 475960
  },
  "valuation_history": [
   {
@@ -73,13 +152,6 @@
    "low": 390287,
    "model_version": "1.1",
    "value_eur": 475960
-  },
-  {
-   "date": "2026-12-15",
-   "high": 546486,
-   "low": 379761,
-   "model_version": "1.1",
-   "value_eur": 463124
   }
  ]
 }

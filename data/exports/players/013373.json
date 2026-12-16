@@ -101,31 +101,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 88.9,
+   "fg2_pct": 94.1,
    "fg3_pct": 22.2,
-   "ft_pct": 62.5,
-   "games": 15,
+   "ft_pct": 64.3,
+   "games": 13,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 193.9,
+   "minutes": 174.9,
    "per36": {
-    "ast": 1.9,
-    "blk": 0.4,
-    "pir": 10.0,
-    "pts": 8.9,
-    "reb": 4.3,
-    "stl": 0.7,
-    "tov": 0.9
+    "ast": 2.1,
+    "blk": 0.2,
+    "pir": 10.5,
+    "pts": 9.7,
+    "reb": 4.1,
+    "stl": 0.8,
+    "tov": 1.0
    },
    "per_game": {
-    "ast": 0.7,
+    "ast": 0.8,
     "blk": 0.1,
-    "minutes": 12.9,
-    "pir": 3.6,
-    "pts": 3.2,
+    "minutes": 13.5,
+    "pir": 3.9,
+    "pts": 3.6,
     "reb": 1.5,
     "stl": 0.3,
-    "tov": 0.3
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -135,10 +135,10 @@
    "team_id": "PRS",
    "totals": {
     "ast": 10.0,
-    "blk": 2.0,
-    "pir": 54.0,
-    "pts": 48.0,
-    "reb": 23.0,
+    "blk": 1.0,
+    "pir": 51.0,
+    "pts": 47.0,
+    "reb": 20.0,
     "stl": 4.0,
     "tov": 5.0
    }
@@ -147,12 +147,53 @@
  "team": "Paris Basketball",
  "team_id": "PRS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 403895,
-  "low": 280672,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 4.323,
+   "blended_production": 4.056,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 436583,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 174.9,
+     "minutes_share": 0.336,
+     "pir_per36": 10.5,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 503.6,
+     "minutes_share": 0.35,
+     "pir_per36": 11.72,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 393.6,
+     "minutes_share": 0.273,
+     "pir_per36": 12.16,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 303388,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 342284
+  "value_eur": 369986
  },
  "valuation_history": [
   {
@@ -168,13 +209,6 @@
    "low": 303388,
    "model_version": "1.1",
    "value_eur": 369986
-  },
-  {
-   "date": "2026-12-15",
-   "high": 403895,
-   "low": 280672,
-   "model_version": "1.1",
-   "value_eur": 342284
   }
  ]
 }

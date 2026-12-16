@@ -11,12 +11,18 @@ import "@fontsource/inter/latin-ext-400.css";
 import "@fontsource/inter/latin-ext-600.css";
 import "../styles/global.css";
 import Wordmark from "../components/Wordmark.astro";
+import FreshnessBar from "../components/FreshnessBar.astro";
 
 interface Props {
   title: string;
   description?: string;
 }
-const { title, description = "European basketball reference: players, stats, movements, market values." } = Astro.props;
+const {
+  title,
+  description = "EuroLeague and EuroCup rosters, values and moves.",
+} = Astro.props;
+const pageTitle = title === "Basket Index" || title === "Home" ? "Basket Index" : `${title} · Basket Index`;
+const ogTitle = title === "Home" ? "Basket Index" : title;
 
 const NAV = [
   { href: "/league/", label: "League", icon: "▦" },
@@ -28,7 +34,6 @@ const NAV = [
 const current = Astro.url.pathname;
 const navActive = (href: string) =>
   href === "/" ? current === "/" : current === href || current.startsWith(href);
-const buildDate = new Date().toISOString().slice(0, 10);
 ---
 
 <!doctype html>
@@ -37,11 +42,21 @@ const buildDate = new Date().toISOString().slice(0, 10);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta property="og:title" content={title} />
+    <meta name="theme-color" content="#0D1224" />
+    <meta property="og:title" content={ogTitle} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={ogTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content="/og-image.png" />
     <meta name="generator" content={Astro.generator} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>{title} · EUROSTEP</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>{pageTitle}</title>
     {
       /* Cloudflare Web Analytics (cookieless). Activates when the Pages
          project sets PUBLIC_CF_BEACON_TOKEN; absent locally. */
@@ -58,17 +73,30 @@ const buildDate = new Date().toISOString().slice(0, 10);
     <header>
       <div class="inner">
         <Wordmark />
-        <nav class="top-nav" aria-label="Primary">
-          {NAV.map((item) => (
-            <a
-              href={item.href}
-              class:list={{ active: navActive(item.href) }}
-              aria-current={navActive(item.href) ? "page" : undefined}
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
+        <div class="header-tools">
+          <nav class="top-nav" aria-label="Primary">
+            {NAV.map((item) => (
+              <a
+                href={item.href}
+                class:list={{ active: navActive(item.href) }}
+                aria-current={navActive(item.href) ? "page" : undefined}
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+          <form class="header-search" action="/search/" method="get" role="search">
+            <label class="sr-only" for="header-q">Search players and teams</label>
+            <input
+              id="header-q"
+              type="search"
+              name="q"
+              placeholder="Search…"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+          </form>
+        </div>
       </div>
     </header>
 
@@ -77,9 +105,7 @@ const buildDate = new Date().toISOString().slice(0, 10);
     </main>
 
     <footer>
-      <p>
-        Data updated {buildDate} · results &amp; rosters daily · values weekly.
-      </p>
+      <FreshnessBar />
       <p>
         Values are estimated, movements are detected automatically —
         <a href="/methodology/">how this works</a>.
@@ -107,7 +133,7 @@ const buildDate = new Date().toISOString().slice(0, 10);
 <style>
   header {
     border-bottom: 1px solid var(--border-subtle);
-    background: rgba(10, 17, 40, 0.85);
+    background: rgba(13, 18, 36, 0.85);
     backdrop-filter: blur(18px);
     position: sticky;
     top: 0;
@@ -120,10 +146,17 @@ const buildDate = new Date().toISOString().slice(0, 10);
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 16px;
+  }
+  .header-tools {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
   }
   .top-nav {
     display: flex;
-    gap: 24px;
+    gap: 20px;
   }
   .top-nav a {
     font-family: var(--font-display);
@@ -138,6 +171,35 @@ const buildDate = new Date().toISOString().slice(0, 10);
   }
   .top-nav a.active {
     color: var(--accent);
+  }
+  .header-search input {
+    width: 148px;
+    min-height: 34px;
+    padding: 0 12px;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    background: var(--glass-weak);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 13px;
+  }
+  .header-search input::placeholder {
+    color: var(--text-disabled);
+  }
+  .header-search input:focus {
+    outline: none;
+    border-color: var(--border-accent);
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
 
   main {
@@ -170,7 +232,7 @@ const buildDate = new Date().toISOString().slice(0, 10);
   }
 
   @media (max-width: 640px) {
-    .top-nav {
+    .header-tools {
       display: none;
     }
     .tab-bar {
@@ -181,7 +243,7 @@ const buildDate = new Date().toISOString().slice(0, 10);
       display: flex;
       justify-content: space-around;
       padding: 8px 0 max(8px, env(safe-area-inset-bottom));
-      background: rgba(7, 13, 32, 0.92);
+      background: rgba(13, 18, 36, 0.92);
       backdrop-filter: blur(18px);
       border-top: 1px solid var(--border-subtle);
       z-index: 10;

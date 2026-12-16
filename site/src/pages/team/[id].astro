@@ -1,9 +1,21 @@
 ---
 import Base from "../../layouts/Base.astro";
-import InitialsTile from "../../components/InitialsTile.astro";
+import TeamLogo from "../../components/TeamLogo.astro";
 import PlayerCard from "../../components/PlayerCard.astro";
 import MovementRow from "../../components/MovementRow.astro";
-import { formatBand, getTeam, getTeamIndex, type PlayerIndexEntry } from "../../lib/data";
+import {
+  COMPETITION_NAMES,
+  formatBand,
+  gameHref,
+  getAvailability,
+  getTeam,
+  getTeamIndex,
+  getTeamSeasonGames,
+  getTeamStanding,
+  pickCurrentTeamSeason,
+  shortTeamName,
+  type PlayerIndexEntry,
+} from "../../lib/data";
 
 export function getStaticPaths() {
   return getTeamIndex().map((t) => ({ params: { id: t.id } }));
@@ -11,15 +23,44 @@ export function getStaticPaths() {
 
 const team = getTeam(Astro.params.id);
 
-const rosterEntries: PlayerIndexEntry[] = team.roster.map((p) => ({
-  id: p.id,
-  name: p.name,
-  team_id: team.id,
-  team: null,
-  position: p.position,
-  country: p.country,
-  valuation: p.valuation,
-}));
+const availByPlayer = new Map(
+  getAvailability()
+    .filter((a) => a.player_id)
+    .map((a) => [a.player_id, a.status]),
+);
+
+const rosterEntries: Array<PlayerIndexEntry & { availabilityStatus: string | null }> =
+  team.roster.map((p) => {
+    const embedded =
+      p.availability && p.availability.status !== "available"
+        ? p.availability.status
+        : null;
+    return {
+      id: p.id,
+      name: p.name,
+      team_id: team.id,
+      team: null,
+      position: p.position,
+      country: p.country,
+      valuation: p.valuation,
+      availabilityStatus: embedded ?? availByPlayer.get(p.id) ?? null,
+    };
+  });
+
+const POSITION_ORDER = ["Guard", "Forward", "Center", "Unknown"] as const;
+function positionBucket(pos: string | null): (typeof POSITION_ORDER)[number] {
+  if (!pos) return "Unknown";
+  const p = pos.toLowerCase();
+  if (p.includes("guard")) return "Guard";
+  if (p.includes("forward")) return "Forward";
+  if (p.includes("center")) return "Center";
+  return "Unknown";
+}
+
+const byPosition = POSITION_ORDER.map((label) => ({
+  label,
+  players: rosterEntries.filter((p) => positionBucket(p.position) === label),
+})).filter((g) => g.players.length > 0);
 
 const totalValue = team.roster.reduce((sum, p) => sum + (p.valuation?.value_eur ?? 0), 0);
 const totalBand =
@@ -32,6 +73,21 @@ const totalBand =
         model_version: "",
       })
     : null;
+
+const currentSeasonId = pickCurrentTeamSeason(team.season_ids);
+const standing = currentSeasonId ? getTeamStanding(team.id, currentSeasonId) : null;
+const seasonGames = currentSeasonId ? getTeamSeasonGames(team.id, currentSeasonId) : [];
+const last3 = (team.recent_games?.length
+  ? team.recent_games
+  : seasonGames.filter((g) => g.played).slice(-3).reverse()
+).slice(0, 3);
+const next3 = (team.upcoming_games?.length
+  ? team.upcoming_games
+  : seasonGames.filter((g) => !g.played).slice(0, 3)
+).slice(0, 3);
+const compName = currentSeasonId
+  ? COMPETITION_NAMES[currentSeasonId.charAt(0)] ?? currentSeasonId
+  : null;
 ---
 
 <Base title={team.name} description={`${team.name} — depth chart, roster values, ins & outs.`}>
@@ -43,16 +99,71 @@ const totalBand =
     </nav>
     <p class="eyebrow">Depth chart</p>
     <header class="card head">
-      <InitialsTile name={team.name} id={team.id} size={64} />
+      <TeamLogo name={team.name} id={team.id} logoUrl={team.logo_url} size={64} />
       <div class="who">
         <h1>{team.name}</h1>
-        {totalBand && (
-          <p class="total">
-            Estimated roster value <span class="chip chip-gold tabular">{totalBand}</span>
-          </p>
-        )}
+        <div class="meta-row">
+          {standing && currentSeasonId && (
+            <span class="chip tabular">
+              {compName} {standing.wins}–{standing.losses}
+              {standing.position ? ` · #${standing.position}` : ""}
+            </span>
+          )}
+          {totalBand && (
+            <p class="total">
+              Estimated roster value <span class="chip chip-gold tabular">{totalBand}</span>
+            </p>
+          )}
+        </div>
       </div>
     </header>
+
+    {(last3.length > 0 || next3.length > 0) && (
+      <section class="schedule">
+        {last3.length > 0 && (
+          <div>
+            <p class="eyebrow">Last 3</p>
+            <div class="stack">
+              {last3.map((g) => {
+                const home = shortTeamName(g.home_team_id, g.home);
+                const away = shortTeamName(g.away_team_id, g.away);
+                return (
+                  <a href={gameHref(g)} class="card game tabular">
+                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                    <span class="line">
+                      <span>{home}</span>
+                      <strong>{g.home_score}</strong>
+                    </span>
+                    <span class="line">
+                      <span>{away}</span>
+                      <strong>{g.away_score}</strong>
+                    </span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        )}
+        {next3.length > 0 && (
+          <div>
+            <p class="eyebrow">Next 3</p>
+            <div class="stack">
+              {next3.map((g) => {
+                const home = shortTeamName(g.home_team_id, g.home);
+                const away = shortTeamName(g.away_team_id, g.away);
+                return (
+                  <a href={gameHref(g)} class="card game tabular">
+                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
+                    <span class="line">{home}</span>
+                    <span class="line muted">{away}</span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </section>
+    )}
 
     <section>
       <p class="eyebrow">
@@ -61,12 +172,19 @@ const totalBand =
           <span class="note">from most recent season played</span>
         )}
       </p>
-      {rosterEntries.length === 0 ? (
+      {byPosition.length === 0 ? (
         <p class="empty card">No roster on record yet.</p>
       ) : (
-        <div class="stack">
-          {rosterEntries.map((p) => <PlayerCard player={p} />)}
-        </div>
+        byPosition.map((group) => (
+          <div class="pos-group">
+            <h2 class="pos-label">{group.label}</h2>
+            <div class="stack">
+              {group.players.map((p) => (
+                <PlayerCard player={p} availabilityStatus={p.availabilityStatus} />
+              ))}
+            </div>
+          </div>
+        ))
       )}
     </section>
 
@@ -110,11 +228,17 @@ const totalBand =
     align-items: center;
     gap: 18px;
     padding: 20px;
-    margin-bottom: 32px;
+    margin-bottom: 28px;
   }
   h1 {
     font-size: 34px;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
   }
   .total {
     font-size: 13px;
@@ -122,15 +246,52 @@ const totalBand =
     display: flex;
     align-items: center;
     gap: 8px;
+    margin: 0;
+  }
+  .schedule {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
   }
   .stack {
     display: flex;
     flex-direction: column;
     gap: 10px;
   }
+  .game {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .when {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+  .line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .line.muted {
+    color: var(--text-secondary);
+  }
+  .pos-group {
+    margin-bottom: 20px;
+  }
+  .pos-label {
+    font-size: 18px;
+    margin: 0 0 10px;
+    color: var(--text-secondary);
+  }
   .empty {
     padding: 20px;
     color: var(--text-muted);
     font-size: 14px;
+  }
+  @media (max-width: 720px) {
+    .schedule {
+      grid-template-columns: 1fr;
+    }
   }
 </style>

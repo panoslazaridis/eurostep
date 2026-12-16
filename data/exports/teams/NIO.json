@@ -1,32 +1,215 @@
 {
  "id": "NIO",
+ "logo_url": null,
  "movements": [],
  "name": "Panionios Cosmorama Travel Athens",
+ "recent_games": [
+  {
+   "away": "Besiktas Fuzul Istanbul",
+   "away_score": 114,
+   "away_team_id": "BES",
+   "game_id": "U2025_177",
+   "gamecode": 177,
+   "home": "Panionios Cosmorama Travel Athens",
+   "home_score": 74,
+   "home_team_id": "NIO",
+   "id": "U2025_177",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2025",
+   "utc_date": "2026-02-10T17:30:00Z"
+  },
+  {
+   "away": "Panionios Cosmorama Travel Athens",
+   "away_score": 62,
+   "away_team_id": "NIO",
+   "game_id": "U2025_170",
+   "gamecode": 170,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 89,
+   "home_team_id": "LKB",
+   "id": "U2025_170",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2025",
+   "utc_date": "2026-02-04T17:00:00Z"
+  },
+  {
+   "away": "London Lions",
+   "away_score": 78,
+   "away_team_id": "LLI",
+   "game_id": "U2025_156",
+   "gamecode": 156,
+   "home": "Panionios Cosmorama Travel Athens",
+   "home_score": 79,
+   "home_team_id": "NIO",
+   "id": "U2025_156",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2025",
+   "utc_date": "2026-01-28T17:30:00Z"
+  },
+  {
+   "away": "Turk Telekom Ankara",
+   "away_score": 106,
+   "away_team_id": "TTK",
+   "game_id": "U2025_150",
+   "gamecode": 150,
+   "home": "Panionios Cosmorama Travel Athens",
+   "home_score": 61,
+   "home_team_id": "NIO",
+   "id": "U2025_150",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2025",
+   "utc_date": "2026-01-21T17:30:00Z"
+  },
+  {
+   "away": "Panionios Cosmorama Travel Athens",
+   "away_score": 87,
+   "away_team_id": "NIO",
+   "game_id": "U2025_137",
+   "gamecode": 137,
+   "home": "Dolomiti Energia Trento",
+   "home_score": 88,
+   "home_team_id": "TRN",
+   "id": "U2025_137",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2025",
+   "utc_date": "2026-01-13T19:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 85,
+   "away_team_id": "BUD",
+   "game_id": "U2025_129",
+   "gamecode": 129,
+   "home": "Panionios Cosmorama Travel Athens",
+   "home_score": 97,
+   "home_team_id": "NIO",
+   "id": "U2025_129",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2025",
+   "utc_date": "2026-01-07T17:30:00Z"
+  },
+  {
+   "away": "Panionios Cosmorama Travel Athens",
+   "away_score": 79,
+   "away_team_id": "NIO",
+   "game_id": "U2025_118",
+   "gamecode": 118,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 81,
+   "home_team_id": "BOU",
+   "id": "U2025_118",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2025",
+   "utc_date": "2025-12-30T17:15:00Z"
+  },
+  {
+   "away": "ratiopharm ulm",
+   "away_score": 94,
+   "away_team_id": "ULM",
+   "game_id": "U2025_108",
+   "gamecode": 108,
+   "home": "Panionios Cosmorama Travel Athens",
+   "home_score": 69,
+   "home_team_id": "NIO",
+   "id": "U2025_108",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2025",
+   "utc_date": "2025-12-17T17:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1998-08-04",
    "country": "Greece",
    "id": "006302",
    "name": "LOUNTZIS, MICHALIS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 658612,
-    "low": 457679,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.134,
+     "blended_production": 5.134,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 679006,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 114.4,
+       "minutes_share": 0.715,
+       "pir_per36": 15.73,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 471851,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 558146
+    "value_eur": 575429
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-06-22",
    "country": "Greece",
    "id": "006548",
    "name": "TSALMPOURIS, GIORGOS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.265,
+     "blended_production": 5.265,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 662662,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 321.6,
+       "minutes_share": 0.536,
+       "pir_per36": 15.11,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 460493,
     "model_version": "1.1",
     "provenance": "model",
@@ -34,74 +217,204 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-03-15",
    "country": "Greece",
    "id": "007437",
    "name": "GONTIKAS, KONSTANTINOS",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 284637,
-    "low": 197798,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 3.141,
+     "blended_production": 3.141,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 311451,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 158.8,
+       "minutes_share": 0.305,
+       "pir_per36": 6.57,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 216432,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 241218
+    "value_eur": 263942
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-08-29",
    "country": "Greece",
    "id": "009461",
    "name": "OIKONOMOPOULOS, SOTIRIS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 203285,
-    "low": 141266,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 2.577,
+     "blended_production": 2.577,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 212824,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 63.5,
+       "minutes_share": 0.159,
+       "pir_per36": 1.7,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 147895,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 172276
+    "value_eur": 180360
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-08-21",
    "country": "Greece",
    "id": "010063",
    "name": "NIKOLAIDIS, ALEXANDROS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 291873,
-    "low": 202827,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.168,
+     "blended_production": 3.168,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 303629,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 99.8,
+       "minutes_share": 0.416,
+       "pir_per36": 6.86,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 210996,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 247350
+    "value_eur": 257313
    }
   },
   {
+   "availability": null,
    "birth_date": "1990-11-22",
    "country": "Greece",
    "id": "011080",
    "name": "GKIKAS, NIKOS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 82771,
-    "low": 57518,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.48,
+     "best_euro_signal": 2.92,
+     "blended_production": 2.92,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 85048,
+    "inputs": {
+     "age": 36,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 184.7,
+       "minutes_share": 0.42,
+       "pir_per36": 8.19,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 59101,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 70145
+    "value_eur": 72075
    }
   },
   {
+   "availability": null,
    "birth_date": "1991-02-21",
    "country": "United States of America",
    "id": "011317",
    "name": "STARKS , MARKEL",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 3.259,
+     "blended_production": 3.259,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 194025,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 354.1,
+       "minutes_share": 0.632,
+       "pir_per36": 7.93,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 134830,
     "model_version": "1.1",
     "provenance": "model",
@@ -109,44 +422,130 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-03-15",
    "country": "Greece",
    "id": "012023",
    "name": "PAPAS, GEORGE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 353847,
-    "low": 245894,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.477,
+     "blended_production": 3.477,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 363934,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 156.5,
+       "minutes_share": 0.435,
+       "pir_per36": 11.04,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 252903,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 299871
+    "value_eur": 308419
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-08-16",
    "country": "United States of America",
    "id": "012095",
    "name": "THOMASSON, JOE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 596148,
-    "low": 414273,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 6.118,
+     "blended_production": 5.314,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 606116,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 131.2,
+       "minutes_share": 0.656,
+       "pir_per36": 23.87,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 501.4,
+       "minutes_share": 0.522,
+       "pir_per36": 11.7,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 421199,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 505211
+    "value_eur": 513658
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-10-19",
    "country": "United States of America",
    "id": "013910",
    "name": "WATSON, NATE",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.395,
+     "blended_production": 5.395,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 831371,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 387.8,
+       "minutes_share": 0.539,
+       "pir_per36": 15.41,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 577732,
     "model_version": "1.1",
     "provenance": "model",
@@ -154,14 +553,40 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-12-21",
    "country": "United States of America",
    "id": "013911",
    "name": "LEWIS, MATT",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.024,
+     "blended_production": 5.024,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 655882,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 411.1,
+       "minutes_share": 0.605,
+       "pir_per36": 12.78,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 455783,
     "model_version": "1.1",
     "provenance": "model",
@@ -169,14 +594,40 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-03-05",
    "country": "United States of America",
    "id": "013913",
    "name": "KREUSER, JACKSON",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.07,
+     "blended_production": 5.07,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 644326,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 382.5,
+       "minutes_share": 0.531,
+       "pir_per36": 14.68,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 447751,
     "model_version": "1.1",
     "provenance": "model",
@@ -184,74 +635,204 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-02-12",
    "country": "United States of America",
    "id": "013914",
    "name": "HANDS, JAYLEN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 734124,
-    "low": 510153,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.453,
+     "blended_production": 5.453,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 747778,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 180.7,
+       "minutes_share": 0.565,
+       "pir_per36": 18.33,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 519643,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 622139
+    "value_eur": 633711
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-11-13",
    "country": "Greece",
    "id": "013915",
    "name": "PATRIKIS, ANDREAS",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 421151,
-    "low": 292664,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 3.993,
+     "blended_production": 3.993,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 461228,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 101.6,
+       "minutes_share": 0.231,
+       "pir_per36": 13.82,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 320515,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 356908
+    "value_eur": 390872
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-01-08",
    "country": "United States of America",
    "id": "014004",
    "name": "TAYLOR, BRANDON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 424535,
-    "low": 295016,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 4.219,
+     "blended_production": 4.219,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 441585,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 82.6,
+       "minutes_share": 0.188,
+       "pir_per36": 9.15,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 306864,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 359776
+    "value_eur": 374225
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-12-04",
    "country": "United States of America",
    "id": "014167",
    "name": "DESHIELDS, KERON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 382023,
-    "low": 265474,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 4.26,
+     "blended_production": 4.26,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 395727,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 59.3,
+       "minutes_share": 0.494,
+       "pir_per36": 24.28,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 274996,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 323749
+    "value_eur": 335362
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-12-31",
    "country": "United States of America",
    "id": "014170",
    "name": "LEMON, STEDMON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 5.362,
+     "blended_production": 5.362,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 615044,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 309.9,
+       "minutes_share": 0.646,
+       "pir_per36": 12.78,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 427403,
     "model_version": "1.1",
     "provenance": "model",
@@ -263,5 +844,6 @@
  "season_ids": [
   "U2025"
  ],
- "short_code": "Panionios"
+ "short_code": "Panionios",
+ "upcoming_games": []
 }

@@ -6,7 +6,26 @@
  "country": "Spain",
  "height_cm": 209,
  "id": "005596",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-19",
+   "fee_eur": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
+   "low_confidence": false,
+   "player": "SIMA, YANKUBA",
+   "player_id": "005596",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  }
+ ],
  "name": "SIMA, YANKUBA",
  "nba_person_id": null,
  "position": "Center",
@@ -102,12 +121,37 @@
  "team": "Valencia Basket",
  "team_id": "PAM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 943701,
-  "low": 655792,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 6.4,
+   "blended_production": 6.4,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2025"
+   ]
+  },
+  "high": 1057811,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 49.5,
+     "minutes_share": 0.206,
+     "pir_per36": 2.18,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 735089,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 799747
+  "value_eur": 896450
  },
  "valuation_history": [
   {
@@ -123,13 +167,6 @@
    "low": 735089,
    "model_version": "1.1",
    "value_eur": 896450
-  },
-  {
-   "date": "2026-12-15",
-   "high": 943701,
-   "low": 655792,
-   "model_version": "1.1",
-   "value_eur": 799747
   }
  ]
 }

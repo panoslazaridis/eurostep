@@ -1,9 +1,141 @@
 {
  "id": "FUE",
+ "logo_url": null,
  "movements": [],
  "name": "Montakit Fuenlabrada",
+ "recent_games": [
+  {
+   "away": "Montakit Fuenlabrada",
+   "away_score": 76,
+   "away_team_id": "FUE",
+   "game_id": "U2016_161",
+   "gamecode": 161,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 100,
+   "home_team_id": "CAN",
+   "id": "U2016_161",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2016",
+   "utc_date": "2017-02-08T20:00:00Z"
+  },
+  {
+   "away": "UCAM Murcia",
+   "away_score": 69,
+   "away_team_id": "MUR",
+   "game_id": "U2016_154",
+   "gamecode": 154,
+   "home": "Montakit Fuenlabrada",
+   "home_score": 85,
+   "home_team_id": "FUE",
+   "id": "U2016_154",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2016",
+   "utc_date": "2017-01-31T19:30:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 91,
+   "away_team_id": "TIV",
+   "game_id": "U2016_145",
+   "gamecode": 145,
+   "home": "Montakit Fuenlabrada",
+   "home_score": 87,
+   "home_team_id": "FUE",
+   "id": "U2016_145",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2016",
+   "utc_date": "2017-01-25T19:30:00Z"
+  },
+  {
+   "away": "Montakit Fuenlabrada",
+   "away_score": 61,
+   "away_team_id": "FUE",
+   "game_id": "U2016_137",
+   "gamecode": 137,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 86,
+   "home_team_id": "TIV",
+   "id": "U2016_137",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2016",
+   "utc_date": "2017-01-18T17:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 75,
+   "away_team_id": "CAN",
+   "game_id": "U2016_129",
+   "gamecode": 129,
+   "home": "Montakit Fuenlabrada",
+   "home_score": 85,
+   "home_team_id": "FUE",
+   "id": "U2016_129",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2016",
+   "utc_date": "2017-01-10T19:30:00Z"
+  },
+  {
+   "away": "Montakit Fuenlabrada",
+   "away_score": 75,
+   "away_team_id": "FUE",
+   "game_id": "U2016_122",
+   "gamecode": 122,
+   "home": "UCAM Murcia",
+   "home_score": 87,
+   "home_team_id": "MUR",
+   "id": "U2016_122",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2016",
+   "utc_date": "2017-01-04T19:45:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 70,
+   "away_team_id": "LIE",
+   "game_id": "U2016_114",
+   "gamecode": 114,
+   "home": "Montakit Fuenlabrada",
+   "home_score": 81,
+   "home_team_id": "FUE",
+   "id": "U2016_114",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2016",
+   "utc_date": "2016-12-14T19:30:00Z"
+  },
+  {
+   "away": "Montakit Fuenlabrada",
+   "away_score": 83,
+   "away_team_id": "FUE",
+   "game_id": "U2016_101",
+   "gamecode": 101,
+   "home": "RETAbet Bilbao Basket",
+   "home_score": 97,
+   "home_team_id": "BIL",
+   "id": "U2016_101",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2016",
+   "utc_date": "2016-12-07T19:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1996-03-22",
    "country": "Sweden",
    "id": "003926",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-06-16",
    "country": "Spain",
    "id": "004431",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-10-20",
    "country": "United States of America",
    "id": "005790",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-08-15",
    "country": "Spain",
    "id": "007108",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-09-21",
    "country": "United States of America",
    "id": "007110",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-01-26",
    "country": "Spain",
    "id": "007155",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-03-14",
    "country": "Montenegro",
    "id": "AFB",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-06-12",
    "country": "Croatia",
    "id": "ATP",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1980-11-14",
    "country": "Spain",
    "id": "AWX",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-07-13",
    "country": "Spain",
    "id": "JJH",
@@ -88,5 +229,6 @@
  "season_ids": [
   "U2016"
  ],
- "short_code": "Montakit Fuenlabrada"
+ "short_code": "Montakit Fuenlabrada",
+ "upcoming_games": []
 }

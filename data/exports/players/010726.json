@@ -6,7 +6,26 @@
  "country": "Denmark",
  "height_cm": 197,
  "id": "010726",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "RATIOPHARM ULM",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JENSEN, TOBIAS",
+   "player_id": "010726",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Bayern Munich",
+   "to_team_id": "MUN",
+   "type": "arrival"
+  }
+ ],
  "name": "JENSEN, TOBIAS",
  "nba_person_id": null,
  "position": "Guard",
@@ -187,31 +206,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 45.5,
+   "fg2_pct": 40.0,
    "fg3_pct": 50.0,
    "ft_pct": 100.0,
-   "games": 7,
+   "games": 6,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 71.3,
+   "minutes": 64.7,
    "per36": {
     "ast": 5.0,
     "blk": 0.0,
     "pir": 6.1,
-    "pts": 9.6,
-    "reb": 3.5,
-    "stl": 2.0,
-    "tov": 5.0
+    "pts": 9.5,
+    "reb": 3.3,
+    "stl": 2.2,
+    "tov": 4.5
    },
    "per_game": {
-    "ast": 1.4,
+    "ast": 1.5,
     "blk": 0.0,
-    "minutes": 10.2,
-    "pir": 1.7,
-    "pts": 2.7,
+    "minutes": 10.8,
+    "pir": 1.8,
+    "pts": 2.8,
     "reb": 1.0,
-    "stl": 0.6,
-    "tov": 1.4
+    "stl": 0.7,
+    "tov": 1.3
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -220,25 +239,66 @@
    "team": "FC Bayern Munich",
    "team_id": "MUN",
    "totals": {
-    "ast": 10.0,
+    "ast": 9.0,
     "blk": 0.0,
-    "pir": 12.0,
-    "pts": 19.0,
-    "reb": 7.0,
+    "pir": 11.0,
+    "pts": 17.0,
+    "reb": 6.0,
     "stl": 4.0,
-    "tov": 10.0
+    "tov": 8.0
    }
   }
  ],
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 619358,
-  "low": 430401,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.045,
+   "best_euro_signal": 6.76,
+   "blended_production": 4.779,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "U2025",
+    "U2024"
+   ]
+  },
+  "high": 649700,
+  "inputs": {
+   "age": 22,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 64.7,
+     "minutes_share": 0.269,
+     "pir_per36": 6.12,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 523.0,
+     "minutes_share": 0.726,
+     "pir_per36": 14.32,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 144.1,
+     "minutes_share": 0.225,
+     "pir_per36": 8.74,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 451487,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 524880
+  "value_eur": 550594
  },
  "valuation_history": [
   {
@@ -254,13 +314,6 @@
    "low": 451487,
    "model_version": "1.1",
    "value_eur": 550594
-  },
-  {
-   "date": "2026-12-15",
-   "high": 619358,
-   "low": 430401,
-   "model_version": "1.1",
-   "value_eur": 524880
   }
  ]
 }

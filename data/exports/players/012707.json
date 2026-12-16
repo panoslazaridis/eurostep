@@ -6,7 +6,26 @@
  "country": "Canada",
  "height_cm": 188,
  "id": "012707",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "WURZBURG BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CARR, MARCUS",
+   "player_id": "012707",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Virtus Bologna",
+   "to_team_id": "VIR",
+   "type": "arrival"
+  }
+ ],
  "name": "CARR, MARCUS",
  "nba_person_id": null,
  "position": "Guard",
@@ -57,29 +76,29 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 47.6,
-   "fg3_pct": 32.8,
+   "fg2_pct": 46.9,
+   "fg3_pct": 33.3,
    "ft_pct": 73.8,
-   "games": 15,
-   "games_started": 15,
+   "games": 14,
+   "games_started": 14,
    "label": "2026-27",
-   "minutes": 314.9,
+   "minutes": 306.1,
    "per36": {
-    "ast": 7.8,
+    "ast": 8.0,
     "blk": 0.0,
-    "pir": 16.6,
-    "pts": 19.3,
-    "reb": 3.2,
-    "stl": 1.0,
+    "pir": 17.1,
+    "pts": 19.6,
+    "reb": 3.3,
+    "stl": 1.1,
     "tov": 3.2
    },
    "per_game": {
-    "ast": 4.5,
+    "ast": 4.9,
     "blk": 0.0,
-    "minutes": 21.0,
-    "pir": 9.7,
-    "pts": 11.3,
-    "reb": 1.9,
+    "minutes": 21.9,
+    "pir": 10.4,
+    "pts": 11.9,
+    "reb": 2.0,
     "stl": 0.6,
     "tov": 1.9
    },
@@ -93,22 +112,47 @@
     "ast": 68.0,
     "blk": 0.0,
     "pir": 145.0,
-    "pts": 169.0,
+    "pts": 167.0,
     "reb": 28.0,
     "stl": 9.0,
-    "tov": 28.0
+    "tov": 27.0
    }
   }
  ],
  "team": "Virtus Bologna",
  "team_id": "VIR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1578926,
-  "low": 1097219,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 9.321,
+   "blended_production": 9.321,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 1763206,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 306.1,
+     "minutes_share": 0.547,
+     "pir_per36": 17.06,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 1225279,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1338073
+  "value_eur": 1494243
  },
  "valuation_history": [
   {
@@ -117,13 +161,6 @@
    "low": 1225279,
    "model_version": "1.1",
    "value_eur": 1494243
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1578926,
-   "low": 1097219,
-   "model_version": "1.1",
-   "value_eur": 1338073
   }
  ]
 }

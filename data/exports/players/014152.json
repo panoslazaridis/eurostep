@@ -57,31 +57,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 54.1,
-   "fg3_pct": 21.8,
-   "ft_pct": 85.7,
-   "games": 15,
-   "games_started": 13,
+   "fg2_pct": 50.8,
+   "fg3_pct": 18.8,
+   "ft_pct": 84.6,
+   "games": 13,
+   "games_started": 11,
    "label": "2026-27",
-   "minutes": 347.7,
+   "minutes": 295.5,
    "per36": {
-    "ast": 5.9,
+    "ast": 5.5,
     "blk": 0.1,
-    "pir": 12.5,
-    "pts": 14.5,
-    "reb": 3.8,
+    "pir": 10.4,
+    "pts": 13.8,
+    "reb": 3.7,
     "stl": 0.4,
-    "tov": 3.3
+    "tov": 3.2
    },
    "per_game": {
-    "ast": 3.8,
+    "ast": 3.5,
     "blk": 0.1,
-    "minutes": 23.2,
-    "pir": 8.1,
-    "pts": 9.3,
-    "reb": 2.5,
-    "stl": 0.3,
-    "tov": 2.1
+    "minutes": 22.7,
+    "pir": 6.5,
+    "pts": 8.7,
+    "reb": 2.3,
+    "stl": 0.2,
+    "tov": 2.0
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -90,25 +90,58 @@
    "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
    "totals": {
-    "ast": 57.0,
+    "ast": 45.0,
     "blk": 1.0,
-    "pir": 121.0,
-    "pts": 140.0,
-    "reb": 37.0,
-    "stl": 4.0,
-    "tov": 32.0
+    "pir": 85.0,
+    "pts": 113.0,
+    "reb": 30.0,
+    "stl": 3.0,
+    "tov": 26.0
    }
   }
  ],
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1435018,
-  "low": 997215,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 9.755,
+   "blended_production": 7.351,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025"
+   ]
+  },
+  "high": 1205888,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 295.5,
+     "minutes_share": 0.568,
+     "pir_per36": 10.36,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 687.5,
+     "minutes_share": 0.554,
+     "pir_per36": 17.59,
+     "season_id": "E2025"
+    }
+   ]
+  },
+  "low": 837989,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1216117
+  "value_eur": 1021939
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 837989,
    "model_version": "1.1",
    "value_eur": 1021939
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1435018,
-   "low": 997215,
-   "model_version": "1.1",
-   "value_eur": 1216117
   }
  ]
 }

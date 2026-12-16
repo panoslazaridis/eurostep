@@ -314,30 +314,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 70.2,
-   "ft_pct": 60.6,
-   "games": 15,
-   "games_started": 9,
+   "fg2_pct": 68.0,
+   "ft_pct": 58.6,
+   "games": 13,
+   "games_started": 7,
    "label": "2026-27",
-   "minutes": 233.5,
+   "minutes": 207.1,
    "per36": {
-    "ast": 1.8,
-    "blk": 0.8,
-    "pir": 23.6,
-    "pts": 15.4,
+    "ast": 2.1,
+    "blk": 0.7,
+    "pir": 22.3,
+    "pts": 14.8,
     "reb": 10.3,
-    "stl": 1.1,
-    "tov": 2.3
+    "stl": 1.0,
+    "tov": 2.4
    },
    "per_game": {
-    "ast": 0.8,
+    "ast": 0.9,
     "blk": 0.3,
-    "minutes": 15.6,
-    "pir": 10.2,
-    "pts": 6.7,
+    "minutes": 15.9,
+    "pir": 9.8,
+    "pts": 6.5,
     "reb": 4.5,
     "stl": 0.5,
-    "tov": 1.0
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -347,24 +347,65 @@
    "team_id": "BES",
    "totals": {
     "ast": 12.0,
-    "blk": 5.0,
-    "pir": 153.0,
-    "pts": 100.0,
-    "reb": 67.0,
-    "stl": 7.0,
-    "tov": 15.0
+    "blk": 4.0,
+    "pir": 128.0,
+    "pts": 85.0,
+    "reb": 59.0,
+    "stl": 6.0,
+    "tov": 14.0
    }
   }
  ],
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2171919,
-  "low": 1509300,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 12.418,
+   "blended_production": 9.766,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "U2025",
+    "E2024"
+   ]
+  },
+  "high": 2148610,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 207.1,
+     "minutes_share": 0.398,
+     "pir_per36": 22.25,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 518.3,
+     "minutes_share": 0.589,
+     "pir_per36": 32.44,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 411.9,
+     "minutes_share": 0.412,
+     "pir_per36": 20.72,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1493101,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1840610
+  "value_eur": 1820856
  },
  "valuation_history": [
   {
@@ -380,13 +421,6 @@
    "low": 1493101,
    "model_version": "1.1",
    "value_eur": 1820856
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2171919,
-   "low": 1509300,
-   "model_version": "1.1",
-   "value_eur": 1840610
   }
  ]
 }

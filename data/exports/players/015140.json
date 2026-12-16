@@ -6,38 +6,57 @@
  "country": "Finland",
  "height_cm": 203,
  "id": "015140",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "PALLACANESTRO VARESE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "NKAMHOUA, OLIVIER",
+   "player_id": "015140",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  }
+ ],
  "name": "NKAMHOUA, OLIVIER",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 63.0,
-   "fg3_pct": 35.7,
-   "ft_pct": 60.0,
-   "games": 16,
+   "fg2_pct": 62.2,
+   "fg3_pct": 25.0,
+   "ft_pct": 61.5,
+   "games": 14,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 234.2,
+   "minutes": 194.4,
    "per36": {
-    "ast": 1.8,
-    "blk": 0.8,
-    "pir": 15.8,
-    "pts": 13.1,
+    "ast": 2.2,
+    "blk": 0.7,
+    "pir": 14.3,
+    "pts": 11.7,
     "reb": 7.8,
-    "stl": 1.2,
-    "tov": 2.3
+    "stl": 1.3,
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 0.8,
+    "ast": 0.9,
     "blk": 0.3,
-    "minutes": 14.6,
-    "pir": 6.4,
-    "pts": 5.3,
-    "reb": 3.2,
+    "minutes": 13.9,
+    "pir": 5.5,
+    "pts": 4.5,
+    "reb": 3.0,
     "stl": 0.5,
-    "tov": 0.9
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -47,24 +66,49 @@
    "team_id": "BAR",
    "totals": {
     "ast": 12.0,
-    "blk": 5.0,
-    "pir": 103.0,
-    "pts": 85.0,
-    "reb": 51.0,
-    "stl": 8.0,
-    "tov": 15.0
+    "blk": 4.0,
+    "pir": 77.0,
+    "pts": 63.0,
+    "reb": 42.0,
+    "stl": 7.0,
+    "tov": 14.0
    }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 767698,
-  "low": 533485,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.102,
+   "blended_production": 5.102,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 650799,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 194.4,
+     "minutes_share": 0.347,
+     "pir_per36": 14.26,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 452250,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 650592
+  "value_eur": 551525
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 452250,
    "model_version": "1.1",
    "value_eur": 551525
-  },
-  {
-   "date": "2026-12-15",
-   "high": 767698,
-   "low": 533485,
-   "model_version": "1.1",
-   "value_eur": 650592
   }
  ]
 }

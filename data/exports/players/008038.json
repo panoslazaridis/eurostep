@@ -4,20 +4,45 @@
  "claims": [
   {
    "claim_type": "signing",
-   "confidence": 13.75,
+   "confidence": 36.28646754625459,
    "published_at": "2026-12-02",
    "source_outlet": "Eurohoops",
    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUNSUjRmX0xUZ3dKMllCY1B3d2ZwRGJVd3lTemp6NHA5RGYxV0pWcGtJYWtnbk1qU3dCZFI1N2xEVFktQjUybDdkcjVrcHhWSDRrQkplbHlUVlVUNkNnaDNRdnJkVmI2RG5COHJUdVpweUR6S1ZrVExvVTlQZzl6c1FwNA?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUNSUjRmX0xUZ3dKMllCY1B3d2ZwRGJVd3lTemp6NHA5RGYxV0pWcGtJYWtnbk1qU3dCZFI1N2xEVFktQjUybDdkcjVrcHhWSDRrQkplbHlUVlVUNkNnaDNRdnJkVmI2RG5COHJUdVpweUR6S1ZrVExvVTlQZzl6c1FwNA?oc=5"
+    }
+   ],
    "status": "reported",
    "summary": "Chasson Randle signs with Tofas, Jordan Tillmon to Riga Zelli",
-   "trending": false
+   "trending": true
   }
  ],
  "contract": null,
  "country": "United States of America",
  "height_cm": 188,
  "id": "008038",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-03",
+   "fee_eur": null,
+   "from": "DORADOS DE CHIHUAHUA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RANDLE, CHASSON",
+   "player_id": "008038",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  }
+ ],
  "name": "RANDLE, CHASSON",
  "nba_person_id": null,
  "position": "Guard",
@@ -109,61 +134,42 @@
     "stl": 1.0,
     "tov": 10.0
    }
-  },
-  {
-   "competition": "U",
-   "fg2_pct": 25.0,
-   "fg3_pct": 0.0,
-   "ft_pct": 75.0,
-   "games": 1,
-   "games_started": 1,
-   "label": "2026-27",
-   "minutes": 17.7,
-   "per36": {
-    "ast": 4.1,
-    "blk": 0.0,
-    "pir": -2.0,
-    "pts": 10.2,
-    "reb": 4.1,
-    "stl": 0.0,
-    "tov": 4.1
-   },
-   "per_game": {
-    "ast": 2.0,
-    "blk": 0.0,
-    "minutes": 17.7,
-    "pir": -1.0,
-    "pts": 5.0,
-    "reb": 2.0,
-    "stl": 0.0,
-    "tov": 2.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Tofas Bursa",
-   "team_id": "BUR",
-   "totals": {
-    "ast": 2.0,
-    "blk": 0.0,
-    "pir": -1.0,
-    "pts": 5.0,
-    "reb": 2.0,
-    "stl": 0.0,
-    "tov": 2.0
-   }
   }
  ],
- "team": "Tofas Bursa",
- "team_id": "BUR",
+ "team": "London Lions",
+ "team_id": "LLI",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 236079,
-  "low": 164054,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 2.421,
+   "blended_production": 2.421,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2025"
+   ]
+  },
+  "high": 172351,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 117.7,
+     "minutes_share": 0.327,
+     "pir_per36": 2.45,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 119770,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 200067
+  "value_eur": 146061
  },
  "valuation_history": [
   {
@@ -179,13 +185,6 @@
    "low": 119770,
    "model_version": "1.1",
    "value_eur": 146061
-  },
-  {
-   "date": "2026-12-15",
-   "high": 236079,
-   "low": 164054,
-   "model_version": "1.1",
-   "value_eur": 200067
   }
  ]
 }

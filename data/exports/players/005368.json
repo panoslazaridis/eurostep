@@ -6,7 +6,26 @@
  "country": "Spain",
  "height_cm": 200,
  "id": "005368",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "CASADEMONT ZARAGOZA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "YUSTA, SANTI",
+   "player_id": "005368",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  }
+ ],
  "name": "YUSTA, SANTI",
  "nba_person_id": null,
  "position": "Forward",
@@ -101,31 +120,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 53.3,
-   "fg3_pct": 63.2,
-   "ft_pct": 73.7,
-   "games": 16,
+   "fg2_pct": 57.5,
+   "fg3_pct": 58.3,
+   "ft_pct": 85.7,
+   "games": 13,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 220.5,
+   "minutes": 167.4,
    "per36": {
-    "ast": 1.6,
+    "ast": 1.3,
     "blk": 0.2,
-    "pir": 14.4,
-    "pts": 16.0,
-    "reb": 4.6,
-    "stl": 1.1,
-    "tov": 2.9
+    "pir": 14.8,
+    "pts": 17.0,
+    "reb": 4.5,
+    "stl": 1.3,
+    "tov": 2.8
    },
    "per_game": {
-    "ast": 0.6,
+    "ast": 0.5,
     "blk": 0.1,
-    "minutes": 13.8,
-    "pir": 5.5,
+    "minutes": 12.9,
+    "pir": 5.3,
     "pts": 6.1,
-    "reb": 1.8,
-    "stl": 0.4,
-    "tov": 1.1
+    "reb": 1.6,
+    "stl": 0.5,
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -134,25 +153,50 @@
    "team": "Anadolu Efes Istanbul",
    "team_id": "IST",
    "totals": {
-    "ast": 10.0,
+    "ast": 6.0,
     "blk": 1.0,
-    "pir": 88.0,
-    "pts": 98.0,
-    "reb": 28.0,
-    "stl": 7.0,
-    "tov": 18.0
+    "pir": 69.0,
+    "pts": 79.0,
+    "reb": 21.0,
+    "stl": 6.0,
+    "tov": 13.0
    }
   }
  ],
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 630508,
-  "low": 438149,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.014,
+   "blended_production": 5.014,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 632942,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 167.4,
+     "minutes_share": 0.322,
+     "pir_per36": 14.84,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 439841,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 534329
+  "value_eur": 536392
  },
  "valuation_history": [
   {
@@ -161,13 +205,6 @@
    "low": 439841,
    "model_version": "1.1",
    "value_eur": 536392
-  },
-  {
-   "date": "2026-12-15",
-   "high": 630508,
-   "low": 438149,
-   "model_version": "1.1",
-   "value_eur": 534329
   }
  ]
 }

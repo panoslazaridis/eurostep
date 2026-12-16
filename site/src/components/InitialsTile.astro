@@ -1,6 +1,6 @@
 ---
-/** Generated initials tile — stands in for club crests (no licensed imagery).
-    Hue is deterministic from the id so a team keeps its colour forever. */
+/** Generated initials tile — fallback when no crest/photo is available.
+    Hue is deterministic from the id so a subject keeps its colour forever. */
 interface Props {
   name: string;
   id: string;
@@ -38,12 +38,13 @@ const hue = hash;
     border-radius: calc(var(--tile-size) / 4);
     background: linear-gradient(
       135deg,
-      hsl(var(--tile-hue) 45% 28%) 0%,
-      hsl(var(--tile-hue) 55% 18%) 100%
+      hsl(var(--tile-hue) 58% 34%) 0%,
+      hsl(var(--tile-hue) 62% 18%) 100%
     );
-    border: 1px solid var(--border-subtle);
+    border: 1px solid hsl(var(--tile-hue) 40% 42% / 0.45);
     color: var(--text-primary);
     font-size: calc(var(--tile-size) * 0.42);
     letter-spacing: 0;
+    font-weight: 700;
   }
 </style>

@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 193,
  "id": "012582",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANOLI CREMONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DURHAM, ALJAMI",
+   "player_id": "012582",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Baglietto Derthona Tortona",
+   "to_team_id": "TRT",
+   "type": "arrival"
+  }
+ ],
  "name": "DURHAM, ALJAMI",
  "nba_person_id": null,
  "position": "Guard",
@@ -57,30 +76,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 42.4,
+   "fg2_pct": 41.4,
    "fg3_pct": 30.0,
    "ft_pct": 72.0,
-   "games": 9,
+   "games": 8,
    "games_started": 5,
    "label": "2026-27",
-   "minutes": 149.3,
+   "minutes": 136.3,
    "per36": {
-    "ast": 4.6,
+    "ast": 3.7,
     "blk": 0.0,
-    "pir": 11.8,
-    "pts": 15.4,
-    "reb": 3.1,
-    "stl": 1.2,
-    "tov": 4.1
+    "pir": 11.6,
+    "pts": 15.8,
+    "reb": 3.4,
+    "stl": 1.1,
+    "tov": 4.0
    },
    "per_game": {
-    "ast": 2.1,
+    "ast": 1.8,
     "blk": 0.0,
-    "minutes": 16.6,
-    "pir": 5.4,
-    "pts": 7.1,
-    "reb": 1.4,
-    "stl": 0.6,
+    "minutes": 17.0,
+    "pir": 5.5,
+    "pts": 7.5,
+    "reb": 1.6,
+    "stl": 0.5,
     "tov": 1.9
    },
    "provenance": "official",
@@ -90,25 +109,50 @@
    "team": "Baglietto Derthona Tortona",
    "team_id": "TRT",
    "totals": {
-    "ast": 19.0,
+    "ast": 14.0,
     "blk": 0.0,
-    "pir": 49.0,
-    "pts": 64.0,
+    "pir": 44.0,
+    "pts": 60.0,
     "reb": 13.0,
-    "stl": 5.0,
-    "tov": 17.0
+    "stl": 4.0,
+    "tov": 15.0
    }
   }
  ],
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 354569,
-  "low": 246396,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.527,
+   "blended_production": 3.527,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 372332,
+  "inputs": {
+   "age": 28,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 136.3,
+     "minutes_share": 0.426,
+     "pir_per36": 11.62,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 258739,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 300483
+  "value_eur": 315536
  },
  "valuation_history": [
   {
@@ -117,13 +161,6 @@
    "low": 258739,
    "model_version": "1.1",
    "value_eur": 315536
-  },
-  {
-   "date": "2026-12-15",
-   "high": 354569,
-   "low": 246396,
-   "model_version": "1.1",
-   "value_eur": 300483
   }
  ]
 }

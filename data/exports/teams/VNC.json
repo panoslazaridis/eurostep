@@ -1,174 +1,859 @@
 {
  "id": "VNC",
- "movements": [],
+ "logo_url": "https://media-cdn.incrowdsports.com/104f5074-9f23-47da-a21f-f2078db8244c.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-12",
+   "fee_eur": null,
+   "from": "Umana Reyer Venice",
+   "from_team_id": "VNC",
+   "low_confidence": false,
+   "player": "GREEN, ERICK",
+   "player_id": "005159",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "VIRTUS PADOVA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FASOLO, FEDERICO",
+   "player_id": "014515",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "PALLACANESTRO CANTU",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GREEN, ERICK",
+   "player_id": "005159",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANOLI CREMONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GRANT, SASHA",
+   "player_id": "008250",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LDLC ASVEL VILLEURBANNE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WATSON, GLYNN",
+   "player_id": "014013",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MANRESA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OLINDE, LOUIS",
+   "player_id": "006919",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SPIROU CHARLEROI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BOAKYE, ENOCH",
+   "player_id": "014836",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ANDORRA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RICE, SIR'JABARI",
+   "player_id": "014835",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VL PESARO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MARETTO, OCTAVIO",
+   "player_id": "011664",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "Umana Reyer Venice",
+ "recent_games": [
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 107,
+   "away_team_id": "VNC",
+   "game_id": "U2026_119",
+   "gamecode": 119,
+   "home": "Skyliners Frankfurt",
+   "home_score": 97,
+   "home_team_id": "FRA",
+   "id": "U2026_119",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:30:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 76,
+   "away_team_id": "VNC",
+   "game_id": "U2026_102",
+   "gamecode": 102,
+   "home": "London Lions",
+   "home_score": 80,
+   "home_team_id": "LLI",
+   "id": "U2026_102",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T19:30:00Z"
+  },
+  {
+   "away": "Siauliai Basketball",
+   "away_score": 77,
+   "away_team_id": "SIA",
+   "game_id": "U2026_88",
+   "gamecode": 88,
+   "home": "Umana Reyer Venice",
+   "home_score": 98,
+   "home_team_id": "VNC",
+   "id": "U2026_88",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T19:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 80,
+   "away_team_id": "VNC",
+   "game_id": "U2026_69",
+   "gamecode": 69,
+   "home": "La Laguna Tenerife",
+   "home_score": 82,
+   "home_team_id": "TNF",
+   "id": "U2026_69",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T20:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 79,
+   "away_team_id": "VNC",
+   "game_id": "U2026_56",
+   "gamecode": 56,
+   "home": "Maxima Roma",
+   "home_score": 90,
+   "home_team_id": "MRO",
+   "id": "U2026_56",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T18:30:00Z"
+  },
+  {
+   "away": "Turk Telekom Ankara",
+   "away_score": 65,
+   "away_team_id": "TTK",
+   "game_id": "U2026_38",
+   "gamecode": 38,
+   "home": "Umana Reyer Venice",
+   "home_score": 75,
+   "home_team_id": "VNC",
+   "id": "U2026_38",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T19:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 92,
+   "away_team_id": "VNC",
+   "game_id": "U2026_23",
+   "gamecode": 23,
+   "home": "U-BT Cluj-Napoca",
+   "home_score": 98,
+   "home_team_id": "CLU",
+   "id": "U2026_23",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-07T16:00:00Z"
+  },
+  {
+   "away": "Skyliners Frankfurt",
+   "away_score": 72,
+   "away_team_id": "FRA",
+   "game_id": "U2026_7",
+   "gamecode": 7,
+   "home": "Umana Reyer Venice",
+   "home_score": 104,
+   "home_team_id": "VNC",
+   "id": "U2026_7",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-29T18:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1994-10-07",
    "country": "Italy",
    "id": "003759",
    "name": "TESSITORI,  AMEDEO",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 894576,
-    "low": 621655,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 7.451,
+     "blended_production": 6.05,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 889177,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 151.8,
+       "minutes_share": 0.542,
+       "pir_per36": 27.75,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 282.2,
+       "minutes_share": 0.371,
+       "pir_per36": 21.82,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 213.3,
+       "minutes_share": 0.314,
+       "pir_per36": 15.19,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 617902,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 758116
+    "value_eur": 753540
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-06-10",
    "country": "Italy",
    "id": "005390",
    "name": "DE NICOLAO, GIOVANNI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 265136,
-    "low": 184247,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.675,
+     "blended_production": 3.11,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 294804,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 66.9,
+       "minutes_share": 0.279,
+       "pir_per36": 22.6,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 104.2,
+       "minutes_share": 0.186,
+       "pir_per36": 2.76,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 204863,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 224692
+    "value_eur": 249834
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-03-19",
    "country": "Germany",
    "id": "006919",
    "name": "OLINDE, LOUIS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 626150,
-    "low": 435121,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.435,
+     "blended_production": 5.127,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "E2024"
+     ]
+    },
+    "high": 656055,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 94.6,
+       "minutes_share": 0.473,
+       "pir_per36": 24.35,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 356.8,
+       "minutes_share": 0.558,
+       "pir_per36": 17.76,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 438.5,
+       "minutes_share": 0.477,
+       "pir_per36": 9.69,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 455902,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 530636
+    "value_eur": 555979
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-03-30",
    "country": "Italy",
    "id": "007921",
    "name": "CANDI, LEONARDO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 614856,
-    "low": 427273,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.06,
+     "blended_production": 4.652,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 579863,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 155.8,
+       "minutes_share": 0.557,
+       "pir_per36": 17.79,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 362.7,
+       "minutes_share": 0.477,
+       "pir_per36": 12.8,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 402956,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 521065
+    "value_eur": 491410
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-10-20",
    "country": "United States of America",
    "id": "008052",
    "name": "WILTJER, KYLE",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 708796,
-    "low": 492553,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 7.205,
+     "blended_production": 6.271,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 711339,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 154.4,
+       "minutes_share": 0.552,
+       "pir_per36": 20.98,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 428.1,
+       "minutes_share": 0.563,
+       "pir_per36": 19.68,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 381.7,
+       "minutes_share": 0.53,
+       "pir_per36": 20.47,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 494320,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 600675
+    "value_eur": 602830
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-02-15",
    "country": "Italy",
    "id": "008250",
    "name": "GRANT, SASHA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 252962,
-    "low": 175787,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 2.983,
+     "blended_production": 2.983,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 267003,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 85.8,
+       "minutes_share": 0.306,
+       "pir_per36": 9.23,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 185544,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 214375
+    "value_eur": 226274
    }
   },
   {
+   "availability": null,
    "birth_date": "2004-04-07",
    "country": "Italy",
    "id": "011664",
    "name": "MARETTO, OCTAVIO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 327212,
-    "low": 227385,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.045,
+     "best_euro_signal": 2.979,
+     "blended_production": 2.979,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 304961,
+    "inputs": {
+     "age": 22,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 108.8,
+       "minutes_share": 0.34,
+       "pir_per36": 8.27,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 211922,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 277299
+    "value_eur": 258442
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-04-06",
    "country": "United States of America",
    "id": "011909",
    "name": "PARKS, JORDAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 668209,
-    "low": 464348,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 6.618,
+     "blended_production": 5.683,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 688697,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 182.8,
+       "minutes_share": 0.571,
+       "pir_per36": 15.36,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 362.1,
+       "minutes_share": 0.566,
+       "pir_per36": 18.0,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 402.1,
+       "minutes_share": 0.628,
+       "pir_per36": 15.22,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 478586,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 566279
+    "value_eur": 583642
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-04-03",
    "country": "Italy",
    "id": "012588",
    "name": "JANELIDZE, GIGA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 296918,
-    "low": 206333,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 3.418,
+     "blended_production": 3.36,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 312566,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 5.2,
+       "minutes_share": 0.065,
+       "pir_per36": 0.0,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 26.9,
+       "minutes_share": 0.336,
+       "pir_per36": 14.73,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 217207,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 251626
+    "value_eur": 264887
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-06-16",
    "country": "United States of America",
    "id": "013928",
    "name": "BOWMAN, KY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 606284,
-    "low": 421316,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.371,
+     "blended_production": 4.703,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 590055,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 175.7,
+       "minutes_share": 0.549,
+       "pir_per36": 12.5,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 254.9,
+       "minutes_share": 0.531,
+       "pir_per36": 16.39,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 410038,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 513800
+    "value_eur": 500047
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-03-09",
    "country": "United States of America",
    "id": "014013",
    "name": "WATSON, GLYNN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1555451,
-    "low": 1080906,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 11.28,
+     "blended_production": 8.326,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "E2025"
+     ]
+    },
+    "high": 1471614,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 204.5,
+       "minutes_share": 0.639,
+       "pir_per36": 19.36,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 767.2,
+       "minutes_share": 0.639,
+       "pir_per36": 17.64,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 1022647,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1318179
+    "value_eur": 1247131
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-07-22",
    "country": "Italy",
    "id": "014515",
@@ -177,36 +862,89 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-12-28",
    "country": "United States of America",
    "id": "014835",
    "name": "RICE, SIR'JABARI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 345088,
-    "low": 239807,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.599,
+     "blended_production": 3.599,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 384576,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 15.6,
+       "minutes_share": 0.389,
+       "pir_per36": 18.52,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 267247,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 292448
+    "value_eur": 325912
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-03-24",
    "country": "Canada",
    "id": "014836",
    "name": "BOAKYE, ENOCH",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 774254,
-    "low": 538041,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 4.941,
+     "blended_production": 4.941,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 682268,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 123.4,
+       "minutes_share": 0.441,
+       "pir_per36": 13.71,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 474119,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 656148
+    "value_eur": 578194
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-12-19",
    "country": "Italy",
    "id": "015231",
@@ -226,5 +964,103 @@
   "U2025",
   "U2026"
  ],
- "short_code": "Reyer Venice"
+ "short_code": "Reyer Venice",
+ "upcoming_games": [
+  {
+   "away": "U-BT Cluj-Napoca",
+   "away_score": null,
+   "away_team_id": "CLU",
+   "game_id": "U2026_135",
+   "gamecode": 135,
+   "home": "Umana Reyer Venice",
+   "home_score": null,
+   "home_team_id": "VNC",
+   "id": "U2026_135",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": null,
+   "away_team_id": "VNC",
+   "game_id": "U2026_150",
+   "gamecode": 150,
+   "home": "Turk Telekom Ankara",
+   "home_score": null,
+   "home_team_id": "TTK",
+   "id": "U2026_150",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T16:30:00Z"
+  },
+  {
+   "away": "Maxima Roma",
+   "away_score": null,
+   "away_team_id": "MRO",
+   "game_id": "U2026_168",
+   "gamecode": 168,
+   "home": "Umana Reyer Venice",
+   "home_score": null,
+   "home_team_id": "VNC",
+   "id": "U2026_168",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T19:00:00Z"
+  },
+  {
+   "away": "La Laguna Tenerife",
+   "away_score": null,
+   "away_team_id": "TNF",
+   "game_id": "U2026_181",
+   "gamecode": 181,
+   "home": "Umana Reyer Venice",
+   "home_score": null,
+   "home_team_id": "VNC",
+   "id": "U2026_181",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": null,
+   "away_team_id": "VNC",
+   "game_id": "U2026_200",
+   "gamecode": 200,
+   "home": "Siauliai Basketball",
+   "home_score": null,
+   "home_team_id": "SIA",
+   "id": "U2026_200",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T16:30:00Z"
+  },
+  {
+   "away": "London Lions",
+   "away_score": null,
+   "away_team_id": "LLI",
+   "game_id": "U2026_214",
+   "gamecode": 214,
+   "home": "Umana Reyer Venice",
+   "home_score": null,
+   "home_team_id": "VNC",
+   "id": "U2026_214",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-12T19:00:00Z"
+  }
+ ]
 }

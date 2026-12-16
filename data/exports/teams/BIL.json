@@ -1,9 +1,141 @@
 {
  "id": "BIL",
+ "logo_url": null,
  "movements": [],
  "name": "RETAbet Bilbao Basket",
+ "recent_games": [
+  {
+   "away": "RETAbet Bilbao Basket",
+   "away_score": 68,
+   "away_team_id": "BIL",
+   "game_id": "U2017_116",
+   "gamecode": 116,
+   "home": "ALBA Berlin",
+   "home_score": 86,
+   "home_team_id": "BER",
+   "id": "U2017_116",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2017",
+   "utc_date": "2017-12-27T19:00:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 91,
+   "away_team_id": "TIV",
+   "game_id": "U2017_104",
+   "gamecode": 104,
+   "home": "RETAbet Bilbao Basket",
+   "home_score": 69,
+   "home_team_id": "BIL",
+   "id": "U2017_104",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2017",
+   "utc_date": "2017-12-20T19:30:00Z"
+  },
+  {
+   "away": "RETAbet Bilbao Basket",
+   "away_score": 83,
+   "away_team_id": "BIL",
+   "game_id": "U2017_91",
+   "gamecode": 91,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 67,
+   "home_team_id": "PAR",
+   "id": "U2017_91",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2017",
+   "utc_date": "2017-12-13T19:45:00Z"
+  },
+  {
+   "away": "RETAbet Bilbao Basket",
+   "away_score": 74,
+   "away_team_id": "BIL",
+   "game_id": "U2017_81",
+   "gamecode": 81,
+   "home": "Limoges CSP",
+   "home_score": 86,
+   "home_team_id": "LMG",
+   "id": "U2017_81",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2017",
+   "utc_date": "2017-12-05T19:00:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 96,
+   "away_team_id": "LIE",
+   "game_id": "U2017_67",
+   "gamecode": 67,
+   "home": "RETAbet Bilbao Basket",
+   "home_score": 79,
+   "home_team_id": "BIL",
+   "id": "U2017_67",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2017",
+   "utc_date": "2017-11-15T19:30:00Z"
+  },
+  {
+   "away": "ALBA Berlin",
+   "away_score": 94,
+   "away_team_id": "BER",
+   "game_id": "U2017_56",
+   "gamecode": 56,
+   "home": "RETAbet Bilbao Basket",
+   "home_score": 86,
+   "home_team_id": "BIL",
+   "id": "U2017_56",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2017",
+   "utc_date": "2017-11-08T19:30:00Z"
+  },
+  {
+   "away": "RETAbet Bilbao Basket",
+   "away_score": 86,
+   "away_team_id": "BIL",
+   "game_id": "U2017_44",
+   "gamecode": 44,
+   "home": "Lokomotiv Kuban Krasnodar",
+   "home_score": 102,
+   "home_team_id": "TIV",
+   "id": "U2017_44",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2017",
+   "utc_date": "2017-11-01T17:00:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": 96,
+   "away_team_id": "PAR",
+   "game_id": "U2017_33",
+   "gamecode": 33,
+   "home": "RETAbet Bilbao Basket",
+   "home_score": 92,
+   "home_team_id": "BIL",
+   "id": "U2017_33",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2017",
+   "utc_date": "2017-10-24T18:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-09-13",
    "country": "Spain",
    "id": "001077",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1980-08-06",
    "country": "Spain",
    "id": "001295",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-07-22",
    "country": "Netherlands",
    "id": "003893",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-05-04",
    "country": "Serbia",
    "id": "003991",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-10",
    "country": "Spain",
    "id": "005223",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-11-02",
    "country": "Sweden",
    "id": "006401",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-10-18",
    "country": "Slovenia",
    "id": "006491",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-05-16",
    "country": "Austria",
    "id": "007943",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-04-28",
    "country": "United States of America",
    "id": "007944",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-02-14",
    "country": "Italy",
    "id": "007945",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-07-26",
    "country": "United States of America",
    "id": "007957",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-05-17",
    "country": "United States of America",
    "id": "008060",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1979-06-12",
    "country": "Spain",
    "id": "BFJ",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-05-12",
    "country": "Belgium",
    "id": "CRF",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-10-07",
    "country": "Belgium",
    "id": "JPJ",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-09-05",
    "country": "Spain",
    "id": "LJB",
@@ -137,5 +284,6 @@
   "U2016",
   "U2017"
  ],
- "short_code": "RETAbet Bilbao Basket"
+ "short_code": "RETAbet Bilbao Basket",
+ "upcoming_games": []
 }

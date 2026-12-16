@@ -1,0 +1,126 @@
+---
+import Base from "../../layouts/Base.astro";
+import MarketSubnav from "../../components/MarketSubnav.astro";
+import { claimOutlets, displayName, getMarket } from "../../lib/data";
+
+const market = getMarket();
+const trending = market.trending ?? [];
+
+const rows = trending.map((c) => {
+  const outlets = claimOutlets(c);
+  return { claim: c, outlets, multi: outlets.length >= 2 };
+});
+---
+
+<Base
+  title="Rumours"
+  description="Transfer claims attributed to named outlets — each row links to the article that raised it."
+>
+  <p class="eyebrow">The Market</p>
+  <h1>Rumours</h1>
+  <MarketSubnav active="rumours" />
+  <p class="lede">
+    Linked, leaving, denied, pursued, signed — if a sports desk names a player, it can land
+    here. Tap the outlet for the article. One source is enough; multi-outlet gets a badge.
+  </p>
+
+  {rows.length === 0 ? (
+    <p class="empty card">No attributed claims in the current window. Check back after the next rumours pull.</p>
+  ) : (
+    <section>
+      <p class="eyebrow">Attributed claims · last ~3 weeks</p>
+      <div class="stack">
+        {rows.slice(0, 60).map(({ claim: c, outlets, multi }) => (
+          <div class="card trend-row">
+            <a href={`/player/${c.player_id}/`} class="who">
+              {displayName(c.player ?? c.player_id ?? "")}
+            </a>
+            <a class="sum" href={c.source_url} rel="noopener noreferrer" target="_blank">
+              {c.summary}
+            </a>
+            <span class="src">
+              {outlets.map((s, i) => (
+                <>
+                  {i > 0 && <span class="sep"> · </span>}
+                  {s.source_url ? (
+                    <a href={s.source_url} rel="noopener noreferrer" target="_blank">
+                      {s.source_outlet}
+                    </a>
+                  ) : (
+                    s.source_outlet
+                  )}
+                </>
+              ))}
+              {outlets.length === 0 && "Unattributed"}
+              {" · "}
+              {c.claim_type}
+              {c.published_at ? ` · ${c.published_at}` : ""}
+              {multi && <span class="badge">multi-source</span>}
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+</Base>
+
+<style>
+  h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+  }
+  .lede {
+    color: var(--text-secondary);
+    font-size: 14px;
+    max-width: 40rem;
+    margin: 0 0 20px;
+  }
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .trend-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+  }
+  .trend-row .who {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 18px;
+  }
+  .trend-row .who:hover,
+  .trend-row .sum:hover,
+  .trend-row .src a:hover {
+    color: var(--accent);
+  }
+  .trend-row .sum {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .trend-row .src {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .trend-row .src a {
+    color: inherit;
+  }
+  .badge {
+    margin-left: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .empty {
+    padding: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+</style>

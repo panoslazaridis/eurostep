@@ -1,9 +1,141 @@
 {
  "id": "CSK",
+ "logo_url": null,
  "movements": [],
  "name": "CSKA Moscow",
+ "recent_games": [
+  {
+   "away": "CSKA Moscow",
+   "away_score": 75,
+   "away_team_id": "CSK",
+   "game_id": "E2021_229",
+   "gamecode": 229,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": 84,
+   "home_team_id": "TEL",
+   "id": "E2021_229",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 26,
+   "season_id": "E2021",
+   "utc_date": "2022-02-10T19:05:00Z"
+  },
+  {
+   "away": "ALBA Berlin",
+   "away_score": 72,
+   "away_team_id": "BER",
+   "game_id": "E2021_221",
+   "gamecode": 221,
+   "home": "CSKA Moscow",
+   "home_score": 91,
+   "home_team_id": "CSK",
+   "id": "E2021_221",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 25,
+   "season_id": "E2021",
+   "utc_date": "2022-02-04T17:00:00Z"
+  },
+  {
+   "away": "Anadolu Efes Istanbul",
+   "away_score": 99,
+   "away_team_id": "IST",
+   "game_id": "E2021_214",
+   "gamecode": 214,
+   "home": "CSKA Moscow",
+   "home_score": 97,
+   "home_team_id": "CSK",
+   "id": "E2021_214",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 24,
+   "season_id": "E2021",
+   "utc_date": "2022-02-02T17:00:00Z"
+  },
+  {
+   "away": "CSKA Moscow",
+   "away_score": 86,
+   "away_team_id": "CSK",
+   "game_id": "E2021_203",
+   "gamecode": 203,
+   "home": "UNICS Kazan",
+   "home_score": 75,
+   "home_team_id": "UNK",
+   "id": "E2021_203",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 23,
+   "season_id": "E2021",
+   "utc_date": "2022-01-28T16:00:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
+   "away_score": 67,
+   "away_team_id": "MIL",
+   "game_id": "E2021_195",
+   "gamecode": 195,
+   "home": "CSKA Moscow",
+   "home_score": 57,
+   "home_team_id": "CSK",
+   "id": "E2021_195",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 22,
+   "season_id": "E2021",
+   "utc_date": "2022-01-21T17:00:00Z"
+  },
+  {
+   "away": "LDLC ASVEL Villeurbanne",
+   "away_score": 83,
+   "away_team_id": "ASV",
+   "game_id": "E2021_186",
+   "gamecode": 186,
+   "home": "CSKA Moscow",
+   "home_score": 90,
+   "home_team_id": "CSK",
+   "id": "E2021_186",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 21,
+   "season_id": "E2021",
+   "utc_date": "2022-01-14T17:00:00Z"
+  },
+  {
+   "away": "CSKA Moscow",
+   "away_score": 98,
+   "away_team_id": "CSK",
+   "game_id": "E2021_179",
+   "gamecode": 179,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": 74,
+   "home_team_id": "PAN",
+   "id": "E2021_179",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2021",
+   "utc_date": "2022-01-12T19:00:00Z"
+  },
+  {
+   "away": "CSKA Moscow",
+   "away_score": 65,
+   "away_team_id": "CSK",
+   "game_id": "E2021_153",
+   "gamecode": 153,
+   "home": "Real Madrid",
+   "home_score": 71,
+   "home_team_id": "MAD",
+   "id": "E2021_153",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "E2021",
+   "utc_date": "2021-12-23T19:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-02-28",
    "country": "Russian Federation",
    "id": "002072",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-08-04",
    "country": "Russian Federation",
    "id": "002276",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-10-18",
    "country": "Russian Federation",
    "id": "003571",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-08-05",
    "country": "Russian Federation",
    "id": "004623",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-07-18",
    "country": "Russian Federation",
    "id": "004941",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-08-27",
    "country": "Russian Federation",
    "id": "006135",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-03-20",
    "country": "Russian Federation",
    "id": "006357",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-01-25",
    "country": "Russian Federation",
    "id": "006710",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-04-29",
    "country": "United States of America",
    "id": "007148",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-06-28",
    "country": "Russian Federation",
    "id": "007491",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-09-11",
    "country": "Russian Federation",
    "id": "008995",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-30",
    "country": "United States of America",
    "id": "009767",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-08-03",
    "country": "Russian Federation",
    "id": "BCQ",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-10-05",
    "country": "Russian Federation",
    "id": "JLX",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-12-16",
    "country": "Russian Federation",
    "id": "KVZ",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-02-07",
    "country": "United Kingdom",
    "id": "LOO",
@@ -141,5 +288,6 @@
   "E2020",
   "E2021"
  ],
- "short_code": "CSKA Moscow"
+ "short_code": "CSKA Moscow",
+ "upcoming_games": []
 }

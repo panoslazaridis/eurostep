@@ -13,24 +13,16 @@
  "seasons": [
   {
    "competition": "U",
-   "games": 2,
+   "games": 1,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 1.1,
-   "per36": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": -31.3,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 0.0,
-    "tov": 0.0
-   },
+   "minutes": 0.7,
+   "per36": {},
    "per_game": {
     "ast": 0.0,
     "blk": 0.0,
-    "minutes": 0.6,
-    "pir": -0.5,
+    "minutes": 0.7,
+    "pir": -1.0,
     "pts": 0.0,
     "reb": 0.0,
     "stl": 0.0,
@@ -56,12 +48,37 @@
  "team": "London Lions",
  "team_id": "LLI",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 234994,
-  "low": 163301,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.825,
+   "best_euro_signal": 3.394,
+   "blended_production": 3.394,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 249165,
+  "inputs": {
+   "age": 18,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 0.7,
+     "minutes_share": 0.016,
+     "pir_per36": -55.38,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 173148,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 199148
+  "value_eur": 211157
  },
  "valuation_history": [
   {
@@ -70,13 +87,6 @@
    "low": 173148,
    "model_version": "1.1",
    "value_eur": 211157
-  },
-  {
-   "date": "2026-12-15",
-   "high": 234994,
-   "low": 163301,
-   "model_version": "1.1",
-   "value_eur": 199148
   }
  ]
 }

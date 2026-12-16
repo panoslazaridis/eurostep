@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 188,
  "id": "012585",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ASD FUTURVIRTUS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MORGAN, MATTHEW",
+   "player_id": "012585",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Aris Thessaloniki",
+   "to_team_id": "ARI",
+   "type": "arrival"
+  }
+ ],
  "name": "MORGAN, MATTHEW",
  "nba_person_id": null,
  "position": "Guard",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 48.4,
-   "fg3_pct": 42.6,
-   "ft_pct": 92.7,
-   "games": 9,
+   "fg2_pct": 50.0,
+   "fg3_pct": 44.4,
+   "ft_pct": 94.3,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 190.4,
+   "minutes": 167.3,
    "per36": {
-    "ast": 3.4,
+    "ast": 3.7,
     "blk": 0.0,
-    "pir": 25.1,
-    "pts": 27.6,
-    "reb": 4.0,
+    "pir": 26.9,
+    "pts": 28.6,
+    "reb": 4.3,
     "stl": 0.9,
-    "tov": 2.8
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 2.0,
+    "ast": 2.1,
     "blk": 0.0,
-    "minutes": 21.2,
-    "pir": 14.8,
-    "pts": 16.2,
-    "reb": 2.3,
-    "stl": 0.6,
-    "tov": 1.7
+    "minutes": 20.9,
+    "pir": 15.6,
+    "pts": 16.6,
+    "reb": 2.5,
+    "stl": 0.5,
+    "tov": 1.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -178,25 +197,66 @@
    "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
-    "ast": 18.0,
+    "ast": 17.0,
     "blk": 0.0,
-    "pir": 133.0,
-    "pts": 146.0,
-    "reb": 21.0,
-    "stl": 5.0,
-    "tov": 15.0
+    "pir": 125.0,
+    "pts": 133.0,
+    "reb": 20.0,
+    "stl": 4.0,
+    "tov": 12.0
    }
   }
  ],
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1357632,
-  "low": 943439,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 11.012,
+   "blended_production": 7.851,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1339687,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 167.3,
+     "minutes_share": 0.523,
+     "pir_per36": 26.89,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 677.8,
+     "minutes_share": 0.498,
+     "pir_per36": 22.09,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 634.3,
+     "minutes_share": 0.466,
+     "pir_per36": 14.7,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 930968,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1150536
+  "value_eur": 1135328
  },
  "valuation_history": [
   {
@@ -212,13 +272,6 @@
    "low": 930968,
    "model_version": "1.1",
    "value_eur": 1135328
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1357632,
-   "low": 943439,
-   "model_version": "1.1",
-   "value_eur": 1150536
   }
  ]
 }

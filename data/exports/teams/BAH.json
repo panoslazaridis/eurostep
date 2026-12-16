@@ -1,204 +1,919 @@
 {
  "id": "BAH",
- "movements": [],
+ "logo_url": "https://media-cdn.incrowdsports.com/1d3274d8-da86-4d21-9e97-6810ab88babe.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-12",
+   "fee_eur": null,
+   "from": "CSKA MOSKOW",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MITROVIC, LUKA",
+   "player_id": "002553",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "LE MANS SARTHE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DILEO, DAVID",
+   "player_id": "015183",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BAYERN MUNCHEN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MIKE, ISIAHA",
+   "player_id": "011836",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "YOKAHAMA B-CORSAIRS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "INGLIS, DAMIEN",
+   "player_id": "003960",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BC DUBAI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AVRAMOVIC, ALEKSA",
+   "player_id": "003983",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "TRABZONSPOR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "REED, MARCQUISE",
+   "player_id": "010769",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  }
+ ],
  "name": "Bahcesehir College Istanbul",
+ "recent_games": [
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 92,
+   "away_team_id": "BAH",
+   "game_id": "U2026_128",
+   "gamecode": 128,
+   "home": "Roma Basketball",
+   "home_score": 70,
+   "home_team_id": "BCR",
+   "id": "U2026_128",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-17T19:00:00Z"
+  },
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 61,
+   "away_team_id": "LKB",
+   "game_id": "U2026_109",
+   "gamecode": 109,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 99,
+   "home_team_id": "BAH",
+   "id": "U2026_109",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-11T16:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 96,
+   "away_team_id": "BAH",
+   "game_id": "U2026_96",
+   "gamecode": 96,
+   "home": "ratiopharm ulm",
+   "home_score": 82,
+   "home_team_id": "ULM",
+   "id": "U2026_96",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-03T18:30:00Z"
+  },
+  {
+   "away": "PAOK Thessaloniki",
+   "away_score": 81,
+   "away_team_id": "PAO",
+   "game_id": "U2026_78",
+   "gamecode": 78,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 84,
+   "home_team_id": "BAH",
+   "id": "U2026_78",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-27T16:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 77,
+   "away_team_id": "BAH",
+   "game_id": "U2026_63",
+   "gamecode": 63,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 86,
+   "home_team_id": "BOS",
+   "id": "U2026_63",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T17:30:00Z"
+  },
+  {
+   "away": "Kids&Us Manresa",
+   "away_score": 88,
+   "away_team_id": "MAN",
+   "game_id": "U2026_47",
+   "gamecode": 47,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 100,
+   "home_team_id": "BAH",
+   "id": "U2026_47",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-13T16:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 100,
+   "away_team_id": "BAH",
+   "game_id": "U2026_30",
+   "gamecode": 30,
+   "home": "Balkan Botevgrad",
+   "home_score": 61,
+   "home_team_id": "BLK",
+   "id": "U2026_30",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-07T16:00:00Z"
+  },
+  {
+   "away": "Roma Basketball",
+   "away_score": 78,
+   "away_team_id": "BCR",
+   "game_id": "U2026_16",
+   "gamecode": 16,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 91,
+   "home_team_id": "BAH",
+   "id": "U2026_16",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T16:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1993-03-21",
    "country": "Serbia",
    "id": "002553",
    "name": "MITROVIC, LUKA",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 604170,
-    "low": 419847,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 6.66,
+     "blended_production": 5.15,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "E2024"
+     ]
+    },
+    "high": 651961,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 54.5,
+       "minutes_share": 0.227,
+       "pir_per36": 5.94,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 313.6,
+       "minutes_share": 0.314,
+       "pir_per36": 21.24,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 453058,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 512009
+    "value_eur": 552510
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-05-20",
    "country": "France",
    "id": "003960",
    "name": "INGLIS, DAMIEN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 854922,
-    "low": 594099,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 5.572,
+     "blended_production": 5.572,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 819978,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 125.1,
+       "minutes_share": 0.447,
+       "pir_per36": 19.86,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 569815,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 724511
+    "value_eur": 694897
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-10-25",
    "country": "Serbia",
    "id": "003983",
    "name": "AVRAMOVIC, ALEKSA",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 883307,
-    "low": 613824,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 8.918,
+     "blended_production": 6.514,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "E2025"
+     ]
+    },
+    "high": 884758,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 151.1,
+       "minutes_share": 0.472,
+       "pir_per36": 22.16,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 374.5,
+       "minutes_share": 0.426,
+       "pir_per36": 20.96,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 614831,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 748566
+    "value_eur": 749795
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-05-22",
    "country": "Germany",
    "id": "004056",
    "name": "AKPINAR, ISMET",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 230104,
-    "low": 159903,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 3.05,
+     "blended_production": 2.73,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 231560,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 39.2,
+       "minutes_share": 0.245,
+       "pir_per36": 1.84,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 154.1,
+       "minutes_share": 0.275,
+       "pir_per36": 7.01,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 225.3,
+       "minutes_share": 0.296,
+       "pir_per36": 11.51,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 160915,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 195004
+    "value_eur": 196238
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-08-29",
    "country": "Poland",
    "id": "004172",
    "name": "PONITKA, MATEUSZ",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 698988,
-    "low": 485737,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 6.801,
+     "blended_production": 6.004,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 713569,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 176.6,
+       "minutes_share": 0.552,
+       "pir_per36": 25.28,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 399.0,
+       "minutes_share": 0.525,
+       "pir_per36": 13.89,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 327.5,
+       "minutes_share": 0.512,
+       "pir_per36": 20.44,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 495870,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 592363
+    "value_eur": 604720
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-05-26",
    "country": "Turkiye",
    "id": "005275",
    "name": "SIPAHI, KENAN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 427573,
-    "low": 297127,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 4.261,
+     "blended_production": 3.909,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 411292,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 155.5,
+       "minutes_share": 0.486,
+       "pir_per36": 9.96,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 189.9,
+       "minutes_share": 0.396,
+       "pir_per36": 18.2,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 159.0,
+       "minutes_share": 0.497,
+       "pir_per36": 14.04,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 285813,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 362350
+    "value_eur": 348553
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-02-09",
    "country": "United States of America",
    "id": "009601",
    "name": "CAVANAUGH, TYLER",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 883838,
-    "low": 614193,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 7.956,
+     "blended_production": 6.677,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 891211,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 172.8,
+       "minutes_share": 0.54,
+       "pir_per36": 21.25,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 526.6,
+       "minutes_share": 0.658,
+       "pir_per36": 18.6,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 587.5,
+       "minutes_share": 0.668,
+       "pir_per36": 17.1,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 619316,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 749016
+    "value_eur": 755264
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-04-21",
    "country": "United States of America",
    "id": "010769",
    "name": "REED, MARCQUISE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 780324,
-    "low": 542259,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 5.849,
+     "blended_production": 5.849,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 783609,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 154.7,
+       "minutes_share": 0.553,
+       "pir_per36": 23.5,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 544542,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 661292
+    "value_eur": 664076
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-08-11",
    "country": "Canada",
    "id": "011836",
    "name": "MIKE, ISIAHA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 715218,
-    "low": 497015,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.246,
+     "blended_production": 5.126,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 655831,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 71.0,
+       "minutes_share": 0.444,
+       "pir_per36": 18.75,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 828.2,
+       "minutes_share": 0.56,
+       "pir_per36": 14.74,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 353.2,
+       "minutes_share": 0.384,
+       "pir_per36": 9.27,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 455746,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 606117
+    "value_eur": 555789
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-12-02",
    "country": "Turkiye",
    "id": "012405",
    "name": "HALTALI, FURKAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 465802,
-    "low": 323693,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.436,
+     "blended_production": 4.061,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 510879,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 89.9,
+       "minutes_share": 0.321,
+       "pir_per36": 12.42,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 65.1,
+       "minutes_share": 0.125,
+       "pir_per36": 19.36,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 147.3,
+       "minutes_share": 0.217,
+       "pir_per36": 6.84,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 355018,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 394748
+    "value_eur": 432949
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-09-16",
    "country": "United States of America",
    "id": "012604",
    "name": "WILLIAMS, TREVION",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1537145,
-    "low": 1068186,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 9.844,
+     "blended_production": 7.864,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "E2024"
+     ]
+    },
+    "high": 1519154,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 168.5,
+       "minutes_share": 0.527,
+       "pir_per36": 22.43,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 491.6,
+       "minutes_share": 0.585,
+       "pir_per36": 22.19,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 636.7,
+       "minutes_share": 0.497,
+       "pir_per36": 19.79,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1055683,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1302666
+    "value_eur": 1287419
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-05-09",
    "country": "Turkiye",
    "id": "013908",
    "name": "FLYNN, MALACHI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1407917,
-    "low": 978383,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 10.836,
+     "blended_production": 8.046,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 1393483,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 199.3,
+       "minutes_share": 0.623,
+       "pir_per36": 19.51,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 647.0,
+       "minutes_share": 0.77,
+       "pir_per36": 21.64,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 968352,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1193150
+    "value_eur": 1180918
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-02-28",
    "country": "United States of America",
    "id": "015183",
    "name": "DILEO, DAVID",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 290549,
-    "low": 201906,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.13,
+     "blended_production": 3.13,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 297848,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 41.8,
+       "minutes_share": 0.261,
+       "pir_per36": 8.62,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 206979,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 246228
+    "value_eur": 252414
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-10-01",
    "country": "Turkiye",
    "id": "015257",
@@ -207,6 +922,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-09",
    "country": "Turkiye",
    "id": "LQV",
@@ -222,5 +938,103 @@
   "U2025",
   "U2026"
  ],
- "short_code": "Bahcesehir"
+ "short_code": "Bahcesehir",
+ "upcoming_games": [
+  {
+   "away": "Balkan Botevgrad",
+   "away_score": null,
+   "away_team_id": "BLK",
+   "game_id": "U2026_142",
+   "gamecode": 142,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": null,
+   "home_team_id": "BAH",
+   "id": "U2026_142",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T16:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": null,
+   "away_team_id": "BAH",
+   "game_id": "U2026_159",
+   "gamecode": 159,
+   "home": "Kids&Us Manresa",
+   "home_score": null,
+   "home_team_id": "MAN",
+   "id": "U2026_159",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-15T19:30:00Z"
+  },
+  {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": null,
+   "away_team_id": "BOS",
+   "game_id": "U2026_175",
+   "gamecode": 175,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": null,
+   "home_team_id": "BAH",
+   "id": "U2026_175",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T16:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": null,
+   "away_team_id": "BAH",
+   "game_id": "U2026_190",
+   "gamecode": 190,
+   "home": "PAOK Thessaloniki",
+   "home_score": null,
+   "home_team_id": "PAO",
+   "id": "U2026_190",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T18:30:00Z"
+  },
+  {
+   "away": "ratiopharm ulm",
+   "away_score": null,
+   "away_team_id": "ULM",
+   "game_id": "U2026_208",
+   "gamecode": 208,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": null,
+   "home_team_id": "BAH",
+   "id": "U2026_208",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T16:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": null,
+   "away_team_id": "BAH",
+   "game_id": "U2026_221",
+   "gamecode": 221,
+   "home": "Lietkabelis Panevezys",
+   "home_score": null,
+   "home_team_id": "LKB",
+   "id": "U2026_221",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T17:00:00Z"
+  }
+ ]
 }

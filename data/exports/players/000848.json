@@ -455,8 +455,41 @@
  "team": "AS Monaco",
  "team_id": "MCO",
  "valuation": {
-  "date": "2026-12-15",
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.72,
+   "best_euro_signal": 7.5,
+   "blended_production": 5.609,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2025",
+    "E2024"
+   ]
+  },
   "high": 462456,
+  "inputs": {
+   "age": 35,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 470.4,
+     "minutes_share": 0.336,
+     "pir_per36": 13.32,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 501.5,
+     "minutes_share": 0.464,
+     "pir_per36": 16.15,
+     "season_id": "E2024"
+    }
+   ]
+  },
   "low": 321367,
   "model_version": "1.1",
   "provenance": "model",
@@ -472,13 +505,6 @@
   },
   {
    "date": "2026-12-07",
-   "high": 462456,
-   "low": 321367,
-   "model_version": "1.1",
-   "value_eur": 391912
-  },
-  {
-   "date": "2026-12-15",
    "high": 462456,
    "low": 321367,
    "model_version": "1.1",

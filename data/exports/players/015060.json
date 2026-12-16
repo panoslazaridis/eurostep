@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 45.0,
-   "fg3_pct": 47.8,
-   "ft_pct": 73.7,
-   "games": 6,
-   "games_started": 5,
+   "fg2_pct": 47.1,
+   "fg3_pct": 43.8,
+   "ft_pct": 69.2,
+   "games": 5,
+   "games_started": 4,
    "label": "2026-27",
-   "minutes": 159.6,
+   "minutes": 128.4,
    "per36": {
-    "ast": 3.4,
-    "blk": 0.5,
-    "pir": 22.6,
-    "pts": 26.2,
-    "reb": 6.1,
-    "stl": 0.9,
-    "tov": 3.6
+    "ast": 3.1,
+    "blk": 0.6,
+    "pir": 19.9,
+    "pts": 23.3,
+    "reb": 6.4,
+    "stl": 0.8,
+    "tov": 4.2
    },
    "per_game": {
-    "ast": 2.5,
-    "blk": 0.3,
-    "minutes": 26.6,
-    "pir": 16.7,
-    "pts": 19.3,
-    "reb": 4.5,
-    "stl": 0.7,
-    "tov": 2.7
+    "ast": 2.2,
+    "blk": 0.4,
+    "minutes": 25.7,
+    "pir": 14.2,
+    "pts": 16.6,
+    "reb": 4.6,
+    "stl": 0.6,
+    "tov": 3.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,25 +46,50 @@
    "team": "Siauliai Basketball",
    "team_id": "SIA",
    "totals": {
-    "ast": 15.0,
+    "ast": 11.0,
     "blk": 2.0,
-    "pir": 100.0,
-    "pts": 116.0,
-    "reb": 27.0,
-    "stl": 4.0,
-    "tov": 16.0
+    "pir": 71.0,
+    "pts": 83.0,
+    "reb": 23.0,
+    "stl": 3.0,
+    "tov": 15.0
    }
   }
  ],
  "team": "Siauliai Basketball",
  "team_id": "SIA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 991625,
-  "low": 689096,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.486,
+   "blended_production": 5.486,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 755056,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 128.4,
+     "minutes_share": 0.642,
+     "pir_per36": 19.9,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 524699,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 840361
+  "value_eur": 639878
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 524699,
    "model_version": "1.1",
    "value_eur": 639878
-  },
-  {
-   "date": "2026-12-15",
-   "high": 991625,
-   "low": 689096,
-   "model_version": "1.1",
-   "value_eur": 840361
   }
  ]
 }

@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 50.0,
+   "fg2_pct": 37.5,
    "fg3_pct": 0.0,
    "ft_pct": 0.0,
-   "games": 8,
+   "games": 7,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 74.2,
+   "minutes": 63.6,
    "per36": {
-    "ast": 1.9,
+    "ast": 2.3,
     "blk": 0.0,
-    "pir": 1.0,
-    "pts": 4.9,
-    "reb": 3.4,
-    "stl": 2.4,
-    "tov": 1.5
+    "pir": -1.7,
+    "pts": 3.4,
+    "reb": 4.0,
+    "stl": 1.7,
+    "tov": 1.7
    },
    "per_game": {
-    "ast": 0.5,
+    "ast": 0.6,
     "blk": 0.0,
-    "minutes": 9.3,
-    "pir": 0.2,
-    "pts": 1.2,
-    "reb": 0.9,
-    "stl": 0.6,
+    "minutes": 9.1,
+    "pir": -0.4,
+    "pts": 0.9,
+    "reb": 1.0,
+    "stl": 0.4,
     "tov": 0.4
    },
    "provenance": "official",
@@ -48,10 +48,10 @@
    "totals": {
     "ast": 4.0,
     "blk": 0.0,
-    "pir": 2.0,
-    "pts": 10.0,
+    "pir": -3.0,
+    "pts": 6.0,
     "reb": 7.0,
-    "stl": 5.0,
+    "stl": 3.0,
     "tov": 3.0
    }
   }
@@ -59,12 +59,37 @@
  "team": "Skyliners Frankfurt",
  "team_id": "FRA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 156463,
-  "low": 108728,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.825,
+   "best_euro_signal": 2.58,
+   "blended_production": 2.58,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 165988,
+  "inputs": {
+   "age": 18,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 63.6,
+     "minutes_share": 0.227,
+     "pir_per36": -1.7,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 115347,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 132596
+  "value_eur": 140668
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 115347,
    "model_version": "1.1",
    "value_eur": 140668
-  },
-  {
-   "date": "2026-12-15",
-   "high": 156463,
-   "low": 108728,
-   "model_version": "1.1",
-   "value_eur": 132596
   }
  ]
 }

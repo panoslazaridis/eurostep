@@ -190,28 +190,28 @@
   {
    "competition": "E",
    "fg2_pct": 0.0,
-   "fg3_pct": 27.3,
-   "games": 16,
+   "fg3_pct": 27.5,
+   "games": 14,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 200.1,
+   "minutes": 178.6,
    "per36": {
     "ast": 2.2,
     "blk": 0.0,
-    "pir": 4.7,
-    "pts": 6.5,
-    "reb": 3.2,
-    "stl": 2.2,
-    "tov": 0.5
+    "pir": 5.0,
+    "pts": 6.7,
+    "reb": 3.0,
+    "stl": 2.4,
+    "tov": 0.6
    },
    "per_game": {
     "ast": 0.8,
     "blk": 0.0,
-    "minutes": 12.5,
-    "pir": 1.6,
-    "pts": 2.2,
+    "minutes": 12.8,
+    "pir": 1.8,
+    "pts": 2.4,
     "reb": 1.1,
-    "stl": 0.8,
+    "stl": 0.9,
     "tov": 0.2
    },
    "provenance": "official",
@@ -221,11 +221,11 @@
    "team": "Paris Basketball",
    "team_id": "PRS",
    "totals": {
-    "ast": 12.0,
+    "ast": 11.0,
     "blk": 0.0,
-    "pir": 26.0,
-    "pts": 36.0,
-    "reb": 18.0,
+    "pir": 25.0,
+    "pts": 33.0,
+    "reb": 15.0,
     "stl": 12.0,
     "tov": 3.0
    }
@@ -234,12 +234,53 @@
  "team": "Paris Basketball",
  "team_id": "PRS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 379045,
-  "low": 263404,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 5.203,
+   "blended_production": 4.01,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "U2024"
+   ]
+  },
+  "high": 414801,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 178.6,
+     "minutes_share": 0.319,
+     "pir_per36": 5.04,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 566.8,
+     "minutes_share": 0.443,
+     "pir_per36": 11.75,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 389.8,
+     "minutes_share": 0.513,
+     "pir_per36": 13.11,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 288252,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 321225
+  "value_eur": 351527
  },
  "valuation_history": [
   {
@@ -255,13 +296,6 @@
    "low": 288252,
    "model_version": "1.1",
    "value_eur": 351527
-  },
-  {
-   "date": "2026-12-15",
-   "high": 379045,
-   "low": 263404,
-   "model_version": "1.1",
-   "value_eur": 321225
   }
  ]
 }

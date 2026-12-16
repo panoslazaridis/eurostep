@@ -1,9 +1,141 @@
 {
  "id": "BER",
+ "logo_url": null,
  "movements": [],
  "name": "ALBA Berlin",
+ "recent_games": [
+  {
+   "away": "ALBA Berlin",
+   "away_score": 63,
+   "away_team_id": "BER",
+   "game_id": "E2024_302",
+   "gamecode": 302,
+   "home": "Paris Basketball",
+   "home_score": 72,
+   "home_team_id": "PRS",
+   "id": "E2024_302",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 34,
+   "season_id": "E2024",
+   "utc_date": "2025-04-10T18:45:00Z"
+  },
+  {
+   "away": "Olympiacos Piraeus",
+   "away_score": 100,
+   "away_team_id": "OLY",
+   "game_id": "E2024_294",
+   "gamecode": 294,
+   "home": "ALBA Berlin",
+   "home_score": 92,
+   "home_team_id": "BER",
+   "id": "E2024_294",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 33,
+   "season_id": "E2024",
+   "utc_date": "2025-04-04T18:00:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": 108,
+   "away_team_id": "VIR",
+   "game_id": "E2024_286",
+   "gamecode": 286,
+   "home": "ALBA Berlin",
+   "home_score": 64,
+   "home_team_id": "BER",
+   "id": "E2024_286",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 32,
+   "season_id": "E2024",
+   "utc_date": "2025-03-28T19:00:00Z"
+  },
+  {
+   "away": "ALBA Berlin",
+   "away_score": 71,
+   "away_team_id": "BER",
+   "game_id": "E2024_275",
+   "gamecode": 275,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 85,
+   "home_team_id": "PAR",
+   "id": "E2024_275",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 31,
+   "season_id": "E2024",
+   "utc_date": "2025-03-25T19:45:00Z"
+  },
+  {
+   "away": "ALBA Berlin",
+   "away_score": 81,
+   "away_team_id": "BER",
+   "game_id": "E2024_268",
+   "gamecode": 268,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": 91,
+   "home_team_id": "PAN",
+   "id": "E2024_268",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 30,
+   "season_id": "E2024",
+   "utc_date": "2025-03-21T19:15:00Z"
+  },
+  {
+   "away": "Kosner Baskonia Vitoria-Gasteiz",
+   "away_score": 90,
+   "away_team_id": "BAS",
+   "game_id": "E2024_255",
+   "gamecode": 255,
+   "home": "ALBA Berlin",
+   "home_score": 97,
+   "home_team_id": "BER",
+   "id": "E2024_255",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 29,
+   "season_id": "E2024",
+   "utc_date": "2025-03-13T19:00:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": 99,
+   "away_team_id": "BAR",
+   "game_id": "E2024_252",
+   "gamecode": 252,
+   "home": "ALBA Berlin",
+   "home_score": 85,
+   "home_team_id": "BER",
+   "id": "E2024_252",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 28,
+   "season_id": "E2024",
+   "utc_date": "2025-03-07T19:30:00Z"
+  },
+  {
+   "away": "ALBA Berlin",
+   "away_score": 73,
+   "away_team_id": "BER",
+   "game_id": "E2024_240",
+   "gamecode": 240,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": 98,
+   "home_team_id": "IST",
+   "id": "E2024_240",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 27,
+   "season_id": "E2024",
+   "utc_date": "2025-02-28T17:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1984-04-02",
    "country": "Germany",
    "id": "000185",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1981-02-02",
    "country": "Canada",
    "id": "000416",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-03-07",
    "country": "Germany",
    "id": "002683",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-12-05",
    "country": "Sweden",
    "id": "003151",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-07-11",
    "country": "Germany",
    "id": "003501",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-11-14",
    "country": "United States of America",
    "id": "004901",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-04-16",
    "country": "Croatia",
    "id": "006819",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-08-20",
    "country": "Germany",
    "id": "006998",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-01-16",
    "country": "Germany",
    "id": "007025",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-06-02",
    "country": "United States of America",
    "id": "007115",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-19",
    "country": "Germany",
    "id": "007123",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-06",
    "country": "United States of America",
    "id": "007124",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-10-24",
    "country": "United States of America",
    "id": "007125",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-08-27",
    "country": "Germany",
    "id": "007543",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-01-02",
    "country": "Germany",
    "id": "007566",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-02-29",
    "country": "United States of America",
    "id": "007832",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-04-22",
    "country": "Germany",
    "id": "008211",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-09-16",
    "country": "Iceland",
    "id": "008780",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-03-06",
    "country": "United States of America",
    "id": "008958",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-05-04",
    "country": "United States of America",
    "id": "009600",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-07-07",
    "country": "Chad",
    "id": "010791",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2004-06-01",
    "country": "Germany",
    "id": "011234",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2004-09-21",
    "country": "Germany",
    "id": "011620",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2006-01-03",
    "country": "Germany",
    "id": "011626",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2004-02-25",
    "country": "Germany",
    "id": "011631",
@@ -204,6 +360,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-07-08",
    "country": "New Zealand",
    "id": "011934",
@@ -212,6 +369,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2006-05-15",
    "country": "Luxembourg",
    "id": "012099",
@@ -220,6 +378,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2006-04-09",
    "country": "Germany",
    "id": "012100",
@@ -228,6 +387,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-11-17",
    "country": "United States of America",
    "id": "012721",
@@ -236,6 +396,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-06-28",
    "country": "United States of America",
    "id": "013774",
@@ -256,5 +417,6 @@
   "U2017",
   "U2018"
  ],
- "short_code": "ALBA"
+ "short_code": "ALBA",
+ "upcoming_games": []
 }

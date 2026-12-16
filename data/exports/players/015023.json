@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 201,
  "id": "015023",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "MEMPHIS HUSTLE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WATSON JR, PAUL",
+   "player_id": "015023",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Roma Basketball",
+   "to_team_id": "BCR",
+   "type": "arrival"
+  }
+ ],
  "name": "WATSON JR, PAUL",
  "nba_person_id": null,
  "position": "Forward",
@@ -14,30 +33,30 @@
   {
    "competition": "U",
    "fg2_pct": 47.1,
-   "fg3_pct": 34.0,
+   "fg3_pct": 34.9,
    "ft_pct": 100.0,
-   "games": 9,
-   "games_started": 7,
+   "games": 8,
+   "games_started": 6,
    "label": "2026-27",
-   "minutes": 222.5,
+   "minutes": 199.9,
    "per36": {
     "ast": 1.1,
     "blk": 0.5,
-    "pir": 6.6,
-    "pts": 10.8,
-    "reb": 4.4,
-    "stl": 0.6,
-    "tov": 1.6
+    "pir": 6.8,
+    "pts": 11.5,
+    "reb": 4.7,
+    "stl": 0.5,
+    "tov": 1.8
    },
    "per_game": {
     "ast": 0.8,
-    "blk": 0.3,
-    "minutes": 24.7,
-    "pir": 4.6,
-    "pts": 7.4,
-    "reb": 3.0,
+    "blk": 0.4,
+    "minutes": 25.0,
+    "pir": 4.8,
+    "pts": 8.0,
+    "reb": 3.2,
     "stl": 0.4,
-    "tov": 1.1
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,12 +65,12 @@
    "team": "Roma Basketball",
    "team_id": "BCR",
    "totals": {
-    "ast": 7.0,
+    "ast": 6.0,
     "blk": 3.0,
-    "pir": 41.0,
-    "pts": 67.0,
-    "reb": 27.0,
-    "stl": 4.0,
+    "pir": 38.0,
+    "pts": 64.0,
+    "reb": 26.0,
+    "stl": 3.0,
     "tov": 10.0
    }
   }
@@ -59,12 +78,37 @@
  "team": "Roma Basketball",
  "team_id": "BCR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 295690,
-  "low": 205479,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 3.501,
+   "blended_production": 3.501,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 333793,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 199.9,
+     "minutes_share": 0.625,
+     "pir_per36": 6.84,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 231958,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 250585
+  "value_eur": 282876
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 231958,
    "model_version": "1.1",
    "value_eur": 282876
-  },
-  {
-   "date": "2026-12-15",
-   "high": 295690,
-   "low": 205479,
-   "model_version": "1.1",
-   "value_eur": 250585
   }
  ]
 }

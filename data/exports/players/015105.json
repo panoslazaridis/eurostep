@@ -6,7 +6,44 @@
  "country": "United States of America",
  "height_cm": 213,
  "id": "015105",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-26",
+   "fee_eur": null,
+   "from": "Riga Zelli",
+   "from_team_id": "RIG",
+   "low_confidence": false,
+   "player": "JOHNSON, ISAAC",
+   "player_id": "015105",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "UNIVERSITY OF HAWAII",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JOHNSON, ISAAC",
+   "player_id": "015105",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  }
+ ],
  "name": "JOHNSON, ISAAC",
  "nba_person_id": null,
  "position": "Center",
@@ -59,12 +96,37 @@
  "team": "Riga Zelli",
  "team_id": "RIG",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 659203,
-  "low": 458090,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.988,
+   "blended_production": 4.988,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 733253,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 50.4,
+     "minutes_share": 0.42,
+     "pir_per36": 11.44,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 509548,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 558647
+  "value_eur": 621401
  },
  "valuation_history": [
   {
@@ -73,13 +135,6 @@
    "low": 509548,
    "model_version": "1.1",
    "value_eur": 621401
-  },
-  {
-   "date": "2026-12-15",
-   "high": 659203,
-   "low": 458090,
-   "model_version": "1.1",
-   "value_eur": 558647
   }
  ]
 }

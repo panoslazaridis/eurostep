@@ -1,9 +1,141 @@
 {
  "id": "HAM",
+ "logo_url": null,
  "movements": [],
  "name": "Veolia Towers Hamburg",
+ "recent_games": [
+  {
+   "away": "Kids&Us Manresa",
+   "away_score": 116,
+   "away_team_id": "MAN",
+   "game_id": "U2025_172",
+   "gamecode": 172,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 94,
+   "home_team_id": "HAM",
+   "id": "U2025_172",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2025",
+   "utc_date": "2026-02-11T18:30:00Z"
+  },
+  {
+   "away": "Cedevita Olimpija Ljubljana",
+   "away_score": 88,
+   "away_team_id": "LJU",
+   "game_id": "U2025_165",
+   "gamecode": 165,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 74,
+   "home_team_id": "HAM",
+   "id": "U2025_165",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2025",
+   "utc_date": "2026-02-05T18:30:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": 96,
+   "away_team_id": "WRO",
+   "game_id": "U2025_151",
+   "gamecode": 151,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 99,
+   "home_team_id": "HAM",
+   "id": "U2025_151",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2025",
+   "utc_date": "2026-01-28T18:30:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 87,
+   "away_team_id": "VNC",
+   "game_id": "U2025_145",
+   "gamecode": 145,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 95,
+   "home_team_id": "HAM",
+   "id": "U2025_145",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2025",
+   "utc_date": "2026-01-21T18:30:00Z"
+  },
+  {
+   "away": "Veolia Towers Hamburg",
+   "away_score": 92,
+   "away_team_id": "HAM",
+   "game_id": "U2025_132",
+   "gamecode": 132,
+   "home": "U-BT Cluj-Napoca",
+   "home_score": 103,
+   "home_team_id": "CLU",
+   "id": "U2025_132",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2025",
+   "utc_date": "2026-01-13T17:00:00Z"
+  },
+  {
+   "away": "Neptunas Klaipeda",
+   "away_score": 98,
+   "away_team_id": "KLA",
+   "game_id": "U2025_124",
+   "gamecode": 124,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 94,
+   "home_team_id": "HAM",
+   "id": "U2025_124",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2025",
+   "utc_date": "2026-01-07T18:45:00Z"
+  },
+  {
+   "away": "Veolia Towers Hamburg",
+   "away_score": 68,
+   "away_team_id": "HAM",
+   "game_id": "U2025_113",
+   "gamecode": 113,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 105,
+   "home_team_id": "BAH",
+   "id": "U2025_113",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2025",
+   "utc_date": "2025-12-30T16:00:00Z"
+  },
+  {
+   "away": "Aris Thessaloniki",
+   "away_score": 92,
+   "away_team_id": "ARI",
+   "game_id": "U2025_103",
+   "gamecode": 103,
+   "home": "Veolia Towers Hamburg",
+   "home_score": 89,
+   "home_team_id": "HAM",
+   "id": "U2025_103",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2025",
+   "utc_date": "2025-12-17T18:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-02-20",
    "country": "Germany",
    "id": "001990",
@@ -12,14 +144,48 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-16",
    "country": "Germany",
    "id": "003242",
    "name": "OGBE, KENNETH",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 2.959,
+     "blended_production": 2.938,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
     "high": 239621,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 345.4,
+       "minutes_share": 0.54,
+       "pir_per36": 8.34,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 379.7,
+       "minutes_share": 0.558,
+       "pir_per36": 8.15,
+       "season_id": "U2024"
+      }
+     ]
+    },
     "low": 166516,
     "model_version": "1.1",
     "provenance": "model",
@@ -27,36 +193,105 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-02-11",
    "country": "Germany",
    "id": "005478",
    "name": "WIMBERG, NIKLAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 278979,
-    "low": 193866,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.353,
+     "blended_production": 3.085,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 281798,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 324.4,
+       "minutes_share": 0.579,
+       "pir_per36": 7.77,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 208.3,
+       "minutes_share": 0.521,
+       "pir_per36": 8.64,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 195825,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 236423
+    "value_eur": 238812
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-01-27",
    "country": "Germany",
    "id": "006006",
    "name": "TURUDIC, BENEDIKT",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 335072,
-    "low": 232847,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.161,
+     "blended_production": 3.221,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 364273,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 201.6,
+       "minutes_share": 0.296,
+       "pir_per36": 7.5,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 111.5,
+       "minutes_share": 0.348,
+       "pir_per36": 9.37,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 253138,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 283960
+    "value_eur": 308706
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-02-27",
    "country": "Germany",
    "id": "006420",
@@ -65,6 +300,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-03-21",
    "country": "Germany",
    "id": "006996",
@@ -73,6 +309,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-09-15",
    "country": "Germany",
    "id": "007955",
@@ -81,6 +318,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-06-12",
    "country": "United States of America",
    "id": "008002",
@@ -89,6 +327,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-10-17",
    "country": "Germany",
    "id": "008042",
@@ -97,21 +336,56 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-09-10",
    "country": "Hungary",
    "id": "008103",
    "name": "MARONKA, ZSOMBOR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 293463,
-    "low": 203932,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.697,
+     "blended_production": 3.223,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 302229,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 232.2,
+       "minutes_share": 0.446,
+       "pir_per36": 8.99,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 47.4,
+       "minutes_share": 0.395,
+       "pir_per36": 20.52,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 210024,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 248698
+    "value_eur": 256127
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-03-24",
    "country": "United States of America",
    "id": "009663",
@@ -120,6 +394,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-06-14",
    "country": "Germany",
    "id": "010070",
@@ -128,6 +403,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-11-06",
    "country": "Poland",
    "id": "011168",
@@ -136,6 +412,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-09-28",
    "country": "United States of America",
    "id": "011185",
@@ -144,6 +421,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-12",
    "country": "Germany",
    "id": "011186",
@@ -152,6 +430,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-08-08",
    "country": "Germany",
    "id": "011187",
@@ -160,6 +439,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-09-11",
    "country": "United States of America",
    "id": "011240",
@@ -168,21 +448,56 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-07-22",
    "country": "Germany",
    "id": "011256",
    "name": "RICH, OSARO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 324924,
-    "low": 225795,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.355,
+     "blended_production": 3.284,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 332178,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 124.1,
+       "minutes_share": 0.443,
+       "pir_per36": 8.99,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 318.0,
+       "minutes_share": 0.468,
+       "pir_per36": 10.41,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 230835,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 275360
+    "value_eur": 281507
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-10-19",
    "country": "United States of America",
    "id": "011260",
@@ -191,6 +506,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-05-05",
    "country": "United States of America",
    "id": "011401",
@@ -199,6 +515,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-06-21",
    "country": "Switzerland",
    "id": "011937",
@@ -207,21 +524,48 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-09-15",
    "country": "United States of America",
    "id": "011989",
    "name": "TOKOTO, JP",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 196143,
-    "low": 136302,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 2.758,
+     "blended_production": 2.758,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 205455,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 108.1,
+       "minutes_share": 0.386,
+       "pir_per36": 4.33,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 142774,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 166223
+    "value_eur": 174115
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-01-24",
    "country": "United States of America",
    "id": "012009",
@@ -230,6 +574,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2004-03-17",
    "country": "Germany",
    "id": "012011",
@@ -238,6 +583,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-03",
    "country": "United States of America",
    "id": "012012",
@@ -246,6 +592,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-01-13",
    "country": "United States of America",
    "id": "012013",
@@ -254,6 +601,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-04-08",
    "country": "Czech Republic",
    "id": "012033",
@@ -262,21 +610,48 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2006-08-31",
    "country": "Germany",
    "id": "012271",
    "name": "MUELLER, JANNE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 150571,
-    "low": 104634,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 2.209,
+     "blended_production": 2.209,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 158180,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 81.2,
+       "minutes_share": 0.184,
+       "pir_per36": -2.22,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 109921,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 127603
+    "value_eur": 134051
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-02-05",
    "country": "United States of America",
    "id": "012578",
@@ -285,6 +660,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-02-15",
    "country": "United States of America",
    "id": "012579",
@@ -293,6 +669,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-01-22",
    "country": "United States of America",
    "id": "012581",
@@ -301,6 +678,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-01",
    "country": "Germany",
    "id": "012648",
@@ -309,6 +687,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2005-09-17",
    "country": "Germany",
    "id": "012690",
@@ -317,6 +696,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-09-06",
    "country": "Germany",
    "id": "012694",
@@ -325,6 +705,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-02-14",
    "country": "United States of America",
    "id": "012695",
@@ -333,6 +714,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2006-07-24",
    "country": "Germany",
    "id": "012696",
@@ -341,6 +723,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-08-25",
    "country": "United States of America",
    "id": "013308",
@@ -349,6 +732,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-02-16",
    "country": "United States of America",
    "id": "013309",
@@ -357,21 +741,56 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2005-03-17",
    "country": "Germany",
    "id": "013310",
    "name": "GREY, JARED",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 88353,
-    "low": 61398,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 1.91,
+     "blended_production": 1.509,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 91196,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 277.8,
+       "minutes_share": 0.386,
+       "pir_per36": 4.15,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 117.0,
+       "minutes_share": 0.225,
+       "pir_per36": 0.31,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 63373,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 74876
+    "value_eur": 77285
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-12-31",
    "country": "United States of America",
    "id": "013312",
@@ -380,6 +799,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-08-12",
    "country": "United States of America",
    "id": "013313",
@@ -388,6 +808,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2005-05-30",
    "country": "Germany",
    "id": "013517",
@@ -396,14 +817,40 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-05-13",
    "country": "United States of America",
    "id": "013932",
    "name": "THORPE, LEONARD",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 7.215,
+     "blended_production": 7.215,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
     "high": 1170332,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 341.0,
+       "minutes_share": 0.568,
+       "pir_per36": 19.53,
+       "season_id": "U2025"
+      }
+     ]
+    },
     "low": 813281,
     "model_version": "1.1",
     "provenance": "model",
@@ -411,93 +858,249 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-02-19",
    "country": "United States of America",
    "id": "013933",
    "name": "EDLER DAVIS, JUSTIN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 355395,
-    "low": 246970,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.567,
+     "blended_production": 3.567,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 367048,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 153.8,
+       "minutes_share": 0.481,
+       "pir_per36": 10.53,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 255067,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 301183
+    "value_eur": 311058
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-02-03",
    "country": "United States of America",
    "id": "013934",
    "name": "REED, ERIC",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 425192,
-    "low": 295473,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.919,
+     "blended_production": 3.919,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 440794,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 128.4,
+       "minutes_share": 0.642,
+       "pir_per36": 7.29,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 306315,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 360333
+    "value_eur": 373555
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-04-25",
    "country": "Germany",
    "id": "014019",
    "name": "MARTIN, NELSON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 278312,
-    "low": 193403,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 3.24,
+     "blended_production": 3.24,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 292006,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 12.0,
+       "minutes_share": 0.1,
+       "pir_per36": -9.01,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 202919,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 235858
+    "value_eur": 247463
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-02-18",
    "country": "Germany",
    "id": "014165",
    "name": "BREUNIG, MARTIN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 489564,
-    "low": 340205,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 4.595,
+     "blended_production": 4.595,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 505193,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 250.8,
+       "minutes_share": 0.482,
+       "pir_per36": 13.49,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 351066,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 414885
+    "value_eur": 428130
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-06-18",
    "country": "United States of America",
    "id": "014172",
    "name": "DANIELS IV, DEVON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1846684,
-    "low": 1283289,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 9.601,
+     "blended_production": 9.601,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 1848435,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 292.4,
+       "minutes_share": 0.665,
+       "pir_per36": 22.66,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 1284506,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1564987
+    "value_eur": 1566471
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-07-17",
    "country": "United States of America",
    "id": "014194",
    "name": "WILLIAMS, ROSS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 976636,
-    "low": 678679,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.491,
+     "blended_production": 6.491,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 988098,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 223.0,
+       "minutes_share": 0.619,
+       "pir_per36": 18.73,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 686645,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 827658
+    "value_eur": 837372
    }
   }
  ],
@@ -509,5 +1112,6 @@
   "U2024",
   "U2025"
  ],
- "short_code": "Hamburg"
+ "short_code": "Hamburg",
+ "upcoming_games": []
 }

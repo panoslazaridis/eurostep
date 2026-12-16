@@ -6,7 +6,26 @@
  "country": "Canada",
  "height_cm": 188,
  "id": "010464",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-16",
+   "fee_eur": null,
+   "from": "MSB LE MANS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BERHANEMESKEL , JOHNNY",
+   "player_id": "010464",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  }
+ ],
  "name": "BERHANEMESKEL , JOHNNY",
  "nba_person_id": null,
  "position": "Guard",
@@ -57,30 +76,30 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 26.3,
-   "fg3_pct": 41.2,
+   "fg2_pct": 31.2,
+   "fg3_pct": 50.0,
    "ft_pct": 87.5,
-   "games": 6,
+   "games": 5,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 91.0,
+   "minutes": 76.3,
    "per36": {
-    "ast": 0.8,
+    "ast": 0.9,
     "blk": 0.0,
-    "pir": 9.1,
-    "pts": 15.0,
-    "reb": 2.8,
-    "stl": 1.2,
-    "tov": 0.4
+    "pir": 14.6,
+    "pts": 17.9,
+    "reb": 3.3,
+    "stl": 1.4,
+    "tov": 0.5
    },
    "per_game": {
-    "ast": 0.3,
+    "ast": 0.4,
     "blk": 0.0,
-    "minutes": 15.2,
-    "pir": 3.8,
-    "pts": 6.3,
-    "reb": 1.2,
-    "stl": 0.5,
+    "minutes": 15.3,
+    "pir": 6.2,
+    "pts": 7.6,
+    "reb": 1.4,
+    "stl": 0.6,
     "tov": 0.2
    },
    "provenance": "official",
@@ -92,7 +111,7 @@
    "totals": {
     "ast": 2.0,
     "blk": 0.0,
-    "pir": 23.0,
+    "pir": 31.0,
     "pts": 38.0,
     "reb": 7.0,
     "stl": 3.0,
@@ -103,12 +122,37 @@
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 246406,
-  "low": 171231,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 3.598,
+   "blended_production": 3.598,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 302037,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 76.3,
+     "minutes_share": 0.382,
+     "pir_per36": 14.63,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 209890,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 208819
+  "value_eur": 255964
  },
  "valuation_history": [
   {
@@ -117,13 +161,6 @@
    "low": 209890,
    "model_version": "1.1",
    "value_eur": 255964
-  },
-  {
-   "date": "2026-12-15",
-   "high": 246406,
-   "low": 171231,
-   "model_version": "1.1",
-   "value_eur": 208819
   }
  ]
 }

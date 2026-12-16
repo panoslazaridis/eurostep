@@ -6,7 +6,26 @@
  "country": "Antigua and Barbuda",
  "height_cm": 206,
  "id": "014921",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANCOUVER",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SAMUEL, TYRESE",
+   "player_id": "014921",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  }
+ ],
  "name": "SAMUEL, TYRESE",
  "nba_person_id": null,
  "position": "Forward",
@@ -59,12 +78,37 @@
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 465674,
-  "low": 323603,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.217,
+   "blended_production": 4.217,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 479910,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 113.3,
+     "minutes_share": 0.405,
+     "pir_per36": 21.61,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 333497,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 394639
+  "value_eur": 406704
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 333497,
    "model_version": "1.1",
    "value_eur": 406704
-  },
-  {
-   "date": "2026-12-15",
-   "high": 465674,
-   "low": 323603,
-   "model_version": "1.1",
-   "value_eur": 394639
   }
  ]
 }

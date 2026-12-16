@@ -1,13 +1,5 @@
 {
- "availability": {
-  "as_of": "2026-12-16",
-  "provenance": "reported",
-  "round": 16,
-  "season_id": "E2026",
-  "source_outlet": "Eurohoops",
-  "source_url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
-  "status": "out"
- },
+ "availability": null,
  "birth_date": "1996-11-28",
  "claims": [],
  "contract": null,
@@ -331,8 +323,41 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-15",
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 12.203,
+   "blended_production": 9.451,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2025",
+    "E2024"
+   ]
+  },
   "high": 1745279,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 726.1,
+     "minutes_share": 0.605,
+     "pir_per36": 12.89,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 915.1,
+     "minutes_share": 0.673,
+     "pir_per36": 18.14,
+     "season_id": "E2024"
+    }
+   ]
+  },
   "low": 1212821,
   "model_version": "1.1",
   "provenance": "model",
@@ -348,13 +373,6 @@
   },
   {
    "date": "2026-12-07",
-   "high": 1745279,
-   "low": 1212821,
-   "model_version": "1.1",
-   "value_eur": 1479050
-  },
-  {
-   "date": "2026-12-15",
    "high": 1745279,
    "low": 1212821,
    "model_version": "1.1",

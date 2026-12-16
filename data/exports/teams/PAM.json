@@ -1,69 +1,542 @@
 {
  "id": "PAM",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-19",
+   "fee_eur": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
+   "low_confidence": false,
+   "player": "SIMA, YANKUBA",
+   "player_id": "005596",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "AS MONACO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MIROTIC, NIKOLA",
+   "player_id": "000796",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "ESTRELLA ROJA DE BELGRADO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RIVERO, JASIEL",
+   "player_id": "011214",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "VERMONT CATAMOUNTS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MARI, LUCAS",
+   "player_id": "010754",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "UNICAJA MALAGA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SAINT-SUPERY, MARIO",
+   "player_id": "011706",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "CLUB BALONCESTO SAN PABLO BURGOS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CORBALAN, GONZALO",
+   "player_id": "014740",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "CHARLOTTE HORNETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GUEYE, MOUHAMADOU",
+   "player_id": "014739",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "ARMANI OLIMPIA MILANO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROOKS, ARMONI",
+   "player_id": "013384",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "PARTIZAN BELGRADE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OSETKOWSKI, DYLAN",
+   "player_id": "010581",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "PANATHINAIKOS BC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SHORTS, TJ",
+   "player_id": "012608",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  }
+ ],
  "name": "Valencia Basket",
+ "recent_games": [
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 86,
+   "away_team_id": "PAN",
+   "game_id": "E2026_135",
+   "gamecode": 135,
+   "home": "Valencia Basket",
+   "home_score": 83,
+   "home_team_id": "PAM",
+   "id": "E2026_135",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "E2026",
+   "utc_date": "2026-11-24T19:30:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": 87,
+   "away_team_id": "VIR",
+   "game_id": "E2026_125",
+   "gamecode": 125,
+   "home": "Valencia Basket",
+   "home_score": 92,
+   "home_team_id": "PAM",
+   "id": "E2026_125",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "E2026",
+   "utc_date": "2026-11-19T20:00:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": 76,
+   "away_team_id": "PAM",
+   "game_id": "E2026_118",
+   "gamecode": 118,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 64,
+   "home_team_id": "PAR",
+   "id": "E2026_118",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "E2026",
+   "utc_date": "2026-11-17T19:45:00Z"
+  },
+  {
+   "away": "FC Bayern Munich",
+   "away_score": 87,
+   "away_team_id": "MUN",
+   "game_id": "E2026_105",
+   "gamecode": 105,
+   "home": "Valencia Basket",
+   "home_score": 102,
+   "home_team_id": "PAM",
+   "id": "E2026_105",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "E2026",
+   "utc_date": "2026-11-12T19:30:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": 84,
+   "away_team_id": "PAM",
+   "game_id": "E2026_96",
+   "gamecode": 96,
+   "home": "Armani Olimpia Milan",
+   "home_score": 73,
+   "home_team_id": "MIL",
+   "id": "E2026_96",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "E2026",
+   "utc_date": "2026-11-05T19:30:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": 94,
+   "away_team_id": "PAM",
+   "game_id": "E2026_87",
+   "gamecode": 87,
+   "home": "FC Barcelona",
+   "home_score": 98,
+   "home_team_id": "BAR",
+   "id": "E2026_87",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "E2026",
+   "utc_date": "2026-10-30T19:30:00Z"
+  },
+  {
+   "away": "Fenerbahce Tarfin Istanbul",
+   "away_score": 78,
+   "away_team_id": "ULK",
+   "game_id": "E2026_75",
+   "gamecode": 75,
+   "home": "Valencia Basket",
+   "home_score": 86,
+   "home_team_id": "PAM",
+   "id": "E2026_75",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "E2026",
+   "utc_date": "2026-10-27T19:30:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": 104,
+   "away_team_id": "PAM",
+   "game_id": "E2026_69",
+   "gamecode": 69,
+   "home": "Paris Basketball",
+   "home_score": 93,
+   "home_team_id": "PRS",
+   "id": "E2026_69",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "E2026",
+   "utc_date": "2026-10-23T18:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-02-11",
    "country": "Spain",
    "id": "000796",
    "name": "MIROTIC, NIKOLA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1532158,
-    "low": 1064719,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 19.77,
+     "blended_production": 11.765,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1464762,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 167.3,
+       "minutes_share": 0.418,
+       "pir_per36": 29.06,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 590.5,
+       "minutes_share": 0.476,
+       "pir_per36": 23.96,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 824.6,
+       "minutes_share": 0.687,
+       "pir_per36": 28.77,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1017885,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1298439
+    "value_eur": 1241324
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-03-08",
    "country": "Spain",
    "id": "006643",
    "name": "PUERTO, JOSEP",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 585303,
-    "low": 406736,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.763,
+     "blended_production": 4.71,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 591590,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 201.2,
+       "minutes_share": 0.359,
+       "pir_per36": 11.99,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 598.4,
+       "minutes_share": 0.394,
+       "pir_per36": 11.97,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 396.4,
+       "minutes_share": 0.45,
+       "pir_per36": 15.62,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 411105,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 496020
+    "value_eur": 501348
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-08-13",
    "country": "France",
    "id": "010545",
    "name": "SAKO, NEAL",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1894735,
-    "low": 1316680,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 11.182,
+     "blended_production": 9.143,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1933498,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 246.6,
+       "minutes_share": 0.44,
+       "pir_per36": 24.96,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 561.6,
+       "minutes_share": 0.334,
+       "pir_per36": 16.6,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 725.2,
+       "minutes_share": 0.549,
+       "pir_per36": 20.35,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1343617,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1605708
+    "value_eur": 1638558
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-08-08",
    "country": "Germany",
    "id": "010581",
    "name": "OSETKOWSKI, DYLAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 594538,
-    "low": 413153,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 6.557,
+     "blended_production": 5.249,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025"
+     ]
+    },
+    "high": 659353,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 290.3,
+       "minutes_share": 0.518,
+       "pir_per36": 8.43,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 702.5,
+       "minutes_share": 0.502,
+       "pir_per36": 13.07,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 458194,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 503846
+    "value_eur": 558774
    }
   },
   {
+   "availability": null,
    "birth_date": "2005-10-20",
    "country": "Spain",
    "id": "010754",
@@ -72,153 +545,493 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-10-31",
    "country": "Spain",
    "id": "011214",
    "name": "RIVERO, JASIEL",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 908208,
-    "low": 631127,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 11.115,
+     "blended_production": 6.891,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 889377,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 195.9,
+       "minutes_share": 0.377,
+       "pir_per36": 18.74,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 88.5,
+       "minutes_share": 0.246,
+       "pir_per36": 15.87,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 439.4,
+       "minutes_share": 0.549,
+       "pir_per36": 20.24,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 618042,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 769668
+    "value_eur": 753710
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-10-05",
    "country": "United States of America",
    "id": "011217",
    "name": "TAYLOR, KAMERON",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 2064670,
-    "low": 1434771,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 12.195,
+     "blended_production": 11.042,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025"
+     ]
+    },
+    "high": 1993122,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 332.7,
+       "minutes_share": 0.594,
+       "pir_per36": 17.42,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 962.1,
+       "minutes_share": 0.601,
+       "pir_per36": 20.28,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 1385051,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1749721
+    "value_eur": 1689087
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-04-14",
    "country": "Spain",
    "id": "011706",
    "name": "SAINT-SUPERY, MARIO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 365833,
-    "low": 254222,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 3.835,
+     "blended_production": 3.835,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 382299,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 149.4,
+       "minutes_share": 0.34,
+       "pir_per36": 5.78,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 265666,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 310028
+    "value_eur": 323983
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-10-15",
    "country": "North Macedonia",
    "id": "012608",
    "name": "SHORTS, TJ",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 3768317,
-    "low": 2618660,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 20.481,
+     "blended_production": 15.141,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 3831565,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 327.9,
+       "minutes_share": 0.585,
+       "pir_per36": 30.42,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 692.6,
+       "minutes_share": 0.403,
+       "pir_per36": 17.72,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1011.2,
+       "minutes_share": 0.683,
+       "pir_per36": 29.98,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 2662612,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 3193489
+    "value_eur": 3247089
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-09-30",
    "country": "Hungary",
    "id": "012738",
    "name": "REUVERS, NATHAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1013290,
-    "low": 704151,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 9.859,
+     "blended_production": 6.793,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 1029046,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 113.0,
+       "minutes_share": 0.403,
+       "pir_per36": 18.16,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 838.5,
+       "minutes_share": 0.476,
+       "pir_per36": 20.69,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 245.9,
+       "minutes_share": 0.362,
+       "pir_per36": 18.01,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 715099,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 858721
+    "value_eur": 872073
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-06-05",
    "country": "United States of America",
    "id": "013384",
    "name": "BROOKS, ARMONI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1685751,
-    "low": 1171454,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 10.929,
+     "blended_production": 9.409,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1789750,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 301.6,
+       "minutes_share": 0.539,
+       "pir_per36": 20.29,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 856.6,
+       "minutes_share": 0.564,
+       "pir_per36": 16.81,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 480.4,
+       "minutes_share": 0.375,
+       "pir_per36": 14.69,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1243725,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1428603
+    "value_eur": 1516738
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-09-18",
    "country": "North Macedonia",
    "id": "014115",
    "name": "MOORE, OMARI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 706922,
-    "low": 491251,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.991,
+     "blended_production": 5.253,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025"
+     ]
+    },
+    "high": 704360,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 134.2,
+       "minutes_share": 0.28,
+       "pir_per36": 9.93,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 741.8,
+       "minutes_share": 0.431,
+       "pir_per36": 16.21,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 489471,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 599087
+    "value_eur": 596916
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-07-06",
    "country": "Senegal",
    "id": "014739",
    "name": "GUEYE, MOUHAMADOU",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 494809,
-    "low": 343850,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.592,
+     "blended_production": 4.592,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 549828,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 43.7,
+       "minutes_share": 0.182,
+       "pir_per36": 8.24,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 382083,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 419330
+    "value_eur": 465956
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-03-03",
    "country": "Spain",
    "id": "014740",
    "name": "CORBALAN, GONZALO",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 476229,
-    "low": 330938,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.506,
+     "blended_production": 4.506,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 516563,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 169.8,
+       "minutes_share": 0.354,
+       "pir_per36": 10.6,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 358968,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 403584
+    "value_eur": 437766
    }
   },
   {
+   "availability": null,
    "birth_date": "2002-04-29",
    "country": "Spain",
    "id": "014741",
    "name": "CARDENAS, ALVARO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 545082,
-    "low": 378785,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.689,
+     "blended_production": 4.689,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 568546,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 151.5,
+       "minutes_share": 0.316,
+       "pir_per36": 12.36,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 395091,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 461934
+    "value_eur": 481819
    }
   }
  ],
@@ -236,5 +1049,135 @@
   "U2021",
   "U2024"
  ],
- "short_code": "Valencia"
+ "short_code": "Valencia",
+ "upcoming_games": [
+  {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": null,
+   "away_team_id": "RED",
+   "game_id": "E2026_157",
+   "gamecode": 157,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_157",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-10T19:30:00Z"
+  },
+  {
+   "away": "Dubai Basketball",
+   "away_score": null,
+   "away_team_id": "DUB",
+   "game_id": "E2026_162",
+   "gamecode": 162,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_162",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 17,
+   "season_id": "E2026",
+   "utc_date": "2026-12-15T19:30:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_174",
+   "gamecode": 174,
+   "home": "Real Madrid",
+   "home_score": null,
+   "home_team_id": "MAD",
+   "id": "E2026_174",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T19:45:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_188",
+   "gamecode": 188,
+   "home": "Zalgiris Kaunas",
+   "home_score": null,
+   "home_team_id": "ZAL",
+   "id": "E2026_188",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T18:00:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_192",
+   "gamecode": 192,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": null,
+   "home_team_id": "BAS",
+   "id": "E2026_192",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": null,
+   "away_team_id": "PAR",
+   "game_id": "E2026_206",
+   "gamecode": 206,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_206",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 21,
+   "season_id": "E2026",
+   "utc_date": "2027-01-07T19:30:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_218",
+   "gamecode": 218,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_218",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 22,
+   "season_id": "E2026",
+   "utc_date": "2027-01-12T19:15:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_221",
+   "gamecode": 221,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_221",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 23,
+   "season_id": "E2026",
+   "utc_date": "2027-01-14T18:45:00Z"
+  }
+ ]
 }

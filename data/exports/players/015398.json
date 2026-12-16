@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 208,
  "id": "015398",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-26",
+   "fee_eur": null,
+   "from": "NORRKOPING DOLPHINS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HUNTER, SHANE",
+   "player_id": "015398",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Maccabi Rapyd Tel Aviv",
+   "to_team_id": "TEL",
+   "type": "arrival"
+  }
+ ],
  "name": "HUNTER, SHANE",
  "nba_person_id": null,
  "position": "Forward",

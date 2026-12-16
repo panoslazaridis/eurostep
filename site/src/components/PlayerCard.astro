@@ -4,10 +4,12 @@ import InitialsTile from "./InitialsTile.astro";
 
 interface Props {
   player: PlayerIndexEntry;
+  availabilityStatus?: string | null;
 }
-const { player } = Astro.props;
+const { player, availabilityStatus = null } = Astro.props;
 const name = displayName(player.name);
 const band = formatBand(player.valuation);
+const showAvail = availabilityStatus && availabilityStatus !== "available";
 ---
 
 <a href={`/player/${player.id}/`} class="card row">
@@ -17,6 +19,9 @@ const band = formatBand(player.valuation);
     <span class="meta">
       {player.team && <span class="chip">{player.team}</span>}
       {player.position && <span class="pos">{player.position}</span>}
+      {showAvail && (
+        <span class:list={["chip", "avail", availabilityStatus]}>{availabilityStatus}</span>
+      )}
     </span>
   </span>
   {band && <span class="chip chip-gold tabular">{band}</span>}
@@ -47,10 +52,19 @@ const band = formatBand(player.valuation);
     display: flex;
     align-items: center;
     gap: 8px;
+    flex-wrap: wrap;
   }
   .pos {
     font-size: 12px;
     color: var(--text-muted);
+  }
+  .avail.out {
+    border-color: var(--color-negative);
+    color: var(--color-negative);
+  }
+  .avail.questionable {
+    border-color: var(--accent);
+    color: var(--accent);
   }
   .chev {
     color: var(--text-disabled);

@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 206,
  "id": "011157",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "HAPOEL TEL AVIV",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MOTLEY, JOHNATHAN",
+   "player_id": "011157",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Crvena Zvezda Meridianbet Belgrade",
+   "to_team_id": "RED",
+   "type": "arrival"
+  }
+ ],
  "name": "MOTLEY, JOHNATHAN",
  "nba_person_id": null,
  "position": "Center",
@@ -233,31 +252,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 35.3,
+   "fg2_pct": 28.6,
    "fg3_pct": 0.0,
-   "ft_pct": 25.0,
-   "games": 6,
+   "ft_pct": 0.0,
+   "games": 5,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 75.3,
+   "minutes": 65.9,
    "per36": {
-    "ast": 2.4,
+    "ast": 2.7,
     "blk": 0.5,
-    "pir": -0.5,
-    "pts": 6.2,
-    "reb": 8.6,
+    "pir": -4.9,
+    "pts": 4.4,
+    "reb": 8.2,
     "stl": 0.0,
-    "tov": 5.7
+    "tov": 6.6
    },
    "per_game": {
-    "ast": 0.8,
+    "ast": 1.0,
     "blk": 0.2,
-    "minutes": 12.6,
-    "pir": -0.2,
-    "pts": 2.2,
+    "minutes": 13.2,
+    "pir": -1.8,
+    "pts": 1.6,
     "reb": 3.0,
     "stl": 0.0,
-    "tov": 2.0
+    "tov": 2.4
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -268,9 +287,9 @@
    "totals": {
     "ast": 5.0,
     "blk": 1.0,
-    "pir": -1.0,
-    "pts": 13.0,
-    "reb": 18.0,
+    "pir": -9.0,
+    "pts": 8.0,
+    "reb": 15.0,
     "stl": 0.0,
     "tov": 12.0
    }
@@ -279,12 +298,53 @@
  "team": "Crvena Zvezda Meridianbet Belgrade",
  "team_id": "RED",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1247284,
-  "low": 866757,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 11.378,
+   "blended_production": 7.462,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "U2024"
+   ]
+  },
+  "high": 1308707,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 65.9,
+     "minutes_share": 0.329,
+     "pir_per36": -4.92,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 512.4,
+     "minutes_share": 0.366,
+     "pir_per36": 19.88,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 516.5,
+     "minutes_share": 0.646,
+     "pir_per36": 27.11,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 909440,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1057021
+  "value_eur": 1109074
  },
  "valuation_history": [
   {
@@ -300,13 +360,6 @@
    "low": 909440,
    "model_version": "1.1",
    "value_eur": 1109074
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1247284,
-   "low": 866757,
-   "model_version": "1.1",
-   "value_eur": 1057021
   }
  ]
 }

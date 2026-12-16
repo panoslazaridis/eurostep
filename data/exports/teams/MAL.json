@@ -1,9 +1,141 @@
 {
  "id": "MAL",
+ "logo_url": null,
  "movements": [],
  "name": "Unicaja Malaga",
+ "recent_games": [
+  {
+   "away": "AS Monaco",
+   "away_score": 98,
+   "away_team_id": "MCO",
+   "game_id": "U2020_161",
+   "gamecode": 161,
+   "home": "Unicaja Malaga",
+   "home_score": 89,
+   "home_team_id": "MAL",
+   "id": "U2020_161",
+   "phase": "Top 16",
+   "played": true,
+   "round": 16,
+   "season_id": "U2020",
+   "utc_date": "2021-03-09T18:00:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 90,
+   "away_team_id": "MAL",
+   "game_id": "U2020_153",
+   "gamecode": 153,
+   "home": "Joventut Badalona",
+   "home_score": 77,
+   "home_team_id": "JOV",
+   "id": "U2020_153",
+   "phase": "Top 16",
+   "played": true,
+   "round": 15,
+   "season_id": "U2020",
+   "utc_date": "2021-03-02T19:45:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 74,
+   "away_team_id": "MAL",
+   "game_id": "U2020_146",
+   "gamecode": 146,
+   "home": "Nanterre 92",
+   "home_score": 80,
+   "home_team_id": "NTR",
+   "id": "U2020_146",
+   "phase": "Top 16",
+   "played": true,
+   "round": 14,
+   "season_id": "U2020",
+   "utc_date": "2021-02-03T19:00:00Z"
+  },
+  {
+   "away": "Nanterre 92",
+   "away_score": 92,
+   "away_team_id": "NTR",
+   "game_id": "U2020_138",
+   "gamecode": 138,
+   "home": "Unicaja Malaga",
+   "home_score": 83,
+   "home_team_id": "MAL",
+   "id": "U2020_138",
+   "phase": "Top 16",
+   "played": true,
+   "round": 13,
+   "season_id": "U2020",
+   "utc_date": "2021-01-27T17:45:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 71,
+   "away_team_id": "MAL",
+   "game_id": "U2020_129",
+   "gamecode": 129,
+   "home": "AS Monaco",
+   "home_score": 90,
+   "home_team_id": "MCO",
+   "id": "U2020_129",
+   "phase": "Top 16",
+   "played": true,
+   "round": 12,
+   "season_id": "U2020",
+   "utc_date": "2021-01-19T17:30:00Z"
+  },
+  {
+   "away": "Joventut Badalona",
+   "away_score": 95,
+   "away_team_id": "JOV",
+   "game_id": "U2020_121",
+   "gamecode": 121,
+   "home": "Unicaja Malaga",
+   "home_score": 86,
+   "home_team_id": "MAL",
+   "id": "U2020_121",
+   "phase": "Top 16",
+   "played": true,
+   "round": 11,
+   "season_id": "U2020",
+   "utc_date": "2021-01-13T19:45:00Z"
+  },
+  {
+   "away": "ratiopharm ulm",
+   "away_score": 94,
+   "away_team_id": "ULM",
+   "game_id": "U2020_114",
+   "gamecode": 114,
+   "home": "Unicaja Malaga",
+   "home_score": 90,
+   "home_team_id": "MAL",
+   "id": "U2020_114",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2020",
+   "utc_date": "2020-12-16T19:45:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 83,
+   "away_team_id": "MAL",
+   "game_id": "U2020_102",
+   "gamecode": 102,
+   "home": "Germani Brescia",
+   "home_score": 79,
+   "home_team_id": "BRE",
+   "id": "U2020_102",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2020",
+   "utc_date": "2020-12-09T19:45:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1984-02-27",
    "country": "United States of America",
    "id": "001438",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-12-03",
    "country": "United States of America",
    "id": "002091",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-05-11",
    "country": "Serbia",
    "id": "002822",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-05-06",
    "country": "United States of America",
    "id": "002870",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-09-16",
    "country": "United States of America",
    "id": "003453",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-04-23",
    "country": "Spain",
    "id": "004213",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-05-25",
    "country": "Spain",
    "id": "004483",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-12-03",
    "country": "United States of America",
    "id": "004857",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-04-10",
    "country": "Congo",
    "id": "005363",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-07-01",
    "country": "Spain",
    "id": "006737",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-01-27",
    "country": "United States of America",
    "id": "007031",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-01-12",
    "country": "Senegal",
    "id": "007415",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-04-22",
    "country": "Spain",
    "id": "007416",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-06-19",
    "country": "Netherlands",
    "id": "007626",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-07-19",
    "country": "Spain",
    "id": "008071",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-11-15",
    "country": "Congo",
    "id": "008170",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-03-25",
    "country": "Ukraine",
    "id": "008200",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-10-18",
    "country": "Spain",
    "id": "009021",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-12-11",
    "country": "Spain",
    "id": "010657",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-05-23",
    "country": "Spain",
    "id": "JJS",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-10-15",
    "country": "Poland",
    "id": "LDX",
@@ -180,5 +332,6 @@
   "U2019",
   "U2020"
  ],
- "short_code": "Unicaja Malaga"
+ "short_code": "Unicaja Malaga",
+ "upcoming_games": []
 }

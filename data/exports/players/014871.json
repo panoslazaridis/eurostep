@@ -59,12 +59,37 @@
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 457999,
-  "low": 318270,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 4.12,
+   "blended_production": 4.12,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 469943,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 149.1,
+     "minutes_share": 0.466,
+     "pir_per36": 14.97,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 326570,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 388135
+  "value_eur": 398257
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 326570,
    "model_version": "1.1",
    "value_eur": 398257
-  },
-  {
-   "date": "2026-12-15",
-   "high": 457999,
-   "low": 318270,
-   "model_version": "1.1",
-   "value_eur": 388135
   }
  ]
 }

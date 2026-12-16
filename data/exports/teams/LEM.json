@@ -1,99 +1,502 @@
 {
  "id": "LEM",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/b8ec3298-5030-4865-8469-722a21b471c3.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-02",
+   "fee_eur": null,
+   "from": "MACCABI RISHON LEZION",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KUTA, NATHAN",
+   "player_id": "015403",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ALBA BERLIN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WOOD, MOSES",
+   "player_id": "014873",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LYON VILLEURBANNE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AJINCA, MELVIN",
+   "player_id": "010316",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MAROUSSI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KING, JORDAN",
+   "player_id": "014867",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VARESE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "STEWART JR, CARLOS",
+   "player_id": "013931",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  }
+ ],
  "name": "Le Mans Sarthe Basket",
+ "recent_games": [
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 86,
+   "away_team_id": "LEM",
+   "game_id": "U2026_116",
+   "gamecode": 116,
+   "home": "Aris Thessaloniki",
+   "home_score": 96,
+   "home_team_id": "ARI",
+   "id": "U2026_116",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:00:00Z"
+  },
+  {
+   "away": "Recoletas Salud San Pablo Burgos",
+   "away_score": 80,
+   "away_team_id": "BGS",
+   "game_id": "U2026_97",
+   "gamecode": 97,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": 88,
+   "home_team_id": "LEM",
+   "id": "U2026_97",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-11T19:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 71,
+   "away_team_id": "LEM",
+   "game_id": "U2026_84",
+   "gamecode": 84,
+   "home": "Riga Zelli",
+   "home_score": 65,
+   "home_team_id": "RIG",
+   "id": "U2026_84",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T17:00:00Z"
+  },
+  {
+   "away": "Hapoel Midtown Jerusalem",
+   "away_score": 90,
+   "away_team_id": "JER",
+   "game_id": "U2026_66",
+   "gamecode": 66,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": 83,
+   "home_team_id": "LEM",
+   "id": "U2026_66",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T19:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 84,
+   "away_team_id": "LEM",
+   "game_id": "U2026_51",
+   "gamecode": 51,
+   "home": "Cedevita Olimpija Ljubljana",
+   "home_score": 66,
+   "home_team_id": "LJU",
+   "id": "U2026_51",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T16:30:00Z"
+  },
+  {
+   "away": "Rostock Seawolves",
+   "away_score": 70,
+   "away_team_id": "RTK",
+   "game_id": "U2026_35",
+   "gamecode": 35,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": 82,
+   "home_team_id": "LEM",
+   "id": "U2026_35",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T18:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 83,
+   "away_team_id": "LEM",
+   "game_id": "U2026_18",
+   "gamecode": 18,
+   "home": "Baglietto Derthona Tortona",
+   "home_score": 89,
+   "home_team_id": "TRT",
+   "id": "U2026_18",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-07T17:30:00Z"
+  },
+  {
+   "away": "Aris Thessaloniki",
+   "away_score": 87,
+   "away_team_id": "ARI",
+   "game_id": "U2026_4",
+   "gamecode": 4,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": 74,
+   "home_team_id": "LEM",
+   "id": "U2026_4",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-29T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-10-16",
    "country": "France",
    "id": "009557",
    "name": "YEGUETE, WILFRIED",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 377690,
-    "low": 262463,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 4.885,
+     "blended_production": 4.885,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 419250,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 73.4,
+       "minutes_share": 0.459,
+       "pir_per36": 8.83,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 291343,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 320077
+    "value_eur": 355297
    }
   },
   {
+   "availability": null,
    "birth_date": "2004-06-26",
    "country": "France",
    "id": "010316",
    "name": "AJINCA, MELVIN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 285547,
-    "low": 198430,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.045,
+     "best_euro_signal": 3.38,
+     "blended_production": 3.091,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 313275,
+    "inputs": {
+     "age": 22,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 146.1,
+       "minutes_share": 0.522,
+       "pir_per36": 7.64,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 549.3,
+       "minutes_share": 0.443,
+       "pir_per36": 6.88,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 389.6,
+       "minutes_share": 0.361,
+       "pir_per36": 6.75,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 217700,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 241989
+    "value_eur": 265488
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-02-12",
    "country": "France",
    "id": "013135",
    "name": "PENDA, SWANN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 195585,
-    "low": 135915,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 2.985,
+     "blended_production": 2.985,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 202935,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 138.2,
+       "minutes_share": 0.432,
+       "pir_per36": 7.04,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 141022,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 165750
+    "value_eur": 171979
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-05-06",
    "country": "United States of America",
    "id": "013931",
    "name": "STEWART JR, CARLOS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 499342,
-    "low": 347001,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 4.998,
+     "blended_production": 4.509,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 521039,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 172.9,
+       "minutes_share": 0.54,
+       "pir_per36": 17.07,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 89.5,
+       "minutes_share": 0.373,
+       "pir_per36": 16.49,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 362078,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 423172
+    "value_eur": 441559
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-06-01",
    "country": "France",
    "id": "014866",
    "name": "GRASSHOFF, BASTIEN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 610973,
-    "low": 424574,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 5.096,
+     "blended_production": 5.096,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 546817,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 155.3,
+       "minutes_share": 0.485,
+       "pir_per36": 21.32,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 379992,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 517774
+    "value_eur": 463405
    }
   },
   {
+   "availability": null,
    "birth_date": "2001-03-02",
    "country": "Jamaica",
    "id": "014867",
    "name": "KING, JORDAN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 514692,
-    "low": 357667,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.484,
+     "blended_production": 4.484,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 538010,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 149.7,
+       "minutes_share": 0.468,
+       "pir_per36": 17.8,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 373871,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 436180
+    "value_eur": 455941
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-01-27",
    "country": "France",
    "id": "014869",
@@ -102,123 +505,331 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-11-14",
    "country": "France",
    "id": "014871",
    "name": "DELAUNAY, LEOPOLD",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 457999,
-    "low": 318270,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.12,
+     "blended_production": 4.12,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 469943,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 149.1,
+       "minutes_share": 0.466,
+       "pir_per36": 14.97,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 326570,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 388135
+    "value_eur": 398257
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-02-16",
    "country": "France",
    "id": "014872",
    "name": "DOUMBIA NIANG, UGO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 359176,
-    "low": 249597,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 3.43,
+     "blended_production": 3.43,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 336374,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 114.2,
+       "minutes_share": 0.357,
+       "pir_per36": 13.56,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 233751,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 304387
+    "value_eur": 285063
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-05-03",
    "country": "United States of America",
    "id": "014873",
    "name": "WOOD, MOSES",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 613738,
-    "low": 426495,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.025,
+     "blended_production": 5.025,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 635261,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 180.5,
+       "minutes_share": 0.564,
+       "pir_per36": 16.36,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 441452,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 520117
+    "value_eur": 538357
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-02-27",
    "country": "United States of America",
    "id": "014875",
    "name": "THOMAS, TASHAWN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 521496,
-    "low": 362395,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 4.823,
+     "blended_production": 4.823,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 587134,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 96.4,
+       "minutes_share": 0.402,
+       "pir_per36": 13.44,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 408009,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 441946
+    "value_eur": 497572
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-10-07",
    "country": "France",
    "id": "014876",
    "name": "DIABY-CISSE, MADIBA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 227257,
-    "low": 157924,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 3.285,
+     "blended_production": 3.285,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 236507,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 8.3,
+       "minutes_share": 0.208,
+       "pir_per36": -4.34,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 164352,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 192591
+    "value_eur": 200430
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-10-12",
    "country": "France",
    "id": "014877",
    "name": "BERACOU, TYLER",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 580964,
-    "low": 403721,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 4.961,
+     "blended_production": 4.961,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 652836,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 8.1,
+       "minutes_share": 0.202,
+       "pir_per36": -4.44,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 453665,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 492343
+    "value_eur": 553251
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-04-18",
    "country": "France",
    "id": "014878",
    "name": "DUFEAL, LUCAS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 903255,
-    "low": 627686,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 5.989,
+     "blended_production": 5.989,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 794524,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 180.3,
+       "minutes_share": 0.564,
+       "pir_per36": 21.76,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 552127,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 765471
+    "value_eur": 673326
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-04-28",
    "country": "Netherlands",
    "id": "015403",
    "name": "KUTA, NATHAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 604696,
-    "low": 420213,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.752,
+     "blended_production": 4.752,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 678692,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 27.5,
+       "minutes_share": 0.229,
+       "pir_per36": 9.15,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 471633,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 512455
+    "value_eur": 575163
    }
   }
  ],
@@ -226,5 +837,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "Le Mans Sarthe"
+ "short_code": "Le Mans Sarthe",
+ "upcoming_games": [
+  {
+   "away": "Baglietto Derthona Tortona",
+   "away_score": null,
+   "away_team_id": "TRT",
+   "game_id": "U2026_130",
+   "gamecode": 130,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": null,
+   "home_team_id": "LEM",
+   "id": "U2026_130",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T19:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": null,
+   "away_team_id": "LEM",
+   "game_id": "U2026_147",
+   "gamecode": 147,
+   "home": "Rostock Seawolves",
+   "home_score": null,
+   "home_team_id": "RTK",
+   "id": "U2026_147",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-15T19:00:00Z"
+  },
+  {
+   "away": "Cedevita Olimpija Ljubljana",
+   "away_score": null,
+   "away_team_id": "LJU",
+   "game_id": "U2026_163",
+   "gamecode": 163,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": null,
+   "home_team_id": "LEM",
+   "id": "U2026_163",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T19:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": null,
+   "away_team_id": "LEM",
+   "game_id": "U2026_178",
+   "gamecode": 178,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": null,
+   "home_team_id": "JER",
+   "id": "U2026_178",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T19:00:00Z"
+  },
+  {
+   "away": "Riga Zelli",
+   "away_score": null,
+   "away_team_id": "RIG",
+   "game_id": "U2026_196",
+   "gamecode": 196,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": null,
+   "home_team_id": "LEM",
+   "id": "U2026_196",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-05T19:00:00Z"
+  },
+  {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": null,
+   "away_team_id": "LEM",
+   "game_id": "U2026_209",
+   "gamecode": 209,
+   "home": "Recoletas Salud San Pablo Burgos",
+   "home_score": null,
+   "home_team_id": "BGS",
+   "id": "U2026_209",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T19:30:00Z"
+  }
+ ]
 }

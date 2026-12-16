@@ -233,28 +233,28 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 68.1,
-   "ft_pct": 81.8,
-   "games": 15,
+   "fg2_pct": 64.9,
+   "ft_pct": 80.0,
+   "games": 13,
    "games_started": 4,
    "label": "2026-27",
-   "minutes": 215.8,
+   "minutes": 184.4,
    "per36": {
-    "ast": 1.7,
-    "blk": 1.2,
-    "pir": 24.0,
-    "pts": 13.7,
-    "reb": 8.3,
+    "ast": 2.0,
+    "blk": 1.4,
+    "pir": 21.5,
+    "pts": 11.7,
+    "reb": 8.0,
     "stl": 1.2,
-    "tov": 0.5
+    "tov": 0.4
    },
    "per_game": {
-    "ast": 0.7,
+    "ast": 0.8,
     "blk": 0.5,
-    "minutes": 14.4,
-    "pir": 9.6,
-    "pts": 5.5,
-    "reb": 3.3,
+    "minutes": 14.2,
+    "pir": 8.5,
+    "pts": 4.6,
+    "reb": 3.2,
     "stl": 0.5,
     "tov": 0.2
    },
@@ -267,23 +267,64 @@
    "totals": {
     "ast": 10.0,
     "blk": 7.0,
-    "pir": 144.0,
-    "pts": 82.0,
-    "reb": 50.0,
-    "stl": 7.0,
-    "tov": 3.0
+    "pir": 110.0,
+    "pts": 60.0,
+    "reb": 41.0,
+    "stl": 6.0,
+    "tov": 2.0
    }
   }
  ],
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2171309,
-  "low": 1508876,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 12.918,
+   "blended_production": 9.586,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 2085670,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 184.4,
+     "minutes_share": 0.355,
+     "pir_per36": 21.47,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 579.9,
+     "minutes_share": 0.382,
+     "pir_per36": 27.07,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 731.0,
+     "minutes_share": 0.538,
+     "pir_per36": 24.03,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1449363,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1840093
+  "value_eur": 1767517
  },
  "valuation_history": [
   {
@@ -299,13 +340,6 @@
    "low": 1449363,
    "model_version": "1.1",
    "value_eur": 1767517
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2171309,
-   "low": 1508876,
-   "model_version": "1.1",
-   "value_eur": 1840093
   }
  ]
 }

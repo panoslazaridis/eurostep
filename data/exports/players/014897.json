@@ -14,26 +14,26 @@
   {
    "competition": "U",
    "fg3_pct": 100.0,
-   "games": 2,
+   "games": 1,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 3.1,
+   "minutes": 2.9,
    "per36": {
     "ast": 0.0,
     "blk": 0.0,
-    "pir": 47.0,
-    "pts": 35.2,
-    "reb": 11.7,
+    "pir": 49.4,
+    "pts": 37.0,
+    "reb": 12.3,
     "stl": 0.0,
     "tov": 0.0
    },
    "per_game": {
     "ast": 0.0,
     "blk": 0.0,
-    "minutes": 1.5,
-    "pir": 2.0,
-    "pts": 1.5,
-    "reb": 0.5,
+    "minutes": 2.9,
+    "pir": 4.0,
+    "pts": 3.0,
+    "reb": 1.0,
     "stl": 0.0,
     "tov": 0.0
    },
@@ -57,12 +57,37 @@
  "team": "Rostock Seawolves",
  "team_id": "RTK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 298077,
-  "low": 207138,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.935,
+   "best_euro_signal": 3.466,
+   "blended_production": 3.466,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 314859,
+  "inputs": {
+   "age": 20,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 2.9,
+     "minutes_share": 0.073,
+     "pir_per36": 49.37,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 218800,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 252608
+  "value_eur": 266830
  },
  "valuation_history": [
   {
@@ -71,13 +96,6 @@
    "low": 218800,
    "model_version": "1.1",
    "value_eur": 266830
-  },
-  {
-   "date": "2026-12-15",
-   "high": 298077,
-   "low": 207138,
-   "model_version": "1.1",
-   "value_eur": 252608
   }
  ]
 }

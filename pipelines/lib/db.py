@@ -31,7 +31,8 @@ CREATE TABLE IF NOT EXISTS players (
 CREATE TABLE IF NOT EXISTS teams (
     team_id    TEXT PRIMARY KEY,                -- Euroleague club code
     name       TEXT NOT NULL,
-    short_code TEXT
+    short_code TEXT,
+    logo_url   TEXT                             -- official crest from EL/EC feed
 );
 
 CREATE TABLE IF NOT EXISTS seasons (
@@ -200,6 +201,10 @@ def connect(path: Path | str = DB_PATH) -> sqlite3.Connection:
 
 def migrate(conn: sqlite3.Connection) -> None:
     conn.executescript(SCHEMA)
+    # Additive columns for DBs created before logo_url existed.
+    team_cols = {r[1] for r in conn.execute("PRAGMA table_info(teams)")}
+    if "logo_url" not in team_cols:
+        conn.execute("ALTER TABLE teams ADD COLUMN logo_url TEXT")
     conn.commit()
 
 

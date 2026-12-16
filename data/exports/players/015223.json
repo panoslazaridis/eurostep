@@ -6,7 +6,26 @@
  "country": "France",
  "height_cm": 173,
  "id": "015223",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "BLOIS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SELEBANGUE, MORGAN",
+   "player_id": "015223",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  }
+ ],
  "name": "SELEBANGUE, MORGAN",
  "nba_person_id": null,
  "position": "Guard",
@@ -56,12 +75,37 @@
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 264741,
-  "low": 183972,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.88,
+   "best_euro_signal": 3.338,
+   "blended_production": 3.338,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 277855,
+  "inputs": {
+   "age": 19,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 6.4,
+     "minutes_share": 0.161,
+     "pir_per36": -22.38,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 193086,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 224357
+  "value_eur": 235471
  },
  "valuation_history": [
   {
@@ -70,13 +114,6 @@
    "low": 193086,
    "model_version": "1.1",
    "value_eur": 235471
-  },
-  {
-   "date": "2026-12-15",
-   "high": 264741,
-   "low": 183972,
-   "model_version": "1.1",
-   "value_eur": 224357
   }
  ]
 }

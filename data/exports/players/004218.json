@@ -6,7 +6,26 @@
  "country": "Greece",
  "height_cm": 204,
  "id": "004218",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "AEK ATHENS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CHARALAMPOPOULOS, VASILIS",
+   "player_id": "004218",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Aris Thessaloniki",
+   "to_team_id": "ARI",
+   "type": "arrival"
+  }
+ ],
  "name": "CHARALAMPOPOULOS, VASILIS",
  "nba_person_id": null,
  "position": "Forward",
@@ -276,12 +295,45 @@
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 425712,
-  "low": 295833,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 4.053,
+   "blended_production": 4.016,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2024"
+   ]
+  },
+  "high": 443687,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 60.5,
+     "minutes_share": 0.504,
+     "pir_per36": 19.65,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 36.6,
+     "minutes_share": 0.458,
+     "pir_per36": 33.41,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 308324,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 360773
+  "value_eur": 376006
  },
  "valuation_history": [
   {
@@ -290,13 +342,6 @@
    "low": 308324,
    "model_version": "1.1",
    "value_eur": 376006
-  },
-  {
-   "date": "2026-12-15",
-   "high": 425712,
-   "low": 295833,
-   "model_version": "1.1",
-   "value_eur": 360773
   }
  ]
 }

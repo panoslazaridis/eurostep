@@ -1,201 +1,891 @@
 {
  "id": "NAP",
- "movements": [],
+ "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/c2de1d20-72f4-4453-95de-b4534db6d57f.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "YOKOHAMA B-CORSAIRS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "TARCZEWSKI, KALEB",
+   "player_id": "008004",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "MACCABI TEL AVIV",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DOWTIN JR, JEFFREY",
+   "player_id": "014123",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "ASVEL BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SELJAAS, ZACHARY",
+   "player_id": "014088",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "GALATASARAY SPOR KULUBU DERNEGI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "PETRUCELLI, JOHN",
+   "player_id": "010579",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "NBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RAMSEY, JAHMI'US",
+   "player_id": "015058",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "DOLOMITI ENERGIA TRENTINO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JAKIMOVSKI, ANDREJ",
+   "player_id": "009429",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "PALLACANESTRO TRIESTE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROWN, MARKEL",
+   "player_id": "007424",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "MERSIN BUYUKSEHIR BELEDIYESPOR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WHITE, JACK",
+   "player_id": "015057",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "RINASCITA BASKET RIMINI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SANKARE, ASSANE",
+   "player_id": "012865",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "BASKET ZARAGOZA 2002 SAD",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SPISSU, MARCO",
+   "player_id": "004381",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Napoli Basketball",
+   "to_team_id": "NAP",
+   "type": "arrival"
+  }
+ ],
  "name": "Napoli Basketball",
+ "recent_games": [
+  {
+   "away": "Napoli Basketball",
+   "away_score": 79,
+   "away_team_id": "NAP",
+   "game_id": "U2026_122",
+   "gamecode": 122,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 91,
+   "home_team_id": "BOU",
+   "id": "U2026_122",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:30:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": 112,
+   "away_team_id": "NAP",
+   "game_id": "U2026_107",
+   "gamecode": 107,
+   "home": "NINERS Chemnitz",
+   "home_score": 90,
+   "home_team_id": "NIN",
+   "id": "U2026_107",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-11T18:00:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 79,
+   "away_team_id": "TRN",
+   "game_id": "U2026_91",
+   "gamecode": 91,
+   "home": "Napoli Basketball",
+   "home_score": 90,
+   "home_team_id": "NAP",
+   "id": "U2026_91",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-03T19:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": 94,
+   "away_team_id": "NAP",
+   "game_id": "U2026_74",
+   "gamecode": 74,
+   "home": "Neptunas Klaipeda",
+   "home_score": 85,
+   "home_team_id": "KLA",
+   "id": "U2026_74",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T17:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 101,
+   "away_team_id": "BUR",
+   "game_id": "U2026_60",
+   "gamecode": 60,
+   "home": "Napoli Basketball",
+   "home_score": 105,
+   "home_team_id": "NAP",
+   "id": "U2026_60",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T18:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": 86,
+   "away_team_id": "NAP",
+   "game_id": "U2026_41",
+   "gamecode": 41,
+   "home": "Slask Wroclaw",
+   "home_score": 82,
+   "home_team_id": "WRO",
+   "id": "U2026_41",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-14T17:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": 93,
+   "away_team_id": "NAP",
+   "game_id": "U2026_28",
+   "gamecode": 28,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 75,
+   "home_team_id": "BUD",
+   "id": "U2026_28",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T17:00:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 76,
+   "away_team_id": "BOU",
+   "game_id": "U2026_10",
+   "gamecode": 10,
+   "home": "Napoli Basketball",
+   "home_score": 84,
+   "home_team_id": "NAP",
+   "id": "U2026_10",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1995-02-05",
    "country": "Italy",
    "id": "004381",
    "name": "SPISSU, MARCO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 782697,
-    "low": 543908,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 5.977,
+     "blended_production": 5.977,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 811278,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 179.9,
+       "minutes_share": 0.562,
+       "pir_per36": 21.41,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 563769,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 663303
+    "value_eur": 687524
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-07-08",
    "country": "Italy",
    "id": "006277",
    "name": "TOTE, LEONARDO",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 937302,
-    "low": 651345,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.087,
+     "blended_production": 6.071,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "E2025"
+     ]
+    },
+    "high": 1004089,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 17.2,
+       "minutes_share": 0.216,
+       "pir_per36": 6.26,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 17.2,
+       "minutes_share": 0.43,
+       "pir_per36": 23.02,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 697756,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 794324
+    "value_eur": 850923
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-07-03",
    "country": "Italy",
    "id": "006721",
    "name": "CARUSO, GUGLIELMO",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 682370,
-    "low": 474189,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.311,
+     "blended_production": 4.99,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026",
+      "E2024"
+     ]
+    },
+    "high": 733845,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 113.8,
+       "minutes_share": 0.356,
+       "pir_per36": 23.73,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 171.2,
+       "minutes_share": 0.195,
+       "pir_per36": 12.62,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 509960,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 578280
+    "value_eur": 621903
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-01-29",
    "country": "United States of America",
    "id": "007424",
    "name": "BROWN, MARKEL",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 475641,
-    "low": 330530,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 4.866,
+     "blended_production": 4.866,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 489502,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 123.2,
+       "minutes_share": 0.616,
+       "pir_per36": 16.37,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 340163,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 403086
+    "value_eur": 414833
    }
   },
   {
+   "availability": null,
    "birth_date": "1993-02-26",
    "country": "United States of America",
    "id": "008004",
    "name": "TARCZEWSKI, KALEB",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 444336,
-    "low": 308775,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 4.373,
+     "blended_production": 4.373,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 501988,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 85.5,
+       "minutes_share": 0.267,
+       "pir_per36": 14.74,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 348839,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 376556
+    "value_eur": 425414
    }
   },
   {
+   "availability": null,
    "birth_date": "2001-03-18",
    "country": "Bulgaria",
    "id": "009429",
    "name": "JAKIMOVSKI, ANDREJ",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 597855,
-    "low": 415458,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 6.903,
+     "blended_production": 4.688,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 559347,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 30.3,
+       "minutes_share": 0.379,
+       "pir_per36": 9.5,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 485.3,
+       "minutes_share": 0.607,
+       "pir_per36": 17.51,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 388698,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 506657
+    "value_eur": 474023
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-10-27",
    "country": "Italy",
    "id": "010579",
    "name": "PETRUCELLI, JOHN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 441291,
-    "low": 306660,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 4.62,
+     "blended_production": 4.62,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 450574,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 196.1,
+       "minutes_share": 0.613,
+       "pir_per36": 11.93,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 313111,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 373976
+    "value_eur": 381843
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-04-10",
    "country": "Senegal",
    "id": "012865",
    "name": "SANKARE, ASSANE",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 462588,
-    "low": 321459,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 4.673,
+     "blended_production": 4.673,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 538508,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 28.5,
+       "minutes_share": 0.119,
+       "pir_per36": 15.17,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 374217,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 392024
+    "value_eur": 456363
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-07-11",
    "country": "United States of America",
    "id": "014088",
    "name": "SELJAAS, ZACHARY",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1241619,
-    "low": 862820,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 7.843,
+     "blended_production": 6.88,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "E2025"
+     ]
+    },
+    "high": 1050109,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 229.4,
+       "minutes_share": 0.717,
+       "pir_per36": 20.09,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 727.5,
+       "minutes_share": 0.505,
+       "pir_per36": 10.44,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 729736,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1052220
+    "value_eur": 889923
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-05-10",
    "country": "United States of America",
    "id": "014123",
    "name": "DOWTIN JR, JEFFREY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1171879,
-    "low": 814356,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.618,
+     "blended_production": 6.481,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "E2025"
+     ]
+    },
+    "high": 985755,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 205.7,
+       "minutes_share": 0.643,
+       "pir_per36": 19.42,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 325.8,
+       "minutes_share": 0.429,
+       "pir_per36": 14.59,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 685016,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 993118
+    "value_eur": 835386
    }
   },
   {
+   "availability": null,
    "birth_date": "2004-02-06",
    "country": "Italy",
    "id": "015056",
    "name": "FAGGIAN, LEONARDO",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 263567,
-    "low": 183156,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.045,
+     "best_euro_signal": 2.928,
+     "blended_production": 2.928,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 287269,
+    "inputs": {
+     "age": 22,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 91.1,
+       "minutes_share": 0.285,
+       "pir_per36": 9.88,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 199628,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 223362
+    "value_eur": 243449
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-08-05",
    "country": "Australia",
    "id": "015057",
    "name": "WHITE, JACK",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 802643,
-    "low": 557768,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.886,
+     "blended_production": 5.886,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 818069,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 169.1,
+       "minutes_share": 0.528,
+       "pir_per36": 23.84,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 568488,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 680206
+    "value_eur": 693279
    }
   },
   {
+   "availability": null,
    "birth_date": "2001-06-09",
    "country": "United States of America",
    "id": "015058",
    "name": "RAMSEY, JAHMI'US",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 752790,
-    "low": 523125,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 5.609,
+     "blended_production": 5.609,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 769762,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 155.2,
+       "minutes_share": 0.647,
+       "pir_per36": 17.86,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 534919,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 637958
+    "value_eur": 652341
    }
   }
  ],
@@ -203,5 +893,103 @@
  "season_ids": [
   "U2026"
  ],
- "short_code": "Napoli"
+ "short_code": "Napoli",
+ "upcoming_games": [
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": null,
+   "away_team_id": "BUD",
+   "game_id": "U2026_140",
+   "gamecode": 140,
+   "home": "Napoli Basketball",
+   "home_score": null,
+   "home_team_id": "NAP",
+   "id": "U2026_140",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": null,
+   "away_team_id": "WRO",
+   "game_id": "U2026_153",
+   "gamecode": 153,
+   "home": "Napoli Basketball",
+   "home_score": null,
+   "home_team_id": "NAP",
+   "id": "U2026_153",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-15T19:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": null,
+   "away_team_id": "NAP",
+   "game_id": "U2026_172",
+   "gamecode": 172,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_172",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T17:00:00Z"
+  },
+  {
+   "away": "Neptunas Klaipeda",
+   "away_score": null,
+   "away_team_id": "KLA",
+   "game_id": "U2026_186",
+   "gamecode": 186,
+   "home": "Napoli Basketball",
+   "home_score": null,
+   "home_team_id": "NAP",
+   "id": "U2026_186",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T19:00:00Z"
+  },
+  {
+   "away": "Napoli Basketball",
+   "away_score": null,
+   "away_team_id": "NAP",
+   "game_id": "U2026_203",
+   "gamecode": 203,
+   "home": "Dolomiti Energia Trento",
+   "home_score": null,
+   "home_team_id": "TRN",
+   "id": "U2026_203",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-05T19:00:00Z"
+  },
+  {
+   "away": "NINERS Chemnitz",
+   "away_score": null,
+   "away_team_id": "NIN",
+   "game_id": "U2026_219",
+   "gamecode": 219,
+   "home": "Napoli Basketball",
+   "home_score": null,
+   "home_team_id": "NAP",
+   "id": "U2026_219",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T19:00:00Z"
+  }
+ ]
 }

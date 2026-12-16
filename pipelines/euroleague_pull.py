@@ -55,18 +55,33 @@ def pull_season(client: EuroleagueClient, conn, year: int) -> None:
                WHERE ts.team_id = ?""",
             (club["code"],),
         ).fetchone()[0]
+        crest = ((club.get("images") or {}).get("crest") or None)
         if newest_known is None or year >= newest_known:
-            db.upsert(conn, "teams", ["team_id"], {
+            row = {
                 "team_id": club["code"],
                 "name": club.get("name") or club["code"],
                 "short_code": club.get("abbreviatedName") or club.get("tvCode"),
-            })
+            }
+            if crest:
+                row["logo_url"] = crest
+            db.upsert(conn, "teams", ["team_id"], row)
         else:
             conn.execute(
-                "INSERT OR IGNORE INTO teams (team_id, name, short_code) VALUES (?, ?, ?)",
-                (club["code"], club.get("name") or club["code"],
-                 club.get("abbreviatedName") or club.get("tvCode")),
+                "INSERT OR IGNORE INTO teams (team_id, name, short_code, logo_url) "
+                "VALUES (?, ?, ?, ?)",
+                (
+                    club["code"],
+                    club.get("name") or club["code"],
+                    club.get("abbreviatedName") or club.get("tvCode"),
+                    crest,
+                ),
             )
+            # Always refresh crest when the feed has one (URLs are stable CDN links).
+            if crest:
+                conn.execute(
+                    "UPDATE teams SET logo_url = ? WHERE team_id = ?",
+                    (crest, club["code"]),
+                )
         db.upsert(conn, "team_seasons", ["season_id", "team_id"], {
             "season_id": season_id,
             "team_id": club["code"],

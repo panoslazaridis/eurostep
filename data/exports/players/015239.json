@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 203,
  "id": "015239",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-28",
+   "fee_eur": null,
+   "from": "ROSTOCK SEAWOLVES GERMANY BBL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "NICHOLSON, KASSIM",
+   "player_id": "015239",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  }
+ ],
  "name": "NICHOLSON, KASSIM",
  "nba_person_id": null,
  "position": "Forward",
@@ -16,28 +35,28 @@
    "fg2_pct": 40.6,
    "fg3_pct": 14.3,
    "ft_pct": 81.8,
-   "games": 8,
+   "games": 7,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 141.7,
+   "minutes": 135.5,
    "per36": {
     "ast": 0.8,
     "blk": 0.5,
-    "pir": 7.9,
-    "pts": 9.7,
+    "pir": 8.0,
+    "pts": 10.1,
     "reb": 6.4,
     "stl": 0.5,
-    "tov": 1.0
+    "tov": 1.1
    },
    "per_game": {
     "ast": 0.4,
-    "blk": 0.2,
-    "minutes": 17.7,
-    "pir": 3.9,
-    "pts": 4.8,
-    "reb": 3.1,
-    "stl": 0.2,
-    "tov": 0.5
+    "blk": 0.3,
+    "minutes": 19.4,
+    "pir": 4.3,
+    "pts": 5.4,
+    "reb": 3.4,
+    "stl": 0.3,
+    "tov": 0.6
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -48,9 +67,9 @@
    "totals": {
     "ast": 3.0,
     "blk": 2.0,
-    "pir": 31.0,
+    "pir": 30.0,
     "pts": 38.0,
-    "reb": 25.0,
+    "reb": 24.0,
     "stl": 2.0,
     "tov": 4.0
    }
@@ -59,12 +78,37 @@
  "team": "Siauliai Basketball",
  "team_id": "SIA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 283368,
-  "low": 196917,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.299,
+   "blended_production": 3.299,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 323972,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 135.5,
+     "minutes_share": 0.484,
+     "pir_per36": 7.97,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 225133,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 240143
+  "value_eur": 274553
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 225133,
    "model_version": "1.1",
    "value_eur": 274553
-  },
-  {
-   "date": "2026-12-15",
-   "high": 283368,
-   "low": 196917,
-   "model_version": "1.1",
-   "value_eur": 240143
   }
  ]
 }

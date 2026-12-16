@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 180,
  "id": "014887",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "LE MANS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HUDGINS, TREVOR",
+   "player_id": "014887",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
+   "type": "arrival"
+  }
+ ],
  "name": "HUDGINS, TREVOR",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 63.6,
-   "fg3_pct": 35.1,
+   "fg2_pct": 70.0,
+   "fg3_pct": 37.5,
    "ft_pct": 83.3,
-   "games": 9,
+   "games": 8,
    "games_started": 3,
    "label": "2026-27",
-   "minutes": 147.9,
+   "minutes": 130.2,
    "per36": {
-    "ast": 3.2,
+    "ast": 3.3,
     "blk": 0.0,
-    "pir": 11.9,
-    "pts": 14.1,
+    "pir": 13.5,
+    "pts": 15.2,
     "reb": 4.4,
-    "stl": 1.0,
-    "tov": 1.9
+    "stl": 0.8,
+    "tov": 2.2
    },
    "per_game": {
-    "ast": 1.4,
+    "ast": 1.5,
     "blk": 0.0,
-    "minutes": 16.4,
-    "pir": 5.4,
-    "pts": 6.4,
+    "minutes": 16.3,
+    "pir": 6.1,
+    "pts": 6.9,
     "reb": 2.0,
     "stl": 0.4,
-    "tov": 0.9
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,12 +65,12 @@
    "team": "PAOK Thessaloniki",
    "team_id": "PAO",
    "totals": {
-    "ast": 13.0,
+    "ast": 12.0,
     "blk": 0.0,
     "pir": 49.0,
-    "pts": 58.0,
-    "reb": 18.0,
-    "stl": 4.0,
+    "pts": 55.0,
+    "reb": 16.0,
+    "stl": 3.0,
     "tov": 8.0
    }
   }
@@ -59,12 +78,37 @@
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 353811,
-  "low": 245868,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.638,
+   "blended_production": 3.638,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 391306,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 130.2,
+     "minutes_share": 0.407,
+     "pir_per36": 13.54,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 271925,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 299840
+  "value_eur": 331616
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 271925,
    "model_version": "1.1",
    "value_eur": 331616
-  },
-  {
-   "date": "2026-12-15",
-   "high": 353811,
-   "low": 245868,
-   "model_version": "1.1",
-   "value_eur": 299840
   }
  ]
 }

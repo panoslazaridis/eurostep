@@ -6,7 +6,26 @@
  "country": "Greece",
  "height_cm": 203,
  "id": "015159",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "PLATON SCHOOL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VARVARITIS, IASON",
+   "player_id": "015159",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  }
+ ],
  "name": "VARVARITIS, IASON",
  "nba_person_id": null,
  "position": "Guard",

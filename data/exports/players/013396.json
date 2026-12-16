@@ -103,12 +103,45 @@
  "team": "Buducnost VOLI Podgorica",
  "team_id": "BUD",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 664357,
-  "low": 461672,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.912,
+   "blended_production": 5.199,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2025",
+    "E2024"
+   ]
+  },
+  "high": 670839,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 314.5,
+     "minutes_share": 0.414,
+     "pir_per36": 21.98,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 141.8,
+     "minutes_share": 0.253,
+     "pir_per36": 10.92,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 466176,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 563015
+  "value_eur": 568508
  },
  "valuation_history": [
   {
@@ -124,13 +157,6 @@
    "low": 466176,
    "model_version": "1.1",
    "value_eur": 568508
-  },
-  {
-   "date": "2026-12-15",
-   "high": 664357,
-   "low": 461672,
-   "model_version": "1.1",
-   "value_eur": 563015
   }
  ]
 }

@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 201,
  "id": "014732",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "PHILADELPHIA 76ERS - DELAWARE BLUE COATS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BEAUCHAMP, MARJON",
+   "player_id": "014732",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Bayern Munich",
+   "to_team_id": "MUN",
+   "type": "arrival"
+  }
+ ],
  "name": "BEAUCHAMP, MARJON",
  "nba_person_id": null,
  "position": "Forward",
@@ -59,12 +78,37 @@
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 808923,
-  "low": 562132,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.891,
+   "blended_production": 5.891,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 819248,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 249.5,
+     "minutes_share": 0.52,
+     "pir_per36": 11.11,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 569307,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 685528
+  "value_eur": 694278
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 569307,
    "model_version": "1.1",
    "value_eur": 694278
-  },
-  {
-   "date": "2026-12-15",
-   "high": 808923,
-   "low": 562132,
-   "model_version": "1.1",
-   "value_eur": 685528
   }
  ]
 }

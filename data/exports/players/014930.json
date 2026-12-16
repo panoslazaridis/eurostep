@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 198,
  "id": "014930",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VET-CONCEPT GLADIATORS TRIER",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KING, URALD",
+   "player_id": "014930",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "NINERS Chemnitz",
+   "to_team_id": "NIN",
+   "type": "arrival"
+  }
+ ],
  "name": "KING, URALD",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 63.2,
-   "fg3_pct": 29.6,
+   "fg2_pct": 61.1,
+   "fg3_pct": 23.8,
    "ft_pct": 80.0,
-   "games": 9,
-   "games_started": 2,
+   "games": 8,
+   "games_started": 1,
    "label": "2026-27",
-   "minutes": 182.0,
+   "minutes": 152.5,
    "per36": {
-    "ast": 1.0,
+    "ast": 0.7,
     "blk": 0.2,
-    "pir": 12.9,
-    "pts": 11.1,
-    "reb": 7.5,
-    "stl": 1.0,
-    "tov": 0.6
+    "pir": 10.6,
+    "pts": 10.6,
+    "reb": 6.8,
+    "stl": 0.7,
+    "tov": 0.7
    },
    "per_game": {
-    "ast": 0.6,
+    "ast": 0.4,
     "blk": 0.1,
-    "minutes": 20.2,
-    "pir": 7.2,
-    "pts": 6.2,
-    "reb": 4.2,
-    "stl": 0.6,
-    "tov": 0.3
+    "minutes": 19.1,
+    "pir": 5.6,
+    "pts": 5.6,
+    "reb": 3.6,
+    "stl": 0.4,
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,12 +65,12 @@
    "team": "NINERS Chemnitz",
    "team_id": "NIN",
    "totals": {
-    "ast": 5.0,
+    "ast": 3.0,
     "blk": 1.0,
-    "pir": 65.0,
-    "pts": 56.0,
-    "reb": 38.0,
-    "stl": 5.0,
+    "pir": 45.0,
+    "pts": 45.0,
+    "reb": 29.0,
+    "stl": 3.0,
     "tov": 3.0
    }
   }
@@ -59,12 +78,37 @@
  "team": "NINERS Chemnitz",
  "team_id": "NIN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 136349,
-  "low": 94751,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.48,
+   "best_euro_signal": 3.56,
+   "blended_production": 3.56,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 113069,
+  "inputs": {
+   "age": 36,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 152.5,
+     "minutes_share": 0.476,
+     "pir_per36": 10.63,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 78574,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 115550
+  "value_eur": 95822
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 78574,
    "model_version": "1.1",
    "value_eur": 95822
-  },
-  {
-   "date": "2026-12-15",
-   "high": 136349,
-   "low": 94751,
-   "model_version": "1.1",
-   "value_eur": 115550
   }
  ]
 }

@@ -6,37 +6,56 @@
  "country": "Jamaica",
  "height_cm": 183,
  "id": "014867",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MAROUSSI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KING, JORDAN",
+   "player_id": "014867",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  }
+ ],
  "name": "KING, JORDAN",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 40.0,
-   "fg3_pct": 42.3,
+   "fg2_pct": 42.1,
+   "fg3_pct": 44.7,
    "ft_pct": 80.8,
-   "games": 9,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 169.9,
+   "minutes": 149.7,
    "per36": {
-    "ast": 3.8,
+    "ast": 3.6,
     "blk": 0.0,
-    "pir": 16.3,
-    "pts": 21.8,
-    "reb": 2.3,
-    "stl": 0.8,
-    "tov": 4.2
+    "pir": 17.8,
+    "pts": 24.1,
+    "reb": 1.9,
+    "stl": 1.0,
+    "tov": 4.3
    },
    "per_game": {
-    "ast": 2.0,
+    "ast": 1.9,
     "blk": 0.0,
-    "minutes": 18.9,
-    "pir": 8.6,
-    "pts": 11.4,
-    "reb": 1.2,
-    "stl": 0.4,
+    "minutes": 18.7,
+    "pir": 9.2,
+    "pts": 12.5,
+    "reb": 1.0,
+    "stl": 0.5,
     "tov": 2.2
    },
    "provenance": "official",
@@ -46,25 +65,50 @@
    "team": "Le Mans Sarthe Basket",
    "team_id": "LEM",
    "totals": {
-    "ast": 18.0,
+    "ast": 15.0,
     "blk": 0.0,
-    "pir": 77.0,
-    "pts": 103.0,
-    "reb": 11.0,
+    "pir": 74.0,
+    "pts": 100.0,
+    "reb": 8.0,
     "stl": 4.0,
-    "tov": 20.0
+    "tov": 18.0
    }
   }
  ],
  "team": "Le Mans Sarthe Basket",
  "team_id": "LEM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 514692,
-  "low": 357667,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 4.484,
+   "blended_production": 4.484,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 538010,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 149.7,
+     "minutes_share": 0.468,
+     "pir_per36": 17.8,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 373871,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 436180
+  "value_eur": 455941
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 373871,
    "model_version": "1.1",
    "value_eur": 455941
-  },
-  {
-   "date": "2026-12-15",
-   "high": 514692,
-   "low": 357667,
-   "model_version": "1.1",
-   "value_eur": 436180
   }
  ]
 }

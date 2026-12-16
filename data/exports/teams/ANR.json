@@ -1,9 +1,141 @@
 {
  "id": "ANR",
+ "logo_url": null,
  "movements": [],
  "name": "MoraBanc Andorra",
+ "recent_games": [
+  {
+   "away": "Frutti Extra Bursaspor",
+   "away_score": 85,
+   "away_team_id": "BBU",
+   "game_id": "U2021_194",
+   "gamecode": 194,
+   "home": "MoraBanc Andorra",
+   "home_score": 68,
+   "home_team_id": "ANR",
+   "id": "U2021_194",
+   "phase": "Semifinals",
+   "played": true,
+   "round": 21,
+   "season_id": "U2021",
+   "utc_date": "2022-05-03T18:00:00Z"
+  },
+  {
+   "away": "MoraBanc Andorra",
+   "away_score": 79,
+   "away_team_id": "ANR",
+   "game_id": "U2021_191",
+   "gamecode": 191,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 77,
+   "home_team_id": "CAN",
+   "id": "U2021_191",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 20,
+   "season_id": "U2021",
+   "utc_date": "2022-04-26T19:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 64,
+   "away_team_id": "BUD",
+   "game_id": "U2021_186",
+   "gamecode": 186,
+   "home": "MoraBanc Andorra",
+   "home_score": 74,
+   "home_team_id": "ANR",
+   "id": "U2021_186",
+   "phase": "Eighthfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2021",
+   "utc_date": "2022-04-19T18:45:00Z"
+  },
+  {
+   "away": "MoraBanc Andorra",
+   "away_score": 95,
+   "away_team_id": "ANR",
+   "game_id": "U2021_174",
+   "gamecode": 174,
+   "home": "Slask Wroclaw",
+   "home_score": 91,
+   "home_team_id": "WRO",
+   "id": "U2021_174",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2021",
+   "utc_date": "2022-04-06T16:45:00Z"
+  },
+  {
+   "away": "Boulogne Metropolitans 92",
+   "away_score": 83,
+   "away_team_id": "PAI",
+   "game_id": "U2021_162",
+   "gamecode": 162,
+   "home": "MoraBanc Andorra",
+   "home_score": 74,
+   "home_team_id": "ANR",
+   "id": "U2021_162",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2021",
+   "utc_date": "2022-03-29T18:00:00Z"
+  },
+  {
+   "away": "MoraBanc Andorra",
+   "away_score": 75,
+   "away_team_id": "ANR",
+   "game_id": "U2021_155",
+   "gamecode": 155,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 88,
+   "home_team_id": "LKB",
+   "id": "U2021_155",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2021",
+   "utc_date": "2022-03-22T17:00:00Z"
+  },
+  {
+   "away": "MoraBanc Andorra",
+   "away_score": 83,
+   "away_team_id": "ANR",
+   "game_id": "U2021_141",
+   "gamecode": 141,
+   "home": "Turk Telekom Ankara",
+   "home_score": 76,
+   "home_team_id": "TTK",
+   "id": "U2021_141",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2021",
+   "utc_date": "2022-03-16T17:00:00Z"
+  },
+  {
+   "away": "Joventut Badalona",
+   "away_score": 71,
+   "away_team_id": "JOV",
+   "game_id": "U2021_135",
+   "gamecode": 135,
+   "home": "MoraBanc Andorra",
+   "home_score": 72,
+   "home_team_id": "ANR",
+   "id": "U2021_135",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2021",
+   "utc_date": "2022-03-09T19:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-03-03",
    "country": "Greece",
    "id": "000411",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-09-07",
    "country": "Czech Republic",
    "id": "000597",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-05-09",
    "country": "Spain",
    "id": "001086",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-05-18",
    "country": "Iceland",
    "id": "001515",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-07-07",
    "country": "Spain",
    "id": "001589",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-02-11",
    "country": "Spain",
    "id": "001633",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-09-29",
    "country": "Jamaica",
    "id": "002686",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-09-16",
    "country": "United Kingdom",
    "id": "003023",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-07-05",
    "country": "Bosnia and Herzegovina",
    "id": "003396",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-05-29",
    "country": "Serbia",
    "id": "004214",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-03-03",
    "country": "Bosnia and Herzegovina",
    "id": "006021",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-11-15",
    "country": "United States of America",
    "id": "006402",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-03-06",
    "country": "Senegal",
    "id": "006476",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-09-04",
    "country": "Spain",
    "id": "006765",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-03-20",
    "country": "Netherlands",
    "id": "007045",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-03-27",
    "country": "United States of America",
    "id": "007854",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-11-08",
    "country": "Poland",
    "id": "007966",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-16",
    "country": "Andorra",
    "id": "007967",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-11-24",
    "country": "United States of America",
    "id": "007968",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-03-17",
    "country": "United States of America",
    "id": "008053",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-04-07",
    "country": "United States of America",
    "id": "008409",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-01-06",
    "country": "United States of America",
    "id": "009029",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-01-29",
    "country": "Spain",
    "id": "009749",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-03-24",
    "country": "United States of America",
    "id": "009751",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-09-23",
    "country": "Andorra",
    "id": "009907",
@@ -204,6 +360,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-01-31",
    "country": "United States of America",
    "id": "010481",
@@ -212,6 +369,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-10-06",
    "country": "United States of America",
    "id": "010482",
@@ -220,6 +378,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-03-07",
    "country": "Andorra",
    "id": "010590",
@@ -228,6 +387,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-01-04",
    "country": "Poland",
    "id": "010655",
@@ -236,6 +396,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-03-04",
    "country": "Israel",
    "id": "KJP",
@@ -244,6 +405,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-03",
    "country": "Serbia",
    "id": "LUR",
@@ -260,5 +422,6 @@
   "U2020",
   "U2021"
  ],
- "short_code": "MoraBanc Andorra"
+ "short_code": "MoraBanc Andorra",
+ "upcoming_games": []
 }

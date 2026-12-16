@@ -101,31 +101,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 69.0,
+   "fg2_pct": 68.0,
    "fg3_pct": 46.2,
-   "ft_pct": 80.0,
-   "games": 8,
-   "games_started": 5,
+   "ft_pct": 78.6,
+   "games": 7,
+   "games_started": 4,
    "label": "2026-27",
-   "minutes": 161.9,
+   "minutes": 149.8,
    "per36": {
-    "ast": 5.3,
-    "blk": 0.9,
-    "pir": 25.4,
-    "pts": 19.6,
-    "reb": 8.7,
-    "stl": 1.6,
-    "tov": 2.7
+    "ast": 5.8,
+    "blk": 0.7,
+    "pir": 25.9,
+    "pts": 19.5,
+    "reb": 8.4,
+    "stl": 1.7,
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 3.0,
-    "blk": 0.5,
-    "minutes": 20.2,
-    "pir": 14.2,
-    "pts": 11.0,
-    "reb": 4.9,
-    "stl": 0.9,
-    "tov": 1.5
+    "ast": 3.4,
+    "blk": 0.4,
+    "minutes": 21.4,
+    "pir": 15.4,
+    "pts": 11.6,
+    "reb": 5.0,
+    "stl": 1.0,
+    "tov": 1.6
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -135,24 +135,65 @@
    "team_id": "BUD",
    "totals": {
     "ast": 24.0,
-    "blk": 4.0,
-    "pir": 114.0,
-    "pts": 88.0,
-    "reb": 39.0,
+    "blk": 3.0,
+    "pir": 108.0,
+    "pts": 81.0,
+    "reb": 35.0,
     "stl": 7.0,
-    "tov": 12.0
+    "tov": 11.0
    }
   }
  ],
  "team": "Buducnost VOLI Podgorica",
  "team_id": "BUD",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1037483,
-  "low": 720962,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 8.446,
+   "blended_production": 6.907,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2025",
+    "U2024"
+   ]
+  },
+  "high": 1056648,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 149.8,
+     "minutes_share": 0.535,
+     "pir_per36": 25.95,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 353.8,
+     "minutes_share": 0.553,
+     "pir_per36": 23.51,
+     "season_id": "U2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 351.8,
+     "minutes_share": 0.586,
+     "pir_per36": 18.63,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 734281,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 879223
+  "value_eur": 895465
  },
  "valuation_history": [
   {
@@ -168,13 +209,6 @@
    "low": 734281,
    "model_version": "1.1",
    "value_eur": 895465
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1037483,
-   "low": 720962,
-   "model_version": "1.1",
-   "value_eur": 879223
   }
  ]
 }

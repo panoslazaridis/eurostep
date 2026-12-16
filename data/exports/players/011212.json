@@ -6,7 +6,26 @@
  "country": "France",
  "height_cm": 190,
  "id": "011212",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-11",
+   "fee_eur": null,
+   "from": "AS MONACO BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OKOBO, ELIE",
+   "player_id": "011212",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
+   "type": "arrival"
+  }
+ ],
  "name": "OKOBO, ELIE",
  "nba_person_id": null,
  "position": "Guard",
@@ -233,31 +252,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 45.9,
-   "fg3_pct": 44.9,
-   "ft_pct": 82.4,
-   "games": 16,
+   "fg2_pct": 43.1,
+   "fg3_pct": 42.9,
+   "ft_pct": 83.9,
+   "games": 14,
    "games_started": 4,
    "label": "2026-27",
-   "minutes": 412.5,
+   "minutes": 361.1,
    "per36": {
-    "ast": 6.2,
-    "blk": 0.1,
-    "pir": 17.0,
-    "pts": 14.1,
-    "reb": 2.9,
-    "stl": 1.2,
-    "tov": 1.7
+    "ast": 6.1,
+    "blk": 0.0,
+    "pir": 16.0,
+    "pts": 13.6,
+    "reb": 2.8,
+    "stl": 1.4,
+    "tov": 2.0
    },
    "per_game": {
     "ast": 4.4,
-    "blk": 0.1,
+    "blk": 0.0,
     "minutes": 25.8,
-    "pir": 12.2,
-    "pts": 10.1,
-    "reb": 2.1,
-    "stl": 0.9,
-    "tov": 1.2
+    "pir": 11.4,
+    "pts": 9.7,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 1.4
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -266,11 +285,11 @@
    "team": "Dubai Basketball",
    "team_id": "DUB",
    "totals": {
-    "ast": 71.0,
-    "blk": 1.0,
-    "pir": 195.0,
-    "pts": 162.0,
-    "reb": 33.0,
+    "ast": 61.0,
+    "blk": 0.0,
+    "pir": 160.0,
+    "pts": 136.0,
+    "reb": 28.0,
     "stl": 14.0,
     "tov": 20.0
    }
@@ -279,12 +298,53 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2318311,
-  "low": 1611030,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 12.034,
+   "blended_production": 10.719,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 2204845,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 361.1,
+     "minutes_share": 0.645,
+     "pir_per36": 15.95,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 1073.8,
+     "minutes_share": 0.639,
+     "pir_per36": 16.53,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 880.7,
+     "minutes_share": 0.629,
+     "pir_per36": 19.13,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 1532180,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1964671
+  "value_eur": 1868513
  },
  "valuation_history": [
   {
@@ -300,13 +360,6 @@
    "low": 1532180,
    "model_version": "1.1",
    "value_eur": 1868513
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2318311,
-   "low": 1611030,
-   "model_version": "1.1",
-   "value_eur": 1964671
   }
  ]
 }

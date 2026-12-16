@@ -1,9 +1,141 @@
 {
  "id": "RIS",
+ "logo_url": null,
  "movements": [],
  "name": "Maccabi Rishon LeZion",
+ "recent_games": [
+  {
+   "away": "ratiopharm ulm",
+   "away_score": 92,
+   "away_team_id": "ULM",
+   "game_id": "U2019_111",
+   "gamecode": 111,
+   "home": "Maccabi Rishon LeZion",
+   "home_score": 96,
+   "home_team_id": "RIS",
+   "id": "U2019_111",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2019",
+   "utc_date": "2019-12-18T17:30:00Z"
+  },
+  {
+   "away": "Maccabi Rishon LeZion",
+   "away_score": 61,
+   "away_team_id": "RIS",
+   "game_id": "U2019_99",
+   "gamecode": 99,
+   "home": "MoraBanc Andorra",
+   "home_score": 84,
+   "home_team_id": "ANR",
+   "id": "U2019_99",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2019",
+   "utc_date": "2019-12-11T19:00:00Z"
+  },
+  {
+   "away": "Maccabi Rishon LeZion",
+   "away_score": 75,
+   "away_team_id": "RIS",
+   "game_id": "U2019_87",
+   "gamecode": 87,
+   "home": "AS Monaco",
+   "home_score": 77,
+   "home_team_id": "MCO",
+   "id": "U2019_87",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2019",
+   "utc_date": "2019-11-20T17:45:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": 85,
+   "away_team_id": "VIR",
+   "game_id": "U2019_75",
+   "gamecode": 75,
+   "home": "Maccabi Rishon LeZion",
+   "home_score": 79,
+   "home_team_id": "RIS",
+   "id": "U2019_75",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2019",
+   "utc_date": "2019-11-13T17:30:00Z"
+  },
+  {
+   "away": "Maccabi Rishon LeZion",
+   "away_score": 77,
+   "away_team_id": "RIS",
+   "game_id": "U2019_63",
+   "gamecode": 63,
+   "home": "Promitheas Patras",
+   "home_score": 88,
+   "home_team_id": "PAT",
+   "id": "U2019_63",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2019",
+   "utc_date": "2019-11-06T17:30:00Z"
+  },
+  {
+   "away": "Maccabi Rishon LeZion",
+   "away_score": 89,
+   "away_team_id": "RIS",
+   "game_id": "U2019_49",
+   "gamecode": 49,
+   "home": "ratiopharm ulm",
+   "home_score": 103,
+   "home_team_id": "ULM",
+   "id": "U2019_49",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2019",
+   "utc_date": "2019-10-29T18:30:00Z"
+  },
+  {
+   "away": "MoraBanc Andorra",
+   "away_score": 86,
+   "away_team_id": "ANR",
+   "game_id": "U2019_37",
+   "gamecode": 37,
+   "home": "Maccabi Rishon LeZion",
+   "home_score": 67,
+   "home_team_id": "RIS",
+   "id": "U2019_37",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2019",
+   "utc_date": "2019-10-22T16:30:00Z"
+  },
+  {
+   "away": "AS Monaco",
+   "away_score": 72,
+   "away_team_id": "MCO",
+   "game_id": "U2019_25",
+   "gamecode": 25,
+   "home": "Maccabi Rishon LeZion",
+   "home_score": 77,
+   "home_team_id": "RIS",
+   "id": "U2019_25",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2019",
+   "utc_date": "2019-10-16T16:30:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-05-12",
    "country": "Israel",
    "id": "001007",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-07-23",
    "country": "Israel",
    "id": "004983",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-11-12",
    "country": "Israel",
    "id": "006015",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-12-31",
    "country": "United States of America",
    "id": "006880",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-10-05",
    "country": "United States of America",
    "id": "009880",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-01-30",
    "country": "United States of America",
    "id": "009881",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-05-10",
    "country": "United States of America",
    "id": "009884",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-10-06",
    "country": "Israel",
    "id": "009885",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-03-16",
    "country": "Israel",
    "id": "009928",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-06-04",
    "country": "Israel",
    "id": "009938",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-08-12",
    "country": "United States of America",
    "id": "009961",
@@ -96,5 +238,6 @@
  "season_ids": [
   "U2019"
  ],
- "short_code": "Maccabi Rishon LeZion"
+ "short_code": "Maccabi Rishon LeZion",
+ "upcoming_games": []
 }

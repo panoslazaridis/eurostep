@@ -6,7 +6,26 @@
  "country": "Turkiye",
  "height_cm": 206,
  "id": "014604",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "GAZIANTEP BASKETBOL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BRIANT, BESIR",
+   "player_id": "014604",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  }
+ ],
  "name": "BRIANT, BESIR",
  "nba_person_id": null,
  "position": "Center",

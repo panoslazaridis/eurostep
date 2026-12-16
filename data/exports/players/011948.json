@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 178,
  "id": "011948",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-15",
+   "fee_eur": null,
+   "from": "Kosner Baskonia Vitoria-Gasteiz",
+   "from_team_id": "BAS",
+   "low_confidence": false,
+   "player": "HOWARD, MARKUS",
+   "player_id": "011948",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  }
+ ],
  "name": "HOWARD, MARKUS",
  "nba_person_id": null,
  "position": "Guard",
@@ -234,12 +253,53 @@
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 724537,
-  "low": 503492,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.222,
+   "blended_production": 5.416,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 739706,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 31.3,
+     "minutes_share": 0.261,
+     "pir_per36": 2.3,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 474.8,
+     "minutes_share": 0.516,
+     "pir_per36": 12.06,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 714.9,
+     "minutes_share": 0.558,
+     "pir_per36": 9.92,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 514033,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 614015
+  "value_eur": 626870
  },
  "valuation_history": [
   {
@@ -255,13 +315,6 @@
    "low": 514033,
    "model_version": "1.1",
    "value_eur": 626870
-  },
-  {
-   "date": "2026-12-15",
-   "high": 724537,
-   "low": 503492,
-   "model_version": "1.1",
-   "value_eur": 614015
   }
  ]
 }

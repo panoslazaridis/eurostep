@@ -6,37 +6,56 @@
  "country": "Bosnia and Herzegovina",
  "height_cm": 202,
  "id": "003704",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "OURENSE BALLONCESTO SAD",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VRABAC, ADIN",
+   "player_id": "003704",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  }
+ ],
  "name": "VRABAC, ADIN",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 62.5,
+   "fg2_pct": 60.0,
    "fg3_pct": 14.3,
-   "ft_pct": 68.8,
-   "games": 9,
+   "ft_pct": 50.0,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 179.8,
+   "minutes": 161.5,
    "per36": {
-    "ast": 1.6,
+    "ast": 1.8,
     "blk": 0.4,
-    "pir": 10.0,
-    "pts": 6.8,
-    "reb": 4.2,
-    "stl": 1.0,
+    "pir": 7.8,
+    "pts": 5.6,
+    "reb": 4.5,
+    "stl": 0.9,
     "tov": 1.8
    },
    "per_game": {
-    "ast": 0.9,
+    "ast": 1.0,
     "blk": 0.2,
-    "minutes": 20.0,
-    "pir": 5.6,
-    "pts": 3.8,
-    "reb": 2.3,
-    "stl": 0.6,
+    "minutes": 20.2,
+    "pir": 4.4,
+    "pts": 3.1,
+    "reb": 2.5,
+    "stl": 0.5,
     "tov": 1.0
    },
    "provenance": "official",
@@ -48,23 +67,48 @@
    "totals": {
     "ast": 8.0,
     "blk": 2.0,
-    "pir": 50.0,
-    "pts": 34.0,
-    "reb": 21.0,
-    "stl": 5.0,
-    "tov": 9.0
+    "pir": 35.0,
+    "pts": 25.0,
+    "reb": 20.0,
+    "stl": 4.0,
+    "tov": 8.0
    }
   }
  ],
  "team": "BOSNA BH Telecom Sarajevo",
  "team_id": "BOS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 336912,
-  "low": 234125,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.93,
+   "best_euro_signal": 3.355,
+   "blended_production": 3.355,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 306047,
+  "inputs": {
+   "age": 32,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 161.5,
+     "minutes_share": 0.505,
+     "pir_per36": 7.8,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 212676,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 285519
+  "value_eur": 259362
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 212676,
    "model_version": "1.1",
    "value_eur": 259362
-  },
-  {
-   "date": "2026-12-15",
-   "high": 336912,
-   "low": 234125,
-   "model_version": "1.1",
-   "value_eur": 285519
   }
  ]
 }

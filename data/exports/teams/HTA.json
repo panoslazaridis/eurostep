@@ -1,122 +1,674 @@
 {
  "id": "HTA",
- "movements": [],
+ "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "DUBAI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CABOCLO, BRUNO",
+   "player_id": "012096",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "OLIMPIA MILANO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LEDAY, ZACH",
+   "player_id": "008987",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "BARCELONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SATORANSKY, TOMAS",
+   "player_id": "002939",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "PHOENIX SUNS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "COFFEY, AMIR",
+   "player_id": "015153",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "INDIOS DE MAYAGUEZ",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GERMAN, EUGENE",
+   "player_id": "015152",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "ATLANTA HAWKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "TOPPIN, JACOB",
+   "player_id": "015151",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
+  }
+ ],
  "name": "Hapoel IBI Tel Aviv",
+ "recent_games": [
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": 79,
+   "away_team_id": "HTA",
+   "game_id": "E2026_140",
+   "gamecode": 140,
+   "home": "Olympiacos Piraeus",
+   "home_score": 104,
+   "home_team_id": "OLY",
+   "id": "E2026_140",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "E2026",
+   "utc_date": "2026-11-25T19:15:00Z"
+  },
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": 96,
+   "away_team_id": "HTA",
+   "game_id": "E2026_126",
+   "gamecode": 126,
+   "home": "Paris Basketball",
+   "home_score": 97,
+   "home_team_id": "PRS",
+   "id": "E2026_126",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "E2026",
+   "utc_date": "2026-11-19T19:45:00Z"
+  },
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": 85,
+   "away_team_id": "HTA",
+   "game_id": "E2026_114",
+   "gamecode": 114,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 82,
+   "home_team_id": "BAS",
+   "id": "E2026_114",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "E2026",
+   "utc_date": "2026-11-17T19:30:00Z"
+  },
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": 73,
+   "away_team_id": "HTA",
+   "game_id": "E2026_103",
+   "gamecode": 103,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": 80,
+   "home_team_id": "TEL",
+   "id": "E2026_103",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "E2026",
+   "utc_date": "2026-11-12T19:05:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": 93,
+   "away_team_id": "BAR",
+   "game_id": "E2026_93",
+   "gamecode": 93,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 90,
+   "home_team_id": "HTA",
+   "id": "E2026_93",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "E2026",
+   "utc_date": "2026-11-05T18:45:00Z"
+  },
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": 83,
+   "away_team_id": "HTA",
+   "game_id": "E2026_84",
+   "gamecode": 84,
+   "home": "Dubai Basketball",
+   "home_score": 97,
+   "home_team_id": "DUB",
+   "id": "E2026_84",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "E2026",
+   "utc_date": "2026-10-30T16:00:00Z"
+  },
+  {
+   "away": "Anadolu Efes Istanbul",
+   "away_score": 88,
+   "away_team_id": "IST",
+   "game_id": "E2026_77",
+   "gamecode": 77,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 118,
+   "home_team_id": "HTA",
+   "id": "E2026_77",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "E2026",
+   "utc_date": "2026-10-28T18:00:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": 81,
+   "away_team_id": "VIR",
+   "game_id": "E2026_61",
+   "gamecode": 61,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 90,
+   "home_team_id": "HTA",
+   "id": "E2026_61",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "E2026",
+   "utc_date": "2026-10-21T16:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1994-01-13",
    "country": "Serbia",
    "id": "002580",
    "name": "MICIC, VASILIJE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 2018955,
-    "low": 1403002,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 10.8,
+     "blended_production": 10.547,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025"
+     ]
+    },
+    "high": 1912942,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 348.5,
+       "minutes_share": 0.67,
+       "pir_per36": 16.11,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 963.8,
+       "minutes_share": 0.602,
+       "pir_per36": 16.81,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 1329333,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1710979
+    "value_eur": 1621138
    }
   },
   {
+   "availability": null,
    "birth_date": "1991-10-30",
    "country": "Czech Republic",
    "id": "002939",
    "name": "SATORANSKY, TOMAS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 948027,
-    "low": 658798,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 9.851,
+     "blended_production": 8.65,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 924871,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 277.9,
+       "minutes_share": 0.534,
+       "pir_per36": 15.03,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 921.7,
+       "minutes_share": 0.623,
+       "pir_per36": 15.82,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 924.5,
+       "minutes_share": 0.593,
+       "pir_per36": 14.76,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 642706,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 803413
+    "value_eur": 783789
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-03-02",
    "country": "Israel",
    "id": "004846",
    "name": "TIMOR, BAR",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 372523,
-    "low": 258872,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 4.542,
+     "blended_production": 4.174,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 382989,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 57.8,
+       "minutes_share": 0.145,
+       "pir_per36": 11.21,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 410.8,
+       "minutes_share": 0.447,
+       "pir_per36": 12.27,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 266144,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 315698
+    "value_eur": 324567
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-10-03",
    "country": "Israel",
    "id": "008912",
    "name": "CARRINGTON, KHADEEN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 890857,
-    "low": 619070,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 7.88,
+     "blended_production": 6.507,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 929297,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 10.3,
+       "minutes_share": 0.086,
+       "pir_per36": 14.03,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 437.5,
+       "minutes_share": 0.643,
+       "pir_per36": 18.84,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 420.3,
+       "minutes_share": 0.657,
+       "pir_per36": 17.64,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 645782,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 754964
+    "value_eur": 787540
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-05-30",
    "country": "United States of America",
    "id": "008987",
    "name": "LEDAY, ZACH",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 2758910,
-    "low": 1917209,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 17.497,
+     "blended_production": 13.014,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 2592491,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 292.5,
+       "minutes_share": 0.522,
+       "pir_per36": 21.17,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 738.7,
+       "minutes_share": 0.616,
+       "pir_per36": 22.03,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 939.9,
+       "minutes_share": 0.691,
+       "pir_per36": 25.32,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1801562,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 2338060
+    "value_eur": 2197027
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-04-19",
    "country": "United States of America",
    "id": "009846",
    "name": "BRYANT, ELIJAH",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 4239963,
-    "low": 2946414,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 17.679,
+     "blended_production": 16.726,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 4209183,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 407.7,
+       "minutes_share": 0.728,
+       "pir_per36": 24.28,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 1120.2,
+       "minutes_share": 0.737,
+       "pir_per36": 23.91,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1027.2,
+       "minutes_share": 0.676,
+       "pir_per36": 19.24,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 2925026,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 3593189
+    "value_eur": 3567105
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-11-07",
    "country": "Israel",
    "id": "010550",
    "name": "GINAT, TOMER",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 545484,
-    "low": 379065,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 6.191,
+     "blended_production": 5.02,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 564703,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 8.7,
+       "minutes_share": 0.108,
+       "pir_per36": 12.49,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 137.2,
+       "minutes_share": 0.245,
+       "pir_per36": 11.28,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 566.8,
+       "minutes_share": 0.59,
+       "pir_per36": 16.13,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 392420,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 462275
+    "value_eur": 478562
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-05-04",
    "country": "Israel",
    "id": "011193",
    "name": "BLATT, TAMIR",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 10.488,
+     "blended_production": 8.907,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
     "high": 1639420,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 738.3,
+       "minutes_share": 0.486,
+       "pir_per36": 16.38,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 628.8,
+       "minutes_share": 0.605,
+       "pir_per36": 17.35,
+       "season_id": "E2024"
+      }
+     ]
+    },
     "low": 1139257,
     "model_version": "1.1",
     "provenance": "model",
@@ -124,123 +676,411 @@
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-09-21",
    "country": "United States of America",
    "id": "011823",
    "name": "ODIASE, TAI",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1010823,
-    "low": 702436,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 9.094,
+     "blended_production": 6.566,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 1066521,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 188.8,
+       "minutes_share": 0.363,
+       "pir_per36": 18.88,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 345.8,
+       "minutes_share": 0.298,
+       "pir_per36": 11.87,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 582.4,
+       "minutes_share": 0.662,
+       "pir_per36": 21.14,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 741142,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 856630
+    "value_eur": 903832
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-09-21",
    "country": "Brazil",
    "id": "012096",
    "name": "CABOCLO, BRUNO",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1006071,
-    "low": 699134,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 7.21,
+     "blended_production": 6.631,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 1083448,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 56.1,
+       "minutes_share": 0.175,
+       "pir_per36": 20.53,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 140.0,
+       "minutes_share": 0.318,
+       "pir_per36": 19.8,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 398.6,
+       "minutes_share": 0.433,
+       "pir_per36": 16.98,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 752905,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 852603
+    "value_eur": 918177
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-09-20",
    "country": "United States of America",
    "id": "012788",
    "name": "OTURU, DAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 3416395,
-    "low": 2374105,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 15.086,
+     "blended_production": 12.491,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 3185244,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 291.9,
+       "minutes_share": 0.521,
+       "pir_per36": 23.06,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 1003.5,
+       "minutes_share": 0.597,
+       "pir_per36": 25.26,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 630.4,
+       "minutes_share": 0.415,
+       "pir_per36": 24.1,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 2213475,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 2895250
+    "value_eur": 2699360
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-09-12",
    "country": "United States of America",
    "id": "013284",
    "name": "WAINRIGHT, ISH",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 490717,
-    "low": 341006,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 5.14,
+     "blended_production": 4.535,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 479954,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 243.6,
+       "minutes_share": 0.435,
+       "pir_per36": 11.38,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 967.9,
+       "minutes_share": 0.576,
+       "pir_per36": 6.55,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 551.7,
+       "minutes_share": 0.575,
+       "pir_per36": 11.16,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 333527,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 415862
+    "value_eur": 406741
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-10-04",
    "country": "United States of America",
    "id": "013402",
    "name": "BLAKENEY, ANTONIO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1560570,
-    "low": 1084463,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 9.514,
+     "blended_production": 9.014,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 1617875,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 308.8,
+       "minutes_share": 0.551,
+       "pir_per36": 17.26,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 929.4,
+       "minutes_share": 0.567,
+       "pir_per36": 16.62,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 340.7,
+       "minutes_share": 0.501,
+       "pir_per36": 21.98,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 1124286,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1322517
+    "value_eur": 1371081
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-05-08",
    "country": "United States of America",
    "id": "015151",
    "name": "TOPPIN, JACOB",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 588493,
-    "low": 408952,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.902,
+     "blended_production": 4.902,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 610412,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 75.8,
+       "minutes_share": 0.271,
+       "pir_per36": 14.26,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 424185,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 498723
+    "value_eur": 517299
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-12-02",
    "country": "United States of America",
    "id": "015152",
    "name": "GERMAN, EUGENE",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 405837,
-    "low": 282022,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.316,
+     "blended_production": 4.316,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 514294,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 84.2,
+       "minutes_share": 0.211,
+       "pir_per36": 9.4,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 357391,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 343930
+    "value_eur": 435843
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-06-17",
    "country": "United States of America",
    "id": "015153",
    "name": "COFFEY, AMIR",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 740332,
-    "low": 514468,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.553,
+     "blended_production": 5.553,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 769784,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 205.4,
+       "minutes_share": 0.513,
+       "pir_per36": 9.82,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 534935,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 627400
+    "value_eur": 652360
    }
   }
  ],
@@ -252,5 +1092,135 @@
   "U2023",
   "U2024"
  ],
- "short_code": "Hapoel TLV"
+ "short_code": "Hapoel TLV",
+ "upcoming_games": [
+  {
+   "away": "LDLC ASVEL Villeurbanne",
+   "away_score": null,
+   "away_team_id": "ASV",
+   "game_id": "E2026_151",
+   "gamecode": 151,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_151",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-10T18:45:00Z"
+  },
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": null,
+   "away_team_id": "HTA",
+   "game_id": "E2026_164",
+   "gamecode": 164,
+   "home": "Fenerbahce Tarfin Istanbul",
+   "home_score": null,
+   "home_team_id": "ULK",
+   "id": "E2026_164",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 17,
+   "season_id": "E2026",
+   "utc_date": "2026-12-15T19:15:00Z"
+  },
+  {
+   "away": "Zalgiris Kaunas",
+   "away_score": null,
+   "away_team_id": "ZAL",
+   "game_id": "E2026_171",
+   "gamecode": 171,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_171",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": null,
+   "away_team_id": "PAR",
+   "game_id": "E2026_182",
+   "gamecode": 182,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_182",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-22T18:45:00Z"
+  },
+  {
+   "away": "Maccabi Rapyd Tel Aviv",
+   "away_score": null,
+   "away_team_id": "TEL",
+   "game_id": "E2026_191",
+   "gamecode": 191,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_191",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T19:00:00Z"
+  },
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": null,
+   "away_team_id": "HTA",
+   "game_id": "E2026_205",
+   "gamecode": 205,
+   "home": "Armani Olimpia Milan",
+   "home_score": null,
+   "home_team_id": "MIL",
+   "id": "E2026_205",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 21,
+   "season_id": "E2026",
+   "utc_date": "2027-01-07T19:30:00Z"
+  },
+  {
+   "away": "Paris Basketball",
+   "away_score": null,
+   "away_team_id": "PRS",
+   "game_id": "E2026_212",
+   "gamecode": 212,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_212",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 22,
+   "season_id": "E2026",
+   "utc_date": "2027-01-12T17:00:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_221",
+   "gamecode": 221,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_221",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 23,
+   "season_id": "E2026",
+   "utc_date": "2027-01-14T18:45:00Z"
+  }
+ ]
 }

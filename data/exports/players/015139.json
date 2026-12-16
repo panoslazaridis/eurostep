@@ -6,37 +6,56 @@
  "country": "Nigeria",
  "height_cm": 198,
  "id": "015139",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "SAN ANTONIO SPURS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "UMUDE, STANLEY",
+   "player_id": "015139",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  }
+ ],
  "name": "UMUDE, STANLEY",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 44.4,
-   "fg3_pct": 45.0,
+   "fg2_pct": 46.2,
+   "fg3_pct": 48.6,
    "ft_pct": 53.8,
-   "games": 16,
-   "games_started": 5,
+   "games": 14,
+   "games_started": 4,
    "label": "2026-27",
-   "minutes": 240.5,
+   "minutes": 223.5,
    "per36": {
-    "ast": 1.0,
-    "blk": 0.4,
-    "pir": 10.8,
-    "pts": 12.7,
-    "reb": 5.2,
-    "stl": 2.4,
+    "ast": 1.1,
+    "blk": 0.5,
+    "pir": 12.4,
+    "pts": 13.7,
+    "reb": 5.5,
+    "stl": 2.6,
     "tov": 1.0
    },
    "per_game": {
-    "ast": 0.4,
+    "ast": 0.5,
     "blk": 0.2,
-    "minutes": 15.0,
-    "pir": 4.5,
-    "pts": 5.3,
-    "reb": 2.2,
-    "stl": 1.0,
+    "minutes": 16.0,
+    "pir": 5.5,
+    "pts": 6.1,
+    "reb": 2.4,
+    "stl": 1.1,
     "tov": 0.4
    },
    "provenance": "official",
@@ -48,23 +67,48 @@
    "totals": {
     "ast": 7.0,
     "blk": 3.0,
-    "pir": 72.0,
+    "pir": 77.0,
     "pts": 85.0,
-    "reb": 35.0,
+    "reb": 34.0,
     "stl": 16.0,
-    "tov": 7.0
+    "tov": 6.0
    }
   }
  ],
  "team": "FC Barcelona",
  "team_id": "BAR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 501489,
-  "low": 348492,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.132,
+   "blended_production": 5.132,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 656926,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 223.5,
+     "minutes_share": 0.399,
+     "pir_per36": 12.4,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 456507,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 424991
+  "value_eur": 556717
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 456507,
    "model_version": "1.1",
    "value_eur": 556717
-  },
-  {
-   "date": "2026-12-15",
-   "high": 501489,
-   "low": 348492,
-   "model_version": "1.1",
-   "value_eur": 424991
   }
  ]
 }

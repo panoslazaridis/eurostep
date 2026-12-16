@@ -6,7 +6,26 @@
  "country": "Italy",
  "height_cm": 201,
  "id": "008250",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANOLI CREMONA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GRANT, SASHA",
+   "player_id": "008250",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "GRANT, SASHA",
  "nba_person_id": null,
  "position": "Forward",
@@ -97,29 +116,29 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 56.2,
-   "fg3_pct": 41.7,
+   "fg2_pct": 58.3,
+   "fg3_pct": 44.4,
    "ft_pct": 50.0,
-   "games": 8,
+   "games": 7,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 100.5,
+   "minutes": 85.8,
    "per36": {
-    "ast": 2.1,
+    "ast": 1.7,
     "blk": 0.4,
-    "pir": 9.7,
-    "pts": 12.5,
-    "reb": 3.6,
+    "pir": 9.2,
+    "pts": 11.8,
+    "reb": 3.4,
     "stl": 0.4,
     "tov": 2.9
    },
    "per_game": {
-    "ast": 0.8,
+    "ast": 0.6,
     "blk": 0.1,
-    "minutes": 12.6,
-    "pir": 3.4,
-    "pts": 4.4,
-    "reb": 1.2,
+    "minutes": 12.3,
+    "pir": 3.1,
+    "pts": 4.0,
+    "reb": 1.1,
     "stl": 0.1,
     "tov": 1.0
    },
@@ -130,25 +149,50 @@
    "team": "Umana Reyer Venice",
    "team_id": "VNC",
    "totals": {
-    "ast": 6.0,
+    "ast": 4.0,
     "blk": 1.0,
-    "pir": 27.0,
-    "pts": 35.0,
-    "reb": 10.0,
+    "pir": 22.0,
+    "pts": 28.0,
+    "reb": 8.0,
     "stl": 1.0,
-    "tov": 8.0
+    "tov": 7.0
    }
   }
  ],
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 252962,
-  "low": 175787,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 2.983,
+   "blended_production": 2.983,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 267003,
+  "inputs": {
+   "age": 24,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 85.8,
+     "minutes_share": 0.306,
+     "pir_per36": 9.23,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 185544,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 214375
+  "value_eur": 226274
  },
  "valuation_history": [
   {
@@ -157,13 +201,6 @@
    "low": 185544,
    "model_version": "1.1",
    "value_eur": 226274
-  },
-  {
-   "date": "2026-12-15",
-   "high": 252962,
-   "low": 175787,
-   "model_version": "1.1",
-   "value_eur": 214375
   }
  ]
 }

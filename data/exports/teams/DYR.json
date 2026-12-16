@@ -1,9 +1,141 @@
 {
  "id": "DYR",
+ "logo_url": null,
  "movements": [],
  "name": "Zenit St Petersburg",
+ "recent_games": [
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 67,
+   "away_team_id": "DYR",
+   "game_id": "E2021_227",
+   "gamecode": 227,
+   "home": "ALBA Berlin",
+   "home_score": 76,
+   "home_team_id": "BER",
+   "id": "E2021_227",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 26,
+   "season_id": "E2021",
+   "utc_date": "2022-02-10T19:00:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 64,
+   "away_team_id": "DYR",
+   "game_id": "E2021_225",
+   "gamecode": 225,
+   "home": "Real Madrid",
+   "home_score": 85,
+   "home_team_id": "MAD",
+   "id": "E2021_225",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 25,
+   "season_id": "E2021",
+   "utc_date": "2022-02-04T19:45:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 90,
+   "away_team_id": "DYR",
+   "game_id": "E2021_212",
+   "gamecode": 212,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 82,
+   "home_team_id": "BAS",
+   "id": "E2021_212",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 24,
+   "season_id": "E2021",
+   "utc_date": "2022-02-01T19:30:00Z"
+  },
+  {
+   "away": "Anadolu Efes Istanbul",
+   "away_score": 67,
+   "away_team_id": "IST",
+   "game_id": "E2021_199",
+   "gamecode": 199,
+   "home": "Zenit St Petersburg",
+   "home_score": 76,
+   "home_team_id": "DYR",
+   "id": "E2021_199",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 23,
+   "season_id": "E2021",
+   "utc_date": "2022-01-27T17:00:00Z"
+  },
+  {
+   "away": "AS Monaco",
+   "away_score": 86,
+   "away_team_id": "MCO",
+   "game_id": "E2021_191",
+   "gamecode": 191,
+   "home": "Zenit St Petersburg",
+   "home_score": 77,
+   "home_team_id": "DYR",
+   "id": "E2021_191",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 22,
+   "season_id": "E2021",
+   "utc_date": "2022-01-20T17:00:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 80,
+   "away_team_id": "DYR",
+   "game_id": "E2021_159",
+   "gamecode": 159,
+   "home": "Crvena Zvezda Meridianbet Belgrade",
+   "home_score": 76,
+   "home_team_id": "RED",
+   "id": "E2021_159",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2021",
+   "utc_date": "2021-12-30T18:00:00Z"
+  },
+  {
+   "away": "Maccabi Rapyd Tel Aviv",
+   "away_score": 71,
+   "away_team_id": "TEL",
+   "game_id": "E2021_149",
+   "gamecode": 149,
+   "home": "Zenit St Petersburg",
+   "home_score": 73,
+   "home_team_id": "DYR",
+   "id": "E2021_149",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "E2021",
+   "utc_date": "2021-12-23T17:00:00Z"
+  },
+  {
+   "away": "Zenit St Petersburg",
+   "away_score": 85,
+   "away_team_id": "DYR",
+   "game_id": "E2021_142",
+   "gamecode": 142,
+   "home": "AS Monaco",
+   "home_score": 74,
+   "home_team_id": "MCO",
+   "id": "E2021_142",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "E2021",
+   "utc_date": "2021-12-17T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1992-07-01",
    "country": "Russian Federation",
    "id": "001108",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-21",
    "country": "Russian Federation",
    "id": "001110",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-09-23",
    "country": "United States of America",
    "id": "001219",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-10-19",
    "country": "Lithuania",
    "id": "002008",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-31",
    "country": "Russian Federation",
    "id": "002073",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-03-21",
    "country": "United States of America",
    "id": "002893",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-11-22",
    "country": "Russian Federation",
    "id": "003370",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-06-29",
    "country": "Russian Federation",
    "id": "003573",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-10-26",
    "country": "Russian Federation",
    "id": "004302",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-10-21",
    "country": "Russian Federation",
    "id": "004303",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-29",
    "country": "Russian Federation",
    "id": "004314",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-10-10",
    "country": "United States of America",
    "id": "004792",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-06-29",
    "country": "United States of America",
    "id": "005154",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-04-01",
    "country": "Mexico",
    "id": "005927",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-05-23",
    "country": "United States of America",
    "id": "005945",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-11-27",
    "country": "Canada",
    "id": "006627",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-01-11",
    "country": "Russian Federation",
    "id": "006713",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-08-06",
    "country": "Russian Federation",
    "id": "007186",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-04-22",
    "country": "Russian Federation",
    "id": "007393",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-05-30",
    "country": "Russian Federation",
    "id": "007438",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-05-29",
    "country": "Russian Federation",
    "id": "007440",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-07-20",
    "country": "Russian Federation",
    "id": "007581",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-06-24",
    "country": "Russian Federation",
    "id": "007582",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-05-05",
    "country": "Russian Federation",
    "id": "007851",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-08-10",
    "country": "United States of America",
    "id": "008201",
@@ -204,6 +360,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-05-19",
    "country": "United States of America",
    "id": "008826",
@@ -212,6 +369,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-10-30",
    "country": "Russian Federation",
    "id": "010628",
@@ -220,6 +378,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-07-16",
    "country": "United States of America",
    "id": "011223",
@@ -228,6 +387,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-08-21",
    "country": "Russian Federation",
    "id": "LKY",
@@ -236,6 +396,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-10-14",
    "country": "Russian Federation",
    "id": "LLH",
@@ -244,6 +405,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-02-10",
    "country": "Russian Federation",
    "id": "LSK",
@@ -261,5 +423,6 @@
   "U2017",
   "U2018"
  ],
- "short_code": "Zenit St Petersburg"
+ "short_code": "Zenit St Petersburg",
+ "upcoming_games": []
 }

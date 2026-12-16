@@ -59,12 +59,37 @@
  "team": "Veolia Towers Hamburg",
  "team_id": "HAM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 976636,
-  "low": 678679,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.491,
+   "blended_production": 6.491,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2025"
+   ]
+  },
+  "high": 988098,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 223.0,
+     "minutes_share": 0.619,
+     "pir_per36": 18.73,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 686645,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 827658
+  "value_eur": 837372
  },
  "valuation_history": [
   {
@@ -80,13 +105,6 @@
    "low": 686645,
    "model_version": "1.1",
    "value_eur": 837372
-  },
-  {
-   "date": "2026-12-15",
-   "high": 976636,
-   "low": 678679,
-   "model_version": "1.1",
-   "value_eur": 827658
   }
  ]
 }

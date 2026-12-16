@@ -1,8 +1,24 @@
 /** Build-time readers for data/exports/*.json — the site's only data source. */
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
-const EXPORTS = join(import.meta.dirname, "..", "..", "..", "data", "exports");
+const ROOT = join(import.meta.dirname, "..", "..", "..");
+const EXPORTS = join(ROOT, "data", "exports");
+const HEALTH_MD = join(ROOT, "HEALTH.md");
+const FRESHNESS_JSON = join(EXPORTS, "meta", "freshness.json");
+
+export interface ValuationInputsSummary {
+  age: number | null;
+  position: string | null;
+  nba_career_minutes: number | null;
+  seasons: Array<{
+    season_id: string;
+    competition: string;
+    pir_per36: number | null;
+    minutes: number | null;
+    minutes_share: number | null;
+  }>;
+}
 
 export interface Valuation {
   date: string;
@@ -10,6 +26,26 @@ export interface Valuation {
   low: number;
   high: number;
   model_version: string;
+  provenance?: string;
+  /** Factor breakdown from the model run (when present in DB). */
+  factors?: Record<string, unknown>;
+  /** Compact inputs summary, or legacy loose object from older exports. */
+  inputs?: ValuationInputsSummary | Record<string, unknown>;
+}
+
+export interface Freshness {
+  /** ISO date or null when a pipeline has never produced data. */
+  pipelines: Record<string, string | null>;
+  /** Prefer these for footer copy. */
+  rosters: string | null;
+  values: string | null;
+  euroleague: string | null;
+  injuries: string | null;
+  /** Site build day — secondary to pipeline as-of dates. */
+  build_date: string;
+  source: "freshness.json" | "HEALTH.md";
+  /** Present when freshness.json was written by export. */
+  exported_at?: string | null;
 }
 
 export interface SeasonStats {
@@ -68,6 +104,11 @@ export interface ContractInfo {
   confidence: number;
 }
 
+export interface ClaimSource {
+  source_outlet: string;
+  source_url: string;
+}
+
 export interface Claim {
   claim_type: string;
   summary: string;
@@ -79,6 +120,8 @@ export interface Claim {
   trending?: boolean;
   player_id?: string;
   player?: string | null;
+  /** Optional multi-outlet evidence when the export includes it. */
+  sources?: ClaimSource[];
 }
 
 export interface Player {
@@ -113,6 +156,7 @@ export interface Team {
   id: string;
   name: string;
   short_code: string | null;
+  logo_url?: string | null;
   season_ids: string[];
   roster: Array<{
     id: string;
@@ -121,9 +165,12 @@ export interface Team {
     country: string | null;
     birth_date: string | null;
     valuation: Valuation | null;
+    availability?: Availability | null;
   }>;
   roster_source: string;
   movements: Movement[];
+  recent_games?: Game[];
+  upcoming_games?: Game[];
 }
 
 export interface Season {
@@ -131,6 +178,19 @@ export interface Season {
   competition: string;
   start_year: number;
   label: string;
+}
+
+export interface PlayoffRound {
+  phase: string;
+  games: Game[];
+}
+
+export interface Playoffs {
+  status: "unavailable" | "partial" | "complete";
+  note: string;
+  rounds: PlayoffRound[];
+  /** Always null until an explicit champion source exists — never inferred. */
+  champion_team_id: string | null;
 }
 
 export interface CompetitionSeason {
@@ -154,12 +214,14 @@ export interface CompetitionSeason {
     Array<{ player_id: string; player: string; team_id: string; team: string; value: number; games: number }>
   >;
   games?: Game[];
+  playoffs?: Playoffs;
 }
 
 export interface TeamValue {
   id: string;
   name: string;
   short_code: string | null;
+  logo_url?: string | null;
   competitions: string[];
   roster_size: number;
   valued_players: number;
@@ -169,9 +231,13 @@ export interface TeamValue {
 }
 
 export interface Game {
+  /** Stable id (same as game_id). */
+  id?: string;
+  game_id?: string;
   season_id: string;
   gamecode: number;
   round: number | null;
+  phase?: string | null;
   utc_date: string | null;
   home_team_id: string | null;
   home: string | null;
@@ -187,8 +253,13 @@ function read<T>(...parts: string[]): T {
 }
 
 export const getPlayerIndex = () => read<PlayerIndexEntry[]>("index", "players.json");
-export const getTeamIndex = () =>
-  read<Array<{ id: string; name: string; short_code: string | null }>>("index", "teams.json");
+export type TeamIndexEntry = {
+  id: string;
+  name: string;
+  short_code: string | null;
+  logo_url?: string | null;
+};
+export const getTeamIndex = () => read<TeamIndexEntry[]>("index", "teams.json");
 export const getPlayer = (id: string) => read<Player>("players", `${id}.json`);
 export const getTeam = (id: string) => read<Team>("teams", `${id}.json`);
 export const getSeasons = () => read<Season[]>("seasons.json");
@@ -316,3 +387,258 @@ export const COMPETITION_NAMES: Record<string, string> = {
   U: "EuroCup",
   N: "NBA",
 };
+
+function parseHealthMd(text: string): Record<string, string | null> {
+  const pipelines: Record<string, string | null> = {};
+  for (const line of text.split("\n")) {
+    const m = line.match(/^\|\s*([a-z_]+)\s*\|\s*([^\|]+?)\s*\|$/i);
+    if (!m) continue;
+    const name = m[1]!.toLowerCase();
+    if (name === "pipeline") continue;
+    const raw = m[2]!.trim().toLowerCase();
+    pipelines[name] = raw === "never" || raw === "—" || raw === "-" ? null : m[2]!.trim();
+  }
+  return pipelines;
+}
+
+/** Pipeline as-of dates for footer trust copy. Prefers freshness.json when
+ * the exporter writes it; otherwise parses HEALTH.md at build time. */
+export function getFreshness(): Freshness {
+  const build_date = new Date().toISOString().slice(0, 10);
+  if (existsSync(FRESHNESS_JSON)) {
+    try {
+      const raw = JSON.parse(readFileSync(FRESHNESS_JSON, "utf-8")) as {
+        exported_at?: string | null;
+        pipelines?: Record<string, string | null>;
+        rosters?: string | null;
+        values?: string | null;
+        valuation?: string | null;
+        euroleague?: string | null;
+        injuries?: string | null;
+      };
+      const pipelines = raw.pipelines ?? {};
+      const rosters = raw.rosters ?? pipelines.rosters ?? null;
+      const values = raw.values ?? raw.valuation ?? pipelines.valuation ?? null;
+      return {
+        pipelines,
+        rosters,
+        values,
+        euroleague: raw.euroleague ?? pipelines.euroleague ?? null,
+        injuries: raw.injuries ?? pipelines.injuries ?? null,
+        build_date,
+        exported_at: raw.exported_at ?? null,
+        source: "freshness.json",
+      };
+    } catch {
+      /* fall through to HEALTH.md */
+    }
+  }
+  const pipelines = existsSync(HEALTH_MD)
+    ? parseHealthMd(readFileSync(HEALTH_MD, "utf-8"))
+    : {};
+  return {
+    pipelines,
+    rosters: pipelines.rosters ?? null,
+    values: pipelines.valuation ?? null,
+    euroleague: pipelines.euroleague ?? null,
+    injuries: pipelines.injuries ?? null,
+    build_date,
+    source: "HEALTH.md",
+  };
+}
+
+/** Rank among peers with known values. Returns null when the sample is too
+ * thin to state honestly (need ≥4 peers including self). */
+export function valuePercentile(
+  valueEur: number,
+  peerValues: number[],
+): number | null {
+  if (peerValues.length < 4) return null;
+  const sorted = [...peerValues].sort((a, b) => a - b);
+  const below = sorted.filter((v) => v < valueEur).length;
+  const equal = sorted.filter((v) => v === valueEur).length;
+  // Mid-rank for ties so equal teammates don't all claim "100th".
+  const rank = below + (equal - 1) / 2;
+  return Math.round((rank / (sorted.length - 1)) * 100);
+}
+
+/** Short "based on …" line from exported model factors/inputs when present. */
+export function valuationBasis(v: Valuation | null): string | null {
+  if (!v) return null;
+  const factors = v.factors ?? {};
+  const inputs = (v.inputs ?? {}) as Record<string, unknown>;
+  const parts: string[] = [];
+  const seasons = factors.seasons_used ?? inputs.seasons_used;
+  if (Array.isArray(seasons) && seasons.length > 0) {
+    parts.push(`seasons ${seasons.join(", ")}`);
+  } else if (Array.isArray(inputs.seasons) && inputs.seasons.length > 0) {
+    const ids = (inputs.seasons as Array<{ season_id?: string }>)
+      .map((s) => s.season_id)
+      .filter(Boolean);
+    if (ids.length) parts.push(`seasons ${ids.join(", ")}`);
+  }
+  if (typeof factors.blended_production === "number" || inputs.position != null) {
+    parts.push("production");
+  }
+  if (typeof factors.age_factor === "number" || inputs.age != null) {
+    parts.push("age");
+  }
+  if (typeof factors.nba_adapter === "number" && Number(factors.nba_adapter) !== 1) {
+    parts.push("NBA pedigree");
+  }
+  if (typeof factors.availability === "number" && Number(factors.availability) !== 1) {
+    parts.push("availability");
+  }
+  if (typeof factors.scarcity === "number" && Number(factors.scarcity) !== 1) {
+    parts.push("positional scarcity");
+  }
+  if (parts.length === 0) return null;
+  return `based on ${parts.join(", ")}`;
+}
+
+/** Prefer export short_code when present; otherwise full name. */
+export function shortTeamName(
+  teamId: string | null | undefined,
+  fallback: string | null | undefined,
+  nameById?: Map<string, TeamIndexEntry>,
+): string {
+  const map = nameById ?? getTeamNameIndex();
+  if (teamId && map.has(teamId)) {
+    const t = map.get(teamId)!;
+    const short = t.short_code?.trim();
+    if (short) return short;
+    return t.name;
+  }
+  return fallback?.trim() || teamId || "—";
+}
+
+/** Fresh read each call — exports can change under a long-lived `astro dev`. */
+export function getTeamNameIndex(): Map<string, TeamIndexEntry> {
+  return new Map(getTeamIndex().map((t) => [t.id, t]));
+}
+
+/** Path for a competition game. gamecode is unique within a season_id. */
+export function gameHref(g: Pick<Game, "season_id" | "gamecode">): string {
+  return `/game/${g.season_id}/${g.gamecode}/`;
+}
+
+/** Look up one game from competition season exports. */
+export function getGame(seasonId: string, gamecode: number | string): Game | null {
+  const comp = seasonId.charAt(0);
+  if (comp !== "E" && comp !== "U" && comp !== "N") return null;
+  try {
+    const data = getCompetitionSeason(comp, seasonId);
+    const code = Number(gamecode);
+    return data.games?.find((g) => g.gamecode === code) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** All EuroLeague / EuroCup games for static paths. */
+export function listGames(): Array<{ season_id: string; gamecode: number }> {
+  const out: Array<{ season_id: string; gamecode: number }> = [];
+  for (const comp of ["E", "U"] as const) {
+    for (const seasonId of listCompetitionSeasonIds(comp)) {
+      const data = getCompetitionSeason(comp, seasonId);
+      for (const g of data.games ?? []) {
+        out.push({ season_id: g.season_id, gamecode: g.gamecode });
+      }
+    }
+  }
+  return out;
+}
+
+/** Prefer newest EuroLeague season, then EuroCup, for a team's current context. */
+export function pickCurrentTeamSeason(seasonIds: string[]): string | null {
+  const ranked = seasonIds
+    .filter((s) => /^[EU]\d{4}$/.test(s))
+    .sort((a, b) => {
+      const ya = Number(a.slice(1));
+      const yb = Number(b.slice(1));
+      if (yb !== ya) return yb - ya;
+      return a.charAt(0) === "E" ? -1 : 1;
+    });
+  return ranked[0] ?? null;
+}
+
+export function getTeamStanding(
+  teamId: string,
+  seasonId: string,
+): CompetitionSeason["standings"][number] | null {
+  const comp = seasonId.charAt(0);
+  if (comp !== "E" && comp !== "U" && comp !== "N") return null;
+  try {
+    const data = getCompetitionSeason(comp, seasonId);
+    return data.standings.find((s) => s.team_id === teamId) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** Games for a team in a season, chronological. */
+export function getTeamSeasonGames(teamId: string, seasonId: string): Game[] {
+  const comp = seasonId.charAt(0);
+  if (comp !== "E" && comp !== "U" && comp !== "N") return [];
+  try {
+    const data = getCompetitionSeason(comp, seasonId);
+    return (data.games ?? []).filter(
+      (g) => g.home_team_id === teamId || g.away_team_id === teamId,
+    );
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Freshest date for market date filters. Prefers pipeline freshness meta,
+ * then movement / valuation dates in the export — never Date.now() alone,
+ * so cutoffs stay aligned with the data snapshot after build.
+ */
+export function getMarketAsOf(): string | null {
+  try {
+    const f = getFreshness();
+    const meta = [f.rosters, f.values, f.euroleague]
+      .filter((d): d is string => Boolean(d))
+      .map((d) => d.slice(0, 10))
+      .sort();
+    if (meta.length) return meta.at(-1)!;
+  } catch {
+    /* freshness helpers may be unavailable */
+  }
+  const dates: string[] = [];
+  try {
+    for (const m of getMovements()) {
+      if (m.date) dates.push(m.date.slice(0, 10));
+    }
+  } catch {
+    /* movements.json may be absent */
+  }
+  try {
+    for (const p of getMarket().values) {
+      if (p.valuation?.date) dates.push(p.valuation.date.slice(0, 10));
+    }
+  } catch {
+    /* market.json may be absent */
+  }
+  if (!dates.length) return null;
+  return dates.sort().at(-1)!;
+}
+
+/** Absolute YYYY-MM-DD that is `days` before `asOf` (UTC calendar). */
+export function daysBefore(asOf: string, days: number): string {
+  const d = new Date(`${asOf.slice(0, 10)}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - days);
+  return d.toISOString().slice(0, 10);
+}
+
+/** Outlets attributed on a claim — multi-source when `sources` is present. */
+export function claimOutlets(claim: Claim): ClaimSource[] {
+  if (claim.sources && claim.sources.length > 0) {
+    return claim.sources.filter((s) => s.source_outlet);
+  }
+  if (claim.source_outlet) {
+    return [{ source_outlet: claim.source_outlet, source_url: claim.source_url }];
+  }
+  return [];
+}

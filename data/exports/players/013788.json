@@ -6,7 +6,26 @@
  "country": "Turkiye",
  "height_cm": 208,
  "id": "013788",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-24",
+   "fee_eur": null,
+   "from": "MERSIN BSB",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ALYANAK, ANIL",
+   "player_id": "013788",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Turk Telekom Ankara",
+   "to_team_id": "TTK",
+   "type": "arrival"
+  }
+ ],
  "name": "ALYANAK, ANIL",
  "nba_person_id": null,
  "position": "Forward",

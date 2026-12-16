@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 187,
  "id": "014894",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "COKER COLLEGE COBRAS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OWENS, ISAYAH",
+   "player_id": "014894",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Rostock Seawolves",
+   "to_team_id": "RTK",
+   "type": "arrival"
+  }
+ ],
  "name": "OWENS, ISAYAH",
  "nba_person_id": null,
  "position": "Guard",

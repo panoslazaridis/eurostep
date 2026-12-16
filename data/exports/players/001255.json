@@ -453,31 +453,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 44.4,
-   "fg3_pct": 32.0,
+   "fg2_pct": 47.1,
+   "fg3_pct": 33.3,
    "ft_pct": 0.0,
-   "games": 15,
+   "games": 13,
    "games_started": 3,
    "label": "2026-27",
-   "minutes": 210.3,
+   "minutes": 199.9,
    "per36": {
-    "ast": 2.6,
-    "blk": 0.3,
-    "pir": 6.7,
-    "pts": 6.8,
+    "ast": 2.5,
+    "blk": 0.4,
+    "pir": 7.7,
+    "pts": 7.2,
     "reb": 5.0,
-    "stl": 2.1,
-    "tov": 2.6
+    "stl": 2.0,
+    "tov": 2.2
    },
    "per_game": {
-    "ast": 1.0,
-    "blk": 0.1,
-    "minutes": 14.0,
-    "pir": 2.6,
-    "pts": 2.7,
-    "reb": 1.9,
+    "ast": 1.1,
+    "blk": 0.2,
+    "minutes": 15.4,
+    "pir": 3.3,
+    "pts": 3.1,
+    "reb": 2.2,
     "stl": 0.8,
-    "tov": 1.0
+    "tov": 0.9
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -486,25 +486,66 @@
    "team": "Olympiacos Piraeus",
    "team_id": "OLY",
    "totals": {
-    "ast": 15.0,
+    "ast": 14.0,
     "blk": 2.0,
-    "pir": 39.0,
+    "pir": 43.0,
     "pts": 40.0,
-    "reb": 29.0,
-    "stl": 12.0,
-    "tov": 15.0
+    "reb": 28.0,
+    "stl": 11.0,
+    "tov": 12.0
    }
   }
  ],
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 103886,
-  "low": 72191,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.48,
+   "best_euro_signal": 5.613,
+   "blended_production": 3.703,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 120421,
+  "inputs": {
+   "age": 36,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 199.9,
+     "minutes_share": 0.384,
+     "pir_per36": 7.74,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 515.2,
+     "minutes_share": 0.358,
+     "pir_per36": 5.73,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 713.2,
+     "minutes_share": 0.469,
+     "pir_per36": 11.96,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 83682,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 88039
+  "value_eur": 102052
  },
  "valuation_history": [
   {
@@ -520,13 +561,6 @@
    "low": 83682,
    "model_version": "1.1",
    "value_eur": 102052
-  },
-  {
-   "date": "2026-12-15",
-   "high": 103886,
-   "low": 72191,
-   "model_version": "1.1",
-   "value_eur": 88039
   }
  ]
 }

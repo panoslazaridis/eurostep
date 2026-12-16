@@ -1,9 +1,141 @@
 {
  "id": "BBU",
+ "logo_url": null,
  "movements": [],
  "name": "Frutti Extra Bursaspor",
+ "recent_games": [
+  {
+   "away": "Frutti Extra Bursaspor",
+   "away_score": 66,
+   "away_team_id": "BBU",
+   "game_id": "U2022_185",
+   "gamecode": 185,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 72,
+   "home_team_id": "CAN",
+   "id": "U2022_185",
+   "phase": "Eighthfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2022",
+   "utc_date": "2023-04-12T19:15:00Z"
+  },
+  {
+   "away": "Germani Brescia",
+   "away_score": 76,
+   "away_team_id": "BRE",
+   "game_id": "U2022_175",
+   "gamecode": 175,
+   "home": "Frutti Extra Bursaspor",
+   "home_score": 86,
+   "home_team_id": "BBU",
+   "id": "U2022_175",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2022",
+   "utc_date": "2023-03-28T17:00:00Z"
+  },
+  {
+   "away": "Frutti Extra Bursaspor",
+   "away_score": 85,
+   "away_team_id": "BBU",
+   "game_id": "U2022_162",
+   "gamecode": 162,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 88,
+   "home_team_id": "LKB",
+   "id": "U2022_162",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2022",
+   "utc_date": "2023-03-22T17:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 89,
+   "away_team_id": "VNC",
+   "game_id": "U2022_154",
+   "gamecode": 154,
+   "home": "Frutti Extra Bursaspor",
+   "home_score": 73,
+   "home_team_id": "BBU",
+   "id": "U2022_154",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2022",
+   "utc_date": "2023-03-15T17:00:00Z"
+  },
+  {
+   "away": "Frutti Extra Bursaspor",
+   "away_score": 83,
+   "away_team_id": "BBU",
+   "game_id": "U2022_143",
+   "gamecode": 143,
+   "home": "U-BT Cluj-Napoca",
+   "home_score": 87,
+   "home_team_id": "CLU",
+   "id": "U2022_143",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2022",
+   "utc_date": "2023-03-08T17:30:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 82,
+   "away_team_id": "BOU",
+   "game_id": "U2022_133",
+   "gamecode": 133,
+   "home": "Frutti Extra Bursaspor",
+   "home_score": 92,
+   "home_team_id": "BBU",
+   "id": "U2022_133",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2022",
+   "utc_date": "2023-03-02T17:00:00Z"
+  },
+  {
+   "away": "Frutti Extra Bursaspor",
+   "away_score": 86,
+   "away_team_id": "BBU",
+   "game_id": "U2022_124",
+   "gamecode": 124,
+   "home": "ratiopharm ulm",
+   "home_score": 92,
+   "home_team_id": "ULM",
+   "id": "U2022_124",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2022",
+   "utc_date": "2023-02-01T18:30:00Z"
+  },
+  {
+   "away": "Prometey Slobozhanske",
+   "away_score": 94,
+   "away_team_id": "PMT",
+   "game_id": "U2022_112",
+   "gamecode": 112,
+   "home": "Frutti Extra Bursaspor",
+   "home_score": 92,
+   "home_team_id": "BBU",
+   "id": "U2022_112",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2022",
+   "utc_date": "2023-01-25T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-01-30",
    "country": "Turkiye",
    "id": "004170",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-06-08",
    "country": "Turkiye",
    "id": "004443",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-09-25",
    "country": "Turkiye",
    "id": "004996",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-03-27",
    "country": "Turkiye",
    "id": "005686",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-01-17",
    "country": "Turkiye",
    "id": "005890",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-02-03",
    "country": "Turkiye",
    "id": "006205",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-04",
    "country": "Turkiye",
    "id": "006399",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-05-02",
    "country": "Turkiye",
    "id": "006641",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-09-24",
    "country": "United States of America",
    "id": "007252",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-07-08",
    "country": "United States of America",
    "id": "007948",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-04-17",
    "country": "Turkiye",
    "id": "008286",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-08-15",
    "country": "United States of America",
    "id": "009565",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-05-26",
    "country": "United States of America",
    "id": "010427",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-10-25",
    "country": "Turkiye",
    "id": "010434",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-02-21",
    "country": "United States of America",
    "id": "010435",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-08-08",
    "country": "United States of America",
    "id": "010436",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-05-01",
    "country": "Turkiye",
    "id": "010688",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-05-08",
    "country": "United States of America",
    "id": "011241",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-11-27",
    "country": "Turkiye",
    "id": "011249",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-15",
    "country": "United States of America",
    "id": "011293",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-01-20",
    "country": "Turkiye",
    "id": "012034",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-01-13",
    "country": "Turkiye",
    "id": "ARN",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-07-13",
    "country": "Turkiye",
    "id": "JPF",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-05-19",
    "country": "Cameroon",
    "id": "KMB",
@@ -202,5 +357,6 @@
   "U2021",
   "U2022"
  ],
- "short_code": "Frutti Extra Bursaspor"
+ "short_code": "Frutti Extra Bursaspor",
+ "upcoming_games": []
 }

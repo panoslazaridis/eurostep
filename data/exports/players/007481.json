@@ -6,7 +6,26 @@
  "country": "Germany",
  "height_cm": 193,
  "id": "007481",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ELAN CHALON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CHOUPAS, YOHAN",
+   "player_id": "007481",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "NINERS Chemnitz",
+   "to_team_id": "NIN",
+   "type": "arrival"
+  }
+ ],
  "name": "CHOUPAS, YOHAN",
  "nba_person_id": null,
  "position": "Guard",

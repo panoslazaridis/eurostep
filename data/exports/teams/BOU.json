@@ -1,219 +1,962 @@
 {
  "id": "BOU",
- "movements": [],
+ "logo_url": "https://media-cdn.incrowdsports.com/d4225e1b-7c1b-4382-98d4-ca8511c64441.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-16",
+   "fee_eur": null,
+   "from": "MSB LE MANS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BERHANEMESKEL , JOHNNY",
+   "player_id": "010464",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-10-12",
+   "fee_eur": null,
+   "from": "HAPOEL HOLON",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CAMPBELL, TYGER",
+   "player_id": "015262",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "BLOIS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SELEBANGUE, MORGAN",
+   "player_id": "015223",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BOULAZAC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ROBINEAU, HUGO",
+   "player_id": "014925",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "HAPOEL GILBOA GALIL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SHEDRICK, KADIN",
+   "player_id": "014924",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "INSEP / NANTES",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SOLIMAN, NATHAN",
+   "player_id": "013061",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CHALON SUR SAONE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GAUDOUX, LIONEL",
+   "player_id": "014923",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MELBOURNE UNITED",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WALKER, TYSON",
+   "player_id": "014922",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANCOUVER",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SAMUEL, TYRESE",
+   "player_id": "014921",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CLUJ",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WOODBURY, TREY",
+   "player_id": "013251",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SABAH",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JORDAN JR, KEITH",
+   "player_id": "014920",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  }
+ ],
  "name": "Cosea JL Bourg-en-Bresse",
+ "recent_games": [
+  {
+   "away": "Napoli Basketball",
+   "away_score": 79,
+   "away_team_id": "NAP",
+   "game_id": "U2026_122",
+   "gamecode": 122,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 91,
+   "home_team_id": "BOU",
+   "id": "U2026_122",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2026",
+   "utc_date": "2026-11-18T18:30:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 68,
+   "away_team_id": "BUD",
+   "game_id": "U2026_108",
+   "gamecode": 108,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 66,
+   "home_team_id": "BOU",
+   "id": "U2026_108",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2026",
+   "utc_date": "2026-11-10T18:30:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 88,
+   "away_team_id": "BOU",
+   "game_id": "U2026_89",
+   "gamecode": 89,
+   "home": "Slask Wroclaw",
+   "home_score": 84,
+   "home_team_id": "WRO",
+   "id": "U2026_89",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2026",
+   "utc_date": "2026-11-04T18:00:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 77,
+   "away_team_id": "BOU",
+   "game_id": "U2026_76",
+   "gamecode": 76,
+   "home": "NINERS Chemnitz",
+   "home_score": 96,
+   "home_team_id": "NIN",
+   "id": "U2026_76",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2026",
+   "utc_date": "2026-10-28T18:00:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 79,
+   "away_team_id": "TRN",
+   "game_id": "U2026_58",
+   "gamecode": 58,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 90,
+   "home_team_id": "BOU",
+   "id": "U2026_58",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2026",
+   "utc_date": "2026-10-21T17:30:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 89,
+   "away_team_id": "BOU",
+   "game_id": "U2026_43",
+   "gamecode": 43,
+   "home": "Neptunas Klaipeda",
+   "home_score": 93,
+   "home_team_id": "KLA",
+   "id": "U2026_43",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2026",
+   "utc_date": "2026-10-13T16:00:00Z"
+  },
+  {
+   "away": "Tofas Bursa",
+   "away_score": 89,
+   "away_team_id": "BUR",
+   "game_id": "U2026_27",
+   "gamecode": 27,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 82,
+   "home_team_id": "BOU",
+   "id": "U2026_27",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 2,
+   "season_id": "U2026",
+   "utc_date": "2026-10-06T17:30:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": 76,
+   "away_team_id": "BOU",
+   "game_id": "U2026_10",
+   "gamecode": 10,
+   "home": "Napoli Basketball",
+   "home_score": 84,
+   "home_team_id": "NAP",
+   "id": "U2026_10",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2026",
+   "utc_date": "2026-09-30T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1994-07-20",
    "country": "France",
    "id": "005266",
    "name": "LABANCA, ANTONY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 175599,
-    "low": 122026,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 3.166,
+     "blended_production": 2.43,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 182647,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 28.5,
+       "minutes_share": 0.356,
+       "pir_per36": -5.06,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 315.4,
+       "minutes_share": 0.438,
+       "pir_per36": 4.22,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 126924,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 148813
+    "value_eur": 154786
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-10-30",
    "country": "Canada",
    "id": "010464",
    "name": "BERHANEMESKEL , JOHNNY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 246406,
-    "low": 171231,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 3.598,
+     "blended_production": 3.598,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 302037,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 76.3,
+       "minutes_share": 0.382,
+       "pir_per36": 14.63,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 209890,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 208819
+    "value_eur": 255964
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-01-21",
    "country": "France",
    "id": "010546",
    "name": "MOULARE, ASSEMIAN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 562127,
-    "low": 390630,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 4.952,
+     "blended_production": 4.548,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 528337,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 190.4,
+       "minutes_share": 0.595,
+       "pir_per36": 14.18,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 471.5,
+       "minutes_share": 0.491,
+       "pir_per36": 12.14,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 367150,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 476379
+    "value_eur": 447744
    }
   },
   {
+   "availability": null,
    "birth_date": "2009-05-14",
    "country": "France",
    "id": "013061",
    "name": "SOLIMAN, NATHAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 344857,
-    "low": 239646,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 4.076,
+     "blended_production": 4.076,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 334046,
+    "inputs": {
+     "age": 17,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 141.1,
+       "minutes_share": 0.441,
+       "pir_per36": 16.59,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 232133,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 292252
+    "value_eur": 283090
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-09-17",
    "country": "United States of America",
    "id": "013251",
    "name": "WOODBURY, TREY",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 751815,
-    "low": 522448,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.736,
+     "blended_production": 5.423,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 741206,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 213.2,
+       "minutes_share": 0.666,
+       "pir_per36": 12.83,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 438.4,
+       "minutes_share": 0.548,
+       "pir_per36": 15.52,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 270.0,
+       "minutes_share": 0.562,
+       "pir_per36": 16.27,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 515075,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 637132
+    "value_eur": 628141
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-10-05",
    "country": "United States of America",
    "id": "013264",
    "name": "NELSON, ADRIAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 423840,
-    "low": 294533,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.712,
+     "blended_production": 3.991,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 439315,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 164.8,
+       "minutes_share": 0.515,
+       "pir_per36": 9.39,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 333.3,
+       "minutes_share": 0.463,
+       "pir_per36": 15.66,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 305286,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 359187
+    "value_eur": 372301
    }
   },
   {
+   "availability": null,
    "birth_date": "2006-06-23",
    "country": "France",
    "id": "013351",
    "name": "MONNET, LENI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 305425,
-    "low": 212244,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 3.527,
+     "blended_production": 3.442,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 321535,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 12.6,
+       "minutes_share": 0.105,
+       "pir_per36": 11.43,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 1.7,
+       "minutes_share": 0.043,
+       "pir_per36": 20.97,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 223440,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 258835
+    "value_eur": 272488
    }
   },
   {
+   "availability": null,
    "birth_date": "1998-03-25",
    "country": "United States of America",
    "id": "014920",
    "name": "JORDAN JR, KEITH",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 679033,
-    "low": 471870,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.272,
+     "blended_production": 5.272,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 708325,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.3,
+       "minutes_share": 0.59,
+       "pir_per36": 17.21,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 492226,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 575452
+    "value_eur": 600276
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-03-10",
    "country": "Antigua and Barbuda",
    "id": "014921",
    "name": "SAMUEL, TYRESE",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 465674,
-    "low": 323603,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.217,
+     "blended_production": 4.217,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 479910,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 113.3,
+       "minutes_share": 0.405,
+       "pir_per36": 21.61,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 333497,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 394639
+    "value_eur": 406704
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-09-18",
    "country": "United States of America",
    "id": "014922",
    "name": "WALKER, TYSON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 567427,
-    "low": 394314,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.79,
+     "blended_production": 4.79,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 607657,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 79.3,
+       "minutes_share": 0.661,
+       "pir_per36": 19.97,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 422270,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 480871
+    "value_eur": 514964
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-05-30",
    "country": "France",
    "id": "014923",
    "name": "GAUDOUX, LIONEL",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1175514,
-    "low": 816883,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 6.855,
+     "blended_production": 6.855,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 1142611,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 142.5,
+       "minutes_share": 0.594,
+       "pir_per36": 21.22,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 794018,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 996199
+    "value_eur": 968315
    }
   },
   {
+   "availability": null,
    "birth_date": "2001-07-27",
    "country": "United States of America",
    "id": "014924",
    "name": "SHEDRICK, KADIN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 622629,
-    "low": 432674,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.711,
+     "blended_production": 4.711,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 658526,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 114.0,
+       "minutes_share": 0.356,
+       "pir_per36": 16.1,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 457619,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 527652
+    "value_eur": 558073
    }
   },
   {
+   "availability": null,
    "birth_date": "2000-02-27",
    "country": "France",
    "id": "014925",
    "name": "ROBINEAU, HUGO",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 391490,
-    "low": 272053,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.676,
+     "blended_production": 3.676,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 397862,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 44.1,
+       "minutes_share": 0.367,
+       "pir_per36": 18.79,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 276481,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 331772
+    "value_eur": 337172
    }
   },
   {
+   "availability": null,
    "birth_date": "2007-10-17",
    "country": "France",
    "id": "015223",
    "name": "SELEBANGUE, MORGAN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 264741,
-    "low": 183972,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 3.338,
+     "blended_production": 3.338,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 277855,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 6.4,
+       "minutes_share": 0.161,
+       "pir_per36": -22.38,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 193086,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 224357
+    "value_eur": 235471
    }
   },
   {
+   "availability": null,
    "birth_date": "2008-06-02",
    "country": "France",
    "id": "015255",
@@ -222,18 +965,44 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-01-09",
    "country": "United States of America",
    "id": "015262",
    "name": "CAMPBELL, TYGER",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 578400,
-    "low": 401939,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.729,
+     "blended_production": 4.729,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 595339,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 108.1,
+       "minutes_share": 0.541,
+       "pir_per36": 19.98,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 413710,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 490170
+    "value_eur": 504525
    }
   }
  ],
@@ -247,5 +1016,103 @@
   "U2025",
   "U2026"
  ],
- "short_code": "Cosea JL Bourg"
+ "short_code": "Cosea JL Bourg",
+ "upcoming_games": [
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": null,
+   "away_team_id": "BOU",
+   "game_id": "U2026_139",
+   "gamecode": 139,
+   "home": "Tofas Bursa",
+   "home_score": null,
+   "home_team_id": "BUR",
+   "id": "U2026_139",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T17:00:00Z"
+  },
+  {
+   "away": "Neptunas Klaipeda",
+   "away_score": null,
+   "away_team_id": "KLA",
+   "game_id": "U2026_155",
+   "gamecode": 155,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": null,
+   "home_team_id": "BOU",
+   "id": "U2026_155",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:30:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": null,
+   "away_team_id": "BOU",
+   "game_id": "U2026_170",
+   "gamecode": 170,
+   "home": "Dolomiti Energia Trento",
+   "home_score": null,
+   "home_team_id": "TRN",
+   "id": "U2026_170",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T18:00:00Z"
+  },
+  {
+   "away": "NINERS Chemnitz",
+   "away_score": null,
+   "away_team_id": "NIN",
+   "game_id": "U2026_188",
+   "gamecode": 188,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": null,
+   "home_team_id": "BOU",
+   "id": "U2026_188",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T18:30:00Z"
+  },
+  {
+   "away": "Slask Wroclaw",
+   "away_score": null,
+   "away_team_id": "WRO",
+   "game_id": "U2026_201",
+   "gamecode": 201,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": null,
+   "home_team_id": "BOU",
+   "id": "U2026_201",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 13,
+   "season_id": "U2026",
+   "utc_date": "2027-01-06T18:30:00Z"
+  },
+  {
+   "away": "Cosea JL Bourg-en-Bresse",
+   "away_score": null,
+   "away_team_id": "BOU",
+   "game_id": "U2026_220",
+   "gamecode": 220,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": null,
+   "home_team_id": "BUD",
+   "id": "U2026_220",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 14,
+   "season_id": "U2026",
+   "utc_date": "2027-01-13T18:00:00Z"
+  }
+ ]
 }

@@ -6,7 +6,26 @@
  "country": "Latvia",
  "height_cm": 202,
  "id": "015068",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "GULBENES BUKI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KIKUSTS, KRISTERS",
+   "player_id": "015068",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Riga Zelli",
+   "to_team_id": "RIG",
+   "type": "arrival"
+  }
+ ],
  "name": "KIKUSTS, KRISTERS",
  "nba_person_id": null,
  "position": "Forward",
@@ -48,12 +67,37 @@
  "team": "Riga Zelli",
  "team_id": "RIG",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 265279,
-  "low": 184346,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.88,
+   "best_euro_signal": 3.42,
+   "blended_production": 3.42,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 279696,
+  "inputs": {
+   "age": 19,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 0.5,
+     "minutes_share": 0.013,
+     "pir_per36": 0.0,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 194365,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 224813
+  "value_eur": 237031
  },
  "valuation_history": [
   {
@@ -62,13 +106,6 @@
    "low": 194365,
    "model_version": "1.1",
    "value_eur": 237031
-  },
-  {
-   "date": "2026-12-15",
-   "high": 265279,
-   "low": 184346,
-   "model_version": "1.1",
-   "value_eur": 224813
   }
  ]
 }

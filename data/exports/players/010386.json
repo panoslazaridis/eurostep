@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 191,
  "id": "010386",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ALVARK TOKYO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FOSTER, MARCUS",
+   "player_id": "010386",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
+   "type": "arrival"
+  }
+ ],
  "name": "FOSTER, MARCUS",
  "nba_person_id": null,
  "position": "Guard",
@@ -101,29 +120,29 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 63.6,
-   "fg3_pct": 33.3,
+   "fg2_pct": 65.9,
+   "fg3_pct": 30.3,
    "ft_pct": 66.7,
-   "games": 8,
-   "games_started": 2,
+   "games": 7,
+   "games_started": 1,
    "label": "2026-27",
-   "minutes": 167.7,
+   "minutes": 158.7,
    "per36": {
-    "ast": 2.8,
-    "blk": 0.4,
-    "pir": 20.4,
-    "pts": 23.6,
-    "reb": 5.2,
-    "stl": 1.9,
-    "tov": 3.2
+    "ast": 2.9,
+    "blk": 0.5,
+    "pir": 20.6,
+    "pts": 23.1,
+    "reb": 5.4,
+    "stl": 1.8,
+    "tov": 2.9
    },
    "per_game": {
-    "ast": 1.6,
-    "blk": 0.2,
-    "minutes": 21.0,
-    "pir": 11.9,
-    "pts": 13.8,
-    "reb": 3.0,
+    "ast": 1.9,
+    "blk": 0.3,
+    "minutes": 22.7,
+    "pir": 13.0,
+    "pts": 14.6,
+    "reb": 3.4,
     "stl": 1.1,
     "tov": 1.9
    },
@@ -136,23 +155,56 @@
    "totals": {
     "ast": 13.0,
     "blk": 2.0,
-    "pir": 95.0,
-    "pts": 110.0,
+    "pir": 91.0,
+    "pts": 102.0,
     "reb": 24.0,
-    "stl": 9.0,
-    "tov": 15.0
+    "stl": 8.0,
+    "tov": 13.0
    }
   }
  ],
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 759214,
-  "low": 527589,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 6.459,
+   "blended_production": 5.912,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "U2024"
+   ]
+  },
+  "high": 797043,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 158.7,
+     "minutes_share": 0.567,
+     "pir_per36": 20.65,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 577.1,
+     "minutes_share": 0.601,
+     "pir_per36": 16.53,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 553878,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 643402
+  "value_eur": 675461
  },
  "valuation_history": [
   {
@@ -161,13 +213,6 @@
    "low": 553878,
    "model_version": "1.1",
    "value_eur": 675461
-  },
-  {
-   "date": "2026-12-15",
-   "high": 759214,
-   "low": 527589,
-   "model_version": "1.1",
-   "value_eur": 643402
   }
  ]
 }

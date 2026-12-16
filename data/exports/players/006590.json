@@ -6,26 +6,7 @@
  "country": "France",
  "height_cm": 188,
  "id": "006590",
- "movements": [
-  {
-   "contract_years": null,
-   "date": "2026-12-09",
-   "fee_eur": null,
-   "from": "ANADOLU EFES",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BEAUBOIS, RODRIGUE",
-   "player_id": "006590",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Paris Basketball",
-   "to_team_id": "PRS",
-   "type": "arrival"
-  }
- ],
+ "movements": [],
  "name": "BEAUBOIS, RODRIGUE",
  "nba_person_id": null,
  "position": "Guard",
@@ -474,12 +455,45 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 120972,
-  "low": 84065,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.32,
+   "best_euro_signal": 7.309,
+   "blended_production": 5.472,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 121446,
+  "inputs": {
+   "age": 38,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 260.5,
+     "minutes_share": 0.31,
+     "pir_per36": 13.54,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 622.7,
+     "minutes_share": 0.472,
+     "pir_per36": 15.49,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 84395,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 102519
+  "value_eur": 102921
  },
  "valuation_history": [
   {
@@ -495,13 +509,6 @@
    "low": 84395,
    "model_version": "1.1",
    "value_eur": 102921
-  },
-  {
-   "date": "2026-12-15",
-   "high": 120972,
-   "low": 84065,
-   "model_version": "1.1",
-   "value_eur": 102519
   }
  ]
 }

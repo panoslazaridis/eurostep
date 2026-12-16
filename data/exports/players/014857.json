@@ -6,37 +6,56 @@
  "country": "United States of America",
  "height_cm": 201,
  "id": "014857",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ALBA FEHERVAR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BIGELOW, ISAIAH",
+   "player_id": "014857",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  }
+ ],
  "name": "BIGELOW, ISAIAH",
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 50.8,
-   "fg3_pct": 28.3,
-   "ft_pct": 59.1,
-   "games": 9,
+   "fg2_pct": 51.9,
+   "fg3_pct": 31.7,
+   "ft_pct": 60.0,
+   "games": 8,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 227.0,
+   "minutes": 204.5,
    "per36": {
-    "ast": 4.3,
-    "blk": 0.5,
-    "pir": 18.2,
-    "pts": 17.8,
-    "reb": 8.6,
-    "stl": 0.8,
+    "ast": 4.0,
+    "blk": 0.4,
+    "pir": 19.5,
+    "pts": 18.5,
+    "reb": 9.0,
+    "stl": 0.7,
     "tov": 1.6
    },
    "per_game": {
-    "ast": 3.0,
-    "blk": 0.3,
-    "minutes": 25.2,
-    "pir": 12.8,
-    "pts": 12.4,
-    "reb": 6.0,
-    "stl": 0.6,
+    "ast": 2.9,
+    "blk": 0.2,
+    "minutes": 25.6,
+    "pir": 13.9,
+    "pts": 13.1,
+    "reb": 6.4,
+    "stl": 0.5,
     "tov": 1.1
    },
    "provenance": "official",
@@ -46,25 +65,50 @@
    "team": "Dolomiti Energia Trento",
    "team_id": "TRN",
    "totals": {
-    "ast": 27.0,
-    "blk": 3.0,
-    "pir": 115.0,
-    "pts": 112.0,
-    "reb": 54.0,
-    "stl": 5.0,
-    "tov": 10.0
+    "ast": 23.0,
+    "blk": 2.0,
+    "pir": 111.0,
+    "pts": 105.0,
+    "reb": 51.0,
+    "stl": 4.0,
+    "tov": 9.0
    }
   }
  ],
  "team": "Dolomiti Energia Trento",
  "team_id": "TRN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 939221,
-  "low": 652679,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 6.532,
+   "blended_production": 6.532,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 966521,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 204.5,
+     "minutes_share": 0.639,
+     "pir_per36": 19.54,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 671650,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 795950
+  "value_eur": 819086
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 671650,
    "model_version": "1.1",
    "value_eur": 819086
-  },
-  {
-   "date": "2026-12-15",
-   "high": 939221,
-   "low": 652679,
-   "model_version": "1.1",
-   "value_eur": 795950
   }
  ]
 }

@@ -6,38 +6,57 @@
  "country": "France",
  "height_cm": 188,
  "id": "014890",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "NBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AYAYI, GERALD",
+   "player_id": "014890",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Roma Basketball",
+   "to_team_id": "BCR",
+   "type": "arrival"
+  }
+ ],
  "name": "AYAYI, GERALD",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 66.0,
-   "fg3_pct": 23.5,
+   "fg2_pct": 65.9,
+   "fg3_pct": 25.0,
    "ft_pct": 82.6,
-   "games": 8,
-   "games_started": 3,
+   "games": 7,
+   "games_started": 2,
    "label": "2026-27",
-   "minutes": 199.1,
+   "minutes": 177.9,
    "per36": {
-    "ast": 5.2,
-    "blk": 0.5,
-    "pir": 21.9,
-    "pts": 16.8,
-    "reb": 8.0,
-    "stl": 0.7,
-    "tov": 3.4
+    "ast": 5.3,
+    "blk": 0.6,
+    "pir": 23.1,
+    "pts": 18.0,
+    "reb": 7.3,
+    "stl": 0.6,
+    "tov": 3.2
    },
    "per_game": {
-    "ast": 3.6,
+    "ast": 3.7,
     "blk": 0.4,
-    "minutes": 24.9,
-    "pir": 15.1,
-    "pts": 11.6,
-    "reb": 5.5,
-    "stl": 0.5,
-    "tov": 2.4
+    "minutes": 25.4,
+    "pir": 16.3,
+    "pts": 12.7,
+    "reb": 5.1,
+    "stl": 0.4,
+    "tov": 2.3
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,25 +65,50 @@
    "team": "Roma Basketball",
    "team_id": "BCR",
    "totals": {
-    "ast": 29.0,
+    "ast": 26.0,
     "blk": 3.0,
-    "pir": 121.0,
-    "pts": 93.0,
-    "reb": 44.0,
-    "stl": 4.0,
-    "tov": 19.0
+    "pir": 114.0,
+    "pts": 89.0,
+    "reb": 36.0,
+    "stl": 3.0,
+    "tov": 16.0
    }
   }
  ],
  "team": "Roma Basketball",
  "team_id": "BCR",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1055035,
-  "low": 733160,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 6.832,
+   "blended_production": 6.832,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 1055390,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 177.9,
+     "minutes_share": 0.635,
+     "pir_per36": 23.07,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 733407,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 894098
+  "value_eur": 894399
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 733407,
    "model_version": "1.1",
    "value_eur": 894399
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1055035,
-   "low": 733160,
-   "model_version": "1.1",
-   "value_eur": 894098
   }
  ]
 }

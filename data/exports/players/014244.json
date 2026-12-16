@@ -6,7 +6,26 @@
  "country": "Mali",
  "height_cm": 203,
  "id": "014244",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-14",
+   "fee_eur": null,
+   "from": "BT TORRELODONES",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DOLO, SEYDOU",
+   "player_id": "014244",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Real Madrid",
+   "to_team_id": "MAD",
+   "type": "arrival"
+  }
+ ],
  "name": "DOLO, SEYDOU",
  "nba_person_id": null,
  "position": "Forward",

@@ -6,7 +6,26 @@
  "country": "Slovenia",
  "height_cm": 197,
  "id": "007550",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "DREAMLAND GRAN CANARIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SAMAR, ZIGA",
+   "player_id": "007550",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Recoletas Salud San Pablo Burgos",
+   "to_team_id": "BGS",
+   "type": "arrival"
+  }
+ ],
  "name": "SAMAR, ZIGA",
  "nba_person_id": null,
  "position": "Guard",
@@ -145,31 +164,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 40.0,
-   "fg3_pct": 30.0,
+   "fg2_pct": 38.5,
+   "fg3_pct": 33.3,
    "ft_pct": 100.0,
-   "games": 6,
+   "games": 5,
    "games_started": 5,
    "label": "2026-27",
-   "minutes": 122.8,
+   "minutes": 104.2,
    "per36": {
-    "ast": 9.1,
+    "ast": 7.9,
     "blk": 0.0,
-    "pir": 10.0,
-    "pts": 7.3,
-    "reb": 4.7,
-    "stl": 0.6,
-    "tov": 4.4
+    "pir": 8.3,
+    "pts": 6.2,
+    "reb": 4.5,
+    "stl": 0.7,
+    "tov": 4.1
    },
    "per_game": {
-    "ast": 5.2,
+    "ast": 4.6,
     "blk": 0.0,
-    "minutes": 20.5,
-    "pir": 5.7,
-    "pts": 4.2,
-    "reb": 2.7,
-    "stl": 0.3,
-    "tov": 2.5
+    "minutes": 20.8,
+    "pir": 4.8,
+    "pts": 3.6,
+    "reb": 2.6,
+    "stl": 0.4,
+    "tov": 2.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -178,25 +197,58 @@
    "team": "Recoletas Salud San Pablo Burgos",
    "team_id": "BGS",
    "totals": {
-    "ast": 31.0,
+    "ast": 23.0,
     "blk": 0.0,
-    "pir": 34.0,
-    "pts": 25.0,
-    "reb": 16.0,
+    "pir": 24.0,
+    "pts": 18.0,
+    "reb": 13.0,
     "stl": 2.0,
-    "tov": 15.0
+    "tov": 12.0
    }
   }
  ],
  "team": "Recoletas Salud San Pablo Burgos",
  "team_id": "BGS",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 450763,
-  "low": 313242,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 4.696,
+   "blended_production": 4.016,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026",
+    "E2024"
+   ]
+  },
+  "high": 451017,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 104.2,
+     "minutes_share": 0.521,
+     "pir_per36": 8.29,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 190.8,
+     "minutes_share": 0.341,
+     "pir_per36": 12.26,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 313418,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 382003
+  "value_eur": 382218
  },
  "valuation_history": [
   {
@@ -205,13 +257,6 @@
    "low": 313418,
    "model_version": "1.1",
    "value_eur": 382218
-  },
-  {
-   "date": "2026-12-15",
-   "high": 450763,
-   "low": 313242,
-   "model_version": "1.1",
-   "value_eur": 382003
   }
  ]
 }

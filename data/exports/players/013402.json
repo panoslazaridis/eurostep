@@ -101,31 +101,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 56.5,
-   "fg3_pct": 41.1,
-   "ft_pct": 80.6,
-   "games": 16,
+   "fg2_pct": 56.7,
+   "fg3_pct": 41.5,
+   "ft_pct": 78.8,
+   "games": 14,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 347.6,
+   "minutes": 308.8,
    "per36": {
     "ast": 1.7,
     "blk": 0.0,
-    "pir": 16.8,
-    "pts": 22.6,
-    "reb": 3.3,
-    "stl": 0.6,
-    "tov": 2.3
+    "pir": 17.3,
+    "pts": 22.9,
+    "reb": 3.1,
+    "stl": 0.7,
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 1.0,
+    "ast": 1.1,
     "blk": 0.0,
-    "minutes": 21.7,
-    "pir": 10.1,
-    "pts": 13.6,
-    "reb": 2.0,
+    "minutes": 22.1,
+    "pir": 10.6,
+    "pts": 14.0,
+    "reb": 1.9,
     "stl": 0.4,
-    "tov": 1.4
+    "tov": 1.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -134,25 +134,66 @@
    "team": "Hapoel IBI Tel Aviv",
    "team_id": "HTA",
    "totals": {
-    "ast": 16.0,
+    "ast": 15.0,
     "blk": 0.0,
-    "pir": 162.0,
-    "pts": 218.0,
-    "reb": 32.0,
+    "pir": 148.0,
+    "pts": 196.0,
+    "reb": 27.0,
     "stl": 6.0,
-    "tov": 22.0
+    "tov": 17.0
    }
   }
  ],
  "team": "Hapoel IBI Tel Aviv",
  "team_id": "HTA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1560570,
-  "low": 1084463,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 9.514,
+   "blended_production": 9.014,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "U2024"
+   ]
+  },
+  "high": 1617875,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 308.8,
+     "minutes_share": 0.551,
+     "pir_per36": 17.26,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 929.4,
+     "minutes_share": 0.567,
+     "pir_per36": 16.62,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 340.7,
+     "minutes_share": 0.501,
+     "pir_per36": 21.98,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 1124286,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1322517
+  "value_eur": 1371081
  },
  "valuation_history": [
   {
@@ -168,13 +209,6 @@
    "low": 1124286,
    "model_version": "1.1",
    "value_eur": 1371081
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1560570,
-   "low": 1084463,
-   "model_version": "1.1",
-   "value_eur": 1322517
   }
  ]
 }

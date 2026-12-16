@@ -6,7 +6,26 @@
  "country": "Spain",
  "height_cm": 206,
  "id": "011214",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "ESTRELLA ROJA DE BELGRADO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RIVERO, JASIEL",
+   "player_id": "011214",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  }
+ ],
  "name": "RIVERO, JASIEL",
  "nba_person_id": null,
  "position": "Forward",
@@ -232,30 +251,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 60.3,
+   "fg2_pct": 60.4,
    "fg3_pct": 25.0,
-   "ft_pct": 79.3,
-   "games": 15,
+   "ft_pct": 71.4,
+   "games": 13,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 234.1,
+   "minutes": 195.9,
    "per36": {
-    "ast": 1.2,
-    "blk": 0.8,
-    "pir": 18.3,
-    "pts": 15.2,
-    "reb": 7.5,
-    "stl": 2.0,
-    "tov": 1.4
+    "ast": 1.5,
+    "blk": 0.9,
+    "pir": 18.7,
+    "pts": 14.5,
+    "reb": 8.3,
+    "stl": 2.4,
+    "tov": 1.5
    },
    "per_game": {
-    "ast": 0.5,
-    "blk": 0.3,
-    "minutes": 15.6,
-    "pir": 7.9,
-    "pts": 6.6,
-    "reb": 3.3,
-    "stl": 0.9,
+    "ast": 0.6,
+    "blk": 0.4,
+    "minutes": 15.1,
+    "pir": 7.8,
+    "pts": 6.1,
+    "reb": 3.5,
+    "stl": 1.0,
     "tov": 0.6
    },
    "provenance": "official",
@@ -267,23 +286,64 @@
    "totals": {
     "ast": 8.0,
     "blk": 5.0,
-    "pir": 119.0,
-    "pts": 99.0,
-    "reb": 49.0,
+    "pir": 102.0,
+    "pts": 79.0,
+    "reb": 45.0,
     "stl": 13.0,
-    "tov": 9.0
+    "tov": 8.0
    }
   }
  ],
  "team": "Valencia Basket",
  "team_id": "PAM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 908208,
-  "low": 631127,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 11.115,
+   "blended_production": 6.891,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 889377,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 195.9,
+     "minutes_share": 0.377,
+     "pir_per36": 18.74,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 88.5,
+     "minutes_share": 0.246,
+     "pir_per36": 15.87,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 439.4,
+     "minutes_share": 0.549,
+     "pir_per36": 20.24,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 618042,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 769668
+  "value_eur": 753710
  },
  "valuation_history": [
   {
@@ -299,13 +359,6 @@
    "low": 618042,
    "model_version": "1.1",
    "value_eur": 753710
-  },
-  {
-   "date": "2026-12-15",
-   "high": 908208,
-   "low": 631127,
-   "model_version": "1.1",
-   "value_eur": 769668
   }
  ]
 }

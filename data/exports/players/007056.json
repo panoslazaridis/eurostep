@@ -1,11 +1,11 @@
 {
  "availability": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-07",
   "provenance": "reported",
-  "round": 16,
+  "round": 15,
   "season_id": "E2026",
   "source_outlet": "Eurohoops",
-  "source_url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
   "status": "out"
  },
  "birth_date": "1991-02-28",
@@ -507,12 +507,53 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1102655,
-  "low": 766252,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.72,
+   "best_euro_signal": 14.593,
+   "blended_production": 9.108,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1136153,
+  "inputs": {
+   "age": 35,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 140.3,
+     "minutes_share": 0.39,
+     "pir_per36": 14.88,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 718.3,
+     "minutes_share": 0.499,
+     "pir_per36": 17.29,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 735.2,
+     "minutes_share": 0.656,
+     "pir_per36": 22.23,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 789530,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 934454
+  "value_eur": 962842
  },
  "valuation_history": [
   {
@@ -528,13 +569,6 @@
    "low": 789530,
    "model_version": "1.1",
    "value_eur": 962842
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1102655,
-   "low": 766252,
-   "model_version": "1.1",
-   "value_eur": 934454
   }
  ]
 }

@@ -14,30 +14,30 @@
   {
    "competition": "U",
    "fg2_pct": 0.0,
-   "fg3_pct": 18.2,
+   "fg3_pct": 12.5,
    "ft_pct": 87.5,
-   "games": 5,
-   "games_started": 1,
+   "games": 4,
+   "games_started": 0,
    "label": "2026-27",
-   "minutes": 82.3,
+   "minutes": 67.7,
    "per36": {
-    "ast": 1.8,
-    "blk": 0.4,
-    "pir": 0.4,
-    "pts": 5.7,
-    "reb": 1.8,
-    "stl": 2.2,
-    "tov": 3.5
+    "ast": 2.1,
+    "blk": 0.5,
+    "pir": 2.1,
+    "pts": 5.3,
+    "reb": 1.6,
+    "stl": 2.7,
+    "tov": 3.2
    },
    "per_game": {
-    "ast": 0.8,
+    "ast": 1.0,
     "blk": 0.2,
-    "minutes": 16.5,
-    "pir": 0.2,
-    "pts": 2.6,
+    "minutes": 16.9,
+    "pir": 1.0,
+    "pts": 2.5,
     "reb": 0.8,
-    "stl": 1.0,
-    "tov": 1.6
+    "stl": 1.2,
+    "tov": 1.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -48,23 +48,48 @@
    "totals": {
     "ast": 4.0,
     "blk": 1.0,
-    "pir": 1.0,
-    "pts": 13.0,
-    "reb": 4.0,
+    "pir": 4.0,
+    "pts": 10.0,
+    "reb": 3.0,
     "stl": 5.0,
-    "tov": 8.0
+    "tov": 6.0
    }
   }
  ],
  "team": "Balkan Botevgrad",
  "team_id": "BLK",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 196340,
-  "low": 136439,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.9,
+   "best_euro_signal": 3.005,
+   "blended_production": 3.005,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 235778,
+  "inputs": {
+   "age": 33,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 67.7,
+     "minutes_share": 0.423,
+     "pir_per36": 2.13,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 163845,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 166390
+  "value_eur": 199812
  },
  "valuation_history": [
   {
@@ -73,13 +98,6 @@
    "low": 163845,
    "model_version": "1.1",
    "value_eur": 199812
-  },
-  {
-   "date": "2026-12-15",
-   "high": 196340,
-   "low": 136439,
-   "model_version": "1.1",
-   "value_eur": 166390
   }
  ]
 }

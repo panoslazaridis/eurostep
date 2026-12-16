@@ -1,9 +1,141 @@
 {
  "id": "CAN",
+ "logo_url": null,
  "movements": [],
  "name": "Dreamland Gran Canaria",
+ "recent_games": [
+  {
+   "away": "Hapoel IBI Tel Aviv",
+   "away_score": 103,
+   "away_team_id": "HTA",
+   "game_id": "U2024_196",
+   "gamecode": 196,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 94,
+   "home_team_id": "CAN",
+   "id": "U2024_196",
+   "phase": "Finals",
+   "played": true,
+   "round": 25,
+   "season_id": "U2024",
+   "utc_date": "2025-04-11T19:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 65,
+   "away_team_id": "CAN",
+   "game_id": "U2024_195",
+   "gamecode": 195,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 74,
+   "home_team_id": "HTA",
+   "id": "U2024_195",
+   "phase": "Finals",
+   "played": true,
+   "round": 24,
+   "season_id": "U2024",
+   "utc_date": "2025-04-08T17:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 76,
+   "away_team_id": "CAN",
+   "game_id": "U2024_193",
+   "gamecode": 193,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 72,
+   "home_team_id": "BAH",
+   "id": "U2024_193",
+   "phase": "Semifinals",
+   "played": true,
+   "round": 23,
+   "season_id": "U2024",
+   "utc_date": "2025-04-02T17:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 68,
+   "away_team_id": "BAH",
+   "game_id": "U2024_191",
+   "gamecode": 191,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 69,
+   "home_team_id": "CAN",
+   "id": "U2024_191",
+   "phase": "Semifinals",
+   "played": true,
+   "round": 22,
+   "season_id": "U2024",
+   "utc_date": "2025-03-28T20:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 66,
+   "away_team_id": "CAN",
+   "game_id": "U2024_189",
+   "gamecode": 189,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 74,
+   "home_team_id": "BAH",
+   "id": "U2024_189",
+   "phase": "Semifinals",
+   "played": true,
+   "round": 21,
+   "season_id": "U2024",
+   "utc_date": "2025-03-25T17:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 92,
+   "away_team_id": "CAN",
+   "game_id": "U2024_186",
+   "gamecode": 186,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": 89,
+   "home_team_id": "JER",
+   "id": "U2024_186",
+   "phase": "Quarterfinals",
+   "played": true,
+   "round": 20,
+   "season_id": "U2024",
+   "utc_date": "2025-03-11T19:00:00Z"
+  },
+  {
+   "away": "Umana Reyer Venice",
+   "away_score": 80,
+   "away_team_id": "VNC",
+   "game_id": "U2024_181",
+   "gamecode": 181,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 84,
+   "home_team_id": "CAN",
+   "id": "U2024_181",
+   "phase": "Eighthfinals",
+   "played": true,
+   "round": 19,
+   "season_id": "U2024",
+   "utc_date": "2025-03-05T20:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 76,
+   "away_team_id": "CAN",
+   "game_id": "U2024_171",
+   "gamecode": 171,
+   "home": "Trefl Sopot",
+   "home_score": 73,
+   "home_team_id": "TSO",
+   "id": "U2024_171",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2024",
+   "utc_date": "2025-02-04T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1978-06-04",
    "country": "Spain",
    "id": "000554",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-01-18",
    "country": "Serbia",
    "id": "000564",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-06-15",
    "country": "United States of America",
    "id": "001433",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-06-09",
    "country": "Spain",
    "id": "001527",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-05-04",
    "country": "United States of America",
    "id": "002014",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-01-03",
    "country": "Georgia",
    "id": "003231",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-03-21",
    "country": "France",
    "id": "003425",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-04-04",
    "country": "Spain",
    "id": "003540",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-08-03",
    "country": "Poland",
    "id": "003637",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-12-20",
    "country": "Latvia",
    "id": "003921",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-04-10",
    "country": "United States of America",
    "id": "004160",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-02-14",
    "country": "Bosnia and Herzegovina",
    "id": "004466",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-11-22",
    "country": "Croatia",
    "id": "004575",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-04-04",
    "country": "United States of America",
    "id": "004810",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-11-03",
    "country": "Spain",
    "id": "005005",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-03-18",
    "country": "Dominican Republic",
    "id": "005788",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-04-30",
    "country": "United States of America",
    "id": "006588",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-06-05",
    "country": "United States of America",
    "id": "006606",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-02-20",
    "country": "Italy",
    "id": "007128",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-10-10",
    "country": "United States of America",
    "id": "007479",
@@ -164,6 +315,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-09-11",
    "country": "Montenegro",
    "id": "007560",
@@ -172,6 +324,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1999-05-06",
    "country": "Spain",
    "id": "007561",
@@ -180,6 +333,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-01-16",
    "country": "Spain",
    "id": "007565",
@@ -188,6 +342,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-11-26",
    "country": "Croatia",
    "id": "007644",
@@ -196,6 +351,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-10-29",
    "country": "United States of America",
    "id": "007852",
@@ -204,6 +360,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-12-26",
    "country": "United States of America",
    "id": "007992",
@@ -212,6 +369,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-12-26",
    "country": "Serbia",
    "id": "008066",
@@ -220,6 +378,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-03-02",
    "country": "Italy",
    "id": "008121",
@@ -228,6 +387,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-07-02",
    "country": "Slovenia",
    "id": "008317",
@@ -236,6 +396,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1988-01-17",
    "country": "United States of America",
    "id": "008857",
@@ -244,6 +405,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-29",
    "country": "United States of America",
    "id": "008946",
@@ -252,6 +414,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-10-10",
    "country": "Slovenia",
    "id": "008966",
@@ -260,6 +423,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-01-06",
    "country": "United States of America",
    "id": "009227",
@@ -268,6 +432,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-01-14",
    "country": "Spain",
    "id": "010044",
@@ -276,6 +441,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-11-12",
    "country": "United States of America",
    "id": "010385",
@@ -284,6 +450,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-04-10",
    "country": "United States of America",
    "id": "010443",
@@ -292,6 +459,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-08-16",
    "country": "France",
    "id": "010452",
@@ -300,6 +468,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2002-03-13",
    "country": "Spain",
    "id": "010484",
@@ -308,6 +477,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-12-30",
    "country": "Spain",
    "id": "010623",
@@ -316,6 +486,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-08-22",
    "country": "United States of America",
    "id": "012016",
@@ -324,6 +495,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2004-10-16",
    "country": "Italy",
    "id": "012021",
@@ -332,6 +504,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2005-01-01",
    "country": "Senegal",
    "id": "012165",
@@ -340,6 +513,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-05-22",
    "country": "Spain",
    "id": "KHQ",
@@ -348,6 +522,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-02-24",
    "country": "Spain",
    "id": "LEV",
@@ -356,6 +531,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-11-12",
    "country": "Estonia",
    "id": "LXL",
@@ -375,5 +551,6 @@
   "U2023",
   "U2024"
  ],
- "short_code": "Gran Canaria"
+ "short_code": "Gran Canaria",
+ "upcoming_games": []
 }

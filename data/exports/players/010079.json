@@ -6,7 +6,26 @@
  "country": "Germany",
  "height_cm": 198,
  "id": "010079",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MEDIKAMENTE PER KLICK BAYREUTH",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LIEDTKE, LENNY",
+   "player_id": "010079",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "ratiopharm ulm",
+   "to_team_id": "ULM",
+   "type": "arrival"
+  }
+ ],
  "name": "LIEDTKE, LENNY",
  "nba_person_id": null,
  "position": "Forward",
@@ -59,12 +78,37 @@
  "team": "ratiopharm ulm",
  "team_id": "ULM",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 277737,
-  "low": 193004,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.045,
+   "best_euro_signal": 2.951,
+   "blended_production": 2.951,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 290767,
+  "inputs": {
+   "age": 22,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 57.4,
+     "minutes_share": 0.179,
+     "pir_per36": 11.3,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 202058,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 235371
+  "value_eur": 246413
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 202058,
    "model_version": "1.1",
    "value_eur": 246413
-  },
-  {
-   "date": "2026-12-15",
-   "high": 277737,
-   "low": 193004,
-   "model_version": "1.1",
-   "value_eur": 235371
   }
  ]
 }

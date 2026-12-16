@@ -367,8 +367,33 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-12-15",
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.86,
+   "best_euro_signal": 3.0,
+   "blended_production": 3.0,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2025"
+   ]
+  },
   "high": 225798,
+  "inputs": {
+   "age": 34,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 363.1,
+     "minutes_share": 0.336,
+     "pir_per36": 8.92,
+     "season_id": "E2025"
+    }
+   ]
+  },
   "low": 156911,
   "model_version": "1.1",
   "provenance": "model",
@@ -384,13 +409,6 @@
   },
   {
    "date": "2026-12-07",
-   "high": 225798,
-   "low": 156911,
-   "model_version": "1.1",
-   "value_eur": 191355
-  },
-  {
-   "date": "2026-12-15",
    "high": 225798,
    "low": 156911,
    "model_version": "1.1",

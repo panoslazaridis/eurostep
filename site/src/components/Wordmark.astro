@@ -3,28 +3,30 @@ interface Props {
   size?: "sm" | "lg";
 }
 const { size = "sm" } = Astro.props;
+const height = size === "lg" ? 48 : 32;
 ---
 
-<a href="/" class:list={["wordmark", size]} aria-label="EUROSTEP home">
-  <span>EURO</span><span class="step">STEP</span>
+<a href="/" class:list={["wordmark", size]} aria-label="Basket Index home">
+  <img
+    src="/logo-wordmark.svg"
+    alt="Basket Index"
+    height={height}
+    decoding="async"
+  />
 </a>
 
 <style>
   .wordmark {
-    font-family: var(--font-display);
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: var(--ls-display);
-    color: var(--text-primary);
-    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
   }
-  .wordmark.sm {
-    font-size: 26px;
+  .wordmark img {
+    height: 32px;
+    width: auto;
+    display: block;
   }
-  .wordmark.lg {
-    font-size: 52px;
-  }
-  .step {
-    color: var(--accent);
+  .wordmark.lg img {
+    height: 48px;
   }
 </style>

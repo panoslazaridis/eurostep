@@ -1,19 +1,30 @@
 ---
 import Base from "../layouts/Base.astro";
+
+const initialQ = Astro.url.searchParams.get("q")?.trim() ?? "";
 ---
 
 <Base title="Search" description="Search players and teams.">
   <p class="eyebrow">Search</p>
   <h1>Players &amp; teams</h1>
-  <div id="search"></div>
+  <div id="search" data-initial-q={initialQ}></div>
 </Base>
 
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
 <script src="/pagefind/pagefind-ui.js" is:inline></script>
 <script is:inline>
   window.addEventListener("DOMContentLoaded", () => {
+    const root = document.querySelector("#search");
+    const initialQ = root?.getAttribute("data-initial-q") || "";
     // @ts-ignore — provided by pagefind-ui.js at runtime
-    new PagefindUI({ element: "#search", showImages: false });
+    const ui = new PagefindUI({
+      element: "#search",
+      showImages: false,
+      autofocus: true,
+    });
+    if (initialQ) {
+      ui.triggerSearch(initialQ);
+    }
   });
 </script>
 

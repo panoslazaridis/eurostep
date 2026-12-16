@@ -59,12 +59,37 @@
  "team": "NINERS Chemnitz",
  "team_id": "NIN",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 140910,
-  "low": 97921,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 2.02,
+   "blended_production": 2.02,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2025"
+   ]
+  },
+  "high": 147771,
+  "inputs": {
+   "age": 26,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 153.1,
+     "minutes_share": 0.348,
+     "pir_per36": 1.88,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 102688,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 119416
+  "value_eur": 125230
  },
  "valuation_history": [
   {
@@ -80,13 +105,6 @@
    "low": 102688,
    "model_version": "1.1",
    "value_eur": 125230
-  },
-  {
-   "date": "2026-12-15",
-   "high": 140910,
-   "low": 97921,
-   "model_version": "1.1",
-   "value_eur": 119416
   }
  ]
 }

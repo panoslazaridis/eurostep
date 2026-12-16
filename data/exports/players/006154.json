@@ -101,31 +101,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 55.6,
-   "fg3_pct": 42.9,
-   "ft_pct": 83.3,
-   "games": 5,
+   "fg2_pct": 62.5,
+   "fg3_pct": 55.6,
+   "ft_pct": 80.0,
+   "games": 4,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 80.5,
+   "minutes": 57.8,
    "per36": {
-    "ast": 0.9,
+    "ast": 1.2,
     "blk": 0.0,
-    "pir": 13.4,
-    "pts": 17.0,
-    "reb": 3.1,
-    "stl": 2.7,
-    "tov": 1.8
+    "pir": 17.4,
+    "pts": 20.6,
+    "reb": 3.7,
+    "stl": 2.5,
+    "tov": 2.5
    },
    "per_game": {
-    "ast": 0.4,
+    "ast": 0.5,
     "blk": 0.0,
-    "minutes": 16.1,
-    "pir": 6.0,
-    "pts": 7.6,
-    "reb": 1.4,
-    "stl": 1.2,
-    "tov": 0.8
+    "minutes": 14.4,
+    "pir": 7.0,
+    "pts": 8.2,
+    "reb": 1.5,
+    "stl": 1.0,
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -136,10 +136,10 @@
    "totals": {
     "ast": 2.0,
     "blk": 0.0,
-    "pir": 30.0,
-    "pts": 38.0,
-    "reb": 7.0,
-    "stl": 6.0,
+    "pir": 28.0,
+    "pts": 33.0,
+    "reb": 6.0,
+    "stl": 4.0,
     "tov": 4.0
    }
   }
@@ -147,12 +147,45 @@
  "team": "Neptunas Klaipeda",
  "team_id": "KLA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 309902,
-  "low": 215355,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 3.56,
+   "blended_production": 3.298,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026",
+    "U2025"
+   ]
+  },
+  "high": 323754,
+  "inputs": {
+   "age": 29,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 57.8,
+     "minutes_share": 0.361,
+     "pir_per36": 17.44,
+     "season_id": "U2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 354.0,
+     "minutes_share": 0.492,
+     "pir_per36": 8.95,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 224981,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 262629
+  "value_eur": 274368
  },
  "valuation_history": [
   {
@@ -168,13 +201,6 @@
    "low": 224981,
    "model_version": "1.1",
    "value_eur": 274368
-  },
-  {
-   "date": "2026-12-15",
-   "high": 309902,
-   "low": 215355,
-   "model_version": "1.1",
-   "value_eur": 262629
   }
  ]
 }

@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import InitialsTile from "../components/InitialsTile.astro";
+import TeamLogo from "../components/TeamLogo.astro";
 import { COMPETITION_NAMES, formatBand, getTeamsByValue } from "../lib/data";
 
 const teams = getTeamsByValue();
@@ -60,7 +60,7 @@ function band(t: (typeof teams)[number]) {
                     <td class="pos">{i + 1}</td>
                     <td class="left">
                       <a href={`/team/${t.id}/`} class="team">
-                        <InitialsTile name={t.name} id={t.id} size={22} />
+                        <TeamLogo name={t.name} id={t.id} size={22} />
                         {t.name}
                       </a>
                     </td>

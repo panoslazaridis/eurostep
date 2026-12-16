@@ -6,7 +6,26 @@
  "country": "Lithuania",
  "height_cm": 194,
  "id": "014881",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BC SUDUVA MARIJAMPOLE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SIMONIS, ZYGIMANTAS",
+   "player_id": "014881",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Lietkabelis Panevezys",
+   "to_team_id": "LKB",
+   "type": "arrival"
+  }
+ ],
  "name": "SIMONIS, ZYGIMANTAS",
  "nba_person_id": null,
  "position": "Forward",
@@ -59,12 +78,37 @@
  "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 268035,
-  "low": 186262,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 3.157,
+   "blended_production": 3.157,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 282823,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 14.6,
+     "minutes_share": 0.182,
+     "pir_per36": -4.95,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 196538,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 227149
+  "value_eur": 239681
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 196538,
    "model_version": "1.1",
    "value_eur": 239681
-  },
-  {
-   "date": "2026-12-15",
-   "high": 268035,
-   "low": 186262,
-   "model_version": "1.1",
-   "value_eur": 227149
   }
  ]
 }

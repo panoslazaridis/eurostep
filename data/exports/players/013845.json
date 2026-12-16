@@ -6,7 +6,26 @@
  "country": "United States of America",
  "height_cm": 208,
  "id": "013845",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "DALLAS MAVERICKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AKOBUNDU-EHIOGU, KAODIRICHI",
+   "player_id": "013845",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Zalgiris Kaunas",
+   "to_team_id": "ZAL",
+   "type": "arrival"
+  }
+ ],
  "name": "AKOBUNDU-EHIOGU, KAODIRICHI",
  "nba_person_id": null,
  "position": "Center",
@@ -102,12 +121,45 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 926258,
-  "low": 643671,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 7.307,
+   "blended_production": 6.101,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.08,
+   "seasons_used": [
+    "E2026",
+    "U2025"
+   ]
+  },
+  "high": 1012166,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Center",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 23.6,
+     "minutes_share": 0.148,
+     "pir_per36": 12.18,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "U",
+     "minutes": 257.1,
+     "minutes_share": 0.338,
+     "pir_per36": 17.64,
+     "season_id": "U2025"
+    }
+   ]
+  },
+  "low": 703369,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 784965
+  "value_eur": 857768
  },
  "valuation_history": [
   {
@@ -123,13 +175,6 @@
    "low": 703369,
    "model_version": "1.1",
    "value_eur": 857768
-  },
-  {
-   "date": "2026-12-15",
-   "high": 926258,
-   "low": 643671,
-   "model_version": "1.1",
-   "value_eur": 784965
   }
  ]
 }

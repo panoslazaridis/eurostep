@@ -1,249 +1,1130 @@
 {
  "id": "PAN",
- "movements": [],
+ "logo_url": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "PLATON SCHOOL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "VARVARITIS, IASON",
+   "player_id": "015159",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "VALENCIA BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BADIO, BRANCOU",
+   "player_id": "007527",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "OLYMPIACOS PIRAEUS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FALL, MOUSTAPHA",
+   "player_id": "008811",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "ZALGIRIS KAUNAS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FRANCISCO, SYLVAIN",
+   "player_id": "007975",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "PARTIZAN BELGRADE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BONGA, ISAAC",
+   "player_id": "006760",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "CHICAGO BULLS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "YABUSELE, GUERSCHON",
+   "player_id": "010357",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  }
+ ],
  "name": "Panathinaikos AKTOR Athens",
+ "recent_games": [
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 86,
+   "away_team_id": "PAN",
+   "game_id": "E2026_135",
+   "gamecode": 135,
+   "home": "Valencia Basket",
+   "home_score": 83,
+   "home_team_id": "PAM",
+   "id": "E2026_135",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "E2026",
+   "utc_date": "2026-11-24T19:30:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 87,
+   "away_team_id": "PAN",
+   "game_id": "E2026_121",
+   "gamecode": 121,
+   "home": "Zalgiris Kaunas",
+   "home_score": 72,
+   "home_team_id": "ZAL",
+   "id": "E2026_121",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "E2026",
+   "utc_date": "2026-11-19T18:00:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 79,
+   "away_team_id": "PAN",
+   "game_id": "E2026_119",
+   "gamecode": 119,
+   "home": "Virtus Bologna",
+   "home_score": 84,
+   "home_team_id": "VIR",
+   "id": "E2026_119",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "E2026",
+   "utc_date": "2026-11-17T20:00:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": 76,
+   "away_team_id": "BAR",
+   "game_id": "E2026_110",
+   "gamecode": 110,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": 74,
+   "home_team_id": "PAN",
+   "id": "E2026_110",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "E2026",
+   "utc_date": "2026-11-13T19:15:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 115,
+   "away_team_id": "PAN",
+   "game_id": "E2026_91",
+   "gamecode": 91,
+   "home": "Real Madrid",
+   "home_score": 112,
+   "home_team_id": "MAD",
+   "id": "E2026_91",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "E2026",
+   "utc_date": "2026-11-04T19:45:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 68,
+   "away_team_id": "PAN",
+   "game_id": "E2026_88",
+   "gamecode": 88,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": 83,
+   "home_team_id": "IST",
+   "id": "E2026_88",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "E2026",
+   "utc_date": "2026-10-30T17:30:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
+   "away_score": 75,
+   "away_team_id": "MIL",
+   "game_id": "E2026_76",
+   "gamecode": 76,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": 80,
+   "home_team_id": "PAN",
+   "id": "E2026_76",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "E2026",
+   "utc_date": "2026-10-27T19:15:00Z"
+  },
+  {
+   "away": "Kosner Baskonia Vitoria-Gasteiz",
+   "away_score": 79,
+   "away_team_id": "BAS",
+   "game_id": "E2026_67",
+   "gamecode": 67,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": 85,
+   "home_team_id": "PAN",
+   "id": "E2026_67",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "E2026",
+   "utc_date": "2026-10-22T18:15:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1990-01-15",
    "country": "Greece",
    "id": "001926",
    "name": "SLOUKAS, KOSTAS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 450142,
-    "low": 312811,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.48,
+     "best_euro_signal": 11.297,
+     "blended_production": 8.385,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 459994,
+    "inputs": {
+     "age": 36,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 74.3,
+       "minutes_share": 0.372,
+       "pir_per36": 15.98,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 810.5,
+       "minutes_share": 0.533,
+       "pir_per36": 21.19,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 848.1,
+       "minutes_share": 0.544,
+       "pir_per36": 20.21,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 319657,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 381477
+    "value_eur": 389826
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-09-29",
    "country": "France",
    "id": "003842",
    "name": "LESSORT, MATHIAS",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 3663796,
-    "low": 2546027,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 18.047,
+     "blended_production": 14.667,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 3858078,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 312.9,
+       "minutes_share": 0.559,
+       "pir_per36": 27.84,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 317.2,
+       "minutes_share": 0.567,
+       "pir_per36": 19.29,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 483.6,
+       "minutes_share": 0.636,
+       "pir_per36": 28.36,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 2681037,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 3104912
+    "value_eur": 3269558
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-02-03",
    "country": "Greece",
    "id": "006544",
    "name": "MORAITIS, DIMITRIS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 639722,
-    "low": 444553,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.431,
+     "blended_production": 5.095,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2024"
+     ]
+    },
+    "high": 670684,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 16.3,
+       "minutes_share": 0.136,
+       "pir_per36": -6.61,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 4.1,
+       "minutes_share": 0.103,
+       "pir_per36": 26.23,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 466069,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 542138
+    "value_eur": 568377
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-11-08",
    "country": "Germany",
    "id": "006760",
    "name": "BONGA, ISAAC",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1598337,
-    "low": 1110708,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 12.884,
+     "blended_production": 8.096,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1362463,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 210.9,
+       "minutes_share": 0.439,
+       "pir_per36": 10.24,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 1055.8,
+       "minutes_share": 0.695,
+       "pir_per36": 18.55,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 749.4,
+       "minutes_share": 0.625,
+       "pir_per36": 14.08,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 946796,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1354523
+    "value_eur": 1154630
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-02-17",
    "country": "Senegal",
    "id": "007527",
    "name": "BADIO, BRANCOU",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 777445,
-    "low": 540258,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.618,
+     "blended_production": 5.808,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 827073,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 222.2,
+       "minutes_share": 0.427,
+       "pir_per36": 7.94,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 819.8,
+       "minutes_share": 0.512,
+       "pir_per36": 16.82,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 402.9,
+       "minutes_share": 0.504,
+       "pir_per36": 17.34,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 574746,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 658852
+    "value_eur": 700910
    }
   },
   {
+   "availability": null,
    "birth_date": "1996-06-11",
    "country": "Greece",
    "id": "007866",
    "name": "MITOGLOU, KONSTANTINOS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 673803,
-    "low": 468236,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.807,
+     "blended_production": 5.365,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 682847,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 145.0,
+       "minutes_share": 0.302,
+       "pir_per36": 21.11,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 401.2,
+       "minutes_share": 0.324,
+       "pir_per36": 14.9,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 629.7,
+       "minutes_share": 0.404,
+       "pir_per36": 12.58,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 474520,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 571020
+    "value_eur": 578684
    }
   },
   {
+   "availability": null,
    "birth_date": "1997-10-10",
    "country": "France",
    "id": "007975",
    "name": "FRANCISCO, SYLVAIN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 3347910,
-    "low": 2326513,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 17.271,
+     "blended_production": 13.446,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 3168807,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 317.3,
+       "minutes_share": 0.567,
+       "pir_per36": 19.29,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 1166.6,
+       "minutes_share": 0.694,
+       "pir_per36": 24.87,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 866.7,
+       "minutes_share": 0.637,
+       "pir_per36": 21.97,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 2202052,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 2837212
+    "value_eur": 2685430
    }
   },
   {
+   "availability": null,
    "birth_date": "2003-07-08",
    "country": "Greece",
    "id": "008084",
    "name": "MANTZOUKAS, ELEFTHERIOS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 556616,
-    "low": 386801,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 5.493,
+     "blended_production": 4.916,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "U2024"
+     ]
+    },
+    "high": 579346,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 91.7,
+       "minutes_share": 0.382,
+       "pir_per36": 15.32,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 79.9,
+       "minutes_share": 0.666,
+       "pir_per36": 9.02,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 402597,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 471709
+    "value_eur": 490972
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-02-23",
    "country": "France",
    "id": "008811",
    "name": "FALL, MOUSTAPHA",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 928070,
-    "low": 644930,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 7.833,
+     "blended_production": 7.266,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1051739,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 69.5,
+       "minutes_share": 0.217,
+       "pir_per36": 17.09,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 13.4,
+       "minutes_share": 0.168,
+       "pir_per36": 29.48,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 608.0,
+       "minutes_share": 0.434,
+       "pir_per36": 17.29,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 730870,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 786500
+    "value_eur": 891305
    }
   },
   {
+   "availability": null,
    "birth_date": "1994-12-16",
    "country": "United States of America",
    "id": "008962",
    "name": "HAYES-DAVIS, NIGEL",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 2326142,
-    "low": 1616471,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 16.454,
+     "blended_production": 12.13,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 2437118,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 330.5,
+       "minutes_share": 0.689,
+       "pir_per36": 15.57,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 456.9,
+       "minutes_share": 0.714,
+       "pir_per36": 16.23,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1222.3,
+       "minutes_share": 0.784,
+       "pir_per36": 21.0,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1693591,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1971307
+    "value_eur": 2065355
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-12-17",
    "country": "France",
    "id": "010357",
    "name": "YABUSELE, GUERSCHON",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1947440,
-    "low": 1353305,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 9.064,
+     "blended_production": 9.064,
+     "nba_adapter": 1.295,
+     "nba_career_minutes": 2500.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026"
+     ]
+    },
+    "high": 2391352,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 2500.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 333.4,
+       "minutes_share": 0.595,
+       "pir_per36": 15.22,
+       "season_id": "E2026"
+      }
+     ]
+    },
+    "low": 1661787,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1650373
+    "value_eur": 2026570
    }
   },
   {
+   "availability": null,
    "birth_date": "2001-06-27",
    "country": "Greece",
    "id": "011085",
    "name": "ROGKAVOPOULOS, NIKOLAOS",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 774572,
-    "low": 538261,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 8.673,
+     "blended_production": 5.913,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 810892,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 61.5,
+       "minutes_share": 0.308,
+       "pir_per36": 26.33,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 418.9,
+       "minutes_share": 0.308,
+       "pir_per36": 13.58,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 617.6,
+       "minutes_share": 0.468,
+       "pir_per36": 18.53,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 563501,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 656417
+    "value_eur": 687197
    }
   },
   {
+   "availability": null,
    "birth_date": "1992-10-09",
    "country": "United States of America",
    "id": "011204",
    "name": "GRANT, JERIAN",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 845223,
-    "low": 587358,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 9.571,
+     "blended_production": 7.067,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 889499,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 180.4,
+       "minutes_share": 0.376,
+       "pir_per36": 15.97,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 993.3,
+       "minutes_share": 0.591,
+       "pir_per36": 12.65,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1101.5,
+       "minutes_share": 0.672,
+       "pir_per36": 14.25,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 618126,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 716291
+    "value_eur": 753813
    }
   },
   {
+   "availability": null,
    "birth_date": "1999-01-02",
    "country": "Greece",
    "id": "011209",
    "name": "KALAITZAKIS, PANAGIOTIS",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 322320,
-    "low": 223985,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.082,
+     "blended_production": 3.299,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 334559,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 97.7,
+       "minutes_share": 0.271,
+       "pir_per36": 5.53,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 132.8,
+       "minutes_share": 0.128,
+       "pir_per36": 7.05,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 235.4,
+       "minutes_share": 0.184,
+       "pir_per36": 6.27,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 232490,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 273153
+    "value_eur": 283525
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-09-28",
    "country": "Spain",
    "id": "012712",
    "name": "HERNANGOMEZ, JUANCHO",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 1514604,
-    "low": 1052521,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 13.748,
+     "blended_production": 9.146,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1551294,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 170.7,
+       "minutes_share": 0.388,
+       "pir_per36": 17.51,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 1076.4,
+       "minutes_share": 0.612,
+       "pir_per36": 18.13,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1092.8,
+       "minutes_share": 0.683,
+       "pir_per36": 20.13,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1078017,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1283563
+    "value_eur": 1314656
    }
   },
   {
+   "availability": null,
    "birth_date": "1995-08-03",
    "country": "United States of America",
    "id": "012774",
    "name": "NUNN, KENDRICK",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-15",
-    "high": 4954327,
-    "low": 3442838,
+    "date": "2026-12-07",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 16.853,
+     "blended_production": 13.366,
+     "nba_adapter": 1.35,
+     "nba_career_minutes": 5500.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2026",
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 4752416,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 5500.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 190.6,
+       "minutes_share": 0.596,
+       "pir_per36": 26.83,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 1100.0,
+       "minutes_share": 0.743,
+       "pir_per36": 18.95,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1233.1,
+       "minutes_share": 0.771,
+       "pir_per36": 21.87,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 3302527,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 4198583
+    "value_eur": 4027472
    }
   },
   {
+   "availability": null,
    "birth_date": "2010-05-01",
    "country": "Greece",
    "id": "015159",
@@ -266,5 +1147,135 @@
   "E2025",
   "E2026"
  ],
- "short_code": "Panathinaikos"
+ "short_code": "Panathinaikos",
+ "upcoming_games": [
+  {
+   "away": "Olympiacos Piraeus",
+   "away_score": null,
+   "away_team_id": "OLY",
+   "game_id": "E2026_160",
+   "gamecode": 160,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_160",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-11T19:15:00Z"
+  },
+  {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": null,
+   "away_team_id": "RED",
+   "game_id": "E2026_170",
+   "gamecode": 170,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_170",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 17,
+   "season_id": "E2026",
+   "utc_date": "2026-12-16T19:15:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_179",
+   "gamecode": 179,
+   "home": "FC Bayern Munich",
+   "home_score": null,
+   "home_team_id": "MUN",
+   "id": "E2026_179",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T19:00:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_187",
+   "gamecode": 187,
+   "home": "Dubai Basketball",
+   "home_score": null,
+   "home_team_id": "DUB",
+   "id": "E2026_187",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T16:00:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_193",
+   "gamecode": 193,
+   "home": "Fenerbahce Tarfin Istanbul",
+   "home_score": null,
+   "home_team_id": "ULK",
+   "id": "E2026_193",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T17:45:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_203",
+   "gamecode": 203,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": null,
+   "home_team_id": "TEL",
+   "id": "E2026_203",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 21,
+   "season_id": "E2026",
+   "utc_date": "2027-01-07T17:00:00Z"
+  },
+  {
+   "away": "Valencia Basket",
+   "away_score": null,
+   "away_team_id": "PAM",
+   "game_id": "E2026_218",
+   "gamecode": 218,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_218",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 22,
+   "season_id": "E2026",
+   "utc_date": "2027-01-12T19:15:00Z"
+  },
+  {
+   "away": "FC Bayern Munich",
+   "away_score": null,
+   "away_team_id": "MUN",
+   "game_id": "E2026_225",
+   "gamecode": 225,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_225",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 23,
+   "season_id": "E2026",
+   "utc_date": "2027-01-14T19:15:00Z"
+  }
+ ]
 }

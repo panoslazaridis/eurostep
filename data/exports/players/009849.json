@@ -1,7 +1,48 @@
 {
  "availability": null,
  "birth_date": "1996-02-18",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "denial",
+   "confidence": 30.794604584972827,
+   "published_at": "2026-12-06",
+   "source_outlet": "Basketballsphere",
+   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZmd6aTMzdy1QZm5senJxUjlTNmJfVUY2MFNLS3JXN0h4QjVxWFBYTEVEcXdGUVlxQmd1T2Rmd0E5WDBrNWlVRnRBSk4ycWFaY3JBcll6M0Y3VldZeGluel9fazlFZjR5R0lyNlMwYUt5Nmg4UlF2VFFCUHZZV050WmVmYkU5Yjd3cjk4c3pTa29iZlJROGc?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZmd6aTMzdy1QZm5senJxUjlTNmJfVUY2MFNLS3JXN0h4QjVxWFBYTEVEcXdGUVlxQmd1T2Rmd0E5WDBrNWlVRnRBSk4ycWFaY3JBcll6M0Y3VldZeGluel9fazlFZjR5R0lyNlMwYUt5Nmg4UlF2VFFCUHZZV050WmVmYkU5Yjd3cjk4c3pTa29iZlJROGc?oc=5"
+    },
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWVydU1XSmZzdGJ4b3VDUmc4RWpCWmhUbUd2QWJ5WU1LdzNXMnFTdERqZnNtRUoydmdxaG5jQWV2ejJ0VTNwMHRnMUFES1IwQ29oYzZGRWdPenFuekhneHZlclhRZW9lMHFjN1d6ZThtb3VHQm43ZzBPTldpWWR1Uk5qXzlGOXBUTWxMUG91QTdsWENHUkdGZmxLSEpzWVJvT28yQTBBc0x3VTlVU2xLc1Z5UGt2Z2Radmc?oc=5"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Olympiacos categorically deny Tyler Dorsey transfer rumors",
+   "trending": true
+  },
+  {
+   "claim_type": "denial",
+   "confidence": 37.13467023482018,
+   "published_at": "2026-12-06",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWVydU1XSmZzdGJ4b3VDUmc4RWpCWmhUbUd2QWJ5WU1LdzNXMnFTdERqZnNtRUoydmdxaG5jQWV2ejJ0VTNwMHRnMUFES1IwQ29oYzZGRWdPenFuekhneHZlclhRZW9lMHFjN1d6ZThtb3VHQm43ZzBPTldpWWR1Uk5qXzlGOXBUTWxMUG91QTdsWENHUkdGZmxLSEpzWVJvT28yQTBBc0x3VTlVU2xLc1Z5UGt2Z2Radmc?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZmd6aTMzdy1QZm5senJxUjlTNmJfVUY2MFNLS3JXN0h4QjVxWFBYTEVEcXdGUVlxQmd1T2Rmd0E5WDBrNWlVRnRBSk4ycWFaY3JBcll6M0Y3VldZeGluel9fazlFZjR5R0lyNlMwYUt5Nmg4UlF2VFFCUHZZV050WmVmYkU5Yjd3cjk4c3pTa29iZlJROGc?oc=5"
+    },
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWVydU1XSmZzdGJ4b3VDUmc4RWpCWmhUbUd2QWJ5WU1LdzNXMnFTdERqZnNtRUoydmdxaG5jQWV2ejJ0VTNwMHRnMUFES1IwQ29oYzZGRWdPenFuekhneHZlclhRZW9lMHFjN1d6ZThtb3VHQm43ZzBPTldpWWR1Uk5qXzlGOXBUTWxMUG91QTdsWENHUkdGZmxLSEpzWVJvT28yQTBBc0x3VTlVU2xLc1Z5UGt2Z2Radmc?oc=5"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Olympiacos denies talks about negotiations with PAOK for Tyler Dorsey",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "Greece",
  "height_cm": 196,
@@ -367,12 +408,53 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1244300,
-  "low": 864683,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.98,
+   "best_euro_signal": 12.307,
+   "blended_production": 7.723,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 1263311,
+  "inputs": {
+   "age": 30,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 92.2,
+     "minutes_share": 0.461,
+     "pir_per36": 23.43,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 1082.2,
+     "minutes_share": 0.629,
+     "pir_per36": 19.56,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 202.4,
+     "minutes_share": 0.253,
+     "pir_per36": 7.12,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 877894,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1054492
+  "value_eur": 1070603
  },
  "valuation_history": [
   {
@@ -388,13 +470,6 @@
    "low": 877894,
    "model_version": "1.1",
    "value_eur": 1070603
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1244300,
-   "low": 864683,
-   "model_version": "1.1",
-   "value_eur": 1054492
   }
  ]
 }

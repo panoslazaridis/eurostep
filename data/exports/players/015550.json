@@ -6,7 +6,26 @@
  "country": "Mali",
  "height_cm": 206,
  "id": "015550",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-23",
+   "fee_eur": null,
+   "from": "REAL MADRID",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SISSOKO, MADY",
+   "player_id": "015550",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Besiktas Fuzul Istanbul",
+   "to_team_id": "BES",
+   "type": "arrival"
+  }
+ ],
  "name": "SISSOKO, MADY",
  "nba_person_id": null,
  "position": "Center",

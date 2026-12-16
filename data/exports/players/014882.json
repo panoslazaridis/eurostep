@@ -6,7 +6,26 @@
  "country": "Serbia",
  "height_cm": 208,
  "id": "014882",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "KK MLADOST",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ILIC, VELJKO",
+   "player_id": "014882",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Lietkabelis Panevezys",
+   "to_team_id": "LKB",
+   "type": "arrival"
+  }
+ ],
  "name": "ILIC, VELJKO",
  "nba_person_id": null,
  "position": "Center",

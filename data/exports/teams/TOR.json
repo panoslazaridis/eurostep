@@ -1,9 +1,141 @@
 {
  "id": "TOR",
+ "logo_url": null,
  "movements": [],
  "name": "Fiat Turin",
+ "recent_games": [
+  {
+   "away": "Fiat Turin",
+   "away_score": 68,
+   "away_team_id": "TOR",
+   "game_id": "U2018_118",
+   "gamecode": 118,
+   "home": "Unicaja Malaga",
+   "home_score": 89,
+   "home_team_id": "MAL",
+   "id": "U2018_118",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2018",
+   "utc_date": "2018-12-19T19:45:00Z"
+  },
+  {
+   "away": "Rytas Vilnius",
+   "away_score": 101,
+   "away_team_id": "LIE",
+   "game_id": "U2018_108",
+   "gamecode": 108,
+   "home": "Fiat Turin",
+   "home_score": 96,
+   "home_team_id": "TOR",
+   "id": "U2018_108",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2018",
+   "utc_date": "2018-12-11T19:30:00Z"
+  },
+  {
+   "away": "UNICS Kazan",
+   "away_score": 82,
+   "away_team_id": "UNK",
+   "game_id": "U2018_94",
+   "gamecode": 94,
+   "home": "Fiat Turin",
+   "home_score": 72,
+   "home_team_id": "TOR",
+   "id": "U2018_94",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2018",
+   "utc_date": "2018-11-21T19:30:00Z"
+  },
+  {
+   "away": "Fiat Turin",
+   "away_score": 83,
+   "away_team_id": "TOR",
+   "game_id": "U2018_83",
+   "gamecode": 83,
+   "home": "Mornar Bar",
+   "home_score": 86,
+   "home_team_id": "MBA",
+   "id": "U2018_83",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2018",
+   "utc_date": "2018-11-14T18:00:00Z"
+  },
+  {
+   "away": "Skyliners Frankfurt",
+   "away_score": 85,
+   "away_team_id": "FRA",
+   "game_id": "U2018_71",
+   "gamecode": 71,
+   "home": "Fiat Turin",
+   "home_score": 75,
+   "home_team_id": "TOR",
+   "id": "U2018_71",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2018",
+   "utc_date": "2018-11-06T19:30:00Z"
+  },
+  {
+   "away": "Unicaja Malaga",
+   "away_score": 105,
+   "away_team_id": "MAL",
+   "game_id": "U2018_60",
+   "gamecode": 60,
+   "home": "Fiat Turin",
+   "home_score": 104,
+   "home_team_id": "TOR",
+   "id": "U2018_60",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2018",
+   "utc_date": "2018-10-31T19:30:00Z"
+  },
+  {
+   "away": "Fiat Turin",
+   "away_score": 79,
+   "away_team_id": "TOR",
+   "game_id": "U2018_46",
+   "gamecode": 46,
+   "home": "Rytas Vilnius",
+   "home_score": 86,
+   "home_team_id": "LIE",
+   "id": "U2018_46",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2018",
+   "utc_date": "2018-10-24T16:00:00Z"
+  },
+  {
+   "away": "Fiat Turin",
+   "away_score": 78,
+   "away_team_id": "TOR",
+   "game_id": "U2018_36",
+   "gamecode": 36,
+   "home": "UNICS Kazan",
+   "home_score": 92,
+   "home_team_id": "UNK",
+   "id": "U2018_36",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2018",
+   "utc_date": "2018-10-17T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1991-04-21",
    "country": "Italy",
    "id": "000843",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-09-12",
    "country": "Italy",
    "id": "002083",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-01-24",
    "country": "Nigeria",
    "id": "005061",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-03-18",
    "country": "United States of America",
    "id": "006536",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-05-27",
    "country": "United States of America",
    "id": "006602",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-01-30",
    "country": "Slovakia",
    "id": "007875",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1998-09-15",
    "country": "Italy",
    "id": "007877",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-11-18",
    "country": "Italy",
    "id": "007878",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-08-12",
    "country": "United States of America",
    "id": "007879",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-12-12",
    "country": "United States of America",
    "id": "007880",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-03-01",
    "country": "United Kingdom",
    "id": "007984",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-08-28",
    "country": "Italy",
    "id": "008804",
@@ -100,6 +243,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-10-11",
    "country": "United States of America",
    "id": "008805",
@@ -108,6 +252,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1990-04-12",
    "country": "United States of America",
    "id": "008806",
@@ -116,6 +261,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-12-01",
    "country": "Italy",
    "id": "008827",
@@ -124,6 +270,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-05-29",
    "country": "Italy",
    "id": "009031",
@@ -132,6 +279,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-09-29",
    "country": "United States of America",
    "id": "009046",
@@ -140,6 +288,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1982-08-29",
    "country": "Italy",
    "id": "BCV",
@@ -148,6 +297,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1984-03-08",
    "country": "Slovenia",
    "id": "BRB",
@@ -156,6 +306,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1985-02-28",
    "country": "Italy",
    "id": "BTG",
@@ -169,5 +320,6 @@
   "U2017",
   "U2018"
  ],
- "short_code": "Fiat Turin"
+ "short_code": "Fiat Turin",
+ "upcoming_games": []
 }

@@ -6,7 +6,26 @@
  "country": "Italy",
  "height_cm": 185,
  "id": "014515",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-23",
+   "fee_eur": null,
+   "from": "VIRTUS PADOVA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FASOLO, FEDERICO",
+   "player_id": "014515",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "FASOLO, FEDERICO",
  "nba_person_id": null,
  "position": "Guard",

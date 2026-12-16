@@ -6,38 +6,57 @@
  "country": "United States of America",
  "height_cm": 189,
  "id": "015162",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "SAN DIEGO CLIPPERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WASHINGTON JR, TYTY",
+   "player_id": "015162",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
+   "type": "arrival"
+  }
+ ],
  "name": "WASHINGTON JR, TYTY",
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 61.1,
-   "fg3_pct": 43.3,
-   "ft_pct": 83.3,
-   "games": 12,
-   "games_started": 5,
+   "fg2_pct": 58.3,
+   "fg3_pct": 45.5,
+   "ft_pct": 81.2,
+   "games": 10,
+   "games_started": 3,
    "label": "2026-27",
-   "minutes": 241.4,
+   "minutes": 205.1,
    "per36": {
-    "ast": 5.1,
-    "blk": 0.4,
-    "pir": 18.3,
-    "pts": 17.9,
-    "reb": 4.6,
-    "stl": 0.6,
-    "tov": 3.0
+    "ast": 5.6,
+    "blk": 0.5,
+    "pir": 19.0,
+    "pts": 17.4,
+    "reb": 4.9,
+    "stl": 0.7,
+    "tov": 2.8
    },
    "per_game": {
-    "ast": 2.8,
-    "blk": 0.2,
-    "minutes": 20.1,
-    "pir": 10.2,
-    "pts": 10.0,
-    "reb": 2.6,
-    "stl": 0.3,
-    "tov": 1.7
+    "ast": 3.2,
+    "blk": 0.3,
+    "minutes": 20.5,
+    "pir": 10.8,
+    "pts": 9.9,
+    "reb": 2.8,
+    "stl": 0.4,
+    "tov": 1.6
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,25 +65,50 @@
    "team": "LDLC ASVEL Villeurbanne",
    "team_id": "ASV",
    "totals": {
-    "ast": 34.0,
+    "ast": 32.0,
     "blk": 3.0,
-    "pir": 123.0,
-    "pts": 120.0,
-    "reb": 31.0,
+    "pir": 108.0,
+    "pts": 99.0,
+    "reb": 28.0,
     "stl": 4.0,
-    "tov": 20.0
+    "tov": 16.0
    }
   }
  ],
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 1478537,
-  "low": 1027458,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 8.332,
+   "blended_production": 8.332,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026"
+   ]
+  },
+  "high": 1450004,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 205.1,
+     "minutes_share": 0.513,
+     "pir_per36": 18.95,
+     "season_id": "E2026"
+    }
+   ]
+  },
+  "low": 1007629,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1252998
+  "value_eur": 1228817
  },
  "valuation_history": [
   {
@@ -73,13 +117,6 @@
    "low": 1007629,
    "model_version": "1.1",
    "value_eur": 1228817
-  },
-  {
-   "date": "2026-12-15",
-   "high": 1478537,
-   "low": 1027458,
-   "model_version": "1.1",
-   "value_eur": 1252998
   }
  ]
 }

@@ -1,9 +1,141 @@
 {
  "id": "ANT",
+ "logo_url": null,
  "movements": [],
  "name": "Telenet Giants Antwerp",
+ "recent_games": [
+  {
+   "away": "Telenet Giants Antwerp",
+   "away_score": 73,
+   "away_team_id": "ANT",
+   "game_id": "U2020_115",
+   "gamecode": 115,
+   "home": "Virtus Bologna",
+   "home_score": 92,
+   "home_team_id": "VIR",
+   "id": "U2020_115",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2020",
+   "utc_date": "2020-12-16T19:30:00Z"
+  },
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 77,
+   "away_team_id": "LKB",
+   "game_id": "U2020_105",
+   "gamecode": 105,
+   "home": "Telenet Giants Antwerp",
+   "home_score": 86,
+   "home_team_id": "ANT",
+   "id": "U2020_105",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2020",
+   "utc_date": "2020-12-09T19:00:00Z"
+  },
+  {
+   "away": "Telenet Giants Antwerp",
+   "away_score": 69,
+   "away_team_id": "ANT",
+   "game_id": "U2020_80",
+   "gamecode": 80,
+   "home": "MoraBanc Andorra",
+   "home_score": 82,
+   "home_team_id": "ANR",
+   "id": "U2020_80",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 7,
+   "season_id": "U2020",
+   "utc_date": "2020-11-19T19:00:00Z"
+  },
+  {
+   "away": "AS Monaco",
+   "away_score": 75,
+   "away_team_id": "MCO",
+   "game_id": "U2020_91",
+   "gamecode": 91,
+   "home": "Telenet Giants Antwerp",
+   "home_score": 67,
+   "home_team_id": "ANT",
+   "id": "U2020_91",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2020",
+   "utc_date": "2020-11-17T19:00:00Z"
+  },
+  {
+   "away": "Lokomotiv Kuban Krasnodar",
+   "away_score": 114,
+   "away_team_id": "TIV",
+   "game_id": "U2020_68",
+   "gamecode": 68,
+   "home": "Telenet Giants Antwerp",
+   "home_score": 94,
+   "home_team_id": "ANT",
+   "id": "U2020_68",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2020",
+   "utc_date": "2020-11-04T19:00:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": 95,
+   "away_team_id": "VIR",
+   "game_id": "U2020_57",
+   "gamecode": 57,
+   "home": "Telenet Giants Antwerp",
+   "home_score": 76,
+   "home_team_id": "ANT",
+   "id": "U2020_57",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2020",
+   "utc_date": "2020-10-27T19:00:00Z"
+  },
+  {
+   "away": "Telenet Giants Antwerp",
+   "away_score": 73,
+   "away_team_id": "ANT",
+   "game_id": "U2020_43",
+   "gamecode": 43,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 80,
+   "home_team_id": "LKB",
+   "id": "U2020_43",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2020",
+   "utc_date": "2020-10-21T16:00:00Z"
+  },
+  {
+   "away": "Telenet Giants Antwerp",
+   "away_score": 64,
+   "away_team_id": "ANT",
+   "game_id": "U2020_33",
+   "gamecode": 33,
+   "home": "AS Monaco",
+   "home_score": 96,
+   "home_team_id": "MCO",
+   "id": "U2020_33",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2020",
+   "utc_date": "2020-10-14T17:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1995-03-23",
    "country": "Belgium",
    "id": "004654",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-12-27",
    "country": "Belgium",
    "id": "010422",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-01-31",
    "country": "Belgium",
    "id": "010423",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-10-14",
    "country": "Belgium",
    "id": "010424",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2001-02-07",
    "country": "Belgium",
    "id": "010425",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-06-14",
    "country": "Belgium",
    "id": "010426",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-07-15",
    "country": "Belgium",
    "id": "010429",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-11-07",
    "country": "United States of America",
    "id": "010585",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-09-02",
    "country": "United States of America",
    "id": "010586",
@@ -80,5 +220,6 @@
  "season_ids": [
   "U2020"
  ],
- "short_code": "Telenet Giants Antwerp"
+ "short_code": "Telenet Giants Antwerp",
+ "upcoming_games": []
 }

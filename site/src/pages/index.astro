@@ -2,23 +2,13 @@
 import Base from "../layouts/Base.astro";
 import MovementRow from "../components/MovementRow.astro";
 import PlayerCard from "../components/PlayerCard.astro";
-import InitialsTile from "../components/InitialsTile.astro";
-import {
-  getMovements,
-  getRecentGames,
-  getMarket,
-  listCompetitionSeasonIds,
-  COMPETITION_NAMES,
-} from "../lib/data";
+import TeamLogo from "../components/TeamLogo.astro";
+import { gameHref, getMovements, getRecentGames, getMarket, shortTeamName } from "../lib/data";
 
 const movements = getMovements().slice(0, 12);
 const games = getRecentGames();
 const market = getMarket();
 const topValues = market.values.slice(0, 5);
-const latestSeasons = (["E", "U"] as const).map((c) => ({
-  comp: c,
-  seasonId: listCompetitionSeasonIds(c)[0],
-}));
 ---
 
 <Base title="Home">
@@ -27,19 +17,25 @@ const latestSeasons = (["E", "U"] as const).map((c) => ({
       <p class="eyebrow">Around the leagues</p>
       <div class="strip">
         {games.map((g) => (
-          <div class="card game tabular">
+          <a href={gameHref(g)} class="card game tabular">
             <span class="matchup">
-              <InitialsTile name={g.home ?? "?"} id={g.home_team_id ?? "?"} size={22} />
-              <span class="score">{g.played ? g.home_score : ""}</span>
+              <span class="side">
+                <TeamLogo name={g.home ?? "?"} id={g.home_team_id ?? "?"} size={22} />
+                <span class="team">{shortTeamName(g.home_team_id, g.home)}</span>
+              </span>
+              <span class="score">{g.played ? g.home_score : "—"}</span>
             </span>
             <span class="matchup">
-              <InitialsTile name={g.away ?? "?"} id={g.away_team_id ?? "?"} size={22} />
-              <span class="score">{g.played ? g.away_score : ""}</span>
+              <span class="side">
+                <TeamLogo name={g.away ?? "?"} id={g.away_team_id ?? "?"} size={22} />
+                <span class="team">{shortTeamName(g.away_team_id, g.away)}</span>
+              </span>
+              <span class="score">{g.played ? g.away_score : "—"}</span>
             </span>
             <span class="when">
               {g.played ? "Final" : (g.utc_date ?? "").slice(0, 10)}
             </span>
-          </div>
+          </a>
         ))}
       </div>
     </section>
@@ -63,36 +59,9 @@ const latestSeasons = (["E", "U"] as const).map((c) => ({
       <div class="stack">
         {topValues.map((p) => <PlayerCard player={p} />)}
       </div>
+      <a href="/market/values/" class="btn-primary more">All values</a>
     </section>
   )}
-
-  <section>
-    <p class="eyebrow">Navigate</p>
-    <div class="stack">
-      <a href="/league/" class="card comp-link">
-        <span class="display comp-name">League</span>
-        <span class="chev" aria-hidden="true">›</span>
-      </a>
-      <a href="/historical/" class="card comp-link">
-        <span class="display comp-name">Historical</span>
-        <span class="chev" aria-hidden="true">›</span>
-      </a>
-      <a href="/teams/" class="card comp-link">
-        <span class="display comp-name">Teams by value</span>
-        <span class="chev" aria-hidden="true">›</span>
-      </a>
-      <a href="/ffp/" class="card comp-link">
-        <span class="display comp-name">Financial Fair Play</span>
-        <span class="chev" aria-hidden="true">›</span>
-      </a>
-      {latestSeasons.map(({ comp, seasonId }) => (
-        <a href={`/competition/${comp}/${seasonId}/`} class="card comp-link">
-          <span class="display comp-name">{COMPETITION_NAMES[comp]}</span>
-          <span class="chev" aria-hidden="true">›</span>
-        </a>
-      ))}
-    </div>
-  </section>
 </Base>
 
 <style>
@@ -119,18 +88,34 @@ const latestSeasons = (["E", "U"] as const).map((c) => ({
     flex-direction: column;
     gap: 6px;
     padding: 10px 14px;
-    min-width: 110px;
+    min-width: 168px;
   }
   .matchup {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    gap: 12px;
+  }
+  .side {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .team {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 9.5rem;
   }
   .score {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 18px;
+    flex: none;
   }
   .when {
     font-size: 11px;
@@ -143,18 +128,5 @@ const latestSeasons = (["E", "U"] as const).map((c) => ({
     padding: 20px;
     color: var(--text-muted);
     font-size: 14px;
-  }
-  .comp-link {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 18px 20px;
-  }
-  .comp-name {
-    font-size: 24px;
-  }
-  .chev {
-    color: var(--text-disabled);
-    font-size: 22px;
   }
 </style>

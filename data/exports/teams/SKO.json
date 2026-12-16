@@ -1,9 +1,141 @@
 {
  "id": "SKO",
+ "logo_url": null,
  "movements": [],
  "name": "MZT Skopje Aerodrom",
+ "recent_games": [
+  {
+   "away": "MZT Skopje Aerodrom",
+   "away_score": 75,
+   "away_team_id": "SKO",
+   "game_id": "U2016_110",
+   "gamecode": 110,
+   "home": "Dreamland Gran Canaria",
+   "home_score": 87,
+   "home_team_id": "CAN",
+   "id": "U2016_110",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2016",
+   "utc_date": "2016-12-14T20:00:00Z"
+  },
+  {
+   "away": "Nizhny Novgorod",
+   "away_score": 97,
+   "away_team_id": "NOV",
+   "game_id": "U2016_98",
+   "gamecode": 98,
+   "home": "MZT Skopje Aerodrom",
+   "home_score": 82,
+   "home_team_id": "SKO",
+   "id": "U2016_98",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2016",
+   "utc_date": "2016-12-07T18:00:00Z"
+  },
+  {
+   "away": "MZT Skopje Aerodrom",
+   "away_score": 61,
+   "away_team_id": "SKO",
+   "game_id": "U2016_87",
+   "gamecode": 87,
+   "home": "Cedevita Zagreb",
+   "home_score": 95,
+   "home_team_id": "CED",
+   "id": "U2016_87",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 8,
+   "season_id": "U2016",
+   "utc_date": "2016-11-30T19:45:00Z"
+  },
+  {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 87,
+   "away_team_id": "LKB",
+   "game_id": "U2016_63",
+   "gamecode": 63,
+   "home": "MZT Skopje Aerodrom",
+   "home_score": 80,
+   "home_team_id": "SKO",
+   "id": "U2016_63",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 6,
+   "season_id": "U2016",
+   "utc_date": "2016-11-16T18:00:00Z"
+  },
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 98,
+   "away_team_id": "CAN",
+   "game_id": "U2016_50",
+   "gamecode": 50,
+   "home": "MZT Skopje Aerodrom",
+   "home_score": 75,
+   "home_team_id": "SKO",
+   "id": "U2016_50",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 5,
+   "season_id": "U2016",
+   "utc_date": "2016-11-09T18:00:00Z"
+  },
+  {
+   "away": "MZT Skopje Aerodrom",
+   "away_score": 74,
+   "away_team_id": "SKO",
+   "game_id": "U2016_38",
+   "gamecode": 38,
+   "home": "Nizhny Novgorod",
+   "home_score": 88,
+   "home_team_id": "NOV",
+   "id": "U2016_38",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 4,
+   "season_id": "U2016",
+   "utc_date": "2016-11-02T16:00:00Z"
+  },
+  {
+   "away": "Cedevita Zagreb",
+   "away_score": 89,
+   "away_team_id": "CED",
+   "game_id": "U2016_27",
+   "gamecode": 27,
+   "home": "MZT Skopje Aerodrom",
+   "home_score": 85,
+   "home_team_id": "SKO",
+   "id": "U2016_27",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 3,
+   "season_id": "U2016",
+   "utc_date": "2016-10-26T17:00:00Z"
+  },
+  {
+   "away": "MZT Skopje Aerodrom",
+   "away_score": 89,
+   "away_team_id": "SKO",
+   "game_id": "U2016_3",
+   "gamecode": 3,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 90,
+   "home_team_id": "LKB",
+   "id": "U2016_3",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 1,
+   "season_id": "U2016",
+   "utc_date": "2016-10-12T16:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1988-06-20",
    "country": "Serbia",
    "id": "001930",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1987-07-21",
    "country": "Cote D’Ivoire",
    "id": "002702",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1983-03-12",
    "country": "Serbia",
    "id": "003932",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-05-02",
    "country": "North Macedonia",
    "id": "004914",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-01-09",
    "country": "United States of America",
    "id": "005853",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-12-28",
    "country": "North Macedonia",
    "id": "007046",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-07-13",
    "country": "United States of America",
    "id": "007047",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-09-20",
    "country": "North Macedonia",
    "id": "007298",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1989-06-28",
    "country": "North Macedonia",
    "id": "007299",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1991-11-06",
    "country": "North Macedonia",
    "id": "007422",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1986-02-08",
    "country": "Croatia",
    "id": "CLL",
@@ -96,5 +238,6 @@
  "season_ids": [
   "U2016"
  ],
- "short_code": "MZT Skopje Aerodrom"
+ "short_code": "MZT Skopje Aerodrom",
+ "upcoming_games": []
 }

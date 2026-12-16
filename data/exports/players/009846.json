@@ -1,7 +1,48 @@
 {
  "availability": null,
  "birth_date": "1995-04-19",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "interest",
+   "confidence": 41.874586732467264,
+   "published_at": "2026-12-07",
+   "source_outlet": "BasketNews",
+   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVdjc3JnZGN6Zi1Ob0xTdTBTUXZITWVhb0JkMy00NnpVY181N1ltWmNZVDk4MFVpLWxkSjViei11azJ3TXptc1JWVzd1R2s1a1BueHJLRVM5TllGRWJhamFCWTEyM2NnbDhTX3o5NFZvYW5KbDFoMlJkSlplNkw5RTVJZTNEZTNHTmFhT05YZUZ4bFJMQlc0bE5hajA?oc=5",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVdjc3JnZGN6Zi1Ob0xTdTBTUXZITWVhb0JkMy00NnpVY181N1ltWmNZVDk4MFVpLWxkSjViei11azJ3TXptc1JWVzd1R2s1a1BueHJLRVM5TllGRWJhamFCWTEyM2NnbDhTX3o5NFZvYW5KbDFoMlJkSlplNkw5RTVJZTNEZTNHTmFhT05YZUZ4bFJMQlc0bE5hajA?oc=5"
+    },
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://sportando.basketball/en/basketnews-explores-five-hypothetical-elijah-bryant-destinations-including-milan/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Top 5 potential landing spots for Elijah Bryant",
+   "trending": true
+  },
+  {
+   "claim_type": "interest",
+   "confidence": 40.0,
+   "published_at": "2026-12-07",
+   "source_outlet": "BasketNews",
+   "source_url": "https://sportando.basketball/en/basketnews-explores-five-hypothetical-elijah-bryant-destinations-including-milan/",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVdjc3JnZGN6Zi1Ob0xTdTBTUXZITWVhb0JkMy00NnpVY181N1ltWmNZVDk4MFVpLWxkSjViei11azJ3TXptc1JWVzd1R2s1a1BueHJLRVM5TllGRWJhamFCWTEyM2NnbDhTX3o5NFZvYW5KbDFoMlJkSlplNkw5RTVJZTNEZTNHTmFhT05YZUZ4bFJMQlc0bE5hajA?oc=5"
+    },
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://sportando.basketball/en/basketnews-explores-five-hypothetical-elijah-bryant-destinations-including-milan/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "BasketNews explores five hypothetical Elijah Bryant destinations, including Milan",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "United States of America",
  "height_cm": 196,
@@ -321,31 +362,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 49.5,
-   "fg3_pct": 31.1,
+   "fg2_pct": 48.5,
+   "fg3_pct": 31.0,
    "ft_pct": 91.5,
-   "games": 16,
-   "games_started": 15,
+   "games": 14,
+   "games_started": 14,
    "label": "2026-27",
-   "minutes": 454.6,
+   "minutes": 407.7,
    "per36": {
-    "ast": 5.3,
+    "ast": 4.8,
     "blk": 0.1,
-    "pir": 25.1,
+    "pir": 24.3,
     "pts": 17.7,
-    "reb": 6.3,
+    "reb": 6.4,
     "stl": 1.4,
-    "tov": 2.6
+    "tov": 2.7
    },
    "per_game": {
-    "ast": 4.2,
+    "ast": 3.9,
     "blk": 0.1,
-    "minutes": 28.4,
-    "pir": 19.8,
-    "pts": 13.9,
-    "reb": 4.9,
+    "minutes": 29.1,
+    "pir": 19.6,
+    "pts": 14.3,
+    "reb": 5.1,
     "stl": 1.1,
-    "tov": 2.1
+    "tov": 2.2
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -354,25 +395,66 @@
    "team": "Hapoel IBI Tel Aviv",
    "team_id": "HTA",
    "totals": {
-    "ast": 67.0,
+    "ast": 54.0,
     "blk": 1.0,
-    "pir": 317.0,
-    "pts": 223.0,
-    "reb": 79.0,
-    "stl": 18.0,
-    "tov": 33.0
+    "pir": 275.0,
+    "pts": 200.0,
+    "reb": 72.0,
+    "stl": 16.0,
+    "tov": 31.0
    }
   }
  ],
  "team": "Hapoel IBI Tel Aviv",
  "team_id": "HTA",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 4239963,
-  "low": 2946414,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.96,
+   "best_euro_signal": 17.679,
+   "blended_production": 16.726,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "E2024"
+   ]
+  },
+  "high": 4209183,
+  "inputs": {
+   "age": 31,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 407.7,
+     "minutes_share": 0.728,
+     "pir_per36": 24.28,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 1120.2,
+     "minutes_share": 0.737,
+     "pir_per36": 23.91,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "E",
+     "minutes": 1027.2,
+     "minutes_share": 0.676,
+     "pir_per36": 19.24,
+     "season_id": "E2024"
+    }
+   ]
+  },
+  "low": 2925026,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 3593189
+  "value_eur": 3567105
  },
  "valuation_history": [
   {
@@ -388,13 +470,6 @@
    "low": 2925026,
    "model_version": "1.1",
    "value_eur": 3567105
-  },
-  {
-   "date": "2026-12-15",
-   "high": 4239963,
-   "low": 2946414,
-   "model_version": "1.1",
-   "value_eur": 3593189
   }
  ]
 }

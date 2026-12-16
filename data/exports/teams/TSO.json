@@ -1,9 +1,141 @@
 {
  "id": "TSO",
+ "logo_url": null,
  "movements": [],
  "name": "Trefl Sopot",
+ "recent_games": [
+  {
+   "away": "Dreamland Gran Canaria",
+   "away_score": 76,
+   "away_team_id": "CAN",
+   "game_id": "U2024_171",
+   "gamecode": 171,
+   "home": "Trefl Sopot",
+   "home_score": 73,
+   "home_team_id": "TSO",
+   "id": "U2024_171",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "U2024",
+   "utc_date": "2025-02-04T18:00:00Z"
+  },
+  {
+   "away": "Trefl Sopot",
+   "away_score": 72,
+   "away_team_id": "TSO",
+   "game_id": "U2024_161",
+   "gamecode": 161,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 91,
+   "home_team_id": "HTA",
+   "id": "U2024_161",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "U2024",
+   "utc_date": "2025-01-29T17:00:00Z"
+  },
+  {
+   "away": "Trefl Sopot",
+   "away_score": 72,
+   "away_team_id": "TSO",
+   "game_id": "U2024_151",
+   "gamecode": 151,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": 87,
+   "home_team_id": "BES",
+   "id": "U2024_151",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "U2024",
+   "utc_date": "2025-01-22T18:00:00Z"
+  },
+  {
+   "away": "Bahcesehir College Istanbul",
+   "away_score": 81,
+   "away_team_id": "BAH",
+   "game_id": "U2024_141",
+   "gamecode": 141,
+   "home": "Trefl Sopot",
+   "home_score": 76,
+   "home_team_id": "TSO",
+   "id": "U2024_141",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "U2024",
+   "utc_date": "2025-01-15T18:00:00Z"
+  },
+  {
+   "away": "Trefl Sopot",
+   "away_score": 97,
+   "away_team_id": "TSO",
+   "game_id": "U2024_131",
+   "gamecode": 131,
+   "home": "Wolves Twinsbet Vilnius",
+   "home_score": 74,
+   "home_team_id": "WOL",
+   "id": "U2024_131",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 14,
+   "season_id": "U2024",
+   "utc_date": "2025-01-08T17:00:00Z"
+  },
+  {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 81,
+   "away_team_id": "BUD",
+   "game_id": "U2024_121",
+   "gamecode": 121,
+   "home": "Trefl Sopot",
+   "home_score": 69,
+   "home_team_id": "TSO",
+   "id": "U2024_121",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 13,
+   "season_id": "U2024",
+   "utc_date": "2025-01-02T17:00:00Z"
+  },
+  {
+   "away": "Trefl Sopot",
+   "away_score": 89,
+   "away_team_id": "TSO",
+   "game_id": "U2024_111",
+   "gamecode": 111,
+   "home": "Joventut Badalona",
+   "home_score": 92,
+   "home_team_id": "JOV",
+   "id": "U2024_111",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2024",
+   "utc_date": "2024-12-18T19:30:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 82,
+   "away_team_id": "TRN",
+   "game_id": "U2024_101",
+   "gamecode": 101,
+   "home": "Trefl Sopot",
+   "home_score": 70,
+   "home_team_id": "TSO",
+   "id": "U2024_101",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2024",
+   "utc_date": "2024-12-10T18:00:00Z"
+  }
+ ],
  "roster": [
   {
+   "availability": null,
    "birth_date": "1995-07-27",
    "country": "Belgium",
    "id": "003885",
@@ -12,6 +144,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-12-22",
    "country": "United States of America",
    "id": "007426",
@@ -20,6 +153,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1995-12-02",
    "country": "Poland",
    "id": "008790",
@@ -28,6 +162,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-09-01",
    "country": "Canada",
    "id": "012019",
@@ -36,6 +171,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1996-08-04",
    "country": "Poland",
    "id": "013292",
@@ -44,6 +180,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2000-05-15",
    "country": "United States of America",
    "id": "013293",
@@ -52,6 +189,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "2003-09-13",
    "country": "Poland",
    "id": "013294",
@@ -60,6 +198,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-07-16",
    "country": "Poland",
    "id": "013295",
@@ -68,6 +207,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1993-02-12",
    "country": "Poland",
    "id": "013296",
@@ -76,6 +216,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1997-08-05",
    "country": "United States of America",
    "id": "013297",
@@ -84,6 +225,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1994-07-29",
    "country": "Poland",
    "id": "013298",
@@ -92,6 +234,7 @@
    "valuation": null
   },
   {
+   "availability": null,
    "birth_date": "1992-08-09",
    "country": "United States of America",
    "id": "013516",
@@ -104,5 +247,6 @@
  "season_ids": [
   "U2024"
  ],
- "short_code": "Sopot"
+ "short_code": "Sopot",
+ "upcoming_games": []
 }

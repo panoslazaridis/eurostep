@@ -4,20 +4,63 @@
  "claims": [
   {
    "claim_type": "signing",
-   "confidence": 22.55922229021004,
+   "confidence": 41.37758665425263,
    "published_at": "2026-12-03",
    "source_outlet": "Eurohoops",
    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ObFh2c1RHQXlqOC13MHFTWEpRMGFRSXpCUkp3Z2NwWVB4NVQ3MjlQOVhpSjNoSG5KRnVHVklNeW42bWE1QVFyeVZ4ZmYwb0RFMzJJRHlOa3VSOXV5alhQMUtlSERyOGpZRnlmWXRFSVkzZzRpQkxxTU1Ma1A?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ObFh2c1RHQXlqOC13MHFTWEpRMGFRSXpCUkp3Z2NwWVB4NVQ3MjlQOVhpSjNoSG5KRnVHVklNeW42bWE1QVFyeVZ4ZmYwb0RFMzJJRHlOa3VSOXV5alhQMUtlSERyOGpZRnlmWXRFSVkzZzRpQkxxTU1Ma1A?oc=5"
+    }
+   ],
    "status": "reported",
    "summary": "Myles Cale joins Doncic-backed Roma in busy EuroCup week",
-   "trending": false
+   "trending": true
   }
  ],
  "contract": null,
  "country": "United States of America",
  "height_cm": 198,
  "id": "013269",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-04",
+   "fee_eur": null,
+   "from": "LDLC ASVEL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CALE, MYLES",
+   "player_id": "013269",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Roma Basketball",
+   "to_team_id": "BCR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "FC BARCELONE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CALE, MYLES",
+   "player_id": "013269",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
+   "type": "arrival"
+  }
+ ],
  "name": "CALE, MYLES",
  "nba_person_id": null,
  "position": "Guard",
@@ -153,61 +196,58 @@
     "stl": 4.0,
     "tov": 6.0
    }
-  },
-  {
-   "competition": "U",
-   "fg2_pct": 100.0,
-   "fg3_pct": 40.0,
-   "ft_pct": 100.0,
-   "games": 1,
-   "games_started": 1,
-   "label": "2026-27",
-   "minutes": 31.0,
-   "per36": {
-    "ast": 1.2,
-    "blk": 0.0,
-    "pir": 24.4,
-    "pts": 27.9,
-    "reb": 2.3,
-    "stl": 1.2,
-    "tov": 2.3
-   },
-   "per_game": {
-    "ast": 1.0,
-    "blk": 0.0,
-    "minutes": 31.0,
-    "pir": 21.0,
-    "pts": 24.0,
-    "reb": 2.0,
-    "stl": 1.0,
-    "tov": 2.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Roma Basketball",
-   "team_id": "BCR",
-   "totals": {
-    "ast": 1.0,
-    "blk": 0.0,
-    "pir": 21.0,
-    "pts": 24.0,
-    "reb": 2.0,
-    "stl": 1.0,
-    "tov": 2.0
-   }
   }
  ],
- "team": "Roma Basketball",
- "team_id": "BCR",
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 542238,
-  "low": 376809,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 1.0,
+   "best_euro_signal": 5.135,
+   "blended_production": 4.457,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 0.98,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "U2024"
+   ]
+  },
+  "high": 524209,
+  "inputs": {
+   "age": 27,
+   "nba_career_minutes": 0.0,
+   "position": "Forward",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 79.3,
+     "minutes_share": 0.396,
+     "pir_per36": 10.44,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 515.9,
+     "minutes_share": 0.379,
+     "pir_per36": 7.68,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 451.4,
+     "minutes_share": 0.627,
+     "pir_per36": 12.6,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 364280,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 459524
+  "value_eur": 444245
  },
  "valuation_history": [
   {
@@ -223,13 +263,6 @@
    "low": 364280,
    "model_version": "1.1",
    "value_eur": 444245
-  },
-  {
-   "date": "2026-12-15",
-   "high": 542238,
-   "low": 376809,
-   "model_version": "1.1",
-   "value_eur": 459524
   }
  ]
 }

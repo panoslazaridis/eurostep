@@ -1,11 +1,11 @@
 {
  "availability": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-07",
   "provenance": "reported",
-  "round": 16,
+  "round": 15,
   "season_id": "E2026",
   "source_outlet": "Eurohoops",
-  "source_url": "https://www.eurohoops.net/en/euroleague/2047821/round-16-injury-report-euroleague/",
+  "source_url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
   "status": "out"
  },
  "birth_date": "2003-07-03",
@@ -14,7 +14,26 @@
  "country": "Dominican Republic",
  "height_cm": 188,
  "id": "010042",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-15",
+   "fee_eur": null,
+   "from": "VALENCIA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MONTERO, JEAN",
+   "player_id": "010042",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "arrival"
+  }
+ ],
  "name": "MONTERO, JEAN",
  "nba_person_id": null,
  "position": "Guard",
@@ -199,12 +218,53 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-15",
-  "high": 2483023,
-  "low": 1725490,
+  "date": "2026-12-07",
+  "factors": {
+   "age_factor": 0.965,
+   "best_euro_signal": 16.082,
+   "blended_production": 12.025,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "E2026",
+    "E2025",
+    "U2024"
+   ]
+  },
+  "high": 2503213,
+  "inputs": {
+   "age": 23,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "E",
+     "minutes": 143.8,
+     "minutes_share": 0.599,
+     "pir_per36": 30.54,
+     "season_id": "E2026"
+    },
+    {
+     "competition": "E",
+     "minutes": 873.7,
+     "minutes_share": 0.575,
+     "pir_per36": 27.98,
+     "season_id": "E2025"
+    },
+    {
+     "competition": "U",
+     "minutes": 381.4,
+     "minutes_share": 0.561,
+     "pir_per36": 25.49,
+     "season_id": "U2024"
+    }
+   ]
+  },
+  "low": 1739520,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 2104257
+  "value_eur": 2121367
  },
  "valuation_history": [
   {
@@ -220,13 +280,6 @@
    "low": 1739520,
    "model_version": "1.1",
    "value_eur": 2121367
-  },
-  {
-   "date": "2026-12-15",
-   "high": 2483023,
-   "low": 1725490,
-   "model_version": "1.1",
-   "value_eur": 2104257
   }
  ]
 }

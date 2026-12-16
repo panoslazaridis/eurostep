@@ -29,9 +29,53 @@
  "name": "SISSOKO, MADY",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 33.3,
+   "ft_pct": 60.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 24.9,
+   "per36": {
+    "ast": 2.9,
+    "blk": 0.0,
+    "pir": 11.6,
+    "pts": 13.0,
+    "reb": 10.1,
+    "stl": 0.0,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 12.4,
+    "pir": 4.0,
+    "pts": 4.5,
+    "reb": 3.5,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Besiktas Fuzul Istanbul",
+   "team_id": "BES",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 8.0,
+    "pts": 9.0,
+    "reb": 7.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Besiktas Fuzul Istanbul",
+ "team_id": "BES",
  "valuation": null,
  "valuation_history": []
 }

@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 60.0,
-   "fg3_pct": 17.6,
+   "fg2_pct": 66.7,
+   "fg3_pct": 30.0,
    "ft_pct": 100.0,
-   "games": 8,
+   "games": 9,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 100.0,
+   "minutes": 116.3,
    "per36": {
-    "ast": 1.1,
-    "blk": 0.0,
-    "pir": 1.8,
-    "pts": 9.4,
-    "reb": 5.8,
-    "stl": 0.4,
-    "tov": 1.8
+    "ast": 0.9,
+    "blk": 0.9,
+    "pir": 6.5,
+    "pts": 12.1,
+    "reb": 5.9,
+    "stl": 0.3,
+    "tov": 1.9
    },
    "per_game": {
-    "ast": 0.4,
-    "blk": 0.0,
-    "minutes": 12.5,
-    "pir": 0.6,
-    "pts": 3.2,
-    "reb": 2.0,
+    "ast": 0.3,
+    "blk": 0.3,
+    "minutes": 12.9,
+    "pir": 2.3,
+    "pts": 4.3,
+    "reb": 2.1,
     "stl": 0.1,
-    "tov": 0.6
+    "tov": 0.7
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -47,12 +47,12 @@
    "team_id": "FRA",
    "totals": {
     "ast": 3.0,
-    "blk": 0.0,
-    "pir": 5.0,
-    "pts": 26.0,
-    "reb": 16.0,
+    "blk": 3.0,
+    "pir": 21.0,
+    "pts": 39.0,
+    "reb": 19.0,
     "stl": 1.0,
-    "tov": 5.0
+    "tov": 6.0
    }
   }
  ],

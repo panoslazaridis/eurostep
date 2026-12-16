@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 64.7,
-   "fg3_pct": 36.4,
-   "ft_pct": 78.9,
-   "games": 6,
-   "games_started": 4,
+   "fg2_pct": 57.1,
+   "fg3_pct": 34.1,
+   "ft_pct": 80.0,
+   "games": 8,
+   "games_started": 6,
    "label": "2026-27",
-   "minutes": 155.2,
+   "minutes": 210.6,
    "per36": {
-    "ast": 2.3,
+    "ast": 2.4,
     "blk": 0.0,
-    "pir": 17.9,
-    "pts": 22.0,
-    "reb": 4.2,
-    "stl": 0.9,
-    "tov": 3.0
+    "pir": 16.6,
+    "pts": 20.7,
+    "reb": 4.6,
+    "stl": 1.4,
+    "tov": 2.7
    },
    "per_game": {
-    "ast": 1.7,
+    "ast": 1.8,
     "blk": 0.0,
-    "minutes": 25.9,
-    "pir": 12.8,
-    "pts": 15.8,
-    "reb": 3.0,
-    "stl": 0.7,
-    "tov": 2.2
+    "minutes": 26.3,
+    "pir": 12.1,
+    "pts": 15.1,
+    "reb": 3.4,
+    "stl": 1.0,
+    "tov": 2.0
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,13 +65,13 @@
    "team": "Napoli Basketball",
    "team_id": "NAP",
    "totals": {
-    "ast": 10.0,
+    "ast": 14.0,
     "blk": 0.0,
-    "pir": 77.0,
-    "pts": 95.0,
-    "reb": 18.0,
-    "stl": 4.0,
-    "tov": 13.0
+    "pir": 97.0,
+    "pts": 121.0,
+    "reb": 27.0,
+    "stl": 8.0,
+    "tov": 16.0
    }
   }
  ],

@@ -6,7 +6,26 @@
  "country": "Slovenia",
  "height_cm": 207,
  "id": "014150",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-16",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HEGIC, TIM",
+   "player_id": "014150",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  }
+ ],
  "name": "HEGIC, TIM",
  "nba_person_id": null,
  "position": "Center",

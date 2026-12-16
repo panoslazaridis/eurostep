@@ -244,12 +244,12 @@
   "id": "PRS",
   "logo_url": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
   "name": "Paris Basketball",
-  "roster_size": 15,
-  "roster_value_eur": 13366993,
-  "roster_value_high": 15372041,
-  "roster_value_low": 11361944,
+  "roster_size": 16,
+  "roster_value_eur": 13469914,
+  "roster_value_high": 15490401,
+  "roster_value_low": 11449426,
   "short_code": "Paris",
-  "valued_players": 15
+  "valued_players": 16
  },
  {
   "competitions": [
@@ -272,12 +272,12 @@
   "id": "ASV",
   "logo_url": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
   "name": "LDLC ASVEL Villeurbanne",
-  "roster_size": 18,
-  "roster_value_eur": 11927708,
-  "roster_value_high": 13716864,
-  "roster_value_low": 10138551,
+  "roster_size": 17,
+  "roster_value_eur": 11483463,
+  "roster_value_high": 13205982,
+  "roster_value_low": 9760943,
   "short_code": "LDLC ASVEL",
-  "valued_players": 18
+  "valued_players": 17
  },
  {
   "competitions": [
@@ -468,7 +468,7 @@
   "id": "BGS",
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/40c97670-177e-4c74-9f5f-76b528a0da86.png",
   "name": "Recoletas Salud San Pablo Burgos",
-  "roster_size": 17,
+  "roster_size": 18,
   "roster_value_eur": 6557740,
   "roster_value_high": 7541400,
   "roster_value_low": 5574079,
@@ -496,7 +496,7 @@
   "id": "TRN",
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCcz1CG/e4ce6137-6d3f-4072-9480-c0b9a9cd617d.png",
   "name": "Dolomiti Energia Trento",
-  "roster_size": 19,
+  "roster_size": 20,
   "roster_value_eur": 6505662,
   "roster_value_high": 7481511,
   "roster_value_low": 5529812,
@@ -549,15 +549,29 @@
   "competitions": [
    "U"
   ],
+  "id": "WRO",
+  "logo_url": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
+  "name": "Slask Wroclaw",
+  "roster_size": 15,
+  "roster_value_eur": 6189295,
+  "roster_value_high": 7117689,
+  "roster_value_low": 5260900,
+  "short_code": "Slask",
+  "valued_players": 12
+ },
+ {
+  "competitions": [
+   "U"
+  ],
   "id": "LJU",
   "logo_url": "https://media-cdn.incrowdsports.com/73b33d13-570e-4e49-a9cb-fe806831eaa7.png",
   "name": "Cedevita Olimpija Ljubljana",
-  "roster_size": 16,
-  "roster_value_eur": 6401718,
-  "roster_value_high": 7361975,
-  "roster_value_low": 5441460,
+  "roster_size": 21,
+  "roster_value_eur": 6170236,
+  "roster_value_high": 7095771,
+  "roster_value_low": 5244700,
   "short_code": "Cedevita Olimp",
-  "valued_players": 13
+  "valued_players": 12
  },
  {
   "competitions": [
@@ -567,25 +581,11 @@
   "logo_url": "https://media-cdn.incrowdsports.com/ae3e2844-0615-41bb-a788-a4f0d54b8d5e.png",
   "name": "U-BT Cluj-Napoca",
   "roster_size": 16,
-  "roster_value_eur": 6375275,
-  "roster_value_high": 7331566,
-  "roster_value_low": 5418983,
+  "roster_value_eur": 6107022,
+  "roster_value_high": 7023075,
+  "roster_value_low": 5190968,
   "short_code": "U-BT Cluj",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "WRO",
-  "logo_url": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
-  "name": "Slask Wroclaw",
-  "roster_size": 14,
-  "roster_value_eur": 6189295,
-  "roster_value_high": 7117689,
-  "roster_value_low": 5260900,
-  "short_code": "Slask",
-  "valued_players": 12
+  "valued_players": 13
  },
  {
   "competitions": [
@@ -661,24 +661,10 @@
   "competitions": [
    "U"
   ],
-  "id": "BLK",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/ba6e2d99-3ea9-4730-a0ce-830cccca4657.png",
-  "name": "Balkan Botevgrad",
-  "roster_size": 14,
-  "roster_value_eur": 5570820,
-  "roster_value_high": 6406442,
-  "roster_value_low": 4735197,
-  "short_code": "Balkan",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
   "id": "KLA",
   "logo_url": "https://media-cdn.cortextech.io/ed0df5cd-c9e4-4387-bcd4-3606270cd255.png",
   "name": "Neptunas Klaipeda",
-  "roster_size": 13,
+  "roster_size": 14,
   "roster_value_eur": 5513464,
   "roster_value_high": 6340483,
   "roster_value_low": 4686444,
@@ -712,6 +698,20 @@
   "roster_value_low": 4467047,
   "short_code": "LL Tenerife",
   "valued_players": 14
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "BLK",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/ba6e2d99-3ea9-4730-a0ce-830cccca4657.png",
+  "name": "Balkan Botevgrad",
+  "roster_size": 14,
+  "roster_value_eur": 5045178,
+  "roster_value_high": 5801954,
+  "roster_value_low": 4288401,
+  "short_code": "Balkan",
+  "valued_players": 13
  },
  {
   "competitions": [

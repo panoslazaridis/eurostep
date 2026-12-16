@@ -44,10 +44,47 @@
   }
  ],
  "contract": null,
- "country": "United States of America",
+ "country": "Poland",
  "height_cm": 191,
  "id": "003637",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-16",
+   "fee_eur": null,
+   "from": "HESTIA MENORCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SLAUGHTER, AJ",
+   "player_id": "003637",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "HESTIA MENORCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SLAUGHTER, AJ",
+   "player_id": "003637",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  }
+ ],
  "name": "SLAUGHTER, AJ",
  "nba_person_id": null,
  "position": "Guard",
@@ -315,10 +352,53 @@
     "stl": 12.0,
     "tov": 16.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 33.3,
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 13.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -12.9,
+    "pts": 5.2,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 13.9,
+    "pir": -5.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Slask Wroclaw",
+   "team_id": "WRO",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": -5.0,
+    "pts": 2.0,
+    "reb": 0.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "Dreamland Gran Canaria",
- "team_id": "CAN",
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
  "valuation": null,
  "valuation_history": []
 }

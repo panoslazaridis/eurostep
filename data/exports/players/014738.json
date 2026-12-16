@@ -32,30 +32,30 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 63.3,
-   "fg3_pct": 35.5,
+   "fg2_pct": 55.6,
+   "fg3_pct": 33.3,
    "ft_pct": 83.3,
-   "games": 12,
-   "games_started": 2,
+   "games": 14,
+   "games_started": 3,
    "label": "2026-27",
-   "minutes": 227.2,
+   "minutes": 256.7,
    "per36": {
-    "ast": 3.0,
+    "ast": 3.1,
     "blk": 0.3,
-    "pir": 13.9,
-    "pts": 12.8,
-    "reb": 7.3,
-    "stl": 0.5,
-    "tov": 1.6
+    "pir": 12.9,
+    "pts": 11.6,
+    "reb": 7.6,
+    "stl": 0.6,
+    "tov": 1.5
    },
    "per_game": {
     "ast": 1.6,
-    "blk": 0.2,
-    "minutes": 18.9,
-    "pir": 7.3,
-    "pts": 6.8,
-    "reb": 3.8,
-    "stl": 0.2,
+    "blk": 0.1,
+    "minutes": 18.3,
+    "pir": 6.6,
+    "pts": 5.9,
+    "reb": 3.9,
+    "stl": 0.3,
     "tov": 0.8
    },
    "provenance": "official",
@@ -65,13 +65,13 @@
    "team": "Virtus Bologna",
    "team_id": "VIR",
    "totals": {
-    "ast": 19.0,
+    "ast": 22.0,
     "blk": 2.0,
-    "pir": 88.0,
-    "pts": 81.0,
-    "reb": 46.0,
-    "stl": 3.0,
-    "tov": 10.0
+    "pir": 92.0,
+    "pts": 83.0,
+    "reb": 54.0,
+    "stl": 4.0,
+    "tov": 11.0
    }
   }
  ],

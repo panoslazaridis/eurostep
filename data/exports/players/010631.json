@@ -183,10 +183,54 @@
     "stl": 0.0,
     "tov": 0.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 100.0,
+   "fg3_pct": 100.0,
+   "ft_pct": 75.0,
+   "games": 2,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 20.3,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 28.4,
+    "pts": 32.0,
+    "reb": 7.1,
+    "stl": 0.0,
+    "tov": 5.3
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 10.1,
+    "pir": 8.0,
+    "pts": 9.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 1.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Aris Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 16.0,
+    "pts": 18.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 3.0
+   }
   }
  ],
- "team": "Olympiacos Piraeus",
- "team_id": "OLY",
+ "team": "Aris Thessaloniki",
+ "team_id": "ARI",
  "valuation": null,
  "valuation_history": []
 }

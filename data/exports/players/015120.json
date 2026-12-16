@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 56.2,
-   "fg3_pct": 30.0,
-   "ft_pct": 78.6,
-   "games": 8,
-   "games_started": 1,
+   "fg2_pct": 53.7,
+   "fg3_pct": 34.5,
+   "ft_pct": 84.0,
+   "games": 10,
+   "games_started": 3,
    "label": "2026-27",
-   "minutes": 118.7,
+   "minutes": 169.9,
    "per36": {
-    "ast": 2.7,
-    "blk": 0.3,
-    "pir": 17.6,
-    "pts": 19.7,
-    "reb": 5.5,
-    "stl": 2.7,
-    "tov": 3.3
+    "ast": 2.8,
+    "blk": 0.2,
+    "pir": 18.4,
+    "pts": 20.1,
+    "reb": 6.1,
+    "stl": 2.5,
+    "tov": 4.0
    },
    "per_game": {
-    "ast": 1.1,
+    "ast": 1.3,
     "blk": 0.1,
-    "minutes": 14.8,
-    "pir": 7.2,
-    "pts": 8.1,
-    "reb": 2.2,
-    "stl": 1.1,
-    "tov": 1.4
+    "minutes": 17.0,
+    "pir": 8.7,
+    "pts": 9.5,
+    "reb": 2.9,
+    "stl": 1.2,
+    "tov": 1.9
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,13 +65,13 @@
    "team": "London Lions",
    "team_id": "LLI",
    "totals": {
-    "ast": 9.0,
+    "ast": 13.0,
     "blk": 1.0,
-    "pir": 58.0,
-    "pts": 65.0,
-    "reb": 18.0,
-    "stl": 9.0,
-    "tov": 11.0
+    "pir": 87.0,
+    "pts": 95.0,
+    "reb": 29.0,
+    "stl": 12.0,
+    "tov": 19.0
    }
   }
  ],

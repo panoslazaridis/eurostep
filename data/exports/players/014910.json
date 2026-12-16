@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 59.3,
-   "fg3_pct": 46.4,
-   "ft_pct": 80.0,
-   "games": 8,
-   "games_started": 8,
+   "fg2_pct": 59.1,
+   "fg3_pct": 42.5,
+   "ft_pct": 86.4,
+   "games": 10,
+   "games_started": 10,
    "label": "2026-27",
-   "minutes": 221.9,
+   "minutes": 274.2,
    "per36": {
-    "ast": 2.3,
-    "blk": 1.0,
-    "pir": 23.5,
-    "pts": 18.7,
+    "ast": 2.1,
+    "blk": 0.8,
+    "pir": 24.2,
+    "pts": 19.4,
     "reb": 10.4,
-    "stl": 1.1,
-    "tov": 1.8
+    "stl": 1.3,
+    "tov": 1.7
    },
    "per_game": {
-    "ast": 1.8,
-    "blk": 0.8,
-    "minutes": 27.7,
-    "pir": 18.1,
-    "pts": 14.4,
-    "reb": 8.0,
-    "stl": 0.9,
-    "tov": 1.4
+    "ast": 1.6,
+    "blk": 0.6,
+    "minutes": 27.4,
+    "pir": 18.4,
+    "pts": 14.8,
+    "reb": 7.9,
+    "stl": 1.0,
+    "tov": 1.3
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,13 +65,13 @@
    "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "totals": {
-    "ast": 14.0,
+    "ast": 16.0,
     "blk": 6.0,
-    "pir": 145.0,
-    "pts": 115.0,
-    "reb": 64.0,
-    "stl": 7.0,
-    "tov": 11.0
+    "pir": 184.0,
+    "pts": 148.0,
+    "reb": 79.0,
+    "stl": 10.0,
+    "tov": 13.0
    }
   }
  ],

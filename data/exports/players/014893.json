@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 63.9,
-   "fg3_pct": 35.7,
-   "ft_pct": 87.1,
-   "games": 8,
-   "games_started": 8,
+   "fg2_pct": 57.4,
+   "fg3_pct": 40.3,
+   "ft_pct": 87.8,
+   "games": 10,
+   "games_started": 9,
    "label": "2026-27",
-   "minutes": 191.1,
+   "minutes": 235.9,
    "per36": {
-    "ast": 5.1,
+    "ast": 5.8,
     "blk": 0.0,
-    "pir": 23.9,
-    "pts": 25.1,
-    "reb": 5.8,
-    "stl": 1.1,
-    "tov": 5.5
+    "pir": 26.7,
+    "pts": 27.9,
+    "reb": 5.5,
+    "stl": 1.4,
+    "tov": 5.0
    },
    "per_game": {
-    "ast": 3.4,
+    "ast": 3.8,
     "blk": 0.0,
-    "minutes": 23.9,
-    "pir": 15.9,
-    "pts": 16.6,
-    "reb": 3.9,
-    "stl": 0.8,
-    "tov": 3.6
+    "minutes": 23.6,
+    "pir": 17.5,
+    "pts": 18.3,
+    "reb": 3.6,
+    "stl": 0.9,
+    "tov": 3.3
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,13 +65,13 @@
    "team": "Rostock Seawolves",
    "team_id": "RTK",
    "totals": {
-    "ast": 27.0,
+    "ast": 38.0,
     "blk": 0.0,
-    "pir": 127.0,
-    "pts": 133.0,
-    "reb": 31.0,
-    "stl": 6.0,
-    "tov": 29.0
+    "pir": 175.0,
+    "pts": 183.0,
+    "reb": 36.0,
+    "stl": 9.0,
+    "tov": 33.0
    }
   }
  ],

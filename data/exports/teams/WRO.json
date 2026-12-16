@@ -4,6 +4,42 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-16",
+   "fee_eur": null,
+   "from": "HESTIA MENORCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SLAUGHTER, AJ",
+   "player_id": "003637",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-14",
+   "fee_eur": null,
+   "from": "HESTIA MENORCA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SLAUGHTER, AJ",
+   "player_id": "003637",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-08",
    "fee_eur": null,
    "from": "GRAN CANARIA",
@@ -369,6 +405,15 @@
   }
  ],
  "roster": [
+  {
+   "availability": null,
+   "birth_date": "1987-08-03",
+   "country": "Poland",
+   "id": "003637",
+   "name": "SLAUGHTER, AJ",
+   "position": "Guard",
+   "valuation": null
+  },
   {
    "availability": null,
    "birth_date": "1996-05-08",

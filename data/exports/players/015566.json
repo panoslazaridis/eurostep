@@ -29,9 +29,53 @@
  "name": "CHEEKS, ENOCH",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 16.7,
+   "games": 2,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 29.8,
+   "per36": {
+    "ast": 3.6,
+    "blk": 0.0,
+    "pir": 2.4,
+    "pts": 6.1,
+    "reb": 8.5,
+    "stl": 0.0,
+    "tov": 1.2
+   },
+   "per_game": {
+    "ast": 1.5,
+    "blk": 0.0,
+    "minutes": 14.9,
+    "pir": 1.0,
+    "pts": 2.5,
+    "reb": 3.5,
+    "stl": 0.0,
+    "tov": 0.5
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Aris Thessaloniki",
+   "team_id": "ARI",
+   "totals": {
+    "ast": 3.0,
+    "blk": 0.0,
+    "pir": 2.0,
+    "pts": 5.0,
+    "reb": 7.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Aris Thessaloniki",
+ "team_id": "ARI",
  "valuation": null,
  "valuation_history": []
 }

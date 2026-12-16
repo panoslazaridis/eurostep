@@ -145,27 +145,28 @@
   },
   {
    "competition": "U",
-   "games": 2,
+   "fg3_pct": 0.0,
+   "games": 3,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 6.5,
+   "minutes": 7.8,
    "per36": {
-    "ast": 11.0,
+    "ast": 9.3,
     "blk": 0.0,
-    "pir": 11.0,
+    "pir": 4.6,
     "pts": 0.0,
-    "reb": 11.0,
-    "stl": 0.0,
+    "reb": 9.3,
+    "stl": 4.6,
     "tov": 0.0
    },
    "per_game": {
-    "ast": 1.0,
+    "ast": 0.7,
     "blk": 0.0,
-    "minutes": 3.3,
-    "pir": 1.0,
+    "minutes": 2.6,
+    "pir": 0.3,
     "pts": 0.0,
-    "reb": 1.0,
-    "stl": 0.0,
+    "reb": 0.7,
+    "stl": 0.3,
     "tov": 0.0
    },
    "provenance": "official",
@@ -177,10 +178,10 @@
    "totals": {
     "ast": 2.0,
     "blk": 0.0,
-    "pir": 2.0,
+    "pir": 1.0,
     "pts": 0.0,
     "reb": 2.0,
-    "stl": 0.0,
+    "stl": 1.0,
     "tov": 0.0
    }
   }

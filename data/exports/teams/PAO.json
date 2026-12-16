@@ -258,6 +258,22 @@
  "name": "PAOK Thessaloniki",
  "recent_games": [
   {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": 71,
+   "away_team_id": "BOS",
+   "game_id": "U2026_144",
+   "gamecode": 144,
+   "home": "PAOK Thessaloniki",
+   "home_score": 92,
+   "home_team_id": "PAO",
+   "id": "U2026_144",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T18:00:00Z"
+  },
+  {
    "away": "PAOK Thessaloniki",
    "away_score": 88,
    "away_team_id": "PAO",
@@ -368,22 +384,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-06T17:30:00Z"
-  },
-  {
-   "away": "Kids&Us Manresa",
-   "away_score": 78,
-   "away_team_id": "MAN",
-   "game_id": "U2026_14",
-   "gamecode": 14,
-   "home": "PAOK Thessaloniki",
-   "home_score": 93,
-   "home_team_id": "PAO",
-   "id": "U2026_14",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T16:30:00Z"
   }
  ],
  "roster": [
@@ -1172,22 +1172,6 @@
  ],
  "short_code": "PAOK",
  "upcoming_games": [
-  {
-   "away": "BOSNA BH Telecom Sarajevo",
-   "away_score": null,
-   "away_team_id": "BOS",
-   "game_id": "U2026_144",
-   "gamecode": 144,
-   "home": "PAOK Thessaloniki",
-   "home_score": null,
-   "home_team_id": "PAO",
-   "id": "U2026_144",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-08T18:00:00Z"
-  },
   {
    "away": "Lietkabelis Panevezys",
    "away_score": null,

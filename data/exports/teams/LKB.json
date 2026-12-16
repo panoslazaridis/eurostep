@@ -222,6 +222,22 @@
  "name": "Lietkabelis Panevezys",
  "recent_games": [
   {
+   "away": "Roma Basketball",
+   "away_score": 86,
+   "away_team_id": "BCR",
+   "game_id": "U2026_141",
+   "gamecode": 141,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 95,
+   "home_team_id": "LKB",
+   "id": "U2026_141",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T17:00:00Z"
+  },
+  {
    "away": "Lietkabelis Panevezys",
    "away_score": 84,
    "away_team_id": "LKB",
@@ -332,22 +348,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-07T18:00:00Z"
-  },
-  {
-   "away": "BOSNA BH Telecom Sarajevo",
-   "away_score": 72,
-   "away_team_id": "BOS",
-   "game_id": "U2026_13",
-   "gamecode": 13,
-   "home": "Lietkabelis Panevezys",
-   "home_score": 75,
-   "home_team_id": "LKB",
-   "id": "U2026_13",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T16:30:00Z"
   }
  ],
  "roster": [
@@ -899,22 +899,6 @@
  ],
  "short_code": "Lietkabelis",
  "upcoming_games": [
-  {
-   "away": "Roma Basketball",
-   "away_score": null,
-   "away_team_id": "BCR",
-   "game_id": "U2026_141",
-   "gamecode": 141,
-   "home": "Lietkabelis Panevezys",
-   "home_score": null,
-   "home_team_id": "LKB",
-   "id": "U2026_141",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T17:00:00Z"
-  },
   {
    "away": "Lietkabelis Panevezys",
    "away_score": null,

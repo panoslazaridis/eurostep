@@ -168,6 +168,22 @@
  "name": "Umana Reyer Venice",
  "recent_games": [
   {
+   "away": "U-BT Cluj-Napoca",
+   "away_score": 74,
+   "away_team_id": "CLU",
+   "game_id": "U2026_135",
+   "gamecode": 135,
+   "home": "Umana Reyer Venice",
+   "home_score": 100,
+   "home_team_id": "VNC",
+   "id": "U2026_135",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
    "away": "Umana Reyer Venice",
    "away_score": 107,
    "away_team_id": "VNC",
@@ -278,22 +294,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-07T16:00:00Z"
-  },
-  {
-   "away": "Skyliners Frankfurt",
-   "away_score": 72,
-   "away_team_id": "FRA",
-   "game_id": "U2026_7",
-   "gamecode": 7,
-   "home": "Umana Reyer Venice",
-   "home_score": 104,
-   "home_team_id": "VNC",
-   "id": "U2026_7",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-29T18:30:00Z"
   }
  ],
  "roster": [
@@ -966,22 +966,6 @@
  ],
  "short_code": "Reyer Venice",
  "upcoming_games": [
-  {
-   "away": "U-BT Cluj-Napoca",
-   "away_score": null,
-   "away_team_id": "CLU",
-   "game_id": "U2026_135",
-   "gamecode": 135,
-   "home": "Umana Reyer Venice",
-   "home_score": null,
-   "home_team_id": "VNC",
-   "id": "U2026_135",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T19:00:00Z"
-  },
   {
    "away": "Umana Reyer Venice",
    "away_score": null,

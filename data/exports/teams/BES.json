@@ -186,6 +186,38 @@
  "name": "Besiktas Fuzul Istanbul",
  "recent_games": [
   {
+   "away": "Besiktas Fuzul Istanbul",
+   "away_score": 82,
+   "away_team_id": "BES",
+   "game_id": "E2026_156",
+   "gamecode": 156,
+   "home": "Dubai Basketball",
+   "home_score": 103,
+   "home_team_id": "DUB",
+   "id": "E2026_156",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-11T16:00:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 84,
+   "away_team_id": "PAN",
+   "game_id": "E2026_146",
+   "gamecode": 146,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": 72,
+   "home_team_id": "BES",
+   "id": "E2026_146",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "E2026",
+   "utc_date": "2026-12-04T17:00:00Z"
+  },
+  {
    "away": "Paris Basketball",
    "away_score": 88,
    "away_team_id": "PRS",
@@ -280,38 +312,6 @@
    "round": 9,
    "season_id": "E2026",
    "utc_date": "2026-10-30T19:30:00Z"
-  },
-  {
-   "away": "Olympiacos Piraeus",
-   "away_score": 81,
-   "away_team_id": "OLY",
-   "game_id": "E2026_79",
-   "gamecode": 79,
-   "home": "Besiktas Fuzul Istanbul",
-   "home_score": 73,
-   "home_team_id": "BES",
-   "id": "E2026_79",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 8,
-   "season_id": "E2026",
-   "utc_date": "2026-10-28T17:30:00Z"
-  },
-  {
-   "away": "Besiktas Fuzul Istanbul",
-   "away_score": 80,
-   "away_team_id": "BES",
-   "game_id": "E2026_64",
-   "gamecode": 64,
-   "home": "Anadolu Efes Istanbul",
-   "home_score": 89,
-   "home_team_id": "IST",
-   "id": "E2026_64",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 7,
-   "season_id": "E2026",
-   "utc_date": "2026-10-22T17:30:00Z"
   }
  ],
  "roster": [
@@ -1100,22 +1100,6 @@
  "short_code": "Besiktas",
  "upcoming_games": [
   {
-   "away": "Besiktas Fuzul Istanbul",
-   "away_score": null,
-   "away_team_id": "BES",
-   "game_id": "E2026_156",
-   "gamecode": 156,
-   "home": "Dubai Basketball",
-   "home_score": null,
-   "home_team_id": "DUB",
-   "id": "E2026_156",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 16,
-   "season_id": "E2026",
-   "utc_date": "2026-12-11T16:00:00Z"
-  },
-  {
    "away": "Armani Olimpia Milan",
    "away_score": null,
    "away_team_id": "MIL",
@@ -1226,6 +1210,22 @@
    "round": 23,
    "season_id": "E2026",
    "utc_date": "2027-01-15T17:00:00Z"
+  },
+  {
+   "away": "Besiktas Fuzul Istanbul",
+   "away_score": null,
+   "away_team_id": "BES",
+   "game_id": "E2026_233",
+   "gamecode": 233,
+   "home": "Fenerbahce Tarfin Istanbul",
+   "home_score": null,
+   "home_team_id": "ULK",
+   "id": "E2026_233",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 24,
+   "season_id": "E2026",
+   "utc_date": "2027-01-21T17:45:00Z"
   }
  ]
 }

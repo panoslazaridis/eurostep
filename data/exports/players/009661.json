@@ -73,68 +73,10 @@
     "stl": 15.0,
     "tov": 33.0
    }
-  },
-  {
-   "competition": "E",
-   "fg2_pct": 57.1,
-   "fg3_pct": 25.0,
-   "games": 2,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 33.7,
-   "per36": {
-    "ast": 6.4,
-    "blk": 0.0,
-    "pir": 9.6,
-    "pts": 11.8,
-    "reb": 3.2,
-    "stl": 0.0,
-    "tov": 4.3
-   },
-   "per_game": {
-    "ast": 3.0,
-    "blk": 0.0,
-    "minutes": 16.8,
-    "pir": 4.5,
-    "pts": 5.5,
-    "reb": 1.5,
-    "stl": 0.0,
-    "tov": 2.0
-   },
-   "provenance": "official",
-   "season_id": "E2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "FC Barcelona",
-   "team_id": "BAR",
-   "totals": {
-    "ast": 6.0,
-    "blk": 0.0,
-    "pir": 9.0,
-    "pts": 11.0,
-    "reb": 3.0,
-    "stl": 0.0,
-    "tov": 4.0
-   }
   }
  ],
- "team": "FC Barcelona",
- "team_id": "BAR",
- "valuation": {
-  "date": "2026-12-15",
-  "high": 691852,
-  "low": 480779,
-  "model_version": "1.1",
-  "provenance": "model",
-  "value_eur": 586316
- },
- "valuation_history": [
-  {
-   "date": "2026-12-15",
-   "high": 691852,
-   "low": 480779,
-   "model_version": "1.1",
-   "value_eur": 586316
-  }
- ]
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
+ "valuation": null,
+ "valuation_history": []
 }

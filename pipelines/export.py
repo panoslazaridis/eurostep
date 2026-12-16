@@ -657,20 +657,31 @@ def main() -> None:
     write_json(out / "teams_value.json", team_values)
 
     # --- home page feeds --------------------------------------------------
-    recent = [
+    # Current EuroLeague + EuroCup only. Recent finals first, then upcoming tip-offs.
+    # Compare on the date prefix so ISO `...Z` timestamps sort against date('now').
+    e_id, u_id = f"E{current_year}", f"U{current_year}"
+    recent_played = [
         game_entry(r, teams)
         for r in conn.execute(
-            """SELECT * FROM (
-                 SELECT * FROM games WHERE played = 1 ORDER BY utc_date DESC LIMIT 10
-               )
-               UNION ALL
-               SELECT * FROM (
-                 SELECT * FROM games WHERE played = 0 AND utc_date >= date('now')
-                 ORDER BY utc_date ASC LIMIT 10
-               )"""
+            """SELECT * FROM games
+               WHERE played = 1 AND season_id IN (?, ?)
+               ORDER BY utc_date DESC, gamecode DESC
+               LIMIT 12""",
+            (e_id, u_id),
         )
     ]
-    write_json(out / "games_recent.json", recent)
+    upcoming = [
+        game_entry(r, teams)
+        for r in conn.execute(
+            """SELECT * FROM games
+               WHERE played = 0 AND season_id IN (?, ?)
+                 AND substr(utc_date, 1, 10) >= date('now')
+               ORDER BY utc_date ASC, gamecode ASC
+               LIMIT 12""",
+            (e_id, u_id),
+        )
+    ]
+    write_json(out / "games_recent.json", recent_played + upcoming)
 
     # Keep the full current-season window (from 1 July), not just 90 days —
     # summer + in-season arrivals/departures all belong on The Market.

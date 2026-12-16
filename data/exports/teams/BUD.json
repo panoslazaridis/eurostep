@@ -132,6 +132,22 @@
  "name": "Buducnost VOLI Podgorica",
  "recent_games": [
   {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 85,
+   "away_team_id": "BUD",
+   "game_id": "U2026_140",
+   "gamecode": 140,
+   "home": "Napoli Basketball",
+   "home_score": 103,
+   "home_team_id": "NAP",
+   "id": "U2026_140",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
    "away": "Slask Wroclaw",
    "away_score": 88,
    "away_team_id": "WRO",
@@ -242,22 +258,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-06T17:00:00Z"
-  },
-  {
-   "away": "Buducnost VOLI Podgorica",
-   "away_score": 99,
-   "away_team_id": "BUD",
-   "game_id": "U2026_9",
-   "gamecode": 9,
-   "home": "Slask Wroclaw",
-   "home_score": 75,
-   "home_team_id": "WRO",
-   "id": "U2026_9",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T17:00:00Z"
   }
  ],
  "roster": [
@@ -932,22 +932,6 @@
  ],
  "short_code": "Buducnost VOLI",
  "upcoming_games": [
-  {
-   "away": "Buducnost VOLI Podgorica",
-   "away_score": null,
-   "away_team_id": "BUD",
-   "game_id": "U2026_140",
-   "gamecode": 140,
-   "home": "Napoli Basketball",
-   "home_score": null,
-   "home_team_id": "NAP",
-   "id": "U2026_140",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T19:00:00Z"
-  },
   {
    "away": "Tofas Bursa",
    "away_score": null,

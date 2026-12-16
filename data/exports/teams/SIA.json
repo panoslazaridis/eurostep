@@ -150,6 +150,22 @@
  "name": "Siauliai Basketball",
  "recent_games": [
   {
+   "away": "Skyliners Frankfurt",
+   "away_score": 92,
+   "away_team_id": "FRA",
+   "game_id": "U2026_134",
+   "gamecode": 134,
+   "home": "Siauliai Basketball",
+   "home_score": 85,
+   "home_team_id": "SIA",
+   "id": "U2026_134",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T16:30:00Z"
+  },
+  {
    "away": "Siauliai Basketball",
    "away_score": 55,
    "away_team_id": "SIA",
@@ -260,22 +276,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-06T17:30:00Z"
-  },
-  {
-   "away": "London Lions",
-   "away_score": 71,
-   "away_team_id": "LLI",
-   "game_id": "U2026_8",
-   "gamecode": 8,
-   "home": "Siauliai Basketball",
-   "home_score": 74,
-   "home_team_id": "SIA",
-   "id": "U2026_8",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T15:30:00Z"
   }
  ],
  "roster": [
@@ -835,22 +835,6 @@
  ],
  "short_code": "Siauliai ",
  "upcoming_games": [
-  {
-   "away": "Skyliners Frankfurt",
-   "away_score": null,
-   "away_team_id": "FRA",
-   "game_id": "U2026_134",
-   "gamecode": 134,
-   "home": "Siauliai Basketball",
-   "home_score": null,
-   "home_team_id": "SIA",
-   "id": "U2026_134",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-08T16:30:00Z"
-  },
   {
    "away": "Siauliai Basketball",
    "away_score": null,

@@ -168,6 +168,38 @@
  "name": "Kosner Baskonia Vitoria-Gasteiz",
  "recent_games": [
   {
+   "away": "Kosner Baskonia Vitoria-Gasteiz",
+   "away_score": 107,
+   "away_team_id": "BAS",
+   "game_id": "E2026_152",
+   "gamecode": 152,
+   "home": "Zalgiris Kaunas",
+   "home_score": 93,
+   "home_team_id": "ZAL",
+   "id": "E2026_152",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-10T18:00:00Z"
+  },
+  {
+   "away": "Maccabi Rapyd Tel Aviv",
+   "away_score": 64,
+   "away_team_id": "TEL",
+   "game_id": "E2026_148",
+   "gamecode": 148,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 89,
+   "home_team_id": "BAS",
+   "id": "E2026_148",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "E2026",
+   "utc_date": "2026-12-03T20:00:00Z"
+  },
+  {
    "away": "Anadolu Efes Istanbul",
    "away_score": 81,
    "away_team_id": "IST",
@@ -262,38 +294,6 @@
    "round": 9,
    "season_id": "E2026",
    "utc_date": "2026-10-30T19:00:00Z"
-  },
-  {
-   "away": "Real Madrid",
-   "away_score": 104,
-   "away_team_id": "MAD",
-   "game_id": "E2026_73",
-   "gamecode": 73,
-   "home": "Kosner Baskonia Vitoria-Gasteiz",
-   "home_score": 86,
-   "home_team_id": "BAS",
-   "id": "E2026_73",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 8,
-   "season_id": "E2026",
-   "utc_date": "2026-10-27T20:00:00Z"
-  },
-  {
-   "away": "Kosner Baskonia Vitoria-Gasteiz",
-   "away_score": 79,
-   "away_team_id": "BAS",
-   "game_id": "E2026_67",
-   "gamecode": 67,
-   "home": "Panathinaikos AKTOR Athens",
-   "home_score": 85,
-   "home_team_id": "PAN",
-   "id": "E2026_67",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 7,
-   "season_id": "E2026",
-   "utc_date": "2026-10-22T18:15:00Z"
   }
  ],
  "roster": [
@@ -1092,22 +1092,6 @@
  "short_code": "Baskonia",
  "upcoming_games": [
   {
-   "away": "Kosner Baskonia Vitoria-Gasteiz",
-   "away_score": null,
-   "away_team_id": "BAS",
-   "game_id": "E2026_152",
-   "gamecode": 152,
-   "home": "Zalgiris Kaunas",
-   "home_score": null,
-   "home_team_id": "ZAL",
-   "id": "E2026_152",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 16,
-   "season_id": "E2026",
-   "utc_date": "2026-12-10T18:00:00Z"
-  },
-  {
    "away": "FC Barcelona",
    "away_score": null,
    "away_team_id": "BAR",
@@ -1218,6 +1202,22 @@
    "round": 23,
    "season_id": "E2026",
    "utc_date": "2027-01-15T17:00:00Z"
+  },
+  {
+   "away": "Kosner Baskonia Vitoria-Gasteiz",
+   "away_score": null,
+   "away_team_id": "BAS",
+   "game_id": "E2026_234",
+   "gamecode": 234,
+   "home": "Paris Basketball",
+   "home_score": null,
+   "home_team_id": "PRS",
+   "id": "E2026_234",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 24,
+   "season_id": "E2026",
+   "utc_date": "2027-01-21T19:45:00Z"
   }
  ]
 }

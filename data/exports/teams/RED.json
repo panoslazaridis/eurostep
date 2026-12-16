@@ -132,6 +132,38 @@
  "name": "Crvena Zvezda Meridianbet Belgrade",
  "recent_games": [
   {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": 117,
+   "away_team_id": "RED",
+   "game_id": "E2026_157",
+   "gamecode": 157,
+   "home": "Valencia Basket",
+   "home_score": 104,
+   "home_team_id": "PAM",
+   "id": "E2026_157",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-10T19:30:00Z"
+  },
+  {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": 85,
+   "away_team_id": "RED",
+   "game_id": "E2026_144",
+   "gamecode": 144,
+   "home": "Fenerbahce Tarfin Istanbul",
+   "home_score": 95,
+   "home_team_id": "ULK",
+   "id": "E2026_144",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "E2026",
+   "utc_date": "2026-12-03T17:45:00Z"
+  },
+  {
    "away": "Virtus Bologna",
    "away_score": 108,
    "away_team_id": "VIR",
@@ -226,38 +258,6 @@
    "round": 9,
    "season_id": "E2026",
    "utc_date": "2026-10-29T19:00:00Z"
-  },
-  {
-   "away": "Maccabi Rapyd Tel Aviv",
-   "away_score": 78,
-   "away_team_id": "TEL",
-   "game_id": "E2026_71",
-   "gamecode": 71,
-   "home": "Crvena Zvezda Meridianbet Belgrade",
-   "home_score": 100,
-   "home_team_id": "RED",
-   "id": "E2026_71",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 8,
-   "season_id": "E2026",
-   "utc_date": "2026-10-27T19:00:00Z"
-  },
-  {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": 82,
-   "away_team_id": "RED",
-   "game_id": "E2026_66",
-   "gamecode": 66,
-   "home": "Partizan Mozzart Bet Belgrade",
-   "home_score": 85,
-   "home_team_id": "PAR",
-   "id": "E2026_66",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 7,
-   "season_id": "E2026",
-   "utc_date": "2026-10-22T18:45:00Z"
   }
  ],
  "roster": [
@@ -1140,22 +1140,6 @@
    "away": "Crvena Zvezda Meridianbet Belgrade",
    "away_score": null,
    "away_team_id": "RED",
-   "game_id": "E2026_157",
-   "gamecode": 157,
-   "home": "Valencia Basket",
-   "home_score": null,
-   "home_team_id": "PAM",
-   "id": "E2026_157",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 16,
-   "season_id": "E2026",
-   "utc_date": "2026-12-10T19:30:00Z"
-  },
-  {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": null,
-   "away_team_id": "RED",
    "game_id": "E2026_170",
    "gamecode": 170,
    "home": "Panathinaikos AKTOR Athens",
@@ -1263,6 +1247,22 @@
    "round": 23,
    "season_id": "E2026",
    "utc_date": "2027-01-14T18:00:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": null,
+   "away_team_id": "BAR",
+   "game_id": "E2026_237",
+   "gamecode": 237,
+   "home": "Crvena Zvezda Meridianbet Belgrade",
+   "home_score": null,
+   "home_team_id": "RED",
+   "id": "E2026_237",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 24,
+   "season_id": "E2026",
+   "utc_date": "2027-01-22T19:00:00Z"
   }
  ]
 }

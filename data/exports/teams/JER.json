@@ -132,6 +132,22 @@
  "name": "Hapoel Midtown Jerusalem",
  "recent_games": [
   {
+   "away": "Cedevita Olimpija Ljubljana",
+   "away_score": 59,
+   "away_team_id": "LJU",
+   "game_id": "U2026_132",
+   "gamecode": 132,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": 85,
+   "home_team_id": "JER",
+   "id": "U2026_132",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
    "away": "Hapoel Midtown Jerusalem",
    "away_score": 91,
    "away_team_id": "JER",
@@ -242,22 +258,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-06T16:30:00Z"
-  },
-  {
-   "away": "Rostock Seawolves",
-   "away_score": 73,
-   "away_team_id": "RTK",
-   "game_id": "U2026_2",
-   "gamecode": 2,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": 94,
-   "home_team_id": "JER",
-   "id": "U2026_2",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-29T17:00:00Z"
   }
  ],
  "roster": [
@@ -920,22 +920,6 @@
  ],
  "short_code": "Hapoel JLM",
  "upcoming_games": [
-  {
-   "away": "Cedevita Olimpija Ljubljana",
-   "away_score": null,
-   "away_team_id": "LJU",
-   "game_id": "U2026_132",
-   "gamecode": 132,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": null,
-   "home_team_id": "JER",
-   "id": "U2026_132",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T19:00:00Z"
-  },
   {
    "away": "Recoletas Salud San Pablo Burgos",
    "away_score": null,

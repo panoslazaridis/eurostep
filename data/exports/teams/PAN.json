@@ -114,6 +114,38 @@
  "name": "Panathinaikos AKTOR Athens",
  "recent_games": [
   {
+   "away": "Olympiacos Piraeus",
+   "away_score": 76,
+   "away_team_id": "OLY",
+   "game_id": "E2026_160",
+   "gamecode": 160,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": 83,
+   "home_team_id": "PAN",
+   "id": "E2026_160",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-11T19:15:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 84,
+   "away_team_id": "PAN",
+   "game_id": "E2026_146",
+   "gamecode": 146,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": 72,
+   "home_team_id": "BES",
+   "id": "E2026_146",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "E2026",
+   "utc_date": "2026-12-04T17:00:00Z"
+  },
+  {
    "away": "Panathinaikos AKTOR Athens",
    "away_score": 86,
    "away_team_id": "PAN",
@@ -208,38 +240,6 @@
    "round": 9,
    "season_id": "E2026",
    "utc_date": "2026-10-30T17:30:00Z"
-  },
-  {
-   "away": "Armani Olimpia Milan",
-   "away_score": 75,
-   "away_team_id": "MIL",
-   "game_id": "E2026_76",
-   "gamecode": 76,
-   "home": "Panathinaikos AKTOR Athens",
-   "home_score": 80,
-   "home_team_id": "PAN",
-   "id": "E2026_76",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 8,
-   "season_id": "E2026",
-   "utc_date": "2026-10-27T19:15:00Z"
-  },
-  {
-   "away": "Kosner Baskonia Vitoria-Gasteiz",
-   "away_score": 79,
-   "away_team_id": "BAS",
-   "game_id": "E2026_67",
-   "gamecode": 67,
-   "home": "Panathinaikos AKTOR Athens",
-   "home_score": 85,
-   "home_team_id": "PAN",
-   "id": "E2026_67",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 7,
-   "season_id": "E2026",
-   "utc_date": "2026-10-22T18:15:00Z"
   }
  ],
  "roster": [
@@ -1150,22 +1150,6 @@
  "short_code": "Panathinaikos",
  "upcoming_games": [
   {
-   "away": "Olympiacos Piraeus",
-   "away_score": null,
-   "away_team_id": "OLY",
-   "game_id": "E2026_160",
-   "gamecode": 160,
-   "home": "Panathinaikos AKTOR Athens",
-   "home_score": null,
-   "home_team_id": "PAN",
-   "id": "E2026_160",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 16,
-   "season_id": "E2026",
-   "utc_date": "2026-12-11T19:15:00Z"
-  },
-  {
    "away": "Crvena Zvezda Meridianbet Belgrade",
    "away_score": null,
    "away_team_id": "RED",
@@ -1243,7 +1227,7 @@
    "played": false,
    "round": 21,
    "season_id": "E2026",
-   "utc_date": "2027-01-07T17:00:00Z"
+   "utc_date": "2027-01-07T17:20:00Z"
   },
   {
    "away": "Valencia Basket",
@@ -1276,6 +1260,22 @@
    "round": 23,
    "season_id": "E2026",
    "utc_date": "2027-01-14T19:15:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_231",
+   "gamecode": 231,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_231",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 24,
+   "season_id": "E2026",
+   "utc_date": "2027-01-21T17:00:00Z"
   }
  ]
 }

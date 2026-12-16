@@ -240,6 +240,22 @@
  "name": "NINERS Chemnitz",
  "recent_games": [
   {
+   "away": "NINERS Chemnitz",
+   "away_score": 82,
+   "away_team_id": "NIN",
+   "game_id": "U2026_138",
+   "gamecode": 138,
+   "home": "Neptunas Klaipeda",
+   "home_score": 78,
+   "home_team_id": "KLA",
+   "id": "U2026_138",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T17:00:00Z"
+  },
+  {
    "away": "Tofas Bursa",
    "away_score": 94,
    "away_team_id": "BUR",
@@ -350,22 +366,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-07T17:00:00Z"
-  },
-  {
-   "away": "NINERS Chemnitz",
-   "away_score": 69,
-   "away_team_id": "NIN",
-   "game_id": "U2026_11",
-   "gamecode": 11,
-   "home": "Tofas Bursa",
-   "home_score": 82,
-   "home_team_id": "BUR",
-   "id": "U2026_11",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-29T17:00:00Z"
   }
  ],
  "roster": [
@@ -961,22 +961,6 @@
  ],
  "short_code": "Chemnitz",
  "upcoming_games": [
-  {
-   "away": "NINERS Chemnitz",
-   "away_score": null,
-   "away_team_id": "NIN",
-   "game_id": "U2026_138",
-   "gamecode": 138,
-   "home": "Neptunas Klaipeda",
-   "home_score": null,
-   "home_team_id": "KLA",
-   "id": "U2026_138",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-08T17:00:00Z"
-  },
   {
    "away": "Dolomiti Energia Trento",
    "away_score": null,

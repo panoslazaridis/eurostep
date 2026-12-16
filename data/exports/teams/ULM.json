@@ -276,6 +276,22 @@
  "name": "ratiopharm ulm",
  "recent_games": [
   {
+   "away": "Kids&Us Manresa",
+   "away_score": 73,
+   "away_team_id": "MAN",
+   "game_id": "U2026_143",
+   "gamecode": 143,
+   "home": "ratiopharm ulm",
+   "home_score": 91,
+   "home_team_id": "ULM",
+   "id": "U2026_143",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T18:00:00Z"
+  },
+  {
    "away": "ratiopharm ulm",
    "away_score": 78,
    "away_team_id": "ULM",
@@ -386,22 +402,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-07T18:30:00Z"
-  },
-  {
-   "away": "Balkan Botevgrad",
-   "away_score": 84,
-   "away_team_id": "BLK",
-   "game_id": "U2026_15",
-   "gamecode": 15,
-   "home": "ratiopharm ulm",
-   "home_score": 98,
-   "home_team_id": "ULM",
-   "id": "U2026_15",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T17:00:00Z"
   }
  ],
  "roster": [
@@ -1088,22 +1088,6 @@
  ],
  "short_code": "Ulm",
  "upcoming_games": [
-  {
-   "away": "Kids&Us Manresa",
-   "away_score": null,
-   "away_team_id": "MAN",
-   "game_id": "U2026_143",
-   "gamecode": 143,
-   "home": "ratiopharm ulm",
-   "home_score": null,
-   "home_team_id": "ULM",
-   "id": "U2026_143",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T18:00:00Z"
-  },
   {
    "away": "ratiopharm ulm",
    "away_score": null,

@@ -150,6 +150,22 @@
  "name": "La Laguna Tenerife",
  "recent_games": [
   {
+   "away": "London Lions",
+   "away_score": 69,
+   "away_team_id": "LLI",
+   "game_id": "U2026_133",
+   "gamecode": 133,
+   "home": "La Laguna Tenerife",
+   "home_score": 90,
+   "home_team_id": "TNF",
+   "id": "U2026_133",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-08T20:00:00Z"
+  },
+  {
    "away": "La Laguna Tenerife",
    "away_score": 91,
    "away_team_id": "TNF",
@@ -260,22 +276,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-06T18:30:00Z"
-  },
-  {
-   "away": "Turk Telekom Ankara",
-   "away_score": 75,
-   "away_team_id": "TTK",
-   "game_id": "U2026_5",
-   "gamecode": 5,
-   "home": "La Laguna Tenerife",
-   "home_score": 82,
-   "home_team_id": "TNF",
-   "id": "U2026_5",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T19:00:00Z"
   }
  ],
  "roster": [
@@ -894,22 +894,6 @@
  ],
  "short_code": "LL Tenerife",
  "upcoming_games": [
-  {
-   "away": "London Lions",
-   "away_score": null,
-   "away_team_id": "LLI",
-   "game_id": "U2026_133",
-   "gamecode": 133,
-   "home": "La Laguna Tenerife",
-   "home_score": null,
-   "home_team_id": "TNF",
-   "id": "U2026_133",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-08T20:00:00Z"
-  },
   {
    "away": "La Laguna Tenerife",
    "away_score": null,

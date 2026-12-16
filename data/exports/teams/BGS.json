@@ -222,6 +222,22 @@
  "name": "Recoletas Salud San Pablo Burgos",
  "recent_games": [
   {
+   "away": "Aris Thessaloniki",
+   "away_score": 73,
+   "away_team_id": "ARI",
+   "game_id": "U2026_129",
+   "gamecode": 129,
+   "home": "Recoletas Salud San Pablo Burgos",
+   "home_score": 100,
+   "home_team_id": "BGS",
+   "id": "U2026_129",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:30:00Z"
+  },
+  {
    "away": "Recoletas Salud San Pablo Burgos",
    "away_score": 62,
    "away_team_id": "BGS",
@@ -332,22 +348,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-07T17:00:00Z"
-  },
-  {
-   "away": "Cedevita Olimpija Ljubljana",
-   "away_score": 81,
-   "away_team_id": "LJU",
-   "game_id": "U2026_1",
-   "gamecode": 1,
-   "home": "Recoletas Salud San Pablo Burgos",
-   "home_score": 85,
-   "home_team_id": "BGS",
-   "id": "U2026_1",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T18:30:00Z"
   }
  ],
  "roster": [
@@ -1079,22 +1079,6 @@
  ],
  "short_code": "Burgos",
  "upcoming_games": [
-  {
-   "away": "Aris Thessaloniki",
-   "away_score": null,
-   "away_team_id": "ARI",
-   "game_id": "U2026_129",
-   "gamecode": 129,
-   "home": "Recoletas Salud San Pablo Burgos",
-   "home_score": null,
-   "home_team_id": "BGS",
-   "id": "U2026_129",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T19:30:00Z"
-  },
   {
    "away": "Recoletas Salud San Pablo Burgos",
    "away_score": null,

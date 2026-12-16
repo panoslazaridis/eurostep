@@ -240,6 +240,22 @@
  "name": "U-BT Cluj-Napoca",
  "recent_games": [
   {
+   "away": "U-BT Cluj-Napoca",
+   "away_score": 74,
+   "away_team_id": "CLU",
+   "game_id": "U2026_135",
+   "gamecode": 135,
+   "home": "Umana Reyer Venice",
+   "home_score": 100,
+   "home_team_id": "VNC",
+   "id": "U2026_135",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T19:00:00Z"
+  },
+  {
    "away": "Maxima Roma",
    "away_score": 79,
    "away_team_id": "MRO",
@@ -350,22 +366,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-07T16:00:00Z"
-  },
-  {
-   "away": "U-BT Cluj-Napoca",
-   "away_score": 55,
-   "away_team_id": "CLU",
-   "game_id": "U2026_6",
-   "gamecode": 6,
-   "home": "Maxima Roma",
-   "home_score": 89,
-   "home_team_id": "MRO",
-   "id": "U2026_6",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T19:00:00Z"
   }
  ],
  "roster": [
@@ -1028,22 +1028,6 @@
  ],
  "short_code": "U-BT Cluj",
  "upcoming_games": [
-  {
-   "away": "U-BT Cluj-Napoca",
-   "away_score": null,
-   "away_team_id": "CLU",
-   "game_id": "U2026_135",
-   "gamecode": 135,
-   "home": "Umana Reyer Venice",
-   "home_score": null,
-   "home_team_id": "VNC",
-   "id": "U2026_135",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T19:00:00Z"
-  },
   {
    "away": "Siauliai Basketball",
    "away_score": null,

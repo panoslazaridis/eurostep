@@ -35,6 +35,31 @@ def _date_part(value: str | None) -> str | None:
     return value[:10] if value else None
 
 
+def pull_games(client: EuroleagueClient, conn, year: int) -> None:
+    """Refresh schedule + scores only (fast path for keeping the home strip current)."""
+    season_id = client.season_id(year)
+    db.upsert(conn, "seasons", ["season_id"], {
+        "season_id": season_id,
+        "competition": client.competition,
+        "start_year": year,
+        "label": season_label(year),
+    })
+    for game in client.get_games(year):
+        local, road = game.get("local") or {}, game.get("road") or {}
+        db.upsert(conn, "games", ["season_id", "gamecode"], {
+            "season_id": season_id,
+            "gamecode": game["gameCode"],
+            "round": game.get("round"),
+            "phase": (game.get("phaseType") or {}).get("name"),
+            "utc_date": game.get("utcDate"),
+            "home_team_id": (local.get("club") or {}).get("code"),
+            "away_team_id": (road.get("club") or {}).get("code"),
+            "home_score": local.get("score") if game.get("played") else None,
+            "away_score": road.get("score") if game.get("played") else None,
+            "played": 1 if game.get("played") else 0,
+        })
+
+
 def pull_season(client: EuroleagueClient, conn, year: int) -> None:
     season_id = client.season_id(year)
     db.upsert(conn, "seasons", ["season_id"], {
@@ -87,21 +112,7 @@ def pull_season(client: EuroleagueClient, conn, year: int) -> None:
             "team_id": club["code"],
         })
 
-    games = client.get_games(year)
-    for game in games:
-        local, road = game.get("local") or {}, game.get("road") or {}
-        db.upsert(conn, "games", ["season_id", "gamecode"], {
-            "season_id": season_id,
-            "gamecode": game["gameCode"],
-            "round": game.get("round"),
-            "phase": (game.get("phaseType") or {}).get("name"),
-            "utc_date": game.get("utcDate"),
-            "home_team_id": (local.get("club") or {}).get("code"),
-            "away_team_id": (road.get("club") or {}).get("code"),
-            "home_score": local.get("score") if game.get("played") else None,
-            "away_score": road.get("score") if game.get("played") else None,
-            "played": 1 if game.get("played") else 0,
-        })
+    pull_games(client, conn, year)
 
     stats = client.get_player_season_stats(year)
     for row in stats:
@@ -195,6 +206,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--seasons", type=int, nargs="+",
                         help=f"season start years to pull (default: current; floor {SEASON_FLOOR})")
+    parser.add_argument(
+        "--games-only",
+        action="store_true",
+        help="refresh schedule/scores only (skip clubs, stats, standings)",
+    )
     args = parser.parse_args()
     years = args.seasons or [current_season_year()]
     if min(years) < SEASON_FLOOR:
@@ -208,12 +224,24 @@ def main() -> None:
     for competition in ("E", "U"):
         client = EuroleagueClient(competition)
         for year in years:
-            print(f"pulling {client.season_id(year)} ...", flush=True)
-            pull_season(client, conn, year)
+            print(
+                f"pulling {client.season_id(year)}"
+                f"{' (games only)' if args.games_only else ''} ...",
+                flush=True,
+            )
+            if args.games_only:
+                pull_games(client, conn, year)
+            else:
+                pull_season(client, conn, year)
             season_ids.append(client.season_id(year))
     conn.commit()
 
-    failures = run_gates(conn, season_ids=season_ids, baseline_path=db.DB_PATH)
+    # Games-only skips club/stats churn; still enforce minutes + nondecreasing rows.
+    failures = run_gates(
+        conn,
+        season_ids=None if args.games_only else season_ids,
+        baseline_path=db.DB_PATH,
+    )
     if failures:
         for f in failures:
             print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)

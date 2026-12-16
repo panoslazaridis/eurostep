@@ -2,7 +2,10 @@ name: euroleague-daily
 
 on:
   schedule:
+    # Morning full pull + evening games refresh window (UTC). Scores land after
+    # midweek/Euro nights so the home strip stays current on Pages.
     - cron: "0 6 * * *"
+    - cron: "30 21 * * *"
   workflow_dispatch:
 
 # All data-writing workflows share this group so they serialize instead of

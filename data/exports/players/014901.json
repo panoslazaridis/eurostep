@@ -10,59 +10,9 @@
  "name": "DI MEO, EDOARDO",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [
-  {
-   "competition": "U",
-   "fg2_pct": 0.0,
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 0.8,
-   "per36": {},
-   "per_game": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "minutes": 0.8,
-    "pir": -2.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 0.0,
-    "tov": 1.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Baglietto Derthona Tortona",
-   "team_id": "TRT",
-   "totals": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": -2.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "stl": 0.0,
-    "tov": 1.0
-   }
-  }
- ],
- "team": "Baglietto Derthona Tortona",
- "team_id": "TRT",
- "valuation": {
-  "date": "2026-12-15",
-  "high": 254864,
-  "low": 177109,
-  "model_version": "1.1",
-  "provenance": "model",
-  "value_eur": 215987
- },
- "valuation_history": [
-  {
-   "date": "2026-12-15",
-   "high": 254864,
-   "low": 177109,
-   "model_version": "1.1",
-   "value_eur": 215987
-  }
- ]
+ "seasons": [],
+ "team": null,
+ "team_id": null,
+ "valuation": null,
+ "valuation_history": []
 }

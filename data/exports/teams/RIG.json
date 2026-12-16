@@ -348,6 +348,22 @@
  "name": "Riga Zelli",
  "recent_games": [
   {
+   "away": "Rostock Seawolves",
+   "away_score": 93,
+   "away_team_id": "RTK",
+   "game_id": "U2026_131",
+   "gamecode": 131,
+   "home": "Riga Zelli",
+   "home_score": 81,
+   "home_team_id": "RIG",
+   "id": "U2026_131",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 9,
+   "season_id": "U2026",
+   "utc_date": "2026-12-09T17:00:00Z"
+  },
+  {
    "away": "Riga Zelli",
    "away_score": 96,
    "away_team_id": "RIG",
@@ -458,22 +474,6 @@
    "round": 2,
    "season_id": "U2026",
    "utc_date": "2026-10-06T18:00:00Z"
-  },
-  {
-   "away": "Baglietto Derthona Tortona",
-   "away_score": 84,
-   "away_team_id": "TRT",
-   "game_id": "U2026_3",
-   "gamecode": 3,
-   "home": "Riga Zelli",
-   "home_score": 86,
-   "home_team_id": "RIG",
-   "id": "U2026_3",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 1,
-   "season_id": "U2026",
-   "utc_date": "2026-09-30T16:00:00Z"
   }
  ],
  "roster": [
@@ -1028,22 +1028,6 @@
  ],
  "short_code": "Riga Zelli",
  "upcoming_games": [
-  {
-   "away": "Rostock Seawolves",
-   "away_score": null,
-   "away_team_id": "RTK",
-   "game_id": "U2026_131",
-   "gamecode": 131,
-   "home": "Riga Zelli",
-   "home_score": null,
-   "home_team_id": "RIG",
-   "id": "U2026_131",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 9,
-   "season_id": "U2026",
-   "utc_date": "2026-12-09T17:00:00Z"
-  },
   {
    "away": "Riga Zelli",
    "away_score": null,

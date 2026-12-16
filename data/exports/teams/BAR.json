@@ -222,6 +222,38 @@
  "name": "FC Barcelona",
  "recent_games": [
   {
+   "away": "FC Barcelona",
+   "away_score": 76,
+   "away_team_id": "BAR",
+   "game_id": "E2026_159",
+   "gamecode": 159,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 83,
+   "home_team_id": "PAR",
+   "id": "E2026_159",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 16,
+   "season_id": "E2026",
+   "utc_date": "2026-12-11T19:45:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": 77,
+   "away_team_id": "BAR",
+   "game_id": "E2026_145",
+   "gamecode": 145,
+   "home": "Real Madrid",
+   "home_score": 89,
+   "home_team_id": "MAD",
+   "id": "E2026_145",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 15,
+   "season_id": "E2026",
+   "utc_date": "2026-12-03T19:45:00Z"
+  },
+  {
    "away": "Fenerbahce Tarfin Istanbul",
    "away_score": 83,
    "away_team_id": "ULK",
@@ -316,38 +348,6 @@
    "round": 9,
    "season_id": "E2026",
    "utc_date": "2026-10-30T19:30:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": 88,
-   "away_team_id": "BAR",
-   "game_id": "E2026_74",
-   "gamecode": 74,
-   "home": "FC Bayern Munich",
-   "home_score": 84,
-   "home_team_id": "MUN",
-   "id": "E2026_74",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 8,
-   "season_id": "E2026",
-   "utc_date": "2026-10-27T19:00:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": 89,
-   "away_team_id": "BAR",
-   "game_id": "E2026_63",
-   "gamecode": 63,
-   "home": "Armani Olimpia Milan",
-   "home_score": 81,
-   "home_team_id": "MIL",
-   "id": "E2026_63",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 7,
-   "season_id": "E2026",
-   "utc_date": "2026-10-22T18:30:00Z"
   }
  ],
  "roster": [
@@ -1174,22 +1174,6 @@
    "away": "FC Barcelona",
    "away_score": null,
    "away_team_id": "BAR",
-   "game_id": "E2026_159",
-   "gamecode": 159,
-   "home": "Partizan Mozzart Bet Belgrade",
-   "home_score": null,
-   "home_team_id": "PAR",
-   "id": "E2026_159",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 16,
-   "season_id": "E2026",
-   "utc_date": "2026-12-11T19:45:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": null,
-   "away_team_id": "BAR",
    "game_id": "E2026_168",
    "gamecode": 168,
    "home": "Kosner Baskonia Vitoria-Gasteiz",
@@ -1297,6 +1281,22 @@
    "round": 23,
    "season_id": "E2026",
    "utc_date": "2027-01-15T19:30:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": null,
+   "away_team_id": "BAR",
+   "game_id": "E2026_237",
+   "gamecode": 237,
+   "home": "Crvena Zvezda Meridianbet Belgrade",
+   "home_score": null,
+   "home_team_id": "RED",
+   "id": "E2026_237",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 24,
+   "season_id": "E2026",
+   "utc_date": "2027-01-22T19:00:00Z"
   }
  ]
 }

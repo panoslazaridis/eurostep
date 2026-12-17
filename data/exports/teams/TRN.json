@@ -151,6 +151,22 @@
  "recent_games": [
   {
    "away": "Dolomiti Energia Trento",
+   "away_score": 129,
+   "away_team_id": "TRN",
+   "game_id": "U2026_156",
+   "gamecode": 156,
+   "home": "NINERS Chemnitz",
+   "home_score": 123,
+   "home_team_id": "NIN",
+   "id": "U2026_156",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:00:00Z"
+  },
+  {
+   "away": "Dolomiti Energia Trento",
    "away_score": 89,
    "away_team_id": "TRN",
    "game_id": "U2026_137",
@@ -260,22 +276,6 @@
    "round": 3,
    "season_id": "U2026",
    "utc_date": "2026-10-13T18:00:00Z"
-  },
-  {
-   "away": "Slask Wroclaw",
-   "away_score": 94,
-   "away_team_id": "WRO",
-   "game_id": "U2026_25",
-   "gamecode": 25,
-   "home": "Dolomiti Energia Trento",
-   "home_score": 81,
-   "home_team_id": "TRN",
-   "id": "U2026_25",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 2,
-   "season_id": "U2026",
-   "utc_date": "2026-10-06T18:00:00Z"
   }
  ],
  "roster": [
@@ -1059,22 +1059,6 @@
  ],
  "short_code": "Trento",
  "upcoming_games": [
-  {
-   "away": "Dolomiti Energia Trento",
-   "away_score": null,
-   "away_team_id": "TRN",
-   "game_id": "U2026_156",
-   "gamecode": 156,
-   "home": "NINERS Chemnitz",
-   "home_score": null,
-   "home_team_id": "NIN",
-   "id": "U2026_156",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 10,
-   "season_id": "U2026",
-   "utc_date": "2026-12-16T18:00:00Z"
-  },
   {
    "away": "Cosea JL Bourg-en-Bresse",
    "away_score": null,

@@ -186,6 +186,22 @@
  "name": "Tofas Bursa",
  "recent_games": [
   {
+   "away": "Tofas Bursa",
+   "away_score": 90,
+   "away_team_id": "BUR",
+   "game_id": "U2026_154",
+   "gamecode": 154,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 103,
+   "home_team_id": "BUD",
+   "id": "U2026_154",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:00:00Z"
+  },
+  {
    "away": "Cosea JL Bourg-en-Bresse",
    "away_score": 77,
    "away_team_id": "BOU",
@@ -296,22 +312,6 @@
    "round": 3,
    "season_id": "U2026",
    "utc_date": "2026-10-14T17:00:00Z"
-  },
-  {
-   "away": "Tofas Bursa",
-   "away_score": 89,
-   "away_team_id": "BUR",
-   "game_id": "U2026_27",
-   "gamecode": 27,
-   "home": "Cosea JL Bourg-en-Bresse",
-   "home_score": 82,
-   "home_team_id": "BOU",
-   "id": "U2026_27",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 2,
-   "season_id": "U2026",
-   "utc_date": "2026-10-06T17:30:00Z"
   }
  ],
  "roster": [
@@ -1030,22 +1030,6 @@
  ],
  "short_code": "Tofas Bursa",
  "upcoming_games": [
-  {
-   "away": "Tofas Bursa",
-   "away_score": null,
-   "away_team_id": "BUR",
-   "game_id": "U2026_154",
-   "gamecode": 154,
-   "home": "Buducnost VOLI Podgorica",
-   "home_score": null,
-   "home_team_id": "BUD",
-   "id": "U2026_154",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 10,
-   "season_id": "U2026",
-   "utc_date": "2026-12-16T18:00:00Z"
-  },
   {
    "away": "Napoli Basketball",
    "away_score": null,

@@ -32,28 +32,28 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 88.2,
-   "ft_pct": 42.9,
-   "games": 9,
+   "fg2_pct": 89.5,
+   "ft_pct": 40.0,
+   "games": 10,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 132.6,
+   "minutes": 142.8,
    "per36": {
-    "ast": 1.6,
-    "blk": 2.7,
-    "pir": 16.8,
-    "pts": 9.8,
-    "reb": 9.0,
+    "ast": 1.5,
+    "blk": 2.8,
+    "pir": 15.9,
+    "pts": 10.1,
+    "reb": 8.6,
     "stl": 0.5,
-    "tov": 1.4
+    "tov": 1.5
    },
    "per_game": {
-    "ast": 0.7,
+    "ast": 0.6,
     "blk": 1.1,
-    "minutes": 14.7,
-    "pir": 6.9,
+    "minutes": 14.3,
+    "pir": 6.3,
     "pts": 4.0,
-    "reb": 3.7,
+    "reb": 3.4,
     "stl": 0.2,
     "tov": 0.6
    },
@@ -65,12 +65,12 @@
    "team_id": "BOU",
    "totals": {
     "ast": 6.0,
-    "blk": 10.0,
-    "pir": 62.0,
-    "pts": 36.0,
-    "reb": 33.0,
+    "blk": 11.0,
+    "pir": 63.0,
+    "pts": 40.0,
+    "reb": 34.0,
     "stl": 2.0,
-    "tov": 5.0
+    "tov": 6.0
    }
   }
  ],

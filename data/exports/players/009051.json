@@ -220,10 +220,53 @@
     "stl": 2.0,
     "tov": 19.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 83.3,
+   "ft_pct": 50.0,
+   "games": 1,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 26.2,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 22.0,
+    "pts": 19.2,
+    "reb": 8.2,
+    "stl": 0.0,
+    "tov": 1.4
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 26.2,
+    "pir": 16.0,
+    "pts": 14.0,
+    "reb": 6.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Neptunas Klaipeda",
+   "team_id": "KLA",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 16.0,
+    "pts": 14.0,
+    "reb": 6.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
   }
  ],
- "team": "Kosner Baskonia Vitoria-Gasteiz",
- "team_id": "BAS",
+ "team": "Neptunas Klaipeda",
+ "team_id": "KLA",
  "valuation": null,
  "valuation_history": []
 }

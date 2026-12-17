@@ -186,6 +186,22 @@
  "name": "Besiktas Fuzul Istanbul",
  "recent_games": [
   {
+   "away": "Armani Olimpia Milan",
+   "away_score": 84,
+   "away_team_id": "MIL",
+   "game_id": "E2026_167",
+   "gamecode": 167,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": 77,
+   "home_team_id": "BES",
+   "id": "E2026_167",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "E2026",
+   "utc_date": "2026-12-16T17:00:00Z"
+  },
+  {
    "away": "Besiktas Fuzul Istanbul",
    "away_score": 82,
    "away_team_id": "BES",
@@ -296,22 +312,6 @@
    "round": 10,
    "season_id": "E2026",
    "utc_date": "2026-11-06T17:00:00Z"
-  },
-  {
-   "away": "Besiktas Fuzul Istanbul",
-   "away_score": 103,
-   "away_team_id": "BES",
-   "game_id": "E2026_89",
-   "gamecode": 89,
-   "home": "Virtus Bologna",
-   "home_score": 101,
-   "home_team_id": "VIR",
-   "id": "E2026_89",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 9,
-   "season_id": "E2026",
-   "utc_date": "2026-10-30T19:30:00Z"
   }
  ],
  "roster": [
@@ -1121,22 +1121,6 @@
  "short_code": "Besiktas",
  "upcoming_games": [
   {
-   "away": "Armani Olimpia Milan",
-   "away_score": null,
-   "away_team_id": "MIL",
-   "game_id": "E2026_167",
-   "gamecode": 167,
-   "home": "Besiktas Fuzul Istanbul",
-   "home_score": null,
-   "home_team_id": "BES",
-   "id": "E2026_167",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 17,
-   "season_id": "E2026",
-   "utc_date": "2026-12-16T17:00:00Z"
-  },
-  {
    "away": "Besiktas Fuzul Istanbul",
    "away_score": null,
    "away_team_id": "BES",
@@ -1247,6 +1231,22 @@
    "round": 24,
    "season_id": "E2026",
    "utc_date": "2027-01-21T17:45:00Z"
+  },
+  {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": null,
+   "away_team_id": "RED",
+   "game_id": "E2026_241",
+   "gamecode": 241,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": null,
+   "home_team_id": "BES",
+   "id": "E2026_241",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 25,
+   "season_id": "E2026",
+   "utc_date": "2027-01-28T17:00:00Z"
   }
  ]
 }

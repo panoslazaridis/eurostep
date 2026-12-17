@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 40.6,
-   "fg3_pct": 14.3,
+   "fg2_pct": 38.2,
+   "fg3_pct": 11.1,
    "ft_pct": 81.8,
-   "games": 8,
+   "games": 9,
    "games_started": 2,
    "label": "2026-27",
-   "minutes": 141.7,
+   "minutes": 148.6,
    "per36": {
-    "ast": 0.8,
+    "ast": 0.7,
     "blk": 0.5,
-    "pir": 7.9,
-    "pts": 9.7,
-    "reb": 6.4,
+    "pir": 6.8,
+    "pts": 9.2,
+    "reb": 6.5,
     "stl": 0.5,
     "tov": 1.0
    },
    "per_game": {
-    "ast": 0.4,
+    "ast": 0.3,
     "blk": 0.2,
-    "minutes": 17.7,
-    "pir": 3.9,
-    "pts": 4.8,
-    "reb": 3.1,
+    "minutes": 16.5,
+    "pir": 3.1,
+    "pts": 4.2,
+    "reb": 3.0,
     "stl": 0.2,
-    "tov": 0.5
+    "tov": 0.4
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -67,9 +67,9 @@
    "totals": {
     "ast": 3.0,
     "blk": 2.0,
-    "pir": 31.0,
+    "pir": 28.0,
     "pts": 38.0,
-    "reb": 25.0,
+    "reb": 27.0,
     "stl": 2.0,
     "tov": 4.0
    }

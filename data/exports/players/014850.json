@@ -32,29 +32,29 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 45.5,
-   "ft_pct": 45.5,
-   "games": 7,
-   "games_started": 7,
+   "fg2_pct": 45.8,
+   "ft_pct": 42.9,
+   "games": 8,
+   "games_started": 8,
    "label": "2026-27",
-   "minutes": 116.3,
+   "minutes": 131.8,
    "per36": {
-    "ast": 1.2,
-    "blk": 1.2,
-    "pir": 11.8,
+    "ast": 1.4,
+    "blk": 1.1,
+    "pir": 13.1,
     "pts": 9.3,
-    "reb": 9.3,
-    "stl": 0.9,
+    "reb": 10.1,
+    "stl": 1.4,
     "tov": 1.9
    },
    "per_game": {
     "ast": 0.6,
-    "blk": 0.6,
-    "minutes": 16.6,
-    "pir": 5.4,
-    "pts": 4.3,
-    "reb": 4.3,
-    "stl": 0.4,
+    "blk": 0.5,
+    "minutes": 16.5,
+    "pir": 6.0,
+    "pts": 4.2,
+    "reb": 4.6,
+    "stl": 0.6,
     "tov": 0.9
    },
    "provenance": "official",
@@ -64,13 +64,13 @@
    "team": "Cedevita Olimpija Ljubljana",
    "team_id": "LJU",
    "totals": {
-    "ast": 4.0,
+    "ast": 5.0,
     "blk": 4.0,
-    "pir": 38.0,
-    "pts": 30.0,
-    "reb": 30.0,
-    "stl": 3.0,
-    "tov": 6.0
+    "pir": 48.0,
+    "pts": 34.0,
+    "reb": 37.0,
+    "stl": 5.0,
+    "tov": 7.0
    }
   }
  ],

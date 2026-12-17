@@ -240,6 +240,22 @@
  "name": "Recoletas Salud San Pablo Burgos",
  "recent_games": [
   {
+   "away": "Recoletas Salud San Pablo Burgos",
+   "away_score": 79,
+   "away_team_id": "BGS",
+   "game_id": "U2026_145",
+   "gamecode": 145,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": 96,
+   "home_team_id": "JER",
+   "id": "U2026_145",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T19:00:00Z"
+  },
+  {
    "away": "Aris Thessaloniki",
    "away_score": 73,
    "away_team_id": "ARI",
@@ -350,22 +366,6 @@
    "round": 3,
    "season_id": "U2026",
    "utc_date": "2026-10-14T18:30:00Z"
-  },
-  {
-   "away": "Recoletas Salud San Pablo Burgos",
-   "away_score": 80,
-   "away_team_id": "BGS",
-   "game_id": "U2026_17",
-   "gamecode": 17,
-   "home": "Aris Thessaloniki",
-   "home_score": 93,
-   "home_team_id": "ARI",
-   "id": "U2026_17",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 2,
-   "season_id": "U2026",
-   "utc_date": "2026-10-07T17:00:00Z"
   }
  ],
  "roster": [
@@ -1106,22 +1106,6 @@
  ],
  "short_code": "Burgos",
  "upcoming_games": [
-  {
-   "away": "Recoletas Salud San Pablo Burgos",
-   "away_score": null,
-   "away_team_id": "BGS",
-   "game_id": "U2026_145",
-   "gamecode": 145,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": null,
-   "home_team_id": "JER",
-   "id": "U2026_145",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 10,
-   "season_id": "U2026",
-   "utc_date": "2026-12-16T19:00:00Z"
-  },
   {
    "away": "Baglietto Derthona Tortona",
    "away_score": null,

@@ -50,30 +50,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 100.0,
-   "fg3_pct": 33.3,
-   "games": 1,
-   "games_started": 0,
+   "fg2_pct": 75.0,
+   "fg3_pct": 20.0,
+   "ft_pct": 100.0,
+   "games": 2,
+   "games_started": 1,
    "label": "2026-27",
-   "minutes": 12.5,
+   "minutes": 29.6,
    "per36": {
     "ast": 0.0,
-    "blk": 0.0,
-    "pir": 5.8,
-    "pts": 14.4,
-    "reb": 5.8,
+    "blk": 1.2,
+    "pir": 6.1,
+    "pts": 13.4,
+    "reb": 2.4,
     "stl": 0.0,
-    "tov": 2.9
+    "tov": 1.2
    },
    "per_game": {
     "ast": 0.0,
-    "blk": 0.0,
-    "minutes": 12.5,
-    "pir": 2.0,
-    "pts": 5.0,
-    "reb": 2.0,
+    "blk": 0.5,
+    "minutes": 14.8,
+    "pir": 2.5,
+    "pts": 5.5,
+    "reb": 1.0,
     "stl": 0.0,
-    "tov": 1.0
+    "tov": 0.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -83,9 +84,9 @@
    "team_id": "RIG",
    "totals": {
     "ast": 0.0,
-    "blk": 0.0,
-    "pir": 2.0,
-    "pts": 5.0,
+    "blk": 1.0,
+    "pir": 5.0,
+    "pts": 11.0,
     "reb": 2.0,
     "stl": 0.0,
     "tov": 1.0

@@ -4,6 +4,42 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-17",
+   "fee_eur": null,
+   "from": "LONG ISLAND NETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DAINJA, DAIN",
+   "player_id": "015573",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-16",
+   "fee_eur": null,
+   "from": "LONG ISLAND NETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DAINJA, DAIN",
+   "player_id": "015573",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-11-18",
    "fee_eur": null,
    "from": "SACRAMENTO KINGS",
@@ -223,6 +259,22 @@
  "recent_games": [
   {
    "away": "FC Barcelona",
+   "away_score": 72,
+   "away_team_id": "BAR",
+   "game_id": "E2026_168",
+   "gamecode": 168,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 78,
+   "home_team_id": "BAS",
+   "id": "E2026_168",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 17,
+   "season_id": "E2026",
+   "utc_date": "2026-12-16T19:30:00Z"
+  },
+  {
+   "away": "FC Barcelona",
    "away_score": 76,
    "away_team_id": "BAR",
    "game_id": "E2026_159",
@@ -332,22 +384,6 @@
    "round": 10,
    "season_id": "E2026",
    "utc_date": "2026-11-05T18:45:00Z"
-  },
-  {
-   "away": "Valencia Basket",
-   "away_score": 94,
-   "away_team_id": "PAM",
-   "game_id": "E2026_87",
-   "gamecode": 87,
-   "home": "FC Barcelona",
-   "home_score": 98,
-   "home_team_id": "BAR",
-   "id": "E2026_87",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 9,
-   "season_id": "E2026",
-   "utc_date": "2026-10-30T19:30:00Z"
   }
  ],
  "roster": [
@@ -1166,6 +1202,15 @@
     "provenance": "model",
     "value_eur": 559425
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-07-16",
+   "country": "United States of America",
+   "id": "015573",
+   "name": "DAINJA, DAIN",
+   "position": "Center",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",
@@ -1184,22 +1229,6 @@
  ],
  "short_code": "FC Barcelona",
  "upcoming_games": [
-  {
-   "away": "FC Barcelona",
-   "away_score": null,
-   "away_team_id": "BAR",
-   "game_id": "E2026_168",
-   "gamecode": 168,
-   "home": "Kosner Baskonia Vitoria-Gasteiz",
-   "home_score": null,
-   "home_team_id": "BAS",
-   "id": "E2026_168",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 17,
-   "season_id": "E2026",
-   "utc_date": "2026-12-16T19:30:00Z"
-  },
   {
    "away": "Virtus Bologna",
    "away_score": null,
@@ -1311,6 +1340,22 @@
    "round": 24,
    "season_id": "E2026",
    "utc_date": "2027-01-22T19:00:00Z"
+  },
+  {
+   "away": "Dubai Basketball",
+   "away_score": null,
+   "away_team_id": "DUB",
+   "game_id": "E2026_248",
+   "gamecode": 248,
+   "home": "FC Barcelona",
+   "home_score": null,
+   "home_team_id": "BAR",
+   "id": "E2026_248",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 25,
+   "season_id": "E2026",
+   "utc_date": "2027-01-29T19:30:00Z"
   }
  ]
 }

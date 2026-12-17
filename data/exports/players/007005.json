@@ -32,28 +32,28 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 33.3,
-   "games": 2,
+   "fg2_pct": 25.0,
+   "games": 3,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 18.2,
+   "minutes": 26.5,
    "per36": {
-    "ast": 5.9,
-    "blk": 2.0,
-    "pir": 9.9,
-    "pts": 4.0,
-    "reb": 7.9,
-    "stl": 2.0,
+    "ast": 4.1,
+    "blk": 2.7,
+    "pir": 10.9,
+    "pts": 2.7,
+    "reb": 9.5,
+    "stl": 2.7,
     "tov": 0.0
    },
    "per_game": {
-    "ast": 1.5,
-    "blk": 0.5,
-    "minutes": 9.1,
-    "pir": 2.5,
-    "pts": 1.0,
-    "reb": 2.0,
-    "stl": 0.5,
+    "ast": 1.0,
+    "blk": 0.7,
+    "minutes": 8.8,
+    "pir": 2.7,
+    "pts": 0.7,
+    "reb": 2.3,
+    "stl": 0.7,
     "tov": 0.0
    },
    "provenance": "official",
@@ -64,11 +64,11 @@
    "team_id": "ULM",
    "totals": {
     "ast": 3.0,
-    "blk": 1.0,
-    "pir": 5.0,
+    "blk": 2.0,
+    "pir": 8.0,
     "pts": 2.0,
-    "reb": 4.0,
-    "stl": 1.0,
+    "reb": 7.0,
+    "stl": 2.0,
     "tov": 0.0
    }
   }

@@ -276,6 +276,22 @@
  "name": "ratiopharm ulm",
  "recent_games": [
   {
+   "away": "ratiopharm ulm",
+   "away_score": 91,
+   "away_team_id": "ULM",
+   "game_id": "U2026_158",
+   "gamecode": 158,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 84,
+   "home_team_id": "BOS",
+   "id": "U2026_158",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 10,
+   "season_id": "U2026",
+   "utc_date": "2026-12-16T18:30:00Z"
+  },
+  {
    "away": "Kids&Us Manresa",
    "away_score": 73,
    "away_team_id": "MAN",
@@ -386,22 +402,6 @@
    "round": 3,
    "season_id": "U2026",
    "utc_date": "2026-10-14T16:30:00Z"
-  },
-  {
-   "away": "ratiopharm ulm",
-   "away_score": 89,
-   "away_team_id": "ULM",
-   "game_id": "U2026_31",
-   "gamecode": 31,
-   "home": "Kids&Us Manresa",
-   "home_score": 101,
-   "home_team_id": "MAN",
-   "id": "U2026_31",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 2,
-   "season_id": "U2026",
-   "utc_date": "2026-10-07T18:30:00Z"
   }
  ],
  "roster": [
@@ -1088,22 +1088,6 @@
  ],
  "short_code": "Ulm",
  "upcoming_games": [
-  {
-   "away": "ratiopharm ulm",
-   "away_score": null,
-   "away_team_id": "ULM",
-   "game_id": "U2026_158",
-   "gamecode": 158,
-   "home": "BOSNA BH Telecom Sarajevo",
-   "home_score": null,
-   "home_team_id": "BOS",
-   "id": "U2026_158",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 10,
-   "season_id": "U2026",
-   "utc_date": "2026-12-16T18:30:00Z"
-  },
   {
    "away": "PAOK Thessaloniki",
    "away_score": null,

@@ -77,6 +77,15 @@ CREATE TABLE IF NOT EXISTS games (
     PRIMARY KEY (season_id, gamecode)
 );
 
+-- Per-game box scores from api-live .../games/{gamecode}/stats (JSON payload).
+-- Current season only in practice; payload is already site-shaped.
+CREATE TABLE IF NOT EXISTS game_boxscores (
+    season_id TEXT NOT NULL,
+    gamecode  INTEGER NOT NULL,
+    payload   TEXT NOT NULL,
+    PRIMARY KEY (season_id, gamecode)
+);
+
 CREATE TABLE IF NOT EXISTS standings (
     season_id      TEXT NOT NULL,
     round          INTEGER NOT NULL,

@@ -19,7 +19,12 @@ import requests
 V2 = "https://api-live.euroleague.net/v2"
 HEADERS = {
     "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (compatible; eurostep-pipelines)",
+    # Browser-like UA — datacenter-friendly feeds sometimes 200 empty bodies
+    # (or soft-block) on the short compatible token.
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    ),
 }
 
 
@@ -76,7 +81,17 @@ class EuroleagueClient:
             finally:
                 EuroleagueClient._last_request = time.monotonic()
             if resp.status_code == 200:
-                return resp.json()
+                if not (resp.text or "").strip():
+                    # Empty 200s show up under rate pressure; retry.
+                    last_status = 200
+                    time.sleep(2 ** attempt)
+                    continue
+                try:
+                    return resp.json()
+                except ValueError:
+                    last_status = 200
+                    time.sleep(2 ** attempt)
+                    continue
             if resp.status_code in (400, 404) and ok_missing:
                 return None
             last_status = resp.status_code
@@ -104,6 +119,18 @@ class EuroleagueClient:
         url = f"{V2}/competitions/{self.competition}/seasons/{self.season_id(year)}/games"
         payload = self._get(url, ok_missing=True)
         return payload.get("data", []) if payload else []
+
+    def get_game_stats(self, year: int, gamecode: int) -> dict | None:
+        """Box score for one game (local/road players + team totals).
+
+        Endpoint: /competitions/{E|U}/seasons/{id}/games/{gamecode}/stats
+        Returns None when the game has no stats yet (upcoming / feed lag).
+        """
+        url = (
+            f"{V2}/competitions/{self.competition}/seasons/"
+            f"{self.season_id(year)}/games/{gamecode}/stats"
+        )
+        return self._get(url, ok_missing=True)
 
     # -- euroleague-api package endpoints ---------------------------------
 

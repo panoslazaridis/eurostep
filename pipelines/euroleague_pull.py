@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import sys
 
 from pipelines.lib import db
@@ -18,6 +19,9 @@ from pipelines.lib.euroleague_client import EuroleagueClient, pick
 from pipelines.lib.qa_gates import run_gates
 
 SEASON_FLOOR = 2016
+
+# Re-fetch box scores for games tip-off'd within this many days (late corrections).
+BOXSCORE_REFRESH_DAYS = 3
 
 
 def current_season_year(today: dt.date | None = None) -> int:
@@ -33,6 +37,91 @@ def season_label(year: int) -> str:
 
 def _date_part(value: str | None) -> str | None:
     return value[:10] if value else None
+
+
+def _stat_int(value) -> int | None:
+    if value is None:
+        return None
+    try:
+        return int(round(float(value)))
+    except (TypeError, ValueError):
+        return None
+
+
+def _normalize_line(stats: dict) -> dict:
+    """Map Competition Engine box-score fields to site-facing keys."""
+    seconds = stats.get("timePlayed")
+    try:
+        minutes = round(float(seconds) / 60.0, 1) if seconds is not None else None
+    except (TypeError, ValueError):
+        minutes = None
+    return {
+        "min": minutes,
+        "pts": _stat_int(stats.get("points")),
+        "fg2m": _stat_int(stats.get("fieldGoalsMade2")),
+        "fg2a": _stat_int(stats.get("fieldGoalsAttempted2")),
+        "fg3m": _stat_int(stats.get("fieldGoalsMade3")),
+        "fg3a": _stat_int(stats.get("fieldGoalsAttempted3")),
+        "ftm": _stat_int(stats.get("freeThrowsMade")),
+        "fta": _stat_int(stats.get("freeThrowsAttempted")),
+        "orb": _stat_int(stats.get("offensiveRebounds")),
+        "drb": _stat_int(stats.get("defensiveRebounds")),
+        "reb": _stat_int(stats.get("totalRebounds")),
+        "ast": _stat_int(stats.get("assistances")),
+        "stl": _stat_int(stats.get("steals")),
+        "tov": _stat_int(stats.get("turnovers")),
+        "blk": _stat_int(stats.get("blocksFavour")),
+        "blka": _stat_int(stats.get("blocksAgainst")),
+        "pf": _stat_int(stats.get("foulsCommited")),
+        "fd": _stat_int(stats.get("foulsReceived")),
+        "pir": _stat_int(stats.get("valuation")),
+        "pm": _stat_int(stats.get("plusMinus")),
+    }
+
+
+def normalize_boxscore(raw: dict) -> dict:
+    """Competition Engine stats payload -> {home, away} box score.
+
+    Note: in this feed `team` is team-only residual stats (not club identity);
+    club codes come from each player row's `player.club`.
+    """
+
+    def side(block: dict | None) -> dict:
+        block = block or {}
+        players = []
+        team_code = team_name = None
+        for row in block.get("players") or []:
+            pl = row.get("player") or {}
+            person = pl.get("person") or {}
+            club = pl.get("club") or {}
+            if team_code is None and club.get("code"):
+                team_code = club.get("code")
+                team_name = club.get("name")
+            st = row.get("stats") or {}
+            line = _normalize_line(st)
+            players.append({
+                "player_id": person.get("code"),
+                "player": person.get("name"),
+                "dorsal": pl.get("dorsal") or st.get("dorsal"),
+                "starter": bool(st.get("startFive") or st.get("startFive2")),
+                **line,
+            })
+        # Starters first, then minutes desc (DNP / low minutes at bottom).
+        players.sort(
+            key=lambda p: (
+                0 if p.get("starter") else 1,
+                -(p.get("min") or 0),
+                p.get("player") or "",
+            )
+        )
+        return {
+            "team_id": team_code,
+            "team": team_name,
+            "players": players,
+            "total": _normalize_line(block.get("total") or {}),
+        }
+
+    return {"home": side(raw.get("local")), "away": side(raw.get("road"))}
 
 
 def pull_games(client: EuroleagueClient, conn, year: int) -> None:
@@ -58,6 +147,59 @@ def pull_games(client: EuroleagueClient, conn, year: int) -> None:
             "away_score": road.get("score") if game.get("played") else None,
             "played": 1 if game.get("played") else 0,
         })
+
+
+def pull_boxscores(client: EuroleagueClient, conn, year: int) -> int:
+    """Fetch box scores for played games in this competition/season.
+
+    Skips games already stored unless tip-off was within BOXSCORE_REFRESH_DAYS
+    (covers late stat corrections). Returns number of box scores written.
+    """
+    season_id = client.season_id(year)
+    today = dt.date.today()
+    floor = (today - dt.timedelta(days=BOXSCORE_REFRESH_DAYS)).isoformat()
+    existing = {
+        r["gamecode"]: True
+        for r in conn.execute(
+            "SELECT gamecode FROM game_boxscores WHERE season_id = ?",
+            (season_id,),
+        )
+    }
+    targets = [
+        dict(r)
+        for r in conn.execute(
+            """SELECT gamecode, utc_date FROM games
+               WHERE season_id = ? AND played = 1
+               ORDER BY utc_date""",
+            (season_id,),
+        )
+    ]
+    written = 0
+    for row in targets:
+        code = row["gamecode"]
+        tip = (row["utc_date"] or "")[:10]
+        if code in existing and tip and tip < floor:
+            continue
+        raw = client.get_game_stats(year, code)
+        if not raw:
+            continue
+        payload = normalize_boxscore(raw)
+        # Ensure players exist for roster links on the game page.
+        for side in (payload["home"], payload["away"]):
+            for p in side.get("players") or []:
+                pid, name = p.get("player_id"), p.get("player")
+                if pid and name:
+                    db.upsert(conn, "players", ["player_id"], {
+                        "player_id": pid,
+                        "full_name": name,
+                    })
+        db.upsert(conn, "game_boxscores", ["season_id", "gamecode"], {
+            "season_id": season_id,
+            "gamecode": code,
+            "payload": json.dumps(payload, sort_keys=True, ensure_ascii=False),
+        })
+        written += 1
+    return written
 
 
 def pull_season(client: EuroleagueClient, conn, year: int) -> None:
@@ -113,6 +255,8 @@ def pull_season(client: EuroleagueClient, conn, year: int) -> None:
         })
 
     pull_games(client, conn, year)
+    n_box = pull_boxscores(client, conn, year)
+    print(f"  box scores written/updated: {n_box}", flush=True)
 
     stats = client.get_player_season_stats(year)
     for row in stats:
@@ -231,6 +375,8 @@ def main() -> None:
             )
             if args.games_only:
                 pull_games(client, conn, year)
+                n_box = pull_boxscores(client, conn, year)
+                print(f"  box scores written/updated: {n_box}", flush=True)
             else:
                 pull_season(client, conn, year)
             season_ids.append(client.season_id(year))

@@ -18,7 +18,8 @@ MAX_MOVEMENTS_PER_DAY = 50
 # a corrupted scratch copy — never legitimate data.
 MONOTONIC_TABLES = (
     "players", "teams", "seasons", "team_seasons",
-    "player_season_stats", "games", "roster_snapshots", "movements",
+    "player_season_stats", "games", "game_boxscores",
+    "roster_snapshots", "movements",
 )
 
 

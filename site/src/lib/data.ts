@@ -248,6 +248,50 @@ export interface Game {
   played: boolean;
 }
 
+export interface BoxscoreLine {
+  min: number | null;
+  pts: number | null;
+  fg2m: number | null;
+  fg2a: number | null;
+  fg3m: number | null;
+  fg3a: number | null;
+  ftm: number | null;
+  fta: number | null;
+  orb: number | null;
+  drb: number | null;
+  reb: number | null;
+  ast: number | null;
+  stl: number | null;
+  tov: number | null;
+  blk: number | null;
+  blka: number | null;
+  pf: number | null;
+  fd: number | null;
+  pir: number | null;
+  pm: number | null;
+}
+
+export interface BoxscorePlayer extends BoxscoreLine {
+  player_id: string | null;
+  player: string | null;
+  dorsal: string | number | null;
+  starter: boolean;
+}
+
+export interface BoxscoreSide {
+  team_id: string | null;
+  team: string | null;
+  players: BoxscorePlayer[];
+  total: BoxscoreLine;
+}
+
+export interface GameDetail extends Game {
+  boxscore?: {
+    home: BoxscoreSide;
+    away: BoxscoreSide;
+  };
+}
+
 function read<T>(...parts: string[]): T {
   return JSON.parse(readFileSync(join(EXPORTS, ...parts), "utf-8")) as T;
 }
@@ -532,6 +576,20 @@ export function getGame(seasonId: string, gamecode: number | string): Game | nul
     return data.games?.find((g) => g.gamecode === code) ?? null;
   } catch {
     return null;
+  }
+}
+
+/** Game + box score when exported for the current season. */
+export function getGameDetail(
+  seasonId: string,
+  gamecode: number | string,
+): GameDetail | null {
+  const code = Number(gamecode);
+  try {
+    return read<GameDetail>("games", seasonId, `${code}.json`);
+  } catch {
+    const base = getGame(seasonId, code);
+    return base ? { ...base } : null;
   }
 }
 

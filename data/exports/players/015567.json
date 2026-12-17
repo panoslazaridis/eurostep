@@ -1,117 +1,18 @@
 {
  "availability": null,
- "birth_date": "2002-06-14",
- "claims": [
-  {
-   "claim_type": "signing",
-   "confidence": 39.37884866212913,
-   "published_at": "2026-12-10",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5"
-    }
-   ],
-   "status": "reported",
-   "summary": "Ilimane Diop signs with Cluj-Napoca, Jaylin Henderson to Trento",
-   "trending": true
-  }
- ],
+ "birth_date": null,
+ "claims": [],
  "contract": null,
- "country": "United States of America",
- "height_cm": 191,
+ "country": null,
+ "height_cm": null,
  "id": "015567",
- "movements": [
-  {
-   "contract_years": null,
-   "date": "2026-12-16",
-   "fee_eur": null,
-   "from": "KOPING STARS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HENDERSON, JAYLIN",
-   "player_id": "015567",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dolomiti Energia Trento",
-   "to_team_id": "TRN",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-11",
-   "fee_eur": null,
-   "from": "KOPING STARS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HENDERSON, JAYLIN",
-   "player_id": "015567",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dolomiti Energia Trento",
-   "to_team_id": "TRN",
-   "type": "arrival"
-  }
- ],
+ "movements": [],
  "name": "HENDERSON, JAYLIN",
  "nba_person_id": null,
- "position": "Guard",
- "seasons": [
-  {
-   "competition": "U",
-   "fg2_pct": 66.7,
-   "fg3_pct": 0.0,
-   "ft_pct": 75.0,
-   "games": 1,
-   "games_started": 0,
-   "label": "2026-27",
-   "minutes": 22.2,
-   "per36": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": 8.1,
-    "pts": 16.2,
-    "reb": 11.3,
-    "stl": 0.0,
-    "tov": 9.7
-   },
-   "per_game": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "minutes": 22.2,
-    "pir": 5.0,
-    "pts": 10.0,
-    "reb": 7.0,
-    "stl": 0.0,
-    "tov": 6.0
-   },
-   "provenance": "official",
-   "season_id": "U2026",
-   "source": "euroleague",
-   "start_year": 2026,
-   "team": "Dolomiti Energia Trento",
-   "team_id": "TRN",
-   "totals": {
-    "ast": 0.0,
-    "blk": 0.0,
-    "pir": 5.0,
-    "pts": 10.0,
-    "reb": 7.0,
-    "stl": 0.0,
-    "tov": 6.0
-   }
-  }
- ],
- "team": "Dolomiti Energia Trento",
- "team_id": "TRN",
+ "position": null,
+ "seasons": [],
+ "team": null,
+ "team_id": null,
  "valuation": null,
  "valuation_history": []
 }

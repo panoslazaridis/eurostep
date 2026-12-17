@@ -1,24 +1,7 @@
 {
  "availability": null,
  "birth_date": "1993-04-10",
- "claims": [
-  {
-   "claim_type": "interest",
-   "confidence": 35.323222906292365,
-   "published_at": "2026-12-14",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZG83OW43UzVsNFRUbzV4SFlTckQ4YlVQTUNKRzZacVhxMUJLdGdta2REZUlyTkpNdDByWWc4OVE2eExMTWdzRTZHYXBFMmxLYUhtTDVIUUZVSFI2VjZzUDN0RGl3dHFxSGZmVUo5ZWxJeHB0eHBwMlBtaUJsb2FXMHlPcEptU2x0T2lKVUFzMFNxejFuUFBKQ3RwVlpmZGI1Z3NNN1VTWGhaZ0E0LUFJ?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZG83OW43UzVsNFRUbzV4SFlTckQ4YlVQTUNKRzZacVhxMUJLdGdta2REZUlyTkpNdDByWWc4OVE2eExMTWdzRTZHYXBFMmxLYUhtTDVIUUZVSFI2VjZzUDN0RGl3dHFxSGZmVUo5ZWxJeHB0eHBwMlBtaUJsb2FXMHlPcEptU2x0T2lKVUFzMFNxejFuUFBKQ3RwVlpmZGI1Z3NNN1VTWGhaZ0E0LUFJ?oc=5"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Olympiacos frontrunners for Chris Jones, Hapoel and PAOK in the race",
-   "trending": true
-  }
- ],
+ "claims": [],
  "contract": null,
  "country": "United States of America",
  "height_cm": 188,
@@ -313,31 +296,31 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 57.1,
-   "fg3_pct": 30.6,
-   "ft_pct": 88.9,
-   "games": 15,
-   "games_started": 12,
+   "fg2_pct": 58.7,
+   "fg3_pct": 38.1,
+   "ft_pct": 90.0,
+   "games": 16,
+   "games_started": 13,
    "label": "2026-27",
-   "minutes": 299.0,
+   "minutes": 324.4,
    "per36": {
-    "ast": 9.5,
+    "ast": 9.1,
     "blk": 0.1,
-    "pir": 23.1,
-    "pts": 15.5,
-    "reb": 4.0,
-    "stl": 1.4,
+    "pir": 24.4,
+    "pts": 17.1,
+    "reb": 3.7,
+    "stl": 1.7,
     "tov": 3.3
    },
    "per_game": {
-    "ast": 5.3,
+    "ast": 5.1,
     "blk": 0.1,
-    "minutes": 19.9,
-    "pir": 12.8,
-    "pts": 8.6,
-    "reb": 2.2,
-    "stl": 0.8,
-    "tov": 1.8
+    "minutes": 20.3,
+    "pir": 13.8,
+    "pts": 9.6,
+    "reb": 2.1,
+    "stl": 0.9,
+    "tov": 1.9
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -346,13 +329,13 @@
    "team": "Crvena Zvezda Meridianbet Belgrade",
    "team_id": "RED",
    "totals": {
-    "ast": 79.0,
+    "ast": 82.0,
     "blk": 1.0,
-    "pir": 192.0,
-    "pts": 129.0,
+    "pir": 220.0,
+    "pts": 154.0,
     "reb": 33.0,
-    "stl": 12.0,
-    "tov": 27.0
+    "stl": 15.0,
+    "tov": 30.0
    }
   }
  ],

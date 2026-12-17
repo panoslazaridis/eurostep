@@ -1,45 +1,30 @@
 {
  "availability": null,
  "birth_date": "1990-08-17",
- "claims": [
-  {
-   "claim_type": "interest",
-   "confidence": 30.454244896339826,
-   "published_at": "2026-12-15",
-   "source_outlet": "Basketballsphere",
-   "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MODJDal9iTUFsNFZKbWNsRWdTUFd1YjVveXIzSjd6aFBIWDBqSlZobGdVODhJb05YLS1rUHcyX21MdmNWcHZRSkVvMTkyTDBraktFa1BNSjVKSmVMTk5Fc3l5UVFDVmhXQXFlUHZCb2RFUlltV2NYaVFkWEFscFk?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Basketballsphere",
-     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MODJDal9iTUFsNFZKbWNsRWdTUFd1YjVveXIzSjd6aFBIWDBqSlZobGdVODhJb05YLS1rUHcyX21MdmNWcHZRSkVvMTkyTDBraktFa1BNSjVKSmVMTk5Fc3l5UVFDVmhXQXFlUHZCb2RFUlltV2NYaVFkWEFscFk?oc=5"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Olympiacos bring Shaquielle McKissic back on 1+1-year deal",
-   "trending": true
-  },
-  {
-   "claim_type": "talks",
-   "confidence": 23.642024369697438,
-   "published_at": "2026-12-03",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdW5qam0xSW5FNnhfTkllRVluLVZQSFV2LVVmSDljRVRqYWdhWjYxUjNlNm9MaVYwTnNHd3BpdWpTcXdKY2dOMjZDWWZpcVhiaW9sMThTZVZiVFZlMjd0TmRaME5Nb0xmOHBjZ0VvVnZJYkZRMUllR2dpaUpGRUM2ZDVLajdrcnFtdGZESmp5NVJpa25QMlJzb09NWER4Y1hBckE?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdW5qam0xSW5FNnhfTkllRVluLVZQSFV2LVVmSDljRVRqYWdhWjYxUjNlNm9MaVYwTnNHd3BpdWpTcXdKY2dOMjZDWWZpcVhiaW9sMThTZVZiVFZlMjd0TmRaME5Nb0xmOHBjZ0VvVnZJYkZRMUllR2dpaUpGRUM2ZDVLajdrcnFtdGZESmp5NVJpa25QMlJzb09NWER4Y1hBckE?oc=5"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Olympiacos and Shaquielle McKissic open talks again",
-   "trending": true
-  }
- ],
+ "claims": [],
  "contract": null,
  "country": "United States of America",
  "height_cm": 196,
  "id": "007853",
  "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-17",
+   "fee_eur": null,
+   "from": "TURK TELEKOM",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MCKISSIC, SHAQUIELLE",
+   "player_id": "007853",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "arrival"
+  },
   {
    "contract_years": null,
    "date": "2026-09-09",

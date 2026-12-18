@@ -151,6 +151,22 @@
  "recent_games": [
   {
    "away": "Zalgiris Kaunas",
+   "away_score": 110,
+   "away_team_id": "ZAL",
+   "game_id": "E2026_171",
+   "gamecode": 171,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 109,
+   "home_team_id": "HTA",
+   "id": "E2026_171",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T18:00:00Z"
+  },
+  {
+   "away": "Zalgiris Kaunas",
    "away_score": 93,
    "away_team_id": "ZAL",
    "game_id": "E2026_161",
@@ -260,22 +276,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T19:30:00Z"
-  },
-  {
-   "away": "Zalgiris Kaunas",
-   "away_score": 83,
-   "away_team_id": "ZAL",
-   "game_id": "E2026_97",
-   "gamecode": 97,
-   "home": "Besiktas Fuzul Istanbul",
-   "home_score": 67,
-   "home_team_id": "BES",
-   "id": "E2026_97",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-06T17:00:00Z"
   }
  ],
  "roster": [
@@ -1175,22 +1175,6 @@
  "short_code": "Zalgiris",
  "upcoming_games": [
   {
-   "away": "Zalgiris Kaunas",
-   "away_score": null,
-   "away_team_id": "ZAL",
-   "game_id": "E2026_171",
-   "gamecode": 171,
-   "home": "Hapoel IBI Tel Aviv",
-   "home_score": null,
-   "home_team_id": "HTA",
-   "id": "E2026_171",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-17T18:00:00Z"
-  },
-  {
    "away": "Valencia Basket",
    "away_score": null,
    "away_team_id": "PAM",
@@ -1301,6 +1285,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-28T19:30:00Z"
+  },
+  {
+   "away": "Zalgiris Kaunas",
+   "away_score": null,
+   "away_team_id": "ZAL",
+   "game_id": "E2026_252",
+   "gamecode": 252,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": null,
+   "home_team_id": "IST",
+   "id": "E2026_252",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T17:30:00Z"
   }
  ]
 }

@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 64.7,
-   "fg3_pct": 31.2,
-   "ft_pct": 83.3,
-   "games": 12,
-   "games_started": 0,
+   "fg2_pct": 68.4,
+   "fg3_pct": 30.0,
+   "ft_pct": 90.0,
+   "games": 13,
+   "games_started": 1,
    "label": "2026-27",
-   "minutes": 147.6,
+   "minutes": 166.4,
    "per36": {
-    "ast": 3.2,
+    "ast": 3.0,
     "blk": 0.0,
-    "pir": 9.8,
-    "pts": 10.2,
+    "pir": 10.6,
+    "pts": 11.5,
     "reb": 3.7,
-    "stl": 0.7,
-    "tov": 2.7
+    "stl": 0.6,
+    "tov": 2.4
    },
    "per_game": {
     "ast": 1.1,
     "blk": 0.0,
-    "minutes": 12.3,
-    "pir": 3.3,
-    "pts": 3.5,
-    "reb": 1.2,
+    "minutes": 12.8,
+    "pir": 3.8,
+    "pts": 4.1,
+    "reb": 1.3,
     "stl": 0.2,
-    "tov": 0.9
+    "tov": 0.8
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -65,11 +65,11 @@
    "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
    "totals": {
-    "ast": 13.0,
+    "ast": 14.0,
     "blk": 0.0,
-    "pir": 40.0,
-    "pts": 42.0,
-    "reb": 15.0,
+    "pir": 49.0,
+    "pts": 53.0,
+    "reb": 17.0,
     "stl": 3.0,
     "tov": 11.0
    }

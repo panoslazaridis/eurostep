@@ -259,6 +259,22 @@
  "recent_games": [
   {
    "away": "Dubai Basketball",
+   "away_score": 101,
+   "away_team_id": "DUB",
+   "game_id": "E2026_172",
+   "gamecode": 172,
+   "home": "LDLC ASVEL Villeurbanne",
+   "home_score": 85,
+   "home_team_id": "ASV",
+   "id": "E2026_172",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T19:00:00Z"
+  },
+  {
+   "away": "Dubai Basketball",
    "away_score": 77,
    "away_team_id": "DUB",
    "game_id": "E2026_162",
@@ -368,22 +384,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T19:15:00Z"
-  },
-  {
-   "away": "Dubai Basketball",
-   "away_score": 93,
-   "away_team_id": "DUB",
-   "game_id": "E2026_98",
-   "gamecode": 98,
-   "home": "Virtus Bologna",
-   "home_score": 75,
-   "home_team_id": "VIR",
-   "id": "E2026_98",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-06T19:30:00Z"
   }
  ],
  "roster": [
@@ -1220,22 +1220,6 @@
  "short_code": "Dubai",
  "upcoming_games": [
   {
-   "away": "Dubai Basketball",
-   "away_score": null,
-   "away_team_id": "DUB",
-   "game_id": "E2026_172",
-   "gamecode": 172,
-   "home": "LDLC ASVEL Villeurbanne",
-   "home_score": null,
-   "home_team_id": "ASV",
-   "id": "E2026_172",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-17T19:00:00Z"
-  },
-  {
    "away": "Panathinaikos AKTOR Athens",
    "away_score": null,
    "away_team_id": "PAN",
@@ -1346,6 +1330,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:30:00Z"
+  },
+  {
+   "away": "Dubai Basketball",
+   "away_score": null,
+   "away_team_id": "DUB",
+   "game_id": "E2026_256",
+   "gamecode": 256,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_256",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T19:15:00Z"
   }
  ]
 }

@@ -114,6 +114,22 @@
  "name": "Hapoel IBI Tel Aviv",
  "recent_games": [
   {
+   "away": "Zalgiris Kaunas",
+   "away_score": 110,
+   "away_team_id": "ZAL",
+   "game_id": "E2026_171",
+   "gamecode": 171,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 109,
+   "home_team_id": "HTA",
+   "id": "E2026_171",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T18:00:00Z"
+  },
+  {
    "away": "Hapoel IBI Tel Aviv",
    "away_score": 65,
    "away_team_id": "HTA",
@@ -224,22 +240,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T19:05:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": 93,
-   "away_team_id": "BAR",
-   "game_id": "E2026_93",
-   "gamecode": 93,
-   "home": "Hapoel IBI Tel Aviv",
-   "home_score": 90,
-   "home_team_id": "HTA",
-   "id": "E2026_93",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-05T18:45:00Z"
   }
  ],
  "roster": [
@@ -1095,22 +1095,6 @@
  "short_code": "Hapoel TLV",
  "upcoming_games": [
   {
-   "away": "Zalgiris Kaunas",
-   "away_score": null,
-   "away_team_id": "ZAL",
-   "game_id": "E2026_171",
-   "gamecode": 171,
-   "home": "Hapoel IBI Tel Aviv",
-   "home_score": null,
-   "home_team_id": "HTA",
-   "id": "E2026_171",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-17T18:00:00Z"
-  },
-  {
    "away": "Partizan Mozzart Bet Belgrade",
    "away_score": null,
    "away_team_id": "PAR",
@@ -1221,6 +1205,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:00:00Z"
+  },
+  {
+   "away": "Olympiacos Piraeus",
+   "away_score": null,
+   "away_team_id": "OLY",
+   "game_id": "E2026_257",
+   "gamecode": 257,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_257",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-03T18:45:00Z"
   }
  ]
 }

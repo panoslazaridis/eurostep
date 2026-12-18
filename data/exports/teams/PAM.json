@@ -186,6 +186,22 @@
  "name": "Valencia Basket",
  "recent_games": [
   {
+   "away": "Valencia Basket",
+   "away_score": 101,
+   "away_team_id": "PAM",
+   "game_id": "E2026_174",
+   "gamecode": 174,
+   "home": "Real Madrid",
+   "home_score": 107,
+   "home_team_id": "MAD",
+   "id": "E2026_174",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T19:45:00Z"
+  },
+  {
    "away": "Dubai Basketball",
    "away_score": 77,
    "away_team_id": "DUB",
@@ -296,22 +312,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T19:30:00Z"
-  },
-  {
-   "away": "Valencia Basket",
-   "away_score": 84,
-   "away_team_id": "PAM",
-   "game_id": "E2026_96",
-   "gamecode": 96,
-   "home": "Armani Olimpia Milan",
-   "home_score": 73,
-   "home_team_id": "MIL",
-   "id": "E2026_96",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-05T19:30:00Z"
   }
  ],
  "roster": [
@@ -1055,22 +1055,6 @@
    "away": "Valencia Basket",
    "away_score": null,
    "away_team_id": "PAM",
-   "game_id": "E2026_174",
-   "gamecode": 174,
-   "home": "Real Madrid",
-   "home_score": null,
-   "home_team_id": "MAD",
-   "id": "E2026_174",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-17T19:45:00Z"
-  },
-  {
-   "away": "Valencia Basket",
-   "away_score": null,
-   "away_team_id": "PAM",
    "game_id": "E2026_188",
    "gamecode": 188,
    "home": "Zalgiris Kaunas",
@@ -1178,6 +1162,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-28T19:00:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
+   "away_score": null,
+   "away_team_id": "MIL",
+   "game_id": "E2026_260",
+   "gamecode": 260,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_260",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-03T19:45:00Z"
   }
  ]
 }

@@ -186,6 +186,22 @@
  "name": "Real Madrid",
  "recent_games": [
   {
+   "away": "Valencia Basket",
+   "away_score": 101,
+   "away_team_id": "PAM",
+   "game_id": "E2026_174",
+   "gamecode": 174,
+   "home": "Real Madrid",
+   "home_score": 107,
+   "home_team_id": "MAD",
+   "id": "E2026_174",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-17T19:45:00Z"
+  },
+  {
    "away": "FC Bayern Munich",
    "away_score": 100,
    "away_team_id": "MUN",
@@ -296,22 +312,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T20:00:00Z"
-  },
-  {
-   "away": "Panathinaikos AKTOR Athens",
-   "away_score": 115,
-   "away_team_id": "PAN",
-   "game_id": "E2026_91",
-   "gamecode": 91,
-   "home": "Real Madrid",
-   "home_score": 112,
-   "home_team_id": "MAD",
-   "id": "E2026_91",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-04T19:45:00Z"
   }
  ],
  "roster": [
@@ -1325,22 +1325,6 @@
  "short_code": "Real Madrid",
  "upcoming_games": [
   {
-   "away": "Valencia Basket",
-   "away_score": null,
-   "away_team_id": "PAM",
-   "game_id": "E2026_174",
-   "gamecode": 174,
-   "home": "Real Madrid",
-   "home_score": null,
-   "home_team_id": "MAD",
-   "id": "E2026_174",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-17T19:45:00Z"
-  },
-  {
    "away": "Real Madrid",
    "away_score": null,
    "away_team_id": "MAD",
@@ -1451,6 +1435,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T17:45:00Z"
+  },
+  {
+   "away": "Real Madrid",
+   "away_score": null,
+   "away_team_id": "MAD",
+   "game_id": "E2026_255",
+   "gamecode": 255,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": null,
+   "home_team_id": "PAR",
+   "id": "E2026_255",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T19:45:00Z"
   }
  ]
 }

@@ -4,12 +4,31 @@
  "claims": [],
  "contract": null,
  "country": "Slovenia",
- "height_cm": 196,
+ "height_cm": 200,
  "id": "013858",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-18",
+   "fee_eur": null,
+   "from": "CEDEVITA OLIMPIJA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CIPERLE, MAKS",
+   "player_id": "013858",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  }
+ ],
  "name": "CIPERLE, MAKS",
  "nba_person_id": null,
- "position": "Guard",
+ "position": "Forward",
  "seasons": [
   {
    "competition": "U",

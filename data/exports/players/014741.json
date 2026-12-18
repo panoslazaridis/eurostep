@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "E",
-   "fg2_pct": 38.7,
-   "fg3_pct": 45.5,
+   "fg2_pct": 36.4,
+   "fg3_pct": 41.7,
    "ft_pct": 81.8,
-   "games": 15,
+   "games": 16,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 204.4,
+   "minutes": 215.6,
    "per36": {
     "ast": 8.5,
     "blk": 0.0,
-    "pir": 13.0,
-    "pts": 11.1,
-    "reb": 4.2,
+    "pir": 12.0,
+    "pts": 10.5,
+    "reb": 4.3,
     "stl": 0.7,
-    "tov": 2.6
+    "tov": 2.5
    },
    "per_game": {
     "ast": 3.2,
     "blk": 0.0,
-    "minutes": 13.6,
-    "pir": 4.9,
-    "pts": 4.2,
+    "minutes": 13.5,
+    "pir": 4.5,
+    "pts": 3.9,
     "reb": 1.6,
-    "stl": 0.3,
-    "tov": 1.0
+    "stl": 0.2,
+    "tov": 0.9
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -46,11 +46,11 @@
    "team": "Valencia Basket",
    "team_id": "PAM",
    "totals": {
-    "ast": 48.0,
+    "ast": 51.0,
     "blk": 0.0,
-    "pir": 74.0,
+    "pir": 72.0,
     "pts": 63.0,
-    "reb": 24.0,
+    "reb": 26.0,
     "stl": 4.0,
     "tov": 15.0
    }

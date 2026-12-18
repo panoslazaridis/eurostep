@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "2004-08-30",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "departure",
+   "confidence": 43.0,
+   "published_at": "2026-12-18",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://www.eurohoops.net/en/euroleague/2051737/zacharie-perrin-injury-update-baskonia-euroleague/",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://www.eurohoops.net/en/euroleague/2051737/zacharie-perrin-injury-update-baskonia-euroleague/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Baskonia sidelines Zacharie Perrin with left hamstring strain",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "France",
  "height_cm": 208,

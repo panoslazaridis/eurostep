@@ -640,7 +640,14 @@
    }
   },
   {
-   "availability": null,
+   "availability": {
+    "as_of": "2026-12-18",
+    "provenance": "reported",
+    "round": 18,
+    "source_outlet": "Eurohoops",
+    "source_url": "https://www.eurohoops.net/en/euroleague/2051694/injury-report-round-18-punter-questionable-hayes-davis-walker-out-vezenkov-returns-euroleague/",
+    "status": "out"
+   },
    "birth_date": "1996-02-18",
    "country": "Greece",
    "id": "009849",
@@ -698,7 +705,7 @@
   },
   {
    "availability": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "provenance": "reported",
     "round": 17,
     "source_outlet": "Eurohoops",

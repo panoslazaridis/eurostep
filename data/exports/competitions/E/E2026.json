@@ -6102,12 +6102,12 @@
     "value": 5.7
    },
    {
-    "games": 16,
+    "games": 17,
     "player": "JONES, CHRIS",
     "player_id": "010568",
     "team": "Crvena Zvezda Meridianbet Belgrade",
     "team_id": "RED",
-    "value": 5.1
+    "value": 5.5
    },
    {
     "games": 15,
@@ -6192,7 +6192,7 @@
     "value": 20.3
    },
    {
-    "games": 17,
+    "games": 18,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
@@ -6206,14 +6206,6 @@
     "team": "Hapoel IBI Tel Aviv",
     "team_id": "HTA",
     "value": 19.9
-   },
-   {
-    "games": 14,
-    "player": "HIFI, NADIR",
-    "player_id": "012640",
-    "team": "Paris Basketball",
-    "team_id": "PRS",
-    "value": 19.4
    },
    {
     "games": 18,
@@ -6230,6 +6222,14 @@
     "team": "Valencia Basket",
     "team_id": "PAM",
     "value": 19.2
+   },
+   {
+    "games": 15,
+    "player": "HIFI, NADIR",
+    "player_id": "012640",
+    "team": "Paris Basketball",
+    "team_id": "PRS",
+    "value": 19.0
    },
    {
     "games": 18,
@@ -6250,12 +6250,12 @@
   ],
   "pts": [
    {
-    "games": 14,
+    "games": 15,
     "player": "HIFI, NADIR",
     "player_id": "012640",
     "team": "Paris Basketball",
     "team_id": "PRS",
-    "value": 20.1
+    "value": 19.8
    },
    {
     "games": 16,
@@ -6274,12 +6274,20 @@
     "value": 18.0
    },
    {
-    "games": 11,
+    "games": 12,
     "player": "NUNN, KENDRICK",
     "player_id": "012774",
     "team": "Panathinaikos AKTOR Athens",
     "team_id": "PAN",
-    "value": 17.2
+    "value": 16.8
+   },
+   {
+    "games": 16,
+    "player": "WASHINGTON, DUANE",
+    "player_id": "013370",
+    "team": "FC Bayern Munich",
+    "team_id": "MUN",
+    "value": 16.6
    },
    {
     "games": 18,
@@ -6298,22 +6306,6 @@
     "value": 16.3
    },
    {
-    "games": 15,
-    "player": "WASHINGTON, DUANE",
-    "player_id": "013370",
-    "team": "FC Bayern Munich",
-    "team_id": "MUN",
-    "value": 16.1
-   },
-   {
-    "games": 10,
-    "player": "PUNTER, KEVIN",
-    "player_id": "009862",
-    "team": "FC Barcelona",
-    "team_id": "BAR",
-    "value": 15.9
-   },
-   {
     "games": 18,
     "player": "EDWARDS, CARSEN",
     "player_id": "011987",
@@ -6328,6 +6320,14 @@
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
     "value": 15.5
+   },
+   {
+    "games": 18,
+    "player": "JONES, CARLIK",
+    "player_id": "013369",
+    "team": "Partizan Mozzart Bet Belgrade",
+    "team_id": "PAR",
+    "value": 15.4
    }
   ],
   "reb": [
@@ -6348,14 +6348,6 @@
     "value": 8.4
    },
    {
-    "games": 6,
-    "player": "KAMENJAS, KENAN",
-    "player_id": "008325",
-    "team": "Kosner Baskonia Vitoria-Gasteiz",
-    "team_id": "BAS",
-    "value": 7.8
-   },
-   {
     "games": 10,
     "player": "NEBO, JOSH",
     "player_id": "011199",
@@ -6372,20 +6364,28 @@
     "value": 7.2
    },
    {
-    "games": 17,
+    "games": 7,
+    "player": "KAMENJAS, KENAN",
+    "player_id": "008325",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
+    "value": 7.0
+   },
+   {
+    "games": 18,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
     "team_id": "VIR",
-    "value": 7.1
+    "value": 6.9
    },
    {
-    "games": 11,
+    "games": 12,
     "player": "FARIED, KENNETH",
     "player_id": "011284",
     "team": "Kosner Baskonia Vitoria-Gasteiz",
     "team_id": "BAS",
-    "value": 6.9
+    "value": 6.8
    },
    {
     "games": 18,
@@ -6404,7 +6404,7 @@
     "value": 6.6
    },
    {
-    "games": 15,
+    "games": 16,
     "player": "WILEY, AUSTIN",
     "player_id": "013278",
     "team": "FC Bayern Munich",

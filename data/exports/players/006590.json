@@ -487,10 +487,53 @@
     "stl": 12.0,
     "tov": 10.0
    }
+  },
+  {
+   "competition": "E",
+   "fg2_pct": 50.0,
+   "fg3_pct": 60.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 12.0,
+   "per36": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 23.9,
+    "pts": 32.9,
+    "reb": 6.0,
+    "stl": 0.0,
+    "tov": 6.0
+   },
+   "per_game": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "minutes": 12.0,
+    "pir": 8.0,
+    "pts": 11.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
+   "totals": {
+    "ast": 2.0,
+    "blk": 0.0,
+    "pir": 8.0,
+    "pts": 11.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Anadolu Efes Istanbul",
- "team_id": "IST",
+ "team": "Paris Basketball",
+ "team_id": "PRS",
  "valuation": {
   "date": "2026-12-07",
   "factors": {

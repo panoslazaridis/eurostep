@@ -47,9 +47,51 @@
  "name": "DAINJA, DAIN",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 10.8,
+   "per36": {
+    "ast": 0.0,
+    "blk": 3.3,
+    "pir": 3.3,
+    "pts": 0.0,
+    "reb": 10.0,
+    "stl": 0.0,
+    "tov": 3.3
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "minutes": 10.8,
+    "pir": 1.0,
+    "pts": 0.0,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "FC Barcelona",
+   "team_id": "BAR",
+   "totals": {
+    "ast": 0.0,
+    "blk": 1.0,
+    "pir": 1.0,
+    "pts": 0.0,
+    "reb": 3.0,
+    "stl": 0.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "FC Barcelona",
+ "team_id": "BAR",
  "valuation": null,
  "valuation_history": []
 }

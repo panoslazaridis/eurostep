@@ -29,9 +29,53 @@
  "name": "BJELIC, ANDREJ",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 66.7,
+   "fg3_pct": 33.3,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 11.6,
+   "per36": {
+    "ast": 3.1,
+    "blk": 0.0,
+    "pir": 12.4,
+    "pts": 21.8,
+    "reb": 6.2,
+    "stl": 3.1,
+    "tov": 6.2
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 11.6,
+    "pir": 4.0,
+    "pts": 7.0,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Crvena Zvezda Meridianbet Belgrade",
+   "team_id": "RED",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 4.0,
+    "pts": 7.0,
+    "reb": 2.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Crvena Zvezda Meridianbet Belgrade",
+ "team_id": "RED",
  "valuation": null,
  "valuation_history": []
 }

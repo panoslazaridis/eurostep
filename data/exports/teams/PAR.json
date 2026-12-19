@@ -277,6 +277,22 @@
  "recent_games": [
   {
    "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": 71,
+   "away_team_id": "PAR",
+   "game_id": "E2026_180",
+   "gamecode": 180,
+   "home": "Olympiacos Piraeus",
+   "home_score": 80,
+   "home_team_id": "OLY",
+   "id": "E2026_180",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T18:30:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
    "away_score": 76,
    "away_team_id": "PAR",
    "game_id": "E2026_169",
@@ -386,22 +402,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-11T19:45:00Z"
-  },
-  {
-   "away": "Maccabi Rapyd Tel Aviv",
-   "away_score": 67,
-   "away_team_id": "TEL",
-   "game_id": "E2026_99",
-   "gamecode": 99,
-   "home": "Partizan Mozzart Bet Belgrade",
-   "home_score": 88,
-   "home_team_id": "PAR",
-   "id": "E2026_99",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-06T19:45:00Z"
   }
  ],
  "roster": [
@@ -1281,22 +1281,6 @@
    "away": "Partizan Mozzart Bet Belgrade",
    "away_score": null,
    "away_team_id": "PAR",
-   "game_id": "E2026_180",
-   "gamecode": 180,
-   "home": "Olympiacos Piraeus",
-   "home_score": null,
-   "home_team_id": "OLY",
-   "id": "E2026_180",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T18:30:00Z"
-  },
-  {
-   "away": "Partizan Mozzart Bet Belgrade",
-   "away_score": null,
-   "away_team_id": "PAR",
    "game_id": "E2026_182",
    "gamecode": 182,
    "home": "Hapoel IBI Tel Aviv",
@@ -1404,6 +1388,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:30:00Z"
+  },
+  {
+   "away": "Real Madrid",
+   "away_score": null,
+   "away_team_id": "MAD",
+   "game_id": "E2026_255",
+   "gamecode": 255,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": null,
+   "home_team_id": "PAR",
+   "id": "E2026_255",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T19:45:00Z"
   }
  ]
 }

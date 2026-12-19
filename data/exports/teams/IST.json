@@ -168,6 +168,22 @@
  "name": "Anadolu Efes Istanbul",
  "recent_games": [
   {
+   "away": "Armani Olimpia Milan",
+   "away_score": 77,
+   "away_team_id": "MIL",
+   "game_id": "E2026_176",
+   "gamecode": 176,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": 72,
+   "home_team_id": "IST",
+   "id": "E2026_176",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T17:30:00Z"
+  },
+  {
    "away": "Partizan Mozzart Bet Belgrade",
    "away_score": 76,
    "away_team_id": "PAR",
@@ -278,22 +294,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-13T17:30:00Z"
-  },
-  {
-   "away": "Paris Basketball",
-   "away_score": 95,
-   "away_team_id": "PRS",
-   "game_id": "E2026_95",
-   "gamecode": 95,
-   "home": "Anadolu Efes Istanbul",
-   "home_score": 90,
-   "home_team_id": "IST",
-   "id": "E2026_95",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-05T17:15:00Z"
   }
  ],
  "roster": [
@@ -1144,22 +1144,6 @@
  "short_code": "Anadolu Efes",
  "upcoming_games": [
   {
-   "away": "Armani Olimpia Milan",
-   "away_score": null,
-   "away_team_id": "MIL",
-   "game_id": "E2026_176",
-   "gamecode": 176,
-   "home": "Anadolu Efes Istanbul",
-   "home_score": null,
-   "home_team_id": "IST",
-   "id": "E2026_176",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T17:30:00Z"
-  },
-  {
    "away": "Anadolu Efes Istanbul",
    "away_score": null,
    "away_team_id": "IST",
@@ -1270,6 +1254,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:15:00Z"
+  },
+  {
+   "away": "Zalgiris Kaunas",
+   "away_score": null,
+   "away_team_id": "ZAL",
+   "game_id": "E2026_252",
+   "gamecode": 252,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": null,
+   "home_team_id": "IST",
+   "id": "E2026_252",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T17:30:00Z"
   }
  ]
 }

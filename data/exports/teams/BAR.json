@@ -258,6 +258,22 @@
  "name": "FC Barcelona",
  "recent_games": [
   {
+   "away": "Virtus Bologna",
+   "away_score": 106,
+   "away_team_id": "VIR",
+   "game_id": "E2026_178",
+   "gamecode": 178,
+   "home": "FC Barcelona",
+   "home_score": 97,
+   "home_team_id": "BAR",
+   "id": "E2026_178",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T19:45:00Z"
+  },
+  {
    "away": "FC Barcelona",
    "away_score": 72,
    "away_team_id": "BAR",
@@ -368,22 +384,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-13T19:15:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": 93,
-   "away_team_id": "BAR",
-   "game_id": "E2026_93",
-   "gamecode": 93,
-   "home": "Hapoel IBI Tel Aviv",
-   "home_score": 90,
-   "home_team_id": "HTA",
-   "id": "E2026_93",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-05T18:45:00Z"
   }
  ],
  "roster": [
@@ -1230,22 +1230,6 @@
  "short_code": "FC Barcelona",
  "upcoming_games": [
   {
-   "away": "Virtus Bologna",
-   "away_score": null,
-   "away_team_id": "VIR",
-   "game_id": "E2026_178",
-   "gamecode": 178,
-   "home": "FC Barcelona",
-   "home_score": null,
-   "home_team_id": "BAR",
-   "id": "E2026_178",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T19:45:00Z"
-  },
-  {
    "away": "FC Barcelona",
    "away_score": null,
    "away_team_id": "BAR",
@@ -1356,6 +1340,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:30:00Z"
+  },
+  {
+   "away": "LDLC ASVEL Villeurbanne",
+   "away_score": null,
+   "away_team_id": "ASV",
+   "game_id": "E2026_258",
+   "gamecode": 258,
+   "home": "FC Barcelona",
+   "home_score": null,
+   "home_team_id": "BAR",
+   "id": "E2026_258",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-03T19:30:00Z"
   }
  ]
 }

@@ -168,6 +168,22 @@
  "name": "Kosner Baskonia Vitoria-Gasteiz",
  "recent_games": [
   {
+   "away": "Paris Basketball",
+   "away_score": 83,
+   "away_team_id": "PRS",
+   "game_id": "E2026_177",
+   "gamecode": 177,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 100,
+   "home_team_id": "BAS",
+   "id": "E2026_177",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T19:30:00Z"
+  },
+  {
    "away": "FC Barcelona",
    "away_score": 72,
    "away_team_id": "BAR",
@@ -278,22 +294,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-11T19:45:00Z"
-  },
-  {
-   "away": "Kosner Baskonia Vitoria-Gasteiz",
-   "away_score": 65,
-   "away_team_id": "BAS",
-   "game_id": "E2026_92",
-   "gamecode": 92,
-   "home": "Fenerbahce Tarfin Istanbul",
-   "home_score": 84,
-   "home_team_id": "ULK",
-   "id": "E2026_92",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-05T18:00:00Z"
   }
  ],
  "roster": [
@@ -1092,22 +1092,6 @@
  "short_code": "Baskonia",
  "upcoming_games": [
   {
-   "away": "Paris Basketball",
-   "away_score": null,
-   "away_team_id": "PRS",
-   "game_id": "E2026_177",
-   "gamecode": 177,
-   "home": "Kosner Baskonia Vitoria-Gasteiz",
-   "home_score": null,
-   "home_team_id": "BAS",
-   "id": "E2026_177",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T19:30:00Z"
-  },
-  {
    "away": "Kosner Baskonia Vitoria-Gasteiz",
    "away_score": null,
    "away_team_id": "BAS",
@@ -1218,6 +1202,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-28T19:30:00Z"
+  },
+  {
+   "away": "Fenerbahce Tarfin Istanbul",
+   "away_score": null,
+   "away_team_id": "ULK",
+   "game_id": "E2026_253",
+   "gamecode": 253,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": null,
+   "home_team_id": "BAS",
+   "id": "E2026_253",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T19:30:00Z"
   }
  ]
 }

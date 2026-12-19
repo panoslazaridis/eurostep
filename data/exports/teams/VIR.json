@@ -204,6 +204,22 @@
  "name": "Virtus Bologna",
  "recent_games": [
   {
+   "away": "Virtus Bologna",
+   "away_score": 106,
+   "away_team_id": "VIR",
+   "game_id": "E2026_178",
+   "gamecode": 178,
+   "home": "FC Barcelona",
+   "home_score": 97,
+   "home_team_id": "BAR",
+   "id": "E2026_178",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T19:45:00Z"
+  },
+  {
    "away": "LDLC ASVEL Villeurbanne",
    "away_score": 83,
    "away_team_id": "ASV",
@@ -314,22 +330,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-13T17:30:00Z"
-  },
-  {
-   "away": "Dubai Basketball",
-   "away_score": 93,
-   "away_team_id": "DUB",
-   "game_id": "E2026_98",
-   "gamecode": 98,
-   "home": "Virtus Bologna",
-   "home_score": 75,
-   "home_team_id": "VIR",
-   "id": "E2026_98",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-06T19:30:00Z"
   }
  ],
  "roster": [
@@ -1116,22 +1116,6 @@
  "short_code": "Virtus Bologna",
  "upcoming_games": [
   {
-   "away": "Virtus Bologna",
-   "away_score": null,
-   "away_team_id": "VIR",
-   "game_id": "E2026_178",
-   "gamecode": 178,
-   "home": "FC Barcelona",
-   "home_score": null,
-   "home_team_id": "BAR",
-   "id": "E2026_178",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T19:45:00Z"
-  },
-  {
    "away": "Real Madrid",
    "away_score": null,
    "away_team_id": "MAD",
@@ -1242,6 +1226,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-28T19:30:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": null,
+   "away_team_id": "VIR",
+   "game_id": "E2026_251",
+   "gamecode": 251,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": null,
+   "home_team_id": "TEL",
+   "id": "E2026_251",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T19:05:00Z"
   }
  ]
 }

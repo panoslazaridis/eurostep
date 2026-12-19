@@ -436,6 +436,48 @@
    }
   },
   {
+   "competition": "E",
+   "fg3_pct": 0.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 9.1,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 4.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 9.1,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Olympiacos Piraeus",
+   "team_id": "OLY",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 0.0,
+    "pts": 0.0,
+    "reb": 1.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  },
+  {
    "competition": "U",
    "fg2_pct": 47.8,
    "fg3_pct": 45.8,
@@ -480,8 +522,8 @@
    }
   }
  ],
- "team": "Turk Telekom Ankara",
- "team_id": "TTK",
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
  "valuation": {
   "date": "2026-12-07",
   "factors": {

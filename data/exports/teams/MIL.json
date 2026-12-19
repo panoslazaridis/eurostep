@@ -169,6 +169,22 @@
  "recent_games": [
   {
    "away": "Armani Olimpia Milan",
+   "away_score": 77,
+   "away_team_id": "MIL",
+   "game_id": "E2026_176",
+   "gamecode": 176,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": 72,
+   "home_team_id": "IST",
+   "id": "E2026_176",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T17:30:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
    "away_score": 84,
    "away_team_id": "MIL",
    "game_id": "E2026_167",
@@ -278,22 +294,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T19:30:00Z"
-  },
-  {
-   "away": "Valencia Basket",
-   "away_score": 84,
-   "away_team_id": "PAM",
-   "game_id": "E2026_96",
-   "gamecode": 96,
-   "home": "Armani Olimpia Milan",
-   "home_score": 73,
-   "home_team_id": "MIL",
-   "id": "E2026_96",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-05T19:30:00Z"
   }
  ],
  "roster": [
@@ -1146,22 +1146,6 @@
  "short_code": "Milan",
  "upcoming_games": [
   {
-   "away": "Armani Olimpia Milan",
-   "away_score": null,
-   "away_team_id": "MIL",
-   "game_id": "E2026_176",
-   "gamecode": 176,
-   "home": "Anadolu Efes Istanbul",
-   "home_score": null,
-   "home_team_id": "IST",
-   "id": "E2026_176",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T17:30:00Z"
-  },
-  {
    "away": "Paris Basketball",
    "away_score": null,
    "away_team_id": "PRS",
@@ -1272,6 +1256,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:30:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
+   "away_score": null,
+   "away_team_id": "MIL",
+   "game_id": "E2026_260",
+   "gamecode": 260,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_260",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-03T19:45:00Z"
   }
  ]
 }

@@ -168,6 +168,22 @@
  "name": "Olympiacos Piraeus",
  "recent_games": [
   {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": 71,
+   "away_team_id": "PAR",
+   "game_id": "E2026_180",
+   "gamecode": 180,
+   "home": "Olympiacos Piraeus",
+   "home_score": 80,
+   "home_team_id": "OLY",
+   "id": "E2026_180",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T18:30:00Z"
+  },
+  {
    "away": "Olympiacos Piraeus",
    "away_score": 71,
    "away_team_id": "OLY",
@@ -278,22 +294,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-12T19:15:00Z"
-  },
-  {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": 62,
-   "away_team_id": "RED",
-   "game_id": "E2026_100",
-   "gamecode": 100,
-   "home": "Olympiacos Piraeus",
-   "home_score": 57,
-   "home_team_id": "OLY",
-   "id": "E2026_100",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-06T19:15:00Z"
   }
  ],
  "roster": [
@@ -1227,22 +1227,6 @@
  "short_code": "Olympiacos",
  "upcoming_games": [
   {
-   "away": "Partizan Mozzart Bet Belgrade",
-   "away_score": null,
-   "away_team_id": "PAR",
-   "game_id": "E2026_180",
-   "gamecode": 180,
-   "home": "Olympiacos Piraeus",
-   "home_score": null,
-   "home_team_id": "OLY",
-   "id": "E2026_180",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T18:30:00Z"
-  },
-  {
    "away": "Olympiacos Piraeus",
    "away_score": null,
    "away_team_id": "OLY",
@@ -1353,6 +1337,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-28T19:15:00Z"
+  },
+  {
+   "away": "Olympiacos Piraeus",
+   "away_score": null,
+   "away_team_id": "OLY",
+   "game_id": "E2026_257",
+   "gamecode": 257,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": null,
+   "home_team_id": "HTA",
+   "id": "E2026_257",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-03T18:45:00Z"
   }
  ]
 }

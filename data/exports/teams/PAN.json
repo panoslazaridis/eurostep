@@ -114,6 +114,22 @@
  "name": "Panathinaikos AKTOR Athens",
  "recent_games": [
   {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": 85,
+   "away_team_id": "PAN",
+   "game_id": "E2026_179",
+   "gamecode": 179,
+   "home": "FC Bayern Munich",
+   "home_score": 70,
+   "home_team_id": "MUN",
+   "id": "E2026_179",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 18,
+   "season_id": "E2026",
+   "utc_date": "2026-12-18T19:00:00Z"
+  },
+  {
    "away": "Crvena Zvezda Meridianbet Belgrade",
    "away_score": 103,
    "away_team_id": "RED",
@@ -224,22 +240,6 @@
    "round": 11,
    "season_id": "E2026",
    "utc_date": "2026-11-13T19:15:00Z"
-  },
-  {
-   "away": "Panathinaikos AKTOR Athens",
-   "away_score": 115,
-   "away_team_id": "PAN",
-   "game_id": "E2026_91",
-   "gamecode": 91,
-   "home": "Real Madrid",
-   "home_score": 112,
-   "home_team_id": "MAD",
-   "id": "E2026_91",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 10,
-   "season_id": "E2026",
-   "utc_date": "2026-11-04T19:45:00Z"
   }
  ],
  "roster": [
@@ -1160,22 +1160,6 @@
    "away": "Panathinaikos AKTOR Athens",
    "away_score": null,
    "away_team_id": "PAN",
-   "game_id": "E2026_179",
-   "gamecode": 179,
-   "home": "FC Bayern Munich",
-   "home_score": null,
-   "home_team_id": "MUN",
-   "id": "E2026_179",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 18,
-   "season_id": "E2026",
-   "utc_date": "2026-12-18T19:00:00Z"
-  },
-  {
-   "away": "Panathinaikos AKTOR Athens",
-   "away_score": null,
-   "away_team_id": "PAN",
    "game_id": "E2026_187",
    "gamecode": 187,
    "home": "Dubai Basketball",
@@ -1283,6 +1267,22 @@
    "round": 25,
    "season_id": "E2026",
    "utc_date": "2027-01-29T19:15:00Z"
+  },
+  {
+   "away": "Dubai Basketball",
+   "away_score": null,
+   "away_team_id": "DUB",
+   "game_id": "E2026_256",
+   "gamecode": 256,
+   "home": "Panathinaikos AKTOR Athens",
+   "home_score": null,
+   "home_team_id": "PAN",
+   "id": "E2026_256",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 26,
+   "season_id": "E2026",
+   "utc_date": "2027-02-02T19:15:00Z"
   }
  ]
 }

@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "1997-10-15",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "interest",
+   "confidence": 36.0,
+   "published_at": "2026-12-20",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/valencia-ankle-injury-for-tj-shorts-he-will-miss-tenerife-game/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/valencia-ankle-injury-for-tj-shorts-he-will-miss-tenerife-game/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Valencia, ankle injury for TJ Shorts: he will miss Tenerife game",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "North Macedonia",
  "height_cm": 175,

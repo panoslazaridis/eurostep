@@ -367,11 +367,11 @@
  "team": "FC Barcelona",
  "team_id": "BAR",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 7.477,
-   "blended_production": 6.569,
+   "best_euro_signal": 8.312,
+   "blended_production": 6.987,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -381,7 +381,7 @@
     "E2024"
    ]
   },
-  "high": 975254,
+  "high": 1076280,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -389,9 +389,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 309.1,
-     "minutes_share": 0.594,
-     "pir_per36": 12.58,
+     "minutes": 411.2,
+     "minutes_share": 0.605,
+     "pir_per36": 13.74,
      "season_id": "E2026"
     },
     {
@@ -410,10 +410,10 @@
     }
    ]
   },
-  "low": 677719,
+  "low": 747923,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 826487
+  "value_eur": 912102
  },
  "valuation_history": [
   {
@@ -429,6 +429,13 @@
    "low": 677719,
    "model_version": "1.1",
    "value_eur": 826487
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1076280,
+   "low": 747923,
+   "model_version": "1.1",
+   "value_eur": 912102
   }
  ]
 }

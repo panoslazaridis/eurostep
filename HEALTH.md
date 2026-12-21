@@ -8,7 +8,7 @@ update these — check the Actions tab for run status).
 | euroleague | 2026-12-21 |
 | rosters | 2026-12-21 |
 | nba | 2026-12-21 |
-| valuation | 2026-12-15 |
+| valuation | 2026-12-21 |
 | injuries | 2026-12-21 |
 | contracts | 2026-12-21 |
 | claims | 2026-12-21 |

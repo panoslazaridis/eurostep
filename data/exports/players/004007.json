@@ -499,11 +499,11 @@
  "team": "Crvena Zvezda Meridianbet Belgrade",
  "team_id": "RED",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.93,
-   "best_euro_signal": 4.473,
-   "blended_production": 3.861,
+   "best_euro_signal": 4.101,
+   "blended_production": 3.675,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -513,7 +513,7 @@
     "E2024"
    ]
   },
-  "high": 371051,
+  "high": 342856,
   "inputs": {
    "age": 32,
    "nba_career_minutes": 0.0,
@@ -521,9 +521,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 146.2,
-     "minutes_share": 0.281,
-     "pir_per36": 13.05,
+     "minutes": 207.4,
+     "minutes_share": 0.305,
+     "pir_per36": 11.98,
      "season_id": "E2026"
     },
     {
@@ -542,10 +542,10 @@
     }
    ]
   },
-  "low": 257849,
+  "low": 238255,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 314450
+  "value_eur": 290556
  },
  "valuation_history": [
   {
@@ -561,6 +561,13 @@
    "low": 257849,
    "model_version": "1.1",
    "value_eur": 314450
+  },
+  {
+   "date": "2026-12-21",
+   "high": 342856,
+   "low": 238255,
+   "model_version": "1.1",
+   "value_eur": 290556
   }
  ]
 }

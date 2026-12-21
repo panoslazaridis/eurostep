@@ -146,11 +146,11 @@
  "team": "Paris Basketball",
  "team_id": "PRS",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
    "best_euro_signal": 6.194,
-   "blended_production": 4.756,
+   "blended_production": 4.376,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -160,7 +160,7 @@
     "U2024"
    ]
   },
-  "high": 600822,
+  "high": 525747,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -168,9 +168,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 146.7,
-     "minutes_share": 0.367,
-     "pir_per36": 9.57,
+     "minutes": 198.9,
+     "minutes_share": 0.355,
+     "pir_per36": 8.15,
      "season_id": "E2026"
     },
     {
@@ -189,10 +189,10 @@
     }
    ]
   },
-  "low": 417521,
+  "low": 365350,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 509172
+  "value_eur": 445549
  },
  "valuation_history": [
   {
@@ -208,6 +208,13 @@
    "low": 417521,
    "model_version": "1.1",
    "value_eur": 509172
+  },
+  {
+   "date": "2026-12-21",
+   "high": 525747,
+   "low": 365350,
+   "model_version": "1.1",
+   "value_eur": 445549
   }
  ]
 }

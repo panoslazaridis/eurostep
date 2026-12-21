@@ -78,11 +78,11 @@
  "team": "BOSNA BH Telecom Sarajevo",
  "team_id": "BOS",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 4.056,
-   "blended_production": 4.056,
+   "best_euro_signal": 4.321,
+   "blended_production": 4.321,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 465707,
+  "high": 515226,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 165.6,
-     "minutes_share": 0.518,
-     "pir_per36": 12.17,
+     "minutes": 221.6,
+     "minutes_share": 0.554,
+     "pir_per36": 12.02,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 323626,
+  "low": 358039,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 394667
+  "value_eur": 436633
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 323626,
    "model_version": "1.1",
    "value_eur": 394667
+  },
+  {
+   "date": "2026-12-21",
+   "high": 515226,
+   "low": 358039,
+   "model_version": "1.1",
+   "value_eur": 436633
   }
  ]
 }

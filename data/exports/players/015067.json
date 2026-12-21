@@ -94,11 +94,11 @@
  "team": "Riga Zelli",
  "team_id": "RIG",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 3.447,
-   "blended_production": 3.447,
+   "best_euro_signal": 3.451,
+   "blended_production": 3.451,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -106,7 +106,7 @@
     "U2026"
    ]
   },
-  "high": 358871,
+  "high": 359583,
   "inputs": {
    "age": 27,
    "nba_career_minutes": 0.0,
@@ -121,10 +121,10 @@
     }
    ]
   },
-  "low": 249384,
+  "low": 249880,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 304128
+  "value_eur": 304732
  },
  "valuation_history": [
   {
@@ -133,6 +133,13 @@
    "low": 249384,
    "model_version": "1.1",
    "value_eur": 304128
+  },
+  {
+   "date": "2026-12-21",
+   "high": 359583,
+   "low": 249880,
+   "model_version": "1.1",
+   "value_eur": 304732
   }
  ]
 }

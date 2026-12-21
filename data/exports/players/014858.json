@@ -78,11 +78,11 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 5.998,
-   "blended_production": 5.998,
+   "best_euro_signal": 7.281,
+   "blended_production": 7.281,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 843206,
+  "high": 1149807,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 110.1,
-     "minutes_share": 0.688,
-     "pir_per36": 26.49,
+     "minutes": 159.3,
+     "minutes_share": 0.664,
+     "pir_per36": 27.8,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 585957,
+  "low": 799018,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 714582
+  "value_eur": 974413
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 585957,
    "model_version": "1.1",
    "value_eur": 714582
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1149807,
+   "low": 799018,
+   "model_version": "1.1",
+   "value_eur": 974413
   }
  ]
 }

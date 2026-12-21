@@ -56,11 +56,11 @@
  "team": "Panathinaikos AKTOR Athens",
  "team_id": "PAN",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.96,
-   "best_euro_signal": 4.833,
-   "blended_production": 4.833,
+   "best_euro_signal": 4.658,
+   "blended_production": 4.658,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -68,7 +68,7 @@
     "E2025"
    ]
   },
-  "high": 559001,
+  "high": 527055,
   "inputs": {
    "age": 31,
    "nba_career_minutes": 0.0,
@@ -83,10 +83,10 @@
     }
    ]
   },
-  "low": 388458,
+  "low": 366258,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 473730
+  "value_eur": 446657
  },
  "valuation_history": [
   {
@@ -102,6 +102,13 @@
    "low": 388458,
    "model_version": "1.1",
    "value_eur": 473730
+  },
+  {
+   "date": "2026-12-21",
+   "high": 527055,
+   "low": 366258,
+   "model_version": "1.1",
+   "value_eur": 446657
   }
  ]
 }

@@ -86,11 +86,11 @@
  "team": "Besiktas Fuzul Istanbul",
  "team_id": "BES",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 6.837,
-   "blended_production": 6.837,
+   "best_euro_signal": 6.315,
+   "blended_production": 6.315,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -98,7 +98,7 @@
     "E2026"
    ]
   },
-  "high": 1073764,
+  "high": 945567,
   "inputs": {
    "age": 27,
    "nba_career_minutes": 0.0,
@@ -106,17 +106,17 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 216.9,
-     "minutes_share": 0.542,
-     "pir_per36": 12.95,
+     "minutes": 288.8,
+     "minutes_share": 0.516,
+     "pir_per36": 12.22,
      "season_id": "E2026"
     }
    ]
   },
-  "low": 746175,
+  "low": 657088,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 909970
+  "value_eur": 801328
  },
  "valuation_history": [
   {
@@ -125,6 +125,13 @@
    "low": 746175,
    "model_version": "1.1",
    "value_eur": 909970
+  },
+  {
+   "date": "2026-12-21",
+   "high": 945567,
+   "low": 657088,
+   "model_version": "1.1",
+   "value_eur": 801328
   }
  ]
 }

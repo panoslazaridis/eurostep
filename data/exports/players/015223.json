@@ -76,11 +76,11 @@
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.88,
-   "best_euro_signal": 3.338,
-   "blended_production": 3.338,
+   "best_euro_signal": 3.329,
+   "blended_production": 3.329,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -88,7 +88,7 @@
     "U2026"
    ]
   },
-  "high": 277855,
+  "high": 276684,
   "inputs": {
    "age": 19,
    "nba_career_minutes": 0.0,
@@ -96,17 +96,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 6.4,
-     "minutes_share": 0.161,
-     "pir_per36": -22.38,
+     "minutes": 7.5,
+     "minutes_share": 0.093,
+     "pir_per36": -14.5,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 193086,
+  "low": 192271,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 235471
+  "value_eur": 234478
  },
  "valuation_history": [
   {
@@ -115,6 +115,13 @@
    "low": 193086,
    "model_version": "1.1",
    "value_eur": 235471
+  },
+  {
+   "date": "2026-12-21",
+   "high": 276684,
+   "low": 192271,
+   "model_version": "1.1",
+   "value_eur": 234478
   }
  ]
 }

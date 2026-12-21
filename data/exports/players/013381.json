@@ -147,11 +147,11 @@
  "team": "Maccabi Rapyd Tel Aviv",
  "team_id": "TEL",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 4.198,
-   "blended_production": 3.434,
+   "best_euro_signal": 3.783,
+   "blended_production": 3.226,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -161,7 +161,7 @@
     "E2024"
    ]
   },
-  "high": 345470,
+  "high": 312646,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -169,9 +169,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 53.7,
-     "minutes_share": 0.134,
-     "pir_per36": 6.04,
+     "minutes": 58.4,
+     "minutes_share": 0.122,
+     "pir_per36": 3.08,
      "season_id": "E2026"
     },
     {
@@ -190,10 +190,10 @@
     }
    ]
   },
-  "low": 240073,
+  "low": 217263,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 292772
+  "value_eur": 264955
  },
  "valuation_history": [
   {
@@ -209,6 +209,13 @@
    "low": 240073,
    "model_version": "1.1",
    "value_eur": 292772
+  },
+  {
+   "date": "2026-12-21",
+   "high": 312646,
+   "low": 217263,
+   "model_version": "1.1",
+   "value_eur": 264955
   }
  ]
 }

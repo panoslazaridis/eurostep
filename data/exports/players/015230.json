@@ -78,11 +78,11 @@
  "team": "ratiopharm ulm",
  "team_id": "ULM",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 2.785,
-   "blended_production": 2.785,
+   "best_euro_signal": 2.66,
+   "blended_production": 2.66,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 255146,
+  "high": 237122,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 98.9,
-     "minutes_share": 0.353,
-     "pir_per36": 4.0,
+     "minutes": 110.7,
+     "minutes_share": 0.346,
+     "pir_per36": 3.9,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 177305,
+  "low": 164779,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 216226
+  "value_eur": 200951
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 177305,
    "model_version": "1.1",
    "value_eur": 216226
+  },
+  {
+   "date": "2026-12-21",
+   "high": 237122,
+   "low": 164779,
+   "model_version": "1.1",
+   "value_eur": 200951
   }
  ]
 }

@@ -455,7 +455,7 @@
  "team": "AS Monaco",
  "team_id": "MCO",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.72,
    "best_euro_signal": 7.5,
@@ -505,6 +505,13 @@
   },
   {
    "date": "2026-12-07",
+   "high": 462456,
+   "low": 321367,
+   "model_version": "1.1",
+   "value_eur": 391912
+  },
+  {
+   "date": "2026-12-21",
    "high": 462456,
    "low": 321367,
    "model_version": "1.1",

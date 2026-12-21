@@ -191,11 +191,11 @@
  "team": "Hapoel IBI Tel Aviv",
  "team_id": "HTA",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.93,
    "best_euro_signal": 9.72,
-   "blended_production": 6.552,
+   "blended_production": 6.554,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -204,7 +204,7 @@
     "U2024"
    ]
   },
-  "high": 893008,
+  "high": 893612,
   "inputs": {
    "age": 32,
    "nba_career_minutes": 0.0,
@@ -226,10 +226,10 @@
     }
    ]
   },
-  "low": 620565,
+  "low": 620985,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 756787
+  "value_eur": 757299
  },
  "valuation_history": [
   {
@@ -245,6 +245,13 @@
    "low": 620565,
    "model_version": "1.1",
    "value_eur": 756787
+  },
+  {
+   "date": "2026-12-21",
+   "high": 893612,
+   "low": 620985,
+   "model_version": "1.1",
+   "value_eur": 757299
   }
  ]
 }

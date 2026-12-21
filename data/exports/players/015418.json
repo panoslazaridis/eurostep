@@ -77,6 +77,46 @@
  ],
  "team": "London Lions",
  "team_id": "LLI",
- "valuation": null,
- "valuation_history": []
+ "valuation": {
+  "date": "2026-12-21",
+  "factors": {
+   "age_factor": 0.99,
+   "best_euro_signal": 3.313,
+   "blended_production": 3.313,
+   "nba_adapter": 1.0,
+   "nba_career_minutes": 0.0,
+   "scarcity": 1.0,
+   "seasons_used": [
+    "U2026"
+   ]
+  },
+  "high": 331484,
+  "inputs": {
+   "age": 25,
+   "nba_career_minutes": 0.0,
+   "position": "Guard",
+   "seasons": [
+    {
+     "competition": "U",
+     "minutes": 39.3,
+     "minutes_share": 0.491,
+     "pir_per36": -0.92,
+     "season_id": "U2026"
+    }
+   ]
+  },
+  "low": 230353,
+  "model_version": "1.1",
+  "provenance": "model",
+  "value_eur": 280919
+ },
+ "valuation_history": [
+  {
+   "date": "2026-12-21",
+   "high": 331484,
+   "low": 230353,
+   "model_version": "1.1",
+   "value_eur": 280919
+  }
+ ]
 }

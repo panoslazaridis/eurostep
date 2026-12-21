@@ -122,11 +122,11 @@
  "team": "Neptunas Klaipeda",
  "team_id": "KLA",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.98,
-   "best_euro_signal": 7.506,
-   "blended_production": 7.506,
+   "best_euro_signal": 7.485,
+   "blended_production": 7.485,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -134,7 +134,7 @@
     "U2026"
    ]
   },
-  "high": 1206991,
+  "high": 1201819,
   "inputs": {
    "age": 30,
    "nba_career_minutes": 0.0,
@@ -142,17 +142,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 218.8,
-     "minutes_share": 0.684,
-     "pir_per36": 20.57,
+     "minutes": 257.0,
+     "minutes_share": 0.643,
+     "pir_per36": 19.61,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 838756,
+  "low": 835162,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1022874
+  "value_eur": 1018491
  },
  "valuation_history": [
   {
@@ -161,6 +161,13 @@
    "low": 838756,
    "model_version": "1.1",
    "value_eur": 1022874
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1201819,
+   "low": 835162,
+   "model_version": "1.1",
+   "value_eur": 1018491
   }
  ]
 }

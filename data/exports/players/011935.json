@@ -218,11 +218,11 @@
  "team": "AS Monaco",
  "team_id": "MCO",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 7.935,
-   "blended_production": 7.69,
+   "best_euro_signal": 7.283,
+   "blended_production": 7.214,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.08,
@@ -231,7 +231,7 @@
     "U2024"
    ]
   },
-  "high": 1465974,
+  "high": 1323292,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -253,10 +253,10 @@
     }
    ]
   },
-  "low": 1018727,
+  "low": 919575,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1242351
+  "value_eur": 1121434
  },
  "valuation_history": [
   {
@@ -272,6 +272,13 @@
    "low": 1018727,
    "model_version": "1.1",
    "value_eur": 1242351
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1323292,
+   "low": 919575,
+   "model_version": "1.1",
+   "value_eur": 1121434
   }
  ]
 }

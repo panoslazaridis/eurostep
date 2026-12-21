@@ -269,11 +269,11 @@
    "name": "BOUTEILLE, AXEL",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 0.96,
      "best_euro_signal": 7.266,
-     "blended_production": 6.312,
+     "blended_production": 6.802,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 0.98,
@@ -283,7 +283,7 @@
       "U2024"
      ]
     },
-    "high": 857111,
+    "high": 965982,
     "inputs": {
      "age": 31,
      "nba_career_minutes": 0.0,
@@ -291,9 +291,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 171.1,
-       "minutes_share": 0.535,
-       "pir_per36": 20.41,
+       "minutes": 215.6,
+       "minutes_share": 0.539,
+       "pir_per36": 22.37,
        "season_id": "U2026"
       },
       {
@@ -312,10 +312,10 @@
       }
      ]
     },
-    "low": 595620,
+    "low": 671275,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 726366
+    "value_eur": 818629
    }
   },
   {
@@ -326,25 +326,33 @@
    "name": "SLAVKOVIC, ANDRIJA",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 1.0,
-     "best_euro_signal": 2.369,
-     "blended_production": 2.184,
+     "best_euro_signal": 3.191,
+     "blended_production": 2.657,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 0.98,
      "seasons_used": [
+      "U2026",
       "U2025",
       "U2024"
      ]
     },
-    "high": 167447,
+    "high": 229082,
     "inputs": {
      "age": 27,
      "nba_career_minutes": 0.0,
      "position": "Forward",
      "seasons": [
+      {
+       "competition": "U",
+       "minutes": 7.9,
+       "minutes_share": 0.198,
+       "pir_per36": 0.0,
+       "season_id": "U2026"
+      },
       {
        "competition": "U",
        "minutes": 94.2,
@@ -361,10 +369,10 @@
       }
      ]
     },
-    "low": 116362,
+    "low": 159193,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 141905
+    "value_eur": 194138
    }
   },
   {
@@ -375,11 +383,11 @@
    "name": "DORDEVIC, STEFAN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 1.0,
-     "best_euro_signal": 9.018,
-     "blended_production": 6.404,
+     "best_euro_signal": 9.016,
+     "blended_production": 6.21,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 1.08,
@@ -388,7 +396,7 @@
       "U2025"
      ]
     },
-    "high": 1093839,
+    "high": 1041131,
     "inputs": {
      "age": 28,
      "nba_career_minutes": 0.0,
@@ -396,9 +404,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 76.9,
-       "minutes_share": 0.275,
-       "pir_per36": 22.01,
+       "minutes": 118.7,
+       "minutes_share": 0.33,
+       "pir_per36": 20.63,
        "season_id": "U2026"
       },
       {
@@ -410,10 +418,10 @@
       }
      ]
     },
-    "low": 760126,
+    "low": 723498,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 926983
+    "value_eur": 882315
    }
   },
   {
@@ -424,11 +432,11 @@
    "name": "BOUTSIELE, JERRY",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
-     "age_factor": 0.9,
+     "age_factor": 0.86,
      "best_euro_signal": 6.035,
-     "blended_production": 5.842,
+     "blended_production": 5.417,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 1.08,
@@ -437,17 +445,17 @@
       "U2025"
      ]
     },
-    "high": 797823,
+    "high": 657354,
     "inputs": {
-     "age": 33,
+     "age": 34,
      "nba_career_minutes": 0.0,
      "position": "Center",
      "seasons": [
       {
        "competition": "U",
-       "minutes": 165.0,
-       "minutes_share": 0.516,
-       "pir_per36": 16.58,
+       "minutes": 194.7,
+       "minutes_share": 0.487,
+       "pir_per36": 15.72,
        "season_id": "U2026"
       },
       {
@@ -459,10 +467,10 @@
       }
      ]
     },
-    "low": 554420,
+    "low": 456805,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 676122
+    "value_eur": 557080
    }
   },
   {
@@ -473,11 +481,11 @@
    "name": "JOVANOVIC, DORDIJE",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 0.965,
-     "best_euro_signal": 4.044,
-     "blended_production": 3.018,
+     "best_euro_signal": 4.282,
+     "blended_production": 3.119,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 0.98,
@@ -487,7 +495,7 @@
       "U2024"
      ]
     },
-    "high": 265379,
+    "high": 279786,
     "inputs": {
      "age": 23,
      "nba_career_minutes": 0.0,
@@ -495,9 +503,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 164.4,
-       "minutes_share": 0.514,
-       "pir_per36": 12.7,
+       "minutes": 202.7,
+       "minutes_share": 0.507,
+       "pir_per36": 14.03,
        "season_id": "U2026"
       },
       {
@@ -516,10 +524,10 @@
       }
      ]
     },
-    "low": 184416,
+    "low": 194427,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 224898
+    "value_eur": 237107
    }
   },
   {
@@ -530,11 +538,11 @@
    "name": "FERRELL, YOGI",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 0.9,
      "best_euro_signal": 9.718,
-     "blended_production": 8.1,
+     "blended_production": 8.663,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 1.0,
@@ -544,7 +552,7 @@
       "U2024"
      ]
     },
-    "high": 1189928,
+    "high": 1324886,
     "inputs": {
      "age": 33,
      "nba_career_minutes": 0.0,
@@ -552,9 +560,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 176.1,
-       "minutes_share": 0.55,
-       "pir_per36": 29.44,
+       "minutes": 226.3,
+       "minutes_share": 0.566,
+       "pir_per36": 28.0,
        "season_id": "U2026"
       },
       {
@@ -573,10 +581,10 @@
       }
      ]
     },
-    "low": 826899,
+    "low": 920683,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 1008414
+    "value_eur": 1122785
    }
   },
   {
@@ -587,11 +595,11 @@
    "name": "MAGEE, FLETCHER",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 0.98,
      "best_euro_signal": 4.434,
-     "blended_production": 3.867,
+     "blended_production": 3.804,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 1.0,
@@ -601,7 +609,7 @@
       "U2024"
      ]
     },
-    "high": 417789,
+    "high": 406923,
     "inputs": {
      "age": 30,
      "nba_career_minutes": 0.0,
@@ -609,9 +617,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 119.4,
-       "minutes_share": 0.497,
-       "pir_per36": 13.57,
+       "minutes": 140.1,
+       "minutes_share": 0.5,
+       "pir_per36": 11.82,
        "season_id": "U2026"
       },
       {
@@ -630,10 +638,10 @@
       }
      ]
     },
-    "low": 290328,
+    "low": 282777,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 354059
+    "value_eur": 344850
    }
   },
   {
@@ -644,11 +652,11 @@
    "name": "KOVLIAR, OLEKSANDR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 0.98,
      "best_euro_signal": 6.825,
-     "blended_production": 3.979,
+     "blended_production": 3.679,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 0.98,
@@ -658,7 +666,7 @@
       "U2024"
      ]
     },
-    "high": 423335,
+    "high": 373421,
     "inputs": {
      "age": 24,
      "nba_career_minutes": 0.0,
@@ -666,9 +674,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 185.6,
-       "minutes_share": 0.58,
-       "pir_per36": 10.47,
+       "minutes": 206.0,
+       "minutes_share": 0.515,
+       "pir_per36": 9.61,
        "season_id": "U2026"
       },
       {
@@ -687,10 +695,10 @@
       }
      ]
     },
-    "low": 294182,
+    "low": 259496,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 358759
+    "value_eur": 316459
    }
   },
   {
@@ -701,11 +709,11 @@
    "name": "MORGAN, JUWAN",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 1.0,
      "best_euro_signal": 8.446,
-     "blended_production": 6.907,
+     "blended_production": 7.227,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 0.98,
@@ -715,7 +723,7 @@
       "U2024"
      ]
     },
-    "high": 1056648,
+    "high": 1136194,
     "inputs": {
      "age": 29,
      "nba_career_minutes": 0.0,
@@ -723,9 +731,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 149.8,
-       "minutes_share": 0.535,
-       "pir_per36": 25.95,
+       "minutes": 190.2,
+       "minutes_share": 0.528,
+       "pir_per36": 25.93,
        "season_id": "U2026"
       },
       {
@@ -744,10 +752,10 @@
       }
      ]
     },
-    "low": 734281,
+    "low": 789559,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 895465
+    "value_eur": 962877
    }
   },
   {
@@ -758,11 +766,11 @@
    "name": "SMITH, JUSTIN",
    "position": "Center",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 1.0,
      "best_euro_signal": 6.581,
-     "blended_production": 6.267,
+     "blended_production": 5.866,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 1.08,
@@ -772,7 +780,7 @@
       "U2024"
      ]
     },
-    "high": 1056594,
+    "high": 950540,
     "inputs": {
      "age": 27,
      "nba_career_minutes": 0.0,
@@ -780,9 +788,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 180.0,
-       "minutes_share": 0.563,
-       "pir_per36": 17.4,
+       "minutes": 213.1,
+       "minutes_share": 0.533,
+       "pir_per36": 16.05,
        "season_id": "U2026"
       },
       {
@@ -801,10 +809,10 @@
       }
      ]
     },
-    "low": 734243,
+    "low": 660545,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 895419
+    "value_eur": 805543
    }
   },
   {
@@ -815,11 +823,11 @@
    "name": "MOLINAR, IVERSON",
    "position": "Guard",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 1.0,
      "best_euro_signal": 7.089,
-     "blended_production": 5.078,
+     "blended_production": 5.19,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 1.0,
@@ -828,7 +836,7 @@
       "U2025"
      ]
     },
-    "high": 667197,
+    "high": 690852,
     "inputs": {
      "age": 27,
      "nba_career_minutes": 0.0,
@@ -836,9 +844,9 @@
      "seasons": [
       {
        "competition": "U",
-       "minutes": 109.3,
-       "minutes_share": 0.455,
-       "pir_per36": 14.16,
+       "minutes": 147.3,
+       "minutes_share": 0.46,
+       "pir_per36": 14.66,
        "season_id": "U2026"
       },
       {
@@ -850,10 +858,10 @@
       }
      ]
     },
-    "low": 463646,
+    "low": 480083,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 565422
+    "value_eur": 585468
    }
   },
   {
@@ -863,7 +871,39 @@
    "id": "014035",
    "name": "MASON, NATE",
    "position": "Guard",
-   "valuation": null
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 3.818,
+     "blended_production": 3.818,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 395963,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 35.1,
+       "minutes_share": 0.439,
+       "pir_per36": 21.54,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 275160,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 335562
+   }
   },
   {
    "availability": null,
@@ -873,11 +913,11 @@
    "name": "HADZIBEGOVIC, EMIR",
    "position": "Forward",
    "valuation": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "factors": {
      "age_factor": 0.98,
-     "best_euro_signal": 2.929,
-     "blended_production": 2.929,
+     "best_euro_signal": 2.829,
+     "blended_production": 2.829,
      "nba_adapter": 1.0,
      "nba_career_minutes": 0.0,
      "scarcity": 0.98,
@@ -885,7 +925,7 @@
       "U2026"
      ]
     },
-    "high": 259275,
+    "high": 245260,
     "inputs": {
      "age": 30,
      "nba_career_minutes": 0.0,
@@ -900,10 +940,10 @@
       }
      ]
     },
-    "low": 180174,
+    "low": 170435,
     "model_version": "1.1",
     "provenance": "model",
-    "value_eur": 219725
+    "value_eur": 207848
    }
   },
   {

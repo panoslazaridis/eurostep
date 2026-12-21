@@ -101,11 +101,11 @@
  "team": "Veolia Towers Hamburg",
  "team_id": "HAM",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 4.161,
-   "blended_production": 3.221,
+   "best_euro_signal": 3.765,
+   "blended_production": 2.952,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.08,
@@ -114,7 +114,7 @@
     "U2024"
    ]
   },
-  "high": 364273,
+  "high": 316756,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -136,10 +136,10 @@
     }
    ]
   },
-  "low": 253138,
+  "low": 220119,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 308706
+  "value_eur": 268438
  },
  "valuation_history": [
   {
@@ -155,6 +155,13 @@
    "low": 253138,
    "model_version": "1.1",
    "value_eur": 308706
+  },
+  {
+   "date": "2026-12-21",
+   "high": 316756,
+   "low": 220119,
+   "model_version": "1.1",
+   "value_eur": 268438
   }
  ]
 }

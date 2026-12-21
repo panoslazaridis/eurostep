@@ -183,24 +183,32 @@
  "team": "Tofas Bursa",
  "team_id": "BUR",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.9,
-   "best_euro_signal": 2.421,
-   "blended_production": 2.421,
+   "best_euro_signal": 3.377,
+   "blended_production": 3.02,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
    "seasons_used": [
+    "U2026",
     "U2025"
    ]
   },
-  "high": 172351,
+  "high": 245389,
   "inputs": {
    "age": 33,
    "nba_career_minutes": 0.0,
    "position": "Guard",
    "seasons": [
+    {
+     "competition": "U",
+     "minutes": 32.1,
+     "minutes_share": 0.401,
+     "pir_per36": 4.49,
+     "season_id": "U2026"
+    },
     {
      "competition": "U",
      "minutes": 117.7,
@@ -210,10 +218,10 @@
     }
    ]
   },
-  "low": 119770,
+  "low": 170524,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 146061
+  "value_eur": 207957
  },
  "valuation_history": [
   {
@@ -229,6 +237,13 @@
    "low": 119770,
    "model_version": "1.1",
    "value_eur": 146061
+  },
+  {
+   "date": "2026-12-21",
+   "high": 245389,
+   "low": 170524,
+   "model_version": "1.1",
+   "value_eur": 207957
   }
  ]
 }

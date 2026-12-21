@@ -78,11 +78,11 @@
  "team": "Rostock Seawolves",
  "team_id": "RTK",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 3.794,
-   "blended_production": 3.794,
+   "best_euro_signal": 4.591,
+   "blended_production": 4.591,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 405213,
+  "high": 549766,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 192.7,
-     "minutes_share": 0.602,
-     "pir_per36": 8.59,
+     "minutes": 238.1,
+     "minutes_share": 0.595,
+     "pir_per36": 12.25,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 281588,
+  "low": 382041,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 343401
+  "value_eur": 465904
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 281588,
    "model_version": "1.1",
    "value_eur": 343401
+  },
+  {
+   "date": "2026-12-21",
+   "high": 549766,
+   "low": 382041,
+   "model_version": "1.1",
+   "value_eur": 465904
   }
  ]
 }

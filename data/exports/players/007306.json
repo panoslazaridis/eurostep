@@ -190,11 +190,11 @@
  "team": "Skyliners Frankfurt",
  "team_id": "FRA",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 5.766,
-   "blended_production": 5.766,
+   "best_euro_signal": 6.328,
+   "blended_production": 6.328,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -202,25 +202,25 @@
     "U2026"
    ]
   },
-  "high": 791678,
+  "high": 918534,
   "inputs": {
-   "age": 28,
+   "age": 29,
    "nba_career_minutes": 0.0,
    "position": "Forward",
    "seasons": [
     {
      "competition": "U",
-     "minutes": 173.8,
-     "minutes_share": 0.543,
-     "pir_per36": 21.95,
+     "minutes": 222.6,
+     "minutes_share": 0.556,
+     "pir_per36": 20.87,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 550149,
+  "low": 638303,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 670914
+  "value_eur": 778419
  },
  "valuation_history": [
   {
@@ -229,6 +229,13 @@
    "low": 550149,
    "model_version": "1.1",
    "value_eur": 670914
+  },
+  {
+   "date": "2026-12-21",
+   "high": 918534,
+   "low": 638303,
+   "model_version": "1.1",
+   "value_eur": 778419
   }
  ]
 }

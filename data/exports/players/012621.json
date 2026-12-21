@@ -166,11 +166,11 @@
  "team": "Tofas Bursa",
  "team_id": "BUR",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.93,
    "best_euro_signal": 11.375,
-   "blended_production": 10.876,
+   "blended_production": 10.877,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -179,7 +179,7 @@
     "U2025"
    ]
   },
-  "high": 2009230,
+  "high": 2009562,
   "inputs": {
    "age": 32,
    "nba_career_minutes": 0.0,
@@ -201,10 +201,10 @@
     }
    ]
   },
-  "low": 1396245,
+  "low": 1396475,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1702738
+  "value_eur": 1703019
  },
  "valuation_history": [
   {
@@ -220,6 +220,13 @@
    "low": 1396245,
    "model_version": "1.1",
    "value_eur": 1702738
+  },
+  {
+   "date": "2026-12-21",
+   "high": 2009562,
+   "low": 1396475,
+   "model_version": "1.1",
+   "value_eur": 1703019
   }
  ]
 }

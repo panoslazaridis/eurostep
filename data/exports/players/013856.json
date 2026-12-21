@@ -59,11 +59,11 @@
  "team": "Cedevita Olimpija Ljubljana",
  "team_id": "LJU",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 2.657,
-   "blended_production": 2.657,
+   "best_euro_signal": 2.658,
+   "blended_production": 2.658,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -71,7 +71,7 @@
     "U2025"
    ]
   },
-  "high": 236702,
+  "high": 236788,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -86,10 +86,10 @@
     }
    ]
   },
-  "low": 164487,
+  "low": 164547,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 200595
+  "value_eur": 200668
  },
  "valuation_history": [
   {
@@ -105,6 +105,13 @@
    "low": 164487,
    "model_version": "1.1",
    "value_eur": 200595
+  },
+  {
+   "date": "2026-12-21",
+   "high": 236788,
+   "low": 164547,
+   "model_version": "1.1",
+   "value_eur": 200668
   }
  ]
 }

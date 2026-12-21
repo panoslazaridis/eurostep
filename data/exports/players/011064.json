@@ -298,11 +298,11 @@
  "team": "Roma Basketball",
  "team_id": "BCR",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.99,
-   "best_euro_signal": 9.606,
-   "blended_production": 7.184,
+   "best_euro_signal": 10.293,
+   "blended_production": 7.528,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -312,7 +312,7 @@
     "E2024"
    ]
   },
-  "high": 1143698,
+  "high": 1232640,
   "inputs": {
    "age": 25,
    "nba_career_minutes": 0.0,
@@ -320,9 +320,9 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 219.3,
-     "minutes_share": 0.685,
-     "pir_per36": 28.07,
+     "minutes": 262.2,
+     "minutes_share": 0.655,
+     "pir_per36": 27.05,
      "season_id": "U2026"
     },
     {
@@ -341,10 +341,10 @@
     }
    ]
   },
-  "low": 794773,
+  "low": 856581,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 969236
+  "value_eur": 1044611
  },
  "valuation_history": [
   {
@@ -360,6 +360,13 @@
    "low": 794773,
    "model_version": "1.1",
    "value_eur": 969236
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1232640,
+   "low": 856581,
+   "model_version": "1.1",
+   "value_eur": 1044611
   }
  ]
 }

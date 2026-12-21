@@ -120,11 +120,11 @@
  "team": "Maxima Roma",
  "team_id": "MRO",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 3.024,
-   "blended_production": 3.024,
+   "best_euro_signal": 2.923,
+   "blended_production": 2.923,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -132,7 +132,7 @@
     "U2026"
    ]
   },
-  "high": 291166,
+  "high": 275660,
   "inputs": {
    "age": 27,
    "nba_career_minutes": 0.0,
@@ -140,17 +140,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 46.5,
-     "minutes_share": 0.166,
-     "pir_per36": 8.51,
+     "minutes": 51.1,
+     "minutes_share": 0.16,
+     "pir_per36": 7.05,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 202335,
+  "low": 191561,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 246751
+  "value_eur": 233611
  },
  "valuation_history": [
   {
@@ -159,6 +159,13 @@
    "low": 202335,
    "model_version": "1.1",
    "value_eur": 246751
+  },
+  {
+   "date": "2026-12-21",
+   "high": 275660,
+   "low": 191561,
+   "model_version": "1.1",
+   "value_eur": 233611
   }
  ]
 }

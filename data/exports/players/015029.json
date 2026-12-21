@@ -78,11 +78,11 @@
  "team": "Virtus Bologna",
  "team_id": "VIR",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 7.393,
-   "blended_production": 7.393,
+   "best_euro_signal": 7.1,
+   "blended_production": 7.1,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -90,7 +90,7 @@
     "E2026"
    ]
   },
-  "high": 1216832,
+  "high": 1140629,
   "inputs": {
    "age": 28,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 312.8,
+     "minutes": 401.7,
      "minutes_share": 0.558,
-     "pir_per36": 13.24,
+     "pir_per36": 12.73,
      "season_id": "E2026"
     }
    ]
   },
-  "low": 845595,
+  "low": 792640,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1031214
+  "value_eur": 966635
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 845595,
    "model_version": "1.1",
    "value_eur": 1031214
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1140629,
+   "low": 792640,
+   "model_version": "1.1",
+   "value_eur": 966635
   }
  ]
 }

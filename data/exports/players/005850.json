@@ -103,11 +103,11 @@
  "team": "Turk Telekom Ankara",
  "team_id": "TTK",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.48,
-   "best_euro_signal": 3.166,
-   "blended_production": 3.166,
+   "best_euro_signal": 3.695,
+   "blended_production": 3.695,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -115,7 +115,7 @@
     "U2026"
    ]
   },
-  "high": 96824,
+  "high": 123971,
   "inputs": {
    "age": 36,
    "nba_career_minutes": 0.0,
@@ -123,17 +123,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 88.5,
-     "minutes_share": 0.443,
-     "pir_per36": 4.88,
+     "minutes": 133.6,
+     "minutes_share": 0.477,
+     "pir_per36": 11.05,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 67285,
+  "low": 86150,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 82055
+  "value_eur": 105061
  },
  "valuation_history": [
   {
@@ -142,6 +142,13 @@
    "low": 67285,
    "model_version": "1.1",
    "value_eur": 82055
+  },
+  {
+   "date": "2026-12-21",
+   "high": 123971,
+   "low": 86150,
+   "model_version": "1.1",
+   "value_eur": 105061
   }
  ]
 }

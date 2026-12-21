@@ -103,7 +103,7 @@
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.98,
    "best_euro_signal": 5.644,
@@ -145,6 +145,13 @@
   },
   {
    "date": "2026-12-07",
+   "high": 740518,
+   "low": 514597,
+   "model_version": "1.1",
+   "value_eur": 627558
+  },
+  {
+   "date": "2026-12-21",
    "high": 740518,
    "low": 514597,
    "model_version": "1.1",

@@ -78,11 +78,11 @@
  "team": "Siauliai Basketball",
  "team_id": "SIA",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 3.299,
-   "blended_production": 3.299,
+   "best_euro_signal": 2.757,
+   "blended_production": 2.757,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 323972,
+  "high": 243137,
   "inputs": {
    "age": 27,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 135.5,
-     "minutes_share": 0.484,
-     "pir_per36": 7.97,
+     "minutes": 148.6,
+     "minutes_share": 0.413,
+     "pir_per36": 6.78,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 225133,
+  "low": 168960,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 274553
+  "value_eur": 206049
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 225133,
    "model_version": "1.1",
    "value_eur": 274553
+  },
+  {
+   "date": "2026-12-21",
+   "high": 243137,
+   "low": 168960,
+   "model_version": "1.1",
+   "value_eur": 206049
   }
  ]
 }

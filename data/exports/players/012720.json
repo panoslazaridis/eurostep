@@ -210,11 +210,11 @@
  "team": "Zalgiris Kaunas",
  "team_id": "ZAL",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.96,
    "best_euro_signal": 10.324,
-   "blended_production": 8.958,
+   "blended_production": 9.092,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -224,7 +224,7 @@
     "E2024"
    ]
   },
-  "high": 1549919,
+  "high": 1587159,
   "inputs": {
    "age": 31,
    "nba_career_minutes": 0.0,
@@ -232,9 +232,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 247.5,
-     "minutes_share": 0.442,
-     "pir_per36": 18.91,
+     "minutes": 330.3,
+     "minutes_share": 0.459,
+     "pir_per36": 17.66,
      "season_id": "E2026"
     },
     {
@@ -253,10 +253,10 @@
     }
    ]
   },
-  "low": 1077062,
+  "low": 1102941,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1313491
+  "value_eur": 1345050
  },
  "valuation_history": [
   {
@@ -272,6 +272,13 @@
    "low": 1077062,
    "model_version": "1.1",
    "value_eur": 1313491
+  },
+  {
+   "date": "2026-12-21",
+   "high": 1587159,
+   "low": 1102941,
+   "model_version": "1.1",
+   "value_eur": 1345050
   }
  ]
 }

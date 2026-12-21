@@ -59,11 +59,11 @@
  "team": "Dolomiti Energia Trento",
  "team_id": "TRN",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.88,
-   "best_euro_signal": 3.143,
-   "blended_production": 3.143,
+   "best_euro_signal": 2.867,
+   "blended_production": 2.867,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -71,7 +71,7 @@
     "U2026"
    ]
   },
-  "high": 244335,
+  "high": 210986,
   "inputs": {
    "age": 19,
    "nba_career_minutes": 0.0,
@@ -79,17 +79,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 62.4,
-     "minutes_share": 0.26,
-     "pir_per36": 12.69,
+     "minutes": 82.5,
+     "minutes_share": 0.258,
+     "pir_per36": 10.9,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 169792,
+  "low": 146617,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 207064
+  "value_eur": 178802
  },
  "valuation_history": [
   {
@@ -98,6 +98,13 @@
    "low": 169792,
    "model_version": "1.1",
    "value_eur": 207064
+  },
+  {
+   "date": "2026-12-21",
+   "high": 210986,
+   "low": 146617,
+   "model_version": "1.1",
+   "value_eur": 178802
   }
  ]
 }

@@ -122,11 +122,11 @@
  "team": "Bahcesehir College Istanbul",
  "team_id": "BAH",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.96,
-   "best_euro_signal": 5.849,
-   "blended_production": 5.849,
+   "best_euro_signal": 6.079,
+   "blended_production": 6.079,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -134,7 +134,7 @@
     "U2026"
    ]
   },
-  "high": 783609,
+  "high": 833550,
   "inputs": {
    "age": 31,
    "nba_career_minutes": 0.0,
@@ -142,17 +142,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 154.7,
-     "minutes_share": 0.553,
-     "pir_per36": 23.5,
+     "minutes": 196.1,
+     "minutes_share": 0.545,
+     "pir_per36": 21.48,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 544542,
+  "low": 579247,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 664076
+  "value_eur": 706399
  },
  "valuation_history": [
   {
@@ -161,6 +161,13 @@
    "low": 544542,
    "model_version": "1.1",
    "value_eur": 664076
+  },
+  {
+   "date": "2026-12-21",
+   "high": 833550,
+   "low": 579247,
+   "model_version": "1.1",
+   "value_eur": 706399
   }
  ]
 }

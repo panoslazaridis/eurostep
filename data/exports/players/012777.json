@@ -184,25 +184,33 @@
  "team": "Slask Wroclaw",
  "team_id": "WRO",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.965,
    "best_euro_signal": 4.745,
-   "blended_production": 4.196,
+   "blended_production": 4.064,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
    "seasons_used": [
+    "U2026",
     "U2025",
     "U2024"
    ]
   },
-  "high": 449598,
+  "high": 427217,
   "inputs": {
    "age": 23,
    "nba_career_minutes": 0.0,
    "position": "Forward",
    "seasons": [
+    {
+     "competition": "U",
+     "minutes": 50.5,
+     "minutes_share": 0.632,
+     "pir_per36": 19.23,
+     "season_id": "U2026"
+    },
     {
      "competition": "U",
      "minutes": 403.6,
@@ -219,10 +227,10 @@
     }
    ]
   },
-  "low": 312433,
+  "low": 296880,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 381016
+  "value_eur": 362049
  },
  "valuation_history": [
   {
@@ -238,6 +246,13 @@
    "low": 312433,
    "model_version": "1.1",
    "value_eur": 381016
+  },
+  {
+   "date": "2026-12-21",
+   "high": 427217,
+   "low": 296880,
+   "model_version": "1.1",
+   "value_eur": 362049
   }
  ]
 }

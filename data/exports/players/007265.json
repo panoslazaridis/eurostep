@@ -210,11 +210,11 @@
  "team": "La Laguna Tenerife",
  "team_id": "TNF",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 2.821,
-   "blended_production": 2.821,
+   "best_euro_signal": 2.628,
+   "blended_production": 2.628,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -222,7 +222,7 @@
     "U2026"
    ]
   },
-  "high": 260501,
+  "high": 232497,
   "inputs": {
    "age": 26,
    "nba_career_minutes": 0.0,
@@ -230,17 +230,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 67.4,
-     "minutes_share": 0.281,
-     "pir_per36": 2.67,
+     "minutes": 82.7,
+     "minutes_share": 0.258,
+     "pir_per36": 3.05,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 181026,
+  "low": 161566,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 220764
+  "value_eur": 197032
  },
  "valuation_history": [
   {
@@ -249,6 +249,13 @@
    "low": 181026,
    "model_version": "1.1",
    "value_eur": 220764
+  },
+  {
+   "date": "2026-12-21",
+   "high": 232497,
+   "low": 161566,
+   "model_version": "1.1",
+   "value_eur": 197032
   }
  ]
 }

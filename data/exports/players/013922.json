@@ -59,7 +59,7 @@
  "team": "Turk Telekom Ankara",
  "team_id": "TTK",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
    "best_euro_signal": 6.084,
@@ -73,7 +73,7 @@
   },
   "high": 890909,
   "inputs": {
-   "age": 26,
+   "age": 27,
    "nba_career_minutes": 0.0,
    "position": "Guard",
    "seasons": [
@@ -101,6 +101,13 @@
   },
   {
    "date": "2026-12-07",
+   "high": 890909,
+   "low": 619106,
+   "model_version": "1.1",
+   "value_eur": 755008
+  },
+  {
+   "date": "2026-12-21",
    "high": 890909,
    "low": 619106,
    "model_version": "1.1",

@@ -122,11 +122,11 @@
  "team": "LDLC ASVEL Villeurbanne",
  "team_id": "ASV",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 4.556,
-   "blended_production": 4.556,
+   "best_euro_signal": 4.517,
+   "blended_production": 4.517,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -134,7 +134,7 @@
     "E2026"
    ]
   },
-  "high": 543063,
+  "high": 535553,
   "inputs": {
    "age": 27,
    "nba_career_minutes": 0.0,
@@ -142,17 +142,17 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 113.4,
-     "minutes_share": 0.315,
-     "pir_per36": 10.48,
+     "minutes": 130.4,
+     "minutes_share": 0.326,
+     "pir_per36": 11.32,
      "season_id": "E2026"
     }
    ]
   },
-  "low": 377382,
+  "low": 372164,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 460223
+  "value_eur": 453859
  },
  "valuation_history": [
   {
@@ -161,6 +161,13 @@
    "low": 377382,
    "model_version": "1.1",
    "value_eur": 460223
+  },
+  {
+   "date": "2026-12-21",
+   "high": 535553,
+   "low": 372164,
+   "model_version": "1.1",
+   "value_eur": 453859
   }
  ]
 }

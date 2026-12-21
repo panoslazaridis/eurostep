@@ -279,7 +279,7 @@
  "team": "Valencia Basket",
  "team_id": "PAM",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.9,
    "best_euro_signal": 7.18,
@@ -329,6 +329,13 @@
   },
   {
    "date": "2026-12-07",
+   "high": 1026987,
+   "low": 713668,
+   "model_version": "1.1",
+   "value_eur": 870328
+  },
+  {
+   "date": "2026-12-21",
    "high": 1026987,
    "low": 713668,
    "model_version": "1.1",

@@ -78,11 +78,11 @@
  "team": "Lietkabelis Panevezys",
  "team_id": "LKB",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.99,
-   "best_euro_signal": 3.119,
-   "blended_production": 3.119,
+   "best_euro_signal": 2.991,
+   "blended_production": 2.991,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 291364,
+  "high": 272572,
   "inputs": {
    "age": 25,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 80.4,
-     "minutes_share": 0.251,
-     "pir_per36": 14.33,
+     "minutes": 106.7,
+     "minutes_share": 0.267,
+     "pir_per36": 14.17,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 202473,
+  "low": 189415,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 246919
+  "value_eur": 230994
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 202473,
    "model_version": "1.1",
    "value_eur": 246919
+  },
+  {
+   "date": "2026-12-21",
+   "high": 272572,
+   "low": 189415,
+   "model_version": "1.1",
+   "value_eur": 230994
   }
  ]
 }

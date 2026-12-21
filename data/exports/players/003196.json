@@ -147,7 +147,7 @@
  "team": "FC Barcelona",
  "team_id": "BAR",
  "valuation": {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "factors": {
    "age_factor": 0.93,
    "best_euro_signal": 9.688,
@@ -197,6 +197,13 @@
   },
   {
    "date": "2026-12-07",
+   "high": 1272884,
+   "low": 884547,
+   "model_version": "1.1",
+   "value_eur": 1078716
+  },
+  {
+   "date": "2026-12-21",
    "high": 1272884,
    "low": 884547,
    "model_version": "1.1",

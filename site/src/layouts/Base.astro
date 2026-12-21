@@ -110,6 +110,15 @@ const navActive = (href: string) =>
         Values are estimated, movements are detected automatically —
         <a href="/methodology/">how this works</a>.
       </p>
+      <p>
+        Do you have questions, want to reach out? Please do at
+        <a href="mailto:cognosity@gmail.com">cognosity@gmail.com</a>.
+      </p>
+      <p class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cookies/">Cookies</a>
+      </p>
       <p class="disclaimer">
         Not affiliated with Euroleague Basketball or the NBA.
       </p>
@@ -222,6 +231,12 @@ const navActive = (href: string) =>
   footer a {
     color: var(--text-secondary);
     text-decoration: underline;
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
   }
   .disclaimer {
     color: var(--text-disabled);

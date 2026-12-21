@@ -4,6 +4,60 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-21",
+   "fee_eur": null,
+   "from": "COVIRAN GRANADA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HOWARD, WILLIAM",
+   "player_id": "002534",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-21",
+   "fee_eur": null,
+   "from": "Cosea JL Bourg-en-Bresse",
+   "from_team_id": "BOU",
+   "low_confidence": false,
+   "player": "CAMPBELL, TYGER",
+   "player_id": "015262",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-21",
+   "fee_eur": null,
+   "from": "Cosea JL Bourg-en-Bresse",
+   "from_team_id": "BOU",
+   "low_confidence": false,
+   "player": "SAMUEL, TYRESE",
+   "player_id": "014921",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
    "date": "2026-10-16",
    "fee_eur": null,
    "from": "MSB LE MANS",
@@ -333,6 +387,15 @@
   }
  ],
  "roster": [
+  {
+   "availability": null,
+   "birth_date": "1993-10-25",
+   "country": "France",
+   "id": "002534",
+   "name": "HOWARD, WILLIAM",
+   "position": "Forward",
+   "valuation": null
+  },
   {
    "availability": null,
    "birth_date": "1994-07-20",

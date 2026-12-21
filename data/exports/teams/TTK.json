@@ -4,6 +4,24 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-21",
+   "fee_eur": null,
+   "from": "TRABZONSPOR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "YEBOAH, AKWASI",
+   "player_id": "015576",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Turk Telekom Ankara",
+   "to_team_id": "TTK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-17",
    "fee_eur": null,
    "from": "Turk Telekom Ankara",
@@ -852,6 +870,15 @@
     "provenance": "model",
     "value_eur": 968465
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-15",
+   "country": "United Kingdom",
+   "id": "015576",
+   "name": "YEBOAH, AKWASI",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

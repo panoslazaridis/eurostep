@@ -3,6 +3,46 @@
  "birth_date": "2000-08-25",
  "claims": [
   {
+   "claim_type": "signing",
+   "confidence": 50.0,
+   "published_at": "2026-12-21",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/hapoel-tel-aviv-officially-signs-jared-butler-through-2029/",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://www.eurohoops.net/en/euroleague/2053237/jared-butler-to-hapoel-euroleague/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/hapoel-tel-aviv-officially-signs-jared-butler-through-2029/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Hapoel Tel Aviv officially signs Jared Butler through 2029",
+   "trending": true
+  },
+  {
+   "claim_type": "signing",
+   "confidence": 53.0,
+   "published_at": "2026-12-21",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://www.eurohoops.net/en/euroleague/2053237/jared-butler-to-hapoel-euroleague/",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://www.eurohoops.net/en/euroleague/2053237/jared-butler-to-hapoel-euroleague/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/hapoel-tel-aviv-officially-signs-jared-butler-through-2029/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Jared Butler officially leaves Crvena Zvezda to join Hapoel Tel Aviv",
+   "trending": true
+  },
+  {
    "claim_type": "interest",
    "confidence": 44.0,
    "published_at": "2026-12-19",

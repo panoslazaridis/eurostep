@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "1993-10-25",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 53.0,
+   "published_at": "2026-12-21",
+   "source_outlet": "Eurohoops",
+   "source_url": "https://www.eurohoops.net/en/eurocup/2053162/william-howard-to-bourg-eurocup/",
+   "sources": [
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://www.eurohoops.net/en/eurocup/2053162/william-howard-to-bourg-eurocup/"
+    }
+   ],
+   "status": "reported",
+   "summary": "William Howard joins Bourg, Rok Radovic out with concussion",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "France",
  "height_cm": 203,

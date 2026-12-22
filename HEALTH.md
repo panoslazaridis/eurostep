@@ -12,4 +12,4 @@ update these — check the Actions tab for run status).
 | injuries | 2026-12-22 |
 | contracts | 2026-12-22 |
 | claims | 2026-12-22 |
-| wikidata | 2026-12-08 |
+| wikidata | 2026-12-22 |

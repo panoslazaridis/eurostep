@@ -4,6 +4,24 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-21",
+   "fee_eur": null,
+   "from": "Hapoel IBI Tel Aviv",
+   "from_team_id": "HTA",
+   "low_confidence": false,
+   "player": "GERMAN, EUGENE",
+   "player_id": "015152",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
    "from": "DUBAI",
@@ -999,47 +1017,6 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 494089
-   }
-  },
-  {
-   "availability": null,
-   "birth_date": "1997-12-02",
-   "country": "United States of America",
-   "id": "015152",
-   "name": "GERMAN, EUGENE",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-12-21",
-    "factors": {
-     "age_factor": 1.0,
-     "best_euro_signal": 3.86,
-     "blended_production": 3.86,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 1.0,
-     "seasons_used": [
-      "E2026"
-     ]
-    },
-    "high": 430253,
-    "inputs": {
-     "age": 29,
-     "nba_career_minutes": 0.0,
-     "position": "Guard",
-     "seasons": [
-      {
-       "competition": "E",
-       "minutes": 119.5,
-       "minutes_share": 0.213,
-       "pir_per36": 9.04,
-       "season_id": "E2026"
-      }
-     ]
-    },
-    "low": 298990,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 364622
    }
   },
   {

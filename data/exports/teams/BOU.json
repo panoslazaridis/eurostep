@@ -774,47 +774,6 @@
   },
   {
    "availability": null,
-   "birth_date": "2000-03-10",
-   "country": "Antigua and Barbuda",
-   "id": "014921",
-   "name": "SAMUEL, TYRESE",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-12-21",
-    "factors": {
-     "age_factor": 1.0,
-     "best_euro_signal": 4.13,
-     "blended_production": 4.13,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 0.98,
-     "seasons_used": [
-      "U2026"
-     ]
-    },
-    "high": 464118,
-    "inputs": {
-     "age": 26,
-     "nba_career_minutes": 0.0,
-     "position": "Forward",
-     "seasons": [
-      {
-       "competition": "U",
-       "minutes": 113.3,
-       "minutes_share": 0.405,
-       "pir_per36": 21.61,
-       "season_id": "U2026"
-      }
-     ]
-    },
-    "low": 322523,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 393321
-   }
-  },
-  {
-   "availability": null,
    "birth_date": "2000-09-18",
    "country": "United States of America",
    "id": "014922",
@@ -1057,47 +1016,6 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 198541
-   }
-  },
-  {
-   "availability": null,
-   "birth_date": "2000-01-09",
-   "country": "United States of America",
-   "id": "015262",
-   "name": "CAMPBELL, TYGER",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-12-21",
-    "factors": {
-     "age_factor": 1.0,
-     "best_euro_signal": 4.733,
-     "blended_production": 4.733,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 1.0,
-     "seasons_used": [
-      "U2026"
-     ]
-    },
-    "high": 596064,
-    "inputs": {
-     "age": 26,
-     "nba_career_minutes": 0.0,
-     "position": "Guard",
-     "seasons": [
-      {
-       "competition": "U",
-       "minutes": 108.1,
-       "minutes_share": 0.541,
-       "pir_per36": 19.98,
-       "season_id": "U2026"
-      }
-     ]
-    },
-    "low": 414213,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 505139
    }
   }
  ],

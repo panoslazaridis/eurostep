@@ -48,12 +48,12 @@
   "id": "HTA",
   "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
   "name": "Hapoel IBI Tel Aviv",
-  "roster_size": 16,
-  "roster_value_eur": 18957798,
-  "roster_value_high": 21801467,
-  "roster_value_low": 16114128,
+  "roster_size": 15,
+  "roster_value_eur": 18593176,
+  "roster_value_high": 21382152,
+  "roster_value_low": 15804199,
   "short_code": "Hapoel TLV",
-  "valued_players": 16
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -143,6 +143,20 @@
   "competitions": [
    "E"
   ],
+  "id": "BES",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
+  "name": "Besiktas Fuzul Istanbul",
+  "roster_size": 17,
+  "roster_value_eur": 15600639,
+  "roster_value_high": 17940734,
+  "roster_value_low": 13260543,
+  "short_code": "Besiktas",
+  "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
   "id": "BAS",
   "logo_url": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
   "name": "Kosner Baskonia Vitoria-Gasteiz",
@@ -222,20 +236,6 @@
   "roster_value_low": 12133967,
   "short_code": "Virtus Bologna",
   "valued_players": 16
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "BES",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-  "name": "Besiktas Fuzul Istanbul",
-  "roster_size": 16,
-  "roster_value_eur": 13922610,
-  "roster_value_high": 16011001,
-  "roster_value_low": 11834218,
-  "short_code": "Besiktas",
-  "valued_players": 15
  },
  {
   "competitions": [
@@ -409,20 +409,6 @@
   "competitions": [
    "U"
   ],
-  "id": "NIN",
-  "logo_url": "https://media-cdn.cortextech.io/75ae96be-69f9-4e48-b5bd-b1056842db57.png",
-  "name": "NINERS Chemnitz",
-  "roster_size": 16,
-  "roster_value_eur": 7394693,
-  "roster_value_high": 8503896,
-  "roster_value_low": 6285489,
-  "short_code": "Chemnitz",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
   "id": "BUD",
   "logo_url": "https://media-cdn.incrowdsports.com/47161285-94b3-4266-9d23-b722e8600945.png",
   "name": "Buducnost VOLI Podgorica",
@@ -507,20 +493,6 @@
   "competitions": [
    "U"
   ],
-  "id": "BOU",
-  "logo_url": "https://media-cdn.incrowdsports.com/d4225e1b-7c1b-4382-98d4-ca8511c64441.png",
-  "name": "Cosea JL Bourg-en-Bresse",
-  "roster_size": 17,
-  "roster_value_eur": 6917669,
-  "roster_value_high": 7955319,
-  "roster_value_low": 5880018,
-  "short_code": "Cosea JL Bourg",
-  "valued_players": 16
- },
- {
-  "competitions": [
-   "U"
-  ],
   "id": "LJU",
   "logo_url": "https://media-cdn.incrowdsports.com/73b33d13-570e-4e49-a9cb-fe806831eaa7.png",
   "name": "Cedevita Olimpija Ljubljana",
@@ -538,7 +510,7 @@
   "id": "BGS",
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/40c97670-177e-4c74-9f5f-76b528a0da86.png",
   "name": "Recoletas Salud San Pablo Burgos",
-  "roster_size": 18,
+  "roster_size": 19,
   "roster_value_eur": 6796166,
   "roster_value_high": 7815590,
   "roster_value_low": 5776741,
@@ -572,6 +544,20 @@
   "roster_value_low": 5699264,
   "short_code": "Derthona",
   "valued_players": 14
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "NIN",
+  "logo_url": "https://media-cdn.cortextech.io/75ae96be-69f9-4e48-b5bd-b1056842db57.png",
+  "name": "NINERS Chemnitz",
+  "roster_size": 14,
+  "roster_value_eur": 6588842,
+  "roster_value_high": 7577168,
+  "roster_value_low": 5600515,
+  "short_code": "Chemnitz",
+  "valued_players": 12
  },
  {
   "competitions": [
@@ -642,6 +628,20 @@
   "roster_value_low": 5394027,
   "short_code": "Neptunas",
   "valued_players": 12
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "BOU",
+  "logo_url": "https://media-cdn.incrowdsports.com/d4225e1b-7c1b-4382-98d4-ca8511c64441.png",
+  "name": "Cosea JL Bourg-en-Bresse",
+  "roster_size": 15,
+  "roster_value_eur": 6019209,
+  "roster_value_high": 6922090,
+  "roster_value_low": 5116327,
+  "short_code": "Cosea JL Bourg",
+  "valued_players": 14
  },
  {
   "competitions": [

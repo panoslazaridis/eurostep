@@ -85,6 +85,12 @@
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
   --glow-gold: 0 0 0 1px var(--glass-border-gold), 0 8px 32px rgba(255, 182, 39, 0.3);
   --grad-app: radial-gradient(120% 80% at 50% -10%, #14224f 0%, var(--color-navy-900) 45%, var(--color-navy-950) 100%);
+  --header-bg: rgba(13, 18, 36, 0.85);
+  --tabbar-bg: rgba(13, 18, 36, 0.92);
+  --card-inset: rgba(255, 255, 255, 0.1);
+  --chart-grid: rgba(255, 255, 255, 0.06);
+  --chart-fill: rgba(255, 182, 39, 0.12);
+  --positive-border: rgba(34, 211, 124, 0.4);
   --grad-gold: linear-gradient(135deg, var(--color-gold-400) 0%, var(--color-gold-600) 100%);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-base: 220ms;

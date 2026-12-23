@@ -34,7 +34,7 @@ const points = history.map((v) => ({
     const styles = getComputedStyle(document.documentElement);
     const gold = styles.getPropertyValue("--accent").trim();
     const muted = styles.getPropertyValue("--text-muted").trim();
-    const grid = "rgba(255,255,255,0.06)";
+    const grid = styles.getPropertyValue("--chart-grid").trim();
     const points = JSON.parse(canvas.dataset.points!) as Array<{
       x: string; y: number; low: number; high: number; version: string;
     }>;
@@ -48,7 +48,7 @@ const points = history.map((v) => ({
           {
             data: points.map((p) => p.y),
             borderColor: gold,
-            backgroundColor: "rgba(255,182,39,0.12)",
+            backgroundColor: styles.getPropertyValue("--chart-fill").trim(),
             fill: true,
             tension: 0.3,
             pointRadius: points.map((p) =>

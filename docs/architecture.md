@@ -1,6 +1,6 @@
 # Architecture
 
-Basket Index is a static Astro site. Pipelines write SQLite, then `pipelines/export.py` writes `data/exports/*.json`. The site build reads only those JSON files.
+Basket Index is a static Astro site. Pipelines write SQLite, then `python -m pipelines.export` writes `data/exports/*.json`. The site build reads only those JSON files.
 
 This table lists the shared modules that already exist. New shared modules are added here before they are created.
 

@@ -7,7 +7,7 @@ const EXPORTS = join(ROOT, "data", "exports");
 const HEALTH_MD = join(ROOT, "HEALTH.md");
 const FRESHNESS_JSON = join(EXPORTS, "meta", "freshness.json");
 
-export interface ValuationInputsSummary {
+interface ValuationInputsSummary {
   age: number | null;
   position: string | null;
   nba_career_minutes: number | null;
@@ -33,7 +33,7 @@ export interface Valuation {
   inputs?: ValuationInputsSummary | Record<string, unknown>;
 }
 
-export interface Freshness {
+interface Freshness {
   /** ISO date or null when a pipeline has never produced data. */
   pipelines: Record<string, string | null>;
   /** Prefer these for footer copy. */
@@ -85,7 +85,7 @@ export interface Movement {
   source_url: string | null;
 }
 
-export interface Availability {
+interface Availability {
   as_of: string;
   status: "out" | "questionable" | "available";
   provenance: string;
@@ -95,7 +95,7 @@ export interface Availability {
   season_id?: string | null;
 }
 
-export interface ContractInfo {
+interface ContractInfo {
   contract_end_year: number;
   announced_on: string | null;
   provenance: string;
@@ -124,7 +124,7 @@ export interface Claim {
   sources?: ClaimSource[];
 }
 
-export interface Player {
+interface Player {
   id: string;
   name: string;
   birth_date: string | null;
@@ -152,7 +152,7 @@ export interface PlayerIndexEntry {
   valuation: Valuation | null;
 }
 
-export interface Team {
+interface Team {
   id: string;
   name: string;
   short_code: string | null;
@@ -173,12 +173,12 @@ export interface Team {
   upcoming_games?: Game[];
 }
 
-export interface PlayoffRound {
+interface PlayoffRound {
   phase: string;
   games: Game[];
 }
 
-export interface Playoffs {
+interface Playoffs {
   status: "unavailable" | "partial" | "complete";
   note: string;
   rounds: PlayoffRound[];
@@ -210,7 +210,7 @@ export interface CompetitionSeason {
   playoffs?: Playoffs;
 }
 
-export interface TeamValue {
+interface TeamValue {
   id: string;
   name: string;
   short_code: string | null;
@@ -241,7 +241,7 @@ export interface Game {
   played: boolean;
 }
 
-export interface BoxscoreLine {
+interface BoxscoreLine {
   min: number | null;
   pts: number | null;
   fg2m: number | null;
@@ -278,7 +278,7 @@ export interface BoxscoreSide {
   total: BoxscoreLine;
 }
 
-export interface GameDetail extends Game {
+interface GameDetail extends Game {
   boxscore?: {
     home: BoxscoreSide;
     away: BoxscoreSide;
@@ -310,7 +310,7 @@ export const getTeamsByValue = () => {
     return [] as TeamValue[];
   }
 };
-export type MarketEntry = PlayerIndexEntry & { change_90d_pct: number | null };
+type MarketEntry = PlayerIndexEntry & { change_90d_pct: number | null };
 
 export const getMarket = () =>
   read<{
@@ -433,7 +433,7 @@ export function getTeamNameIndex(): Map<string, TeamIndexEntry> {
 }
 
 /** Look up one game from competition season exports. */
-export function getGame(seasonId: string, gamecode: number | string): Game | null {
+function getGame(seasonId: string, gamecode: number | string): Game | null {
   const comp = seasonId.charAt(0);
   if (comp !== "E" && comp !== "U" && comp !== "N") return null;
   try {

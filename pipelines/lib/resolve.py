@@ -119,11 +119,3 @@ def resolve_player(
         return candidates[0]
     return None
 
-
-def resolve_many(names: list[str], index: dict[str, list[str]]) -> dict[str, str]:
-    out = {}
-    for name in names:
-        pid = resolve_player(name, index)
-        if pid:
-            out[name] = pid
-    return out

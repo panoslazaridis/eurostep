@@ -34,7 +34,8 @@ This table lists the shared modules that already exist. New shared modules are a
 | Claim parse | Classify a rumour headline | `pipelines/lib/claim_parse.py` |
 | Contract parse | Read a contract end year from a headline | `pipelines/lib/contract_parse.py` |
 | Injury parse | Read status rows from an injury article | `pipelines/lib/injury_parse.py` |
-| Export writer | Turn the database into the JSON the site reads | `pipelines/export.py` |
+| Export helpers | Shared JSON shaping for players, games, claims, and freshness | `pipelines/export/helpers.py` |
+| Export writers | One writer per artifact family: players, teams, competitions, values, games, market | `pipelines/export/` |
 | Roster diff | Snapshot rosters and record movements | `pipelines/roster_diff.py` |
 
 Phase 2 may split or replace rows in this table. A replaced module is deleted in the same phase.

@@ -3,9 +3,10 @@ import Base from "../../layouts/Base.astro";
 import TeamLogo from "../../components/TeamLogo.astro";
 import PlayerCard from "../../components/PlayerCard.astro";
 import MovementRow from "../../components/MovementRow.astro";
+import FixtureCard from "../../components/FixtureCard.astro";
 import { getAvailability, getTeam, getTeamIndex, getTeamSeasonGames, getTeamStanding, type PlayerIndexEntry } from "../../lib/exports";
 import { formatBand } from "../../lib/format";
-import { COMPETITION_NAMES, gameHref, pickCurrentTeamSeason, shortTeamName } from "../../lib/view";
+import { COMPETITION_NAMES, pickCurrentTeamSeason, rosterTotalBand } from "../../lib/view";
 
 export function getStaticPaths() {
   return getTeamIndex().map((t) => ({ params: { id: t.id } }));
@@ -53,16 +54,16 @@ const byPosition = POSITION_ORDER.map((label) => ({
 })).filter((g) => g.players.length > 0);
 
 const totalValue = team.roster.reduce((sum, p) => sum + (p.valuation?.value_eur ?? 0), 0);
-const totalBand =
-  totalValue > 0
-    ? formatBand({
-        date: "",
-        value_eur: totalValue,
-        low: Math.round(totalValue * 0.85),
-        high: Math.round(totalValue * 1.15),
-        model_version: "",
-      })
-    : null;
+const rosterBand = rosterTotalBand(totalValue);
+const totalBand = rosterBand
+  ? formatBand({
+      date: "",
+      value_eur: totalValue,
+      low: rosterBand.low,
+      high: rosterBand.high,
+      model_version: "",
+    })
+  : null;
 
 const currentSeasonId = pickCurrentTeamSeason(team.season_ids);
 const standing = currentSeasonId ? getTeamStanding(team.id, currentSeasonId) : null;
@@ -114,23 +115,9 @@ const compName = currentSeasonId
           <div>
             <p class="eyebrow">Last 3</p>
             <div class="stack">
-              {last3.map((g) => {
-                const home = shortTeamName(g.home_team_id, g.home);
-                const away = shortTeamName(g.away_team_id, g.away);
-                return (
-                  <a href={gameHref(g)} class="card game tabular">
-                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
-                    <span class="line">
-                      <span>{home}</span>
-                      <strong>{g.home_score}</strong>
-                    </span>
-                    <span class="line">
-                      <span>{away}</span>
-                      <strong>{g.away_score}</strong>
-                    </span>
-                  </a>
-                );
-              })}
+              {last3.map((g) => (
+                <FixtureCard game={g} variant="team" played={true} />
+              ))}
             </div>
           </div>
         )}
@@ -138,17 +125,9 @@ const compName = currentSeasonId
           <div>
             <p class="eyebrow">Next 3</p>
             <div class="stack">
-              {next3.map((g) => {
-                const home = shortTeamName(g.home_team_id, g.home);
-                const away = shortTeamName(g.away_team_id, g.away);
-                return (
-                  <a href={gameHref(g)} class="card game tabular">
-                    <span class="when">{(g.utc_date ?? "").slice(0, 10)}</span>
-                    <span class="line">{home}</span>
-                    <span class="line muted">{away}</span>
-                  </a>
-                );
-              })}
+              {next3.map((g) => (
+                <FixtureCard game={g} variant="team" played={false} />
+              ))}
             </div>
           </div>
         )}
@@ -247,24 +226,6 @@ const compName = currentSeasonId
     display: flex;
     flex-direction: column;
     gap: 10px;
-  }
-  .game {
-    padding: 12px 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-  .when {
-    font-size: 11px;
-    color: var(--text-muted);
-  }
-  .line {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .line.muted {
-    color: var(--text-secondary);
   }
   .pos-group {
     margin-bottom: 20px;

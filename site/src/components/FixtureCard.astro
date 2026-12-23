@@ -1,0 +1,67 @@
+---
+import type { Game, TeamIndexEntry } from "../lib/exports";
+import { gameHref, shortTeamName } from "../lib/view";
+
+interface Props {
+  game: Game;
+  names?: Map<string, TeamIndexEntry>;
+  /** League and season cards link each club. Team cards link the whole game. */
+  variant: "board" | "team";
+  played: boolean;
+}
+const { game, names, variant, played } = Astro.props;
+const home = shortTeamName(game.home_team_id, game.home, names);
+const away = shortTeamName(game.away_team_id, game.away, names);
+---
+
+{variant === "team" ? (
+  <a href={gameHref(game)} class="card game tabular">
+    <span class="when">{(game.utc_date ?? "").slice(0, 10)}</span>
+    {played ? (
+      <>
+        <span class="line"><span>{home}</span><strong>{game.home_score}</strong></span>
+        <span class="line"><span>{away}</span><strong>{game.away_score}</strong></span>
+      </>
+    ) : (
+      <>
+        <span class="line">{home}</span>
+        <span class="line muted">{away}</span>
+      </>
+    )}
+  </a>
+) : (
+  <div class="card game tabular">
+    <a href={gameHref(game)} class="when">
+      {(game.utc_date ?? "").slice(0, 10)} · {played ? "box score" : "preview"}
+    </a>
+    <span class="line">
+      {game.home_team_id ? <a href={`/team/${game.home_team_id}/`}>{home}</a> : <span>{home}</span>}
+      {played && <strong>{game.home_score}</strong>}
+    </span>
+    <span class:list={["line", !played && "muted"]}>
+      {game.away_team_id ? <a href={`/team/${game.away_team_id}/`}>{away}</a> : <span>{away}</span>}
+      {played && <strong>{game.away_score}</strong>}
+    </span>
+  </div>
+)}
+
+<style>
+  .game {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .when {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+  a.when:hover { color: var(--accent); }
+  .line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .line.muted { color: var(--text-secondary); }
+  .line a:hover { color: var(--accent); }
+</style>

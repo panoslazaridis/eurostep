@@ -1,9 +1,10 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import TeamLogo from "../../../components/TeamLogo.astro";
+import FixtureCard from "../../../components/FixtureCard.astro";
+import StandingsGroups from "../../../components/StandingsGroups.astro";
 import { getCompetitionSeason, getTeamNameIndex, listCompetitionSeasonIds } from "../../../lib/exports";
 import { displayName } from "../../../lib/format";
-import { COMPETITION_NAMES, gameHref, shortTeamName } from "../../../lib/view";
+import { COMPETITION_NAMES } from "../../../lib/view";
 
 export function getStaticPaths() {
   return (["E", "U"] as const).flatMap((comp) =>
@@ -18,7 +19,6 @@ const data = getCompetitionSeason(comp, season);
 const compName = COMPETITION_NAMES[comp];
 const seasonIds = listCompetitionSeasonIds(comp);
 const isCurrent = seasonIds[0] === season;
-const groups = [...new Set(data.standings.map((s) => s.group))];
 const games = data.games ?? [];
 const recent = games.filter((g) => g.played).slice(-10).reverse();
 const upcoming = games.filter((g) => !g.played).slice(0, 10);
@@ -52,27 +52,7 @@ const LEADER_LABELS: Record<string, string> = {
         <p class="eyebrow">Recent results</p>
         <div class="stack">
           {recent.map((g) => (
-            <div class="card game tabular">
-              <a href={gameHref(g)} class="when">
-                {(g.utc_date ?? "").slice(0, 10)} · box score
-              </a>
-              <span class="line">
-                {g.home_team_id ? (
-                  <a href={`/team/${g.home_team_id}/`}>{shortTeamName(g.home_team_id, g.home, names)}</a>
-                ) : (
-                  <span>{shortTeamName(g.home_team_id, g.home, names)}</span>
-                )}
-                <strong>{g.home_score}</strong>
-              </span>
-              <span class="line">
-                {g.away_team_id ? (
-                  <a href={`/team/${g.away_team_id}/`}>{shortTeamName(g.away_team_id, g.away, names)}</a>
-                ) : (
-                  <span>{shortTeamName(g.away_team_id, g.away, names)}</span>
-                )}
-                <strong>{g.away_score}</strong>
-              </span>
-            </div>
+            <FixtureCard game={g} names={names} variant="board" played={true} />
           ))}
         </div>
       </div>
@@ -83,25 +63,7 @@ const LEADER_LABELS: Record<string, string> = {
             <p class="empty card">No upcoming fixtures.</p>
           ) : (
             upcoming.map((g) => (
-              <div class="card game tabular">
-                <a href={gameHref(g)} class="when">
-                  {(g.utc_date ?? "").slice(0, 10)} · preview
-                </a>
-                <span class="line">
-                  {g.home_team_id ? (
-                    <a href={`/team/${g.home_team_id}/`}>{shortTeamName(g.home_team_id, g.home, names)}</a>
-                  ) : (
-                    <span>{shortTeamName(g.home_team_id, g.home, names)}</span>
-                  )}
-                </span>
-                <span class="line muted">
-                  {g.away_team_id ? (
-                    <a href={`/team/${g.away_team_id}/`}>{shortTeamName(g.away_team_id, g.away, names)}</a>
-                  ) : (
-                    <span>{shortTeamName(g.away_team_id, g.away, names)}</span>
-                  )}
-                </span>
-              </div>
+              <FixtureCard game={g} names={names} variant="board" played={false} />
             ))
           )}
         </div>
@@ -112,42 +74,7 @@ const LEADER_LABELS: Record<string, string> = {
   {data.standings.length > 0 && (
     <section>
       <p class="eyebrow">Standings{data.standings_round ? ` · round ${data.standings_round}` : ""}</p>
-      {groups.map((group) => (
-        <div class="card pad">
-          {group && <p class="group display">{group}</p>}
-          <div class="scroller">
-            <table class="tabular">
-              <thead>
-                <tr>
-                  <th></th>
-                  <th class="left">Team</th>
-                  <th>W</th>
-                  <th>L</th>
-                  <th>+/-</th>
-                </tr>
-              </thead>
-              <tbody>
-                {data.standings
-                  .filter((s) => s.group === group)
-                  .map((s) => (
-                    <tr>
-                      <td class="pos">{s.position}</td>
-                      <td class="left">
-                        <a href={`/team/${s.team_id}/`} class="team">
-                          <TeamLogo name={s.team} id={s.team_id} size={22} />
-                          {shortTeamName(s.team_id, s.team, names)}
-                        </a>
-                      </td>
-                      <td>{s.wins}</td>
-                      <td>{s.losses}</td>
-                      <td>{s.points_for - s.points_against}</td>
-                    </tr>
-                  ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      ))}
+      <StandingsGroups standings={data.standings} names={names} variant="season" />
     </section>
   )}
 
@@ -212,30 +139,6 @@ const LEADER_LABELS: Record<string, string> = {
     flex-direction: column;
     gap: 8px;
   }
-  .game {
-    padding: 12px 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-  .when {
-    font-size: 11px;
-    color: var(--text-muted);
-  }
-  a.when:hover {
-    color: var(--accent);
-  }
-  .line {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .line.muted {
-    color: var(--text-secondary);
-  }
-  .line a:hover {
-    color: var(--accent);
-  }
   .empty {
     padding: 14px;
     color: var(--text-muted);
@@ -254,46 +157,6 @@ const LEADER_LABELS: Record<string, string> = {
     font-size: 18px;
     color: var(--text-secondary);
     margin-bottom: 10px;
-  }
-  .scroller {
-    overflow-x: auto;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 14px;
-  }
-  th {
-    font-size: 11px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: var(--ls-overline);
-    color: var(--text-muted);
-    padding: 6px 10px;
-    text-align: right;
-    border-bottom: 1px solid var(--border-subtle);
-  }
-  td {
-    padding: 6px 10px;
-    text-align: right;
-    border-bottom: 1px solid var(--glass-weak);
-    color: var(--text-secondary);
-    white-space: nowrap;
-  }
-  .left {
-    text-align: left;
-  }
-  .pos {
-    color: var(--text-muted);
-    width: 32px;
-  }
-  .team {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .team:hover {
-    color: var(--accent);
   }
   .leader-grid {
     display: grid;

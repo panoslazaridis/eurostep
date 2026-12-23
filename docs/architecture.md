@@ -16,6 +16,8 @@ This table lists the shared modules that already exist. New shared modules are a
 | Movement row | One detected move | `site/src/components/MovementRow.astro` |
 | Club crest | Logo or initials | `site/src/components/TeamLogo.astro` |
 | Career table | Season stats on a player page | `site/src/components/StatTable.astro` |
+| Standings groups | Shared standings tables for league and season pages | `site/src/components/StandingsGroups.astro` |
+| Fixture card | Shared result and preview rows | `site/src/components/FixtureCard.astro` |
 | Value chart | Valuation history | `site/src/components/ValueTrend.astro` |
 | Provenance chip | official / derived / model | `site/src/components/ProvenanceChip.astro` |
 | Freshness bar | Footer as-of dates | `site/src/components/FreshnessBar.astro` |

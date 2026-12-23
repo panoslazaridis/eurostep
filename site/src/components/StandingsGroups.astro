@@ -1,0 +1,124 @@
+---
+import TeamLogo from "./TeamLogo.astro";
+import type { CompetitionSeason, TeamIndexEntry } from "../lib/exports";
+import { shortTeamName } from "../lib/view";
+
+interface Props {
+  standings: CompetitionSeason["standings"];
+  names: Map<string, TeamIndexEntry>;
+  /** League and season pages currently print different plus/minus glyphs and spacing. */
+  variant: "league" | "season";
+}
+const { standings, names, variant } = Astro.props;
+const groups = [...new Set(standings.map((s) => s.group))];
+const diffLabel = variant === "league" ? "+/−" : "+/-";
+---
+
+{groups.map((group) => (
+  <div class:list={["card", "pad", variant]}>
+    {group && <p class:list={["group", "display", variant]}>{group}</p>}
+    <div class="scroller">
+      <table class:list={["tabular", variant]}>
+        <thead>
+          <tr>
+            <th></th>
+            <th class="left">Team</th>
+            <th>W</th>
+            <th>L</th>
+            <th>{diffLabel}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {standings
+            .filter((s) => s.group === group)
+            .map((s) => (
+              <tr>
+                <td class="pos">{s.position}</td>
+                <td class="left">
+                  <a href={`/team/${s.team_id}/`} class:list={["team", variant]}>
+                    <TeamLogo name={s.team} id={s.team_id} size={22} />
+                    {shortTeamName(s.team_id, s.team, names)}
+                  </a>
+                </td>
+                <td>{s.wins}</td>
+                <td>{s.losses}</td>
+                <td>{s.points_for - s.points_against}</td>
+              </tr>
+            ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+))}
+
+<style>
+  .scroller { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .league th,
+  .league td {
+    padding: 8px 10px;
+    text-align: right;
+  }
+  .league th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .league td {
+    border-bottom: 1px solid var(--glass-weak);
+  }
+  .season .pad,
+  .pad.season {
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .season th {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+    padding: 6px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .season td {
+    padding: 6px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--glass-weak);
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  .left { text-align: left; }
+  .league .pos {
+    color: var(--text-muted);
+    width: 2rem;
+  }
+  .season .pos {
+    color: var(--text-muted);
+    width: 32px;
+  }
+  .team {
+    display: inline-flex;
+    align-items: center;
+  }
+  .team.league { gap: 8px; }
+  .team.season { gap: 10px; }
+  .team:hover { color: var(--accent); }
+  .group.league {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: var(--text-muted);
+  }
+  .group.season {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+  }
+</style>

@@ -1,7 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
 import MarketSubnav from "../../components/MarketSubnav.astro";
-import { claimOutlets, displayName, getMarket } from "../../lib/data";
+import { getMarket } from "../../lib/exports";
+import { displayName } from "../../lib/format";
+import { claimOutlets } from "../../lib/view";
 
 const market = getMarket();
 const trending = market.trending ?? [];

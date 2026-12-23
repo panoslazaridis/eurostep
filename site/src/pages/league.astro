@@ -1,17 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
 import TeamLogo from "../components/TeamLogo.astro";
-import {
-  COMPETITION_NAMES,
-  displayName,
-  gameHref,
-  getAvailability,
-  getCompetitionSeason,
-  getTeamNameIndex,
-  listCompetitionSeasonIds,
-  shortTeamName,
-  type Game,
-} from "../lib/data";
+import { getAvailability, getCompetitionSeason, getTeamNameIndex, listCompetitionSeasonIds, type Game } from "../lib/exports";
+import { displayName } from "../lib/format";
+import { COMPETITION_NAMES, gameHref, shortTeamName } from "../lib/view";
 
 const availability = getAvailability().slice(0, 24);
 const names = getTeamNameIndex();

@@ -5,18 +5,9 @@ import StatTable from "../../components/StatTable.astro";
 import MovementRow from "../../components/MovementRow.astro";
 import ValueTrend from "../../components/ValueTrend.astro";
 import ProvenanceChip from "../../components/ProvenanceChip.astro";
-import {
-  age,
-  displayName,
-  formatBand,
-  getMarket,
-  getPlayer,
-  getPlayerIndex,
-  getTeam,
-  trend90,
-  valuationBasis,
-  valuePercentile,
-} from "../../lib/data";
+import { getMarket, getPlayer, getPlayerIndex, getTeam } from "../../lib/exports";
+import { displayName, formatBand } from "../../lib/format";
+import { age, trend90, valuationBasis, valuePercentile } from "../../lib/view";
 
 export function getStaticPaths() {
   return getPlayerIndex().map((p) => ({ params: { id: p.id } }));

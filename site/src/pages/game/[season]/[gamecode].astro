@@ -1,14 +1,8 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import TeamLogo from "../../../components/TeamLogo.astro";
-import {
-  COMPETITION_NAMES,
-  getGameDetail,
-  listGames,
-  shortTeamName,
-  type BoxscorePlayer,
-  type BoxscoreSide,
-} from "../../../lib/data";
+import { getGameDetail, listGames, type BoxscorePlayer, type BoxscoreSide } from "../../../lib/exports";
+import { COMPETITION_NAMES, shortTeamName } from "../../../lib/view";
 
 export function getStaticPaths() {
   return listGames().map((g) => ({

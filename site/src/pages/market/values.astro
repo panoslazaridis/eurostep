@@ -2,7 +2,8 @@
 import Base from "../../layouts/Base.astro";
 import MarketSubnav from "../../components/MarketSubnav.astro";
 import PlayerCard from "../../components/PlayerCard.astro";
-import { displayName, getMarket } from "../../lib/data";
+import { getMarket } from "../../lib/exports";
+import { displayName } from "../../lib/format";
 
 const market = getMarket();
 ---

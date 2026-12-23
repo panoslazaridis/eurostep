@@ -1,11 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import {
-  COMPETITION_NAMES,
-  getCompetitionSeason,
-  listCompetitionSeasonIds,
-  shortTeamName,
-} from "../lib/data";
+import { getCompetitionSeason, listCompetitionSeasonIds } from "../lib/exports";
+import { COMPETITION_NAMES, shortTeamName } from "../lib/view";
 
 function seasonPreview(comp: string, id: string) {
   const data = getCompetitionSeason(comp, id);

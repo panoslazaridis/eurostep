@@ -2,12 +2,8 @@
 import Base from "../../layouts/Base.astro";
 import MarketSubnav from "../../components/MarketSubnav.astro";
 import MovementRow from "../../components/MovementRow.astro";
-import {
-  COMPETITION_NAMES,
-  daysBefore,
-  getMarketAsOf,
-  getMovements,
-} from "../../lib/data";
+import { getMarketAsOf, getMovements } from "../../lib/exports";
+import { COMPETITION_NAMES, daysBefore } from "../../lib/view";
 
 const movements = getMovements();
 const competitions = [...new Set(movements.map((m) => m.season_id?.[0]).filter(Boolean))];

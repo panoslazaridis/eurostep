@@ -1,5 +1,5 @@
 /**
- * Current shared calculations in src/lib/data.ts.
+ * Current shared calculations in src/lib/format.ts and src/lib/view.ts.
  * Known-bug cases record today's output. Do not change these expectations
  * during a refactor. Phase 3 may update them when the behaviour is fixed.
  */

@@ -1,7 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
 import TeamLogo from "../components/TeamLogo.astro";
-import { COMPETITION_NAMES, formatBand, getTeamsByValue } from "../lib/data";
+import { getTeamsByValue } from "../lib/exports";
+import { formatBand } from "../lib/format";
+import { COMPETITION_NAMES } from "../lib/view";
 
 const teams = getTeamsByValue();
 const el = teams.filter((t) => t.competitions.includes("E"));

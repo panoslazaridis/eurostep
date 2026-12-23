@@ -3,7 +3,8 @@ import Base from "../layouts/Base.astro";
 import MovementRow from "../components/MovementRow.astro";
 import PlayerCard from "../components/PlayerCard.astro";
 import TeamLogo from "../components/TeamLogo.astro";
-import { gameHref, getMovements, getRecentGames, getMarket, shortTeamName } from "../lib/data";
+import { getMovements, getRecentGames, getMarket } from "../lib/exports";
+import { gameHref, shortTeamName } from "../lib/view";
 
 const movements = getMovements().slice(0, 12);
 const games = getRecentGames();

@@ -3,19 +3,9 @@ import Base from "../../layouts/Base.astro";
 import TeamLogo from "../../components/TeamLogo.astro";
 import PlayerCard from "../../components/PlayerCard.astro";
 import MovementRow from "../../components/MovementRow.astro";
-import {
-  COMPETITION_NAMES,
-  formatBand,
-  gameHref,
-  getAvailability,
-  getTeam,
-  getTeamIndex,
-  getTeamSeasonGames,
-  getTeamStanding,
-  pickCurrentTeamSeason,
-  shortTeamName,
-  type PlayerIndexEntry,
-} from "../../lib/data";
+import { getAvailability, getTeam, getTeamIndex, getTeamSeasonGames, getTeamStanding, type PlayerIndexEntry } from "../../lib/exports";
+import { formatBand } from "../../lib/format";
+import { COMPETITION_NAMES, gameHref, pickCurrentTeamSeason, shortTeamName } from "../../lib/view";
 
 export function getStaticPaths() {
   return getTeamIndex().map((t) => ({ params: { id: t.id } }));

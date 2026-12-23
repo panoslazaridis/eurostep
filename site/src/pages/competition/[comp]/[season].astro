@@ -1,15 +1,9 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import TeamLogo from "../../../components/TeamLogo.astro";
-import {
-  COMPETITION_NAMES,
-  displayName,
-  gameHref,
-  getCompetitionSeason,
-  getTeamNameIndex,
-  listCompetitionSeasonIds,
-  shortTeamName,
-} from "../../../lib/data";
+import { getCompetitionSeason, getTeamNameIndex, listCompetitionSeasonIds } from "../../../lib/exports";
+import { displayName } from "../../../lib/format";
+import { COMPETITION_NAMES, gameHref, shortTeamName } from "../../../lib/view";
 
 export function getStaticPaths() {
   return (["E", "U"] as const).flatMap((comp) =>

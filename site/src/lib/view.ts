@@ -7,6 +7,11 @@ import {
   type TeamIndexEntry,
   type Valuation,
 } from "./exports.ts";
+import { formatSeason } from "./format.ts";
+
+function formatSeasonLabel(seasonId: string): string {
+  return /^[EUN]\d{4}$/.test(seasonId) ? formatSeason(seasonId) : seasonId;
+}
 
 export const COMPETITION_NAMES: Record<string, string> = {
   E: "EuroLeague",
@@ -14,18 +19,22 @@ export const COMPETITION_NAMES: Record<string, string> = {
   N: "NBA",
 };
 
-/** % change of the latest value vs the closest valuation at least 90 days
- * older (same rule as the export's risers/fallers). Null until enough
- * history exists. */
-export function trend90(history: Valuation[]): number | null {
+/** Change against the latest earlier point with the same model version,
+ * dated on or before the latest date minus 90 days. Null when no such point exists. */
+export function trend90(history: Valuation[]): { pct: number; comparedTo: string } | null {
   if (history.length < 2) return null;
   const latest = history[history.length - 1]!;
   const cutoff = new Date(new Date(latest.date).getTime() - 90 * 24 * 60 * 60 * 1000)
     .toISOString()
     .slice(0, 10);
-  const past = [...history].reverse().find((v) => v.date <= cutoff);
+  const past = [...history]
+    .reverse()
+    .find((v) => v.date <= cutoff && v.model_version === latest.model_version);
   if (!past || past.value_eur <= 0) return null;
-  return Math.round(((latest.value_eur - past.value_eur) / past.value_eur) * 1000) / 10;
+  return {
+    pct: Math.round(((latest.value_eur - past.value_eur) / past.value_eur) * 1000) / 10,
+    comparedTo: past.date,
+  };
 }
 
 export function age(birthDate: string | null): number | null {
@@ -62,12 +71,12 @@ export function valuationBasis(v: Valuation | null): string | null {
   const parts: string[] = [];
   const seasons = factors.seasons_used ?? inputs.seasons_used;
   if (Array.isArray(seasons) && seasons.length > 0) {
-    parts.push(`seasons ${seasons.join(", ")}`);
+    parts.push(`seasons ${seasons.map((id) => formatSeasonLabel(String(id))).join(", ")}`);
   } else if (Array.isArray(inputs.seasons) && inputs.seasons.length > 0) {
     const ids = (inputs.seasons as Array<{ season_id?: string }>)
       .map((s) => s.season_id)
-      .filter(Boolean);
-    if (ids.length) parts.push(`seasons ${ids.join(", ")}`);
+      .filter((id): id is string => Boolean(id));
+    if (ids.length) parts.push(`seasons ${ids.map((id) => formatSeasonLabel(id)).join(", ")}`);
   }
   if (typeof factors.blended_production === "number" || inputs.position != null) {
     parts.push("production");

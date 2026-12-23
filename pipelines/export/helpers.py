@@ -311,9 +311,41 @@ def claim_entry(row: dict, sources: list[dict], *, market: bool) -> dict:
 
 
 def latest_team(player_id: str, stats_by_player: dict, seasons: dict):
-    """Club on the latest EuroLeague/EuroCup stats row. Current rule, unchanged."""
+    """Club on the latest EuroLeague/EuroCup stats row."""
     rows = [r for r in stats_by_player.get(player_id, []) if r["source"] == "euroleague"]
     if not rows:
         return None
-    rows.sort(key=lambda r: seasons[r["season_id"]]["start_year"])
+    rows.sort(key=lambda r: (seasons[r["season_id"]]["start_year"], r["season_id"]))
     return rows[-1]["team_id"]
+
+
+def current_club_map(conn, stats_by_player: dict, seasons: dict, current_year: int) -> dict[str, str | None]:
+    """Current club for every player, using the shared roster rule."""
+    from pipelines.lib.current_club import current_club
+
+    season_ids = (f"E{current_year}", f"U{current_year}")
+    latest = {}
+    for season_id in season_ids:
+        latest[season_id] = conn.execute(
+            "SELECT MAX(snapshot_date) FROM roster_snapshots WHERE season_id = ?",
+            (season_id,),
+        ).fetchone()[0]
+    rosters: dict[str, list[tuple[str, str]]] = {}
+    for season_id, snapshot_date in latest.items():
+        if not snapshot_date:
+            continue
+        for row in conn.execute(
+            """SELECT player_id, team_id, snapshot_date FROM roster_snapshots
+               WHERE season_id = ? AND snapshot_date = ? AND active = 1""",
+            (season_id, snapshot_date),
+        ):
+            rosters.setdefault(row["player_id"], []).append((row["team_id"], row["snapshot_date"]))
+    player_ids = set(stats_by_player) | set(rosters)
+    return {
+        player_id: current_club(
+            rosters.get(player_id, []),
+            latest_team(player_id, stats_by_player, seasons),
+            player_id=player_id,
+        )
+        for player_id in player_ids
+    }

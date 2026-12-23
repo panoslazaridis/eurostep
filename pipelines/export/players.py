@@ -1,24 +1,29 @@
 """Player JSON and the player index."""
 from __future__ import annotations
 
+import json
+
 from pipelines.export.helpers import (
     claim_entry,
     claim_sources,
-    latest_team,
+    current_club_map,
     latest_valuation,
     movement_entry,
     season_stat_entry,
     write_json,
 )
+from pipelines.lib.claim_parse import group_rumour_claims
 
 
-def write_players(conn, out, seasons, teams, players, stats_by_player):
+def write_players(conn, out, seasons, teams, players, stats_by_player, current_year):
     # --- players ---------------------------------------------------------
     def sort_key(entry):
         return (entry["start_year"], entry["competition"], entry["season_id"])
 
+    clubs = current_club_map(conn, stats_by_player, seasons, current_year)
+
     def club_of(player_id: str):
-        return latest_team(player_id, stats_by_player, seasons)
+        return clubs.get(player_id)
 
     player_index = []
     for player_id, player in players.items():
@@ -68,20 +73,18 @@ def write_players(conn, out, seasons, teams, players, stats_by_player):
                 (player_id,),
             )
         ]
-        # Dual-source enrichment: for each claim, attach sibling outlets
-        # (same player + claim_type within the exported window).
-        by_type: dict[str, list] = {}
-        for r in claim_rows:
-            by_type.setdefault(r["claim_type"], []).append(r)
+        club_rows = [{"team_id": team_id, "name": team["name"]} for team_id, team in teams.items()]
         player_claims = []
-        for r in claim_rows:
-            sources = claim_sources(by_type.get(r["claim_type"], [r]))
-            player_claims.append(claim_entry(r, sources, market=False))
+        for group in group_rumour_claims(claim_rows, club_rows):
+            primary = group[0]
+            player_claims.append(claim_entry(primary, claim_sources(group), market=False))
         write_json(out / "players" / f"{player_id}.json", {
             "id": player_id,
             "name": player["full_name"],
             "birth_date": player["birth_date"],
             "country": player["country"],
+            "birth_country": player["birth_country"] if "birth_country" in player.keys() else None,
+            "nationalities": json.loads(player["nationalities"]) if player.get("nationalities") else [],
             "position": player["position"],
             "height_cm": player["height_cm"],
             "team_id": team_id,

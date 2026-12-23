@@ -7,6 +7,13 @@ import shutil
 from pipelines.export.helpers import game_entry, write_json
 
 
+def team_plus_minus(team_score: int | None, opponent_score: int | None) -> int | None:
+    """Team +/- is the score margin, not the sum of player plus/minus."""
+    if team_score is None or opponent_score is None:
+        return None
+    return int(team_score) - int(opponent_score)
+
+
 def write_games(conn, out, teams, current_year):
     # Current EuroLeague + EuroCup only. Recent finals first, then upcoming tip-offs.
     # Compare on the date prefix so ISO `...Z` timestamps sort against date('now').
@@ -59,7 +66,15 @@ def write_games(conn, out, teams, current_year):
             meta = game_meta.get(r["gamecode"])
             if not meta:
                 continue
+            box = json.loads(r["payload"])
+            if meta.get("played"):
+                home_pm = team_plus_minus(meta.get("home_score"), meta.get("away_score"))
+                away_pm = team_plus_minus(meta.get("away_score"), meta.get("home_score"))
+                if box.get("home", {}).get("total") is not None and home_pm is not None:
+                    box["home"]["total"]["pm"] = home_pm
+                if box.get("away", {}).get("total") is not None and away_pm is not None:
+                    box["away"]["total"]["pm"] = away_pm
             write_json(
                 season_dir / f"{r['gamecode']}.json",
-                {**meta, "boxscore": json.loads(r["payload"])},
+                {**meta, "boxscore": box},
             )

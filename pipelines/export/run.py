@@ -34,9 +34,9 @@ def main() -> None:
 
     write_json(out / "seasons.json", sorted(seasons.values(), key=lambda s: s["season_id"]))
 
-    player_index = write_players(conn, out, seasons, teams, players, stats_by_player)
     current_year = current_season_year()
-    write_teams(conn, out, teams, players, stats_by_player, seasons)
+    player_index = write_players(conn, out, seasons, teams, players, stats_by_player, current_year)
+    write_teams(conn, out, teams, players, stats_by_player, seasons, current_year)
     write_competitions(conn, out, seasons, teams, players, all_stats)
     write_team_values(conn, out, teams, current_year)
     write_games(conn, out, teams, current_year)

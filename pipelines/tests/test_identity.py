@@ -8,8 +8,8 @@ def test_normalize_strips_accents_and_reorders():
 
 
 def test_normalize_handles_punctuation():
-    assert normalize_name("SHORTS, T.J.") == "t j shorts"
-    assert normalize_name("T.J. Shorts") == "t j shorts"
+    assert normalize_name("SHORTS, T.J.") == "tj shorts"
+    assert normalize_name("T.J. Shorts") == "tj shorts"
 
 
 def test_match_requires_name_and_birth_date():

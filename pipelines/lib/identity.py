@@ -21,7 +21,20 @@ def normalize_name(name: str) -> str:
     decomposed = unicodedata.normalize("NFKD", name)
     ascii_name = decomposed.encode("ascii", "ignore").decode()
     cleaned = "".join(c if c.isalnum() or c.isspace() else " " for c in ascii_name)
-    return " ".join(cleaned.lower().split())
+    parts = cleaned.lower().split()
+    collapsed: list[str] = []
+    initials: list[str] = []
+    for part in parts:
+        if len(part) == 1:
+            initials.append(part)
+            continue
+        if initials:
+            collapsed.append("".join(initials))
+            initials = []
+        collapsed.append(part)
+    if initials:
+        collapsed.append("".join(initials))
+    return " ".join(collapsed)
 
 
 def load_overrides() -> tuple[dict[str, int | None], set[str]]:

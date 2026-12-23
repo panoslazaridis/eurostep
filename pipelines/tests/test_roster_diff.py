@@ -100,9 +100,15 @@ def test_season_end_placeholder():
 
 
 def test_same_club_reregistration():
-    assert same_club("OLYMPIACOS", "Olympiacos Piraeus", "OLY")
-    assert not same_club("VALENCIA", "Olympiacos Piraeus", "OLY")
-    assert not same_club("NEW YORK KNICKS", "Olympiacos Piraeus", "OLY")
+    from pipelines.lib.clubs import build_alias_index
+
+    clubs = build_alias_index([
+        {"team_id": "OLY", "name": "Olympiacos Piraeus"},
+        {"team_id": "PAM", "name": "Valencia Basket"},
+    ])
+    assert same_club("OLYMPIACOS", "Olympiacos Piraeus", "OLY", clubs)
+    assert not same_club("VALENCIA", "Olympiacos Piraeus", "OLY", clubs)
+    assert not same_club("NEW YORK KNICKS", "Olympiacos Piraeus", "OLY", clubs)
 
 
 def test_stints_emit_konchar_style_arrival_and_departure():

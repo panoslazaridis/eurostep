@@ -20,7 +20,9 @@ CREATE TABLE IF NOT EXISTS players (
     player_id        TEXT PRIMARY KEY,          -- Euroleague person code
     full_name        TEXT NOT NULL,
     birth_date       TEXT,                      -- ISO date
-    country          TEXT,
+    country          TEXT,                      -- EuroLeague Country, not nationality
+    birth_country    TEXT,
+    nationalities    TEXT,                      -- JSON list from Wikidata citizenship
     position         TEXT,                      -- Guard | Forward | Center
     height_cm        INTEGER,
     nba_person_id    INTEGER,
@@ -214,6 +216,11 @@ def migrate(conn: sqlite3.Connection) -> None:
     team_cols = {r[1] for r in conn.execute("PRAGMA table_info(teams)")}
     if "logo_url" not in team_cols:
         conn.execute("ALTER TABLE teams ADD COLUMN logo_url TEXT")
+    player_cols = {r[1] for r in conn.execute("PRAGMA table_info(players)")}
+    if "birth_country" not in player_cols:
+        conn.execute("ALTER TABLE players ADD COLUMN birth_country TEXT")
+    if "nationalities" not in player_cols:
+        conn.execute("ALTER TABLE players ADD COLUMN nationalities TEXT")
     conn.commit()
 
 

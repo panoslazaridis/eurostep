@@ -6,7 +6,7 @@ import MovementRow from "../../components/MovementRow.astro";
 import ValueTrend from "../../components/ValueTrend.astro";
 import ProvenanceChip from "../../components/ProvenanceChip.astro";
 import { getMarket, getPlayer, getPlayerIndex, getTeam } from "../../lib/exports";
-import { displayName, formatBand } from "../../lib/format";
+import { displayName, formatBand, formatDay } from "../../lib/format";
 import { age, trend90, valuationBasis, valuePercentile } from "../../lib/view";
 
 export function getStaticPaths() {
@@ -18,11 +18,14 @@ const name = displayName(player.name);
 const band = formatBand(player.valuation);
 const change = trend90(player.valuation_history);
 const years = age(player.birth_date);
+const nationalities = player.nationalities ?? [];
 const facts = [
   player.position,
   years !== null ? `${years} yrs` : null,
   player.height_cm ? `${player.height_cm} cm` : null,
-  player.country,
+  nationalities.length > 0 ? nationalities.join(", ") : null,
+  nationalities.length === 0 && player.country ? `Listed country: ${player.country}` : null,
+  player.birth_country ? `Birth country: ${player.birth_country}` : null,
 ].filter(Boolean);
 const euroSeasons = player.seasons.filter((s) => s.source === "euroleague");
 const nbaSeasons = player.seasons.filter((s) => s.source === "nba");
@@ -92,12 +95,13 @@ const claimsSourceNote =
       {band && (
         <div class="value">
           <span class="chip chip-gold tabular band">{band}</span>
-          {change !== null && change !== 0 && (
+          {change !== null && change.pct !== 0 && (
             <span
-              class:list={["trend", "tabular", change > 0 ? "up" : "down"]}
-              title="vs 90 days ago"
+              class:list={["trend", "tabular", change.pct > 0 ? "up" : "down"]}
+              title={`vs ${formatDay(change.comparedTo)}`}
             >
-              {change > 0 ? "▲" : "▼"} {Math.abs(change)}%
+              {change.pct > 0 ? "▲" : "▼"} {Math.abs(change.pct)}%
+              <span class="value-note"> vs {formatDay(change.comparedTo)}</span>
             </span>
           )}
           {valueContext && <span class="value-context">{valueContext}</span>}
@@ -164,24 +168,17 @@ const claimsSourceNote =
       </div>
     </section>
 
-    <section>
-      <p class="eyebrow">NBA career</p>
-      <div class="card pad">
-        {nbaSeasons.length === 0 ? (
-          <p class="empty">
-            No NBA seasons linked yet. Identity comes from Wikidata; career minutes
-            appear when enrichment has data.
+    {nbaSeasons.length > 0 && (
+      <section>
+        <p class="eyebrow">NBA career</p>
+        <div class="card pad">
+          <p class="nba-note">
+            Linked via Wikidata. Career minutes come from the NBA stats pull.
           </p>
-        ) : (
-          <>
-            <p class="nba-note">
-              Linked via Wikidata / enrichment — not a daily NBA.com stats pull.
-            </p>
-            <StatTable seasons={nbaSeasons} />
-          </>
-        )}
-      </div>
-    </section>
+          <StatTable seasons={nbaSeasons} />
+        </div>
+      </section>
+    )}
 
     {player.movements.length > 0 && (
       <section>
@@ -201,7 +198,7 @@ const claimsSourceNote =
             <a class="card claim" href={c.source_url} rel="noopener noreferrer" target="_blank">
               <span class="claim-type">{c.claim_type}</span>
               <span class="claim-sum">{c.summary}</span>
-              <span class="claim-src">{c.source_outlet}{c.published_at ? ` · ${c.published_at}` : ""}</span>
+              <span class="claim-src">{c.source_outlet}{c.published_at ? ` · ${formatDay(c.published_at)}` : ""}</span>
             </a>
           ))}
         </div>

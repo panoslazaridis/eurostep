@@ -33,7 +33,8 @@ import datetime as dt
 from dataclasses import dataclass, field
 
 from pipelines.lib import db
-from pipelines.lib.clubs import same_club
+from pipelines.lib.clubs import build_alias_index, resolve_club, same_club
+from pipelines.lib.movements import merge_movements
 from pipelines.lib.euroleague_client import EuroleagueClient
 from pipelines.lib.people import upsert_player_bio
 from pipelines.euroleague_pull import current_season_year
@@ -67,6 +68,7 @@ def movements_from_people_stints(
     season_id: str,
     season_start: dt.date,
     today: dt.date,
+    clubs: dict[str, str] | None = None,
 ) -> list[Movement]:
     """Derive arrivals/departures from one club's people feed (incl. inactive)."""
     out: list[Movement] = []
@@ -90,7 +92,7 @@ def movements_from_people_stints(
             if (
                 start_d
                 and season_start <= start_d <= today
-                and not same_club(last_team, team_name, team_id)
+                and not same_club(last_team, team_name, team_id, clubs)
             ):
                 out.append(
                     Movement(
@@ -98,6 +100,7 @@ def movements_from_people_stints(
                         movement_type="arrival",
                         to_team_id=team_id,
                         from_label=last_team if last_team not in (None, "", "--") else None,
+                        from_team_id=resolve_club(last_team, clubs or {}, log_unknown=bool(last_team)),
                         low_confidence=False,
                         date=start,
                     )
@@ -126,7 +129,7 @@ def persist_movement(conn, m: Movement, *, season_id: str, fallback_date: str) -
         """INSERT OR IGNORE INTO movements
            (player_id, date_detected, season_id, from_team_id, to_team_id,
             from_label, movement_type, status, low_confidence)
-           VALUES (?, ?, ?, ?, ?, ?, ?, 'confirmed_roster', ?)""",
+           VALUES (?, ?, ?, ?, ?, ?, ?, 'detected', ?)""",
         (
             m.player_id,
             m.date or fallback_date,
@@ -173,7 +176,8 @@ class DiffContext:
 
 
 def diff_snapshots(
-    prev: list[RosterRow], curr: list[RosterRow], ctx: DiffContext
+    prev: list[RosterRow], curr: list[RosterRow],     ctx: DiffContext,
+    clubs: dict[str, str] | None = None,
 ) -> tuple[list[Movement], set[str]]:
     """Returns (movements, newly_absent). newly_absent are players missing
     today for the first time — they become departures only if still missing
@@ -198,10 +202,14 @@ def diff_snapshots(
             continue
         prev_row = prev_by_player.get(player_id)
         if prev_row is None:
+            origin = resolve_club(curr_row.last_team, clubs or {}, log_unknown=bool(curr_row.last_team))
+            if origin and origin == curr_row.team_id:
+                continue
             movements.append(Movement(
                 player_id=player_id,
                 movement_type="arrival",
                 to_team_id=curr_row.team_id,
+                from_team_id=origin,
                 from_label=curr_row.last_team,
                 low_confidence=low_confidence,
             ))
@@ -243,6 +251,10 @@ def snapshot_competition(
     season_id = client.season_id(year)
     season_start = dt.date(year, 7, 1)
     today_d = dt.date.fromisoformat(today)
+    clubs = build_alias_index([
+        {"team_id": row["team_id"], "name": row["name"]}
+        for row in conn.execute("SELECT team_id, name FROM teams")
+    ])
     rows: list[RosterRow] = []
     stint_moves: list[Movement] = []
     for club in client.get_clubs(year):
@@ -255,6 +267,7 @@ def snapshot_competition(
                 season_id=season_id,
                 season_start=season_start,
                 today=today_d,
+                clubs=clubs,
             )
         )
         for entry in people:
@@ -362,6 +375,40 @@ def pending_absent(conn, season_id: str, today: str) -> set[str]:
     }
 
 
+def reconcile_movements(conn) -> None:
+    """Rewrite stored movements with resolved clubs and the 2-day merge."""
+    index = build_alias_index([
+        {"team_id": row["team_id"], "name": row["name"]}
+        for row in conn.execute("SELECT team_id, name FROM teams")
+    ])
+    rows = [dict(row) for row in conn.execute("SELECT * FROM movements")]
+    merged = merge_movements(rows, index)
+    conn.execute("DELETE FROM movements")
+    for row in merged:
+        conn.execute(
+            """INSERT INTO movements
+               (player_id, date_detected, season_id, from_team_id, to_team_id,
+                from_label, movement_type, status, low_confidence, fee_eur,
+                salary_eur, contract_years, source_url, confidence)
+               VALUES (?, ?, ?, ?, ?, ?, ?, 'detected', ?, ?, ?, ?, ?, ?)""",
+            (
+                row["player_id"],
+                row["date_detected"],
+                row.get("season_id"),
+                row.get("from_team_id"),
+                row.get("to_team_id"),
+                row.get("from_label"),
+                row["movement_type"],
+                int(row.get("low_confidence") or 0),
+                row.get("fee_eur"),
+                row.get("salary_eur"),
+                row.get("contract_years"),
+                row.get("source_url"),
+                row.get("confidence"),
+            ),
+        )
+
+
 def main() -> None:
     today = dt.date.today().isoformat()
     year = current_season_year()
@@ -389,7 +436,11 @@ def main() -> None:
             },
             pending_absent=pending,
         )
-        movements, _ = diff_snapshots(prev_rows, curr_rows, ctx)
+        clubs = build_alias_index([
+            {"team_id": row["team_id"], "name": row["name"]}
+            for row in conn.execute("SELECT team_id, name FROM teams")
+        ])
+        movements, _ = diff_snapshots(prev_rows, curr_rows, ctx, clubs=clubs)
 
         for m in movements:
             persist_movement(conn, m, season_id=season_id, fallback_date=today)
@@ -400,6 +451,7 @@ def main() -> None:
             f"{len(movements)} snapshot diffs, {len(stint_moves)} stint moves"
         )
 
+    reconcile_movements(conn)
     db.promote_if_clean(conn, scratch, movement_date=today, baseline_path=db.DB_PATH)
     print("ok: roster snapshot + diff complete")
 

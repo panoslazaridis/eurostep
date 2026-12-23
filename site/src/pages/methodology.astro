@@ -15,15 +15,17 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
     <ul>
       <li>
         <ProvenanceChip kind="official" /> — EuroLeague / EuroCup results, standings,
-        box scores and rosters from official league feeds; injury
-        <em>status</em> from the official round report. Published as received.
+        box scores and rosters from official league feeds. Injury
+        <em>status</em> is taken from the Eurohoops relay of the round report and is labelled reported.
       </li>
       <li>
         <ProvenanceChip kind="derived" /> — movements (arrivals, departures, transfers)
         are <em>detected</em> from EuroLeague/EuroCup people-feed stints (start/end dates,
         including short stays) plus successive roster snapshot diffs. Nobody reviews them
         editorially. A detected movement means a club's official roster changed between
-        snapshots — nothing more. Large gaps between snapshots are flagged low confidence.
+        snapshots — nothing more. Same-club spellings are dropped. Events for the same
+        player and clubs within 2 days are merged, and a departure followed by an arrival
+        elsewhere becomes one transfer. Large gaps between snapshots are flagged low confidence.
       </li>
       <li>
         <ProvenanceChip kind="model" /> — market values are estimate bands from the
@@ -32,9 +34,16 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
     </ul>
     <p>
       NBA identity is grounded in Wikidata (and cross-IDs when present). Career minutes
-      appear only when the NBA enrichment pipeline has data — there is no daily NBA.com
-      stats pull (cloud access to stats.nba.com is blocked; a paid feed is optional later).
-      If the NBA pipeline has never landed data, that section stays empty.
+      appear only when NBA career data has been stored. There is no daily NBA.com
+      stats pull. If no NBA seasons are stored, the NBA section is hidden.
+    </p>
+    <p>
+      Current club is the only current roster when a player is on exactly one.
+      If several current rosters disagree, the newest snapshot date wins. A remaining
+      tie keeps the club from the latest stats row. With no current roster, the stats
+      club stays. EuroLeague Country is shown as listed country. Nationalities are
+      the citizenships returned for a Wikidata item whose name and birth date match.
+      Birth country is stored separately when the people feed includes it.
     </p>
 
     <h2>The value model</h2>
@@ -82,7 +91,7 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
     <h2>Update schedule</h2>
     <p>
       Results, stats and rosters refresh daily when the pipeline run changes data.
-      Values refresh weekly. Injury status tracks the official report cadence.
+      Values refresh weekly. Injury status tracks the Eurohoops relay of the round report.
       Contract end-years and claims update when their pipelines ingest something new.
       The footer shows each layer's last data-change date (from pipeline health) — a quiet
       day does not bump those dates. If a pull fails, the site keeps serving the last good
@@ -92,7 +101,7 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
     <h2>Availability, contracts, claims</h2>
     <ul>
       <li>
-        <strong>Availability</strong> — official injury-report status only (out /
+        <strong>Availability</strong> — reported injury-report status only (out /
         questionable / available). No body part, diagnosis, or medical timeline is stored
         (GDPR-minimal).
       </li>

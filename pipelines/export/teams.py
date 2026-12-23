@@ -1,12 +1,14 @@
 """Team JSON and the team index."""
 from __future__ import annotations
 
-from pipelines.export.helpers import game_entry, latest_team, latest_valuation, movement_entry, write_json
+from pipelines.export.helpers import current_club_map, game_entry, latest_valuation, movement_entry, write_json
 
 
-def write_teams(conn, out, teams, players, stats_by_player, seasons):
+def write_teams(conn, out, teams, players, stats_by_player, seasons, current_year):
+    clubs = current_club_map(conn, stats_by_player, seasons, current_year)
+
     def club_of(player_id: str):
-        return latest_team(player_id, stats_by_player, seasons)
+        return clubs.get(player_id)
 
     # Latest availability status per player (join onto roster entries below).
     availability_by_player = {
@@ -39,14 +41,9 @@ def write_teams(conn, out, teams, players, stats_by_player, seasons):
         ).fetchone()[0]
         if snapshot_date:
             roster_ids = [
-                r["player_id"]
-                for r in conn.execute(
-                    """SELECT player_id FROM roster_snapshots
-                       WHERE team_id = ? AND snapshot_date = ? AND active = 1
-                       ORDER BY player_id""",
-                    (team_id, snapshot_date),
-                )
+                pid for pid, club in clubs.items() if club == team_id
             ]
+            roster_ids.sort()
             roster_source = "roster_feed"
         else:
             roster_ids = sorted(

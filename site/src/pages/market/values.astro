@@ -3,7 +3,7 @@ import Base from "../../layouts/Base.astro";
 import MarketSubnav from "../../components/MarketSubnav.astro";
 import PlayerCard from "../../components/PlayerCard.astro";
 import { getMarket } from "../../lib/exports";
-import { displayName } from "../../lib/format";
+import { displayName, formatDay } from "../../lib/format";
 
 const market = getMarket();
 ---
@@ -19,13 +19,13 @@ const market = getMarket();
       <div class="movers">
         {market.risers.slice(0, 5).map((p) => (
           <a href={`/player/${p.id}/`} class="card mover">
-            <span class="delta up tabular">▲ {p.change_90d_pct}%</span>
+            <span class="delta up tabular">▲ {p.change_90d_pct}%{p.change_90d_date ? ` vs ${formatDay(p.change_90d_date)}` : ""}</span>
             <span>{displayName(p.name)}</span>
           </a>
         ))}
         {market.fallers.slice(0, 5).map((p) => (
           <a href={`/player/${p.id}/`} class="card mover">
-            <span class="delta down tabular">▼ {Math.abs(p.change_90d_pct ?? 0)}%</span>
+            <span class="delta down tabular">▼ {Math.abs(p.change_90d_pct ?? 0)}%{p.change_90d_date ? ` vs ${formatDay(p.change_90d_date)}` : ""}</span>
             <span>{displayName(p.name)}</span>
           </a>
         ))}

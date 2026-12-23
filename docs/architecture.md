@@ -23,7 +23,11 @@ This table lists the shared modules that already exist. New shared modules are a
 | Freshness bar | Footer as-of dates | `site/src/components/FreshnessBar.astro` |
 | SQLite helpers | Connect, migrate, upsert, scratch copy, promote after QA | `pipelines/lib/db.py` |
 | RSS items | Shared headline, link, and date parse for claims and contracts | `pipelines/lib/rss.py` |
-| Club names | Current same-club match used by roster diff | `pipelines/lib/clubs.py` |
+| Club names | Resolve a club label to one club id from the alias list; log names that do not resolve | `pipelines/lib/clubs.py` |
+| Current club | One current-club rule for player pages, rosters, and value lists | `pipelines/lib/current_club.py` |
+| Movement merge | Drop same-club rows and merge one move inside a 2-day window | `pipelines/lib/movements.py` |
+| Nationalities | Store citizenships returned by a matched Wikidata item | `pipelines/lib/nationalities.py` |
+| Nationality pull | Match Wikidata by name and birth date, then store P27 labels | `pipelines/nationalities_pull.py` |
 | People bios | One people-feed upsert, with each caller's name fallback | `pipelines/lib/people.py` |
 | QA gates | Refuse to promote a scratch DB that fails a check | `pipelines/lib/qa_gates.py` |
 | Health table | Parse and update `HEALTH.md` | `pipelines/lib/health.py` |

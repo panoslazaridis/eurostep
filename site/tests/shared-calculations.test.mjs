@@ -1,27 +1,24 @@
 /**
- * Current shared calculations in src/lib/format.ts and src/lib/view.ts.
- * Known-bug cases record today's output. Do not change these expectations
- * during a refactor. Phase 3 may update them when the behaviour is fixed.
+ * Shared calculations after the Phase 3 fixes.
  */
 import assert from "node:assert/strict";
 import test from "node:test";
-import { displayName, formatBand } from "../src/lib/format.ts";
+import { displayName, formatBand, formatDay, formatSeason } from "../src/lib/format.ts";
 import { trend90 } from "../src/lib/view.ts";
 
 test("displayName reorders a normal feed name", () => {
   assert.equal(displayName("PARRA, JOEL"), "Joel Parra");
 });
 
-test("KNOWN BUG: displayName keeps a spaced hyphen", () => {
-  assert.equal(displayName("ROBINSON - EARL, JEREMIAH"), "Jeremiah Robinson - Earl");
+test("displayName joins a spaced hyphen", () => {
+  assert.equal(displayName("ROBINSON - EARL, JEREMIAH"), "Jeremiah Robinson-Earl");
 });
 
-test("KNOWN BUG: displayName leaves a trailing space when the feed name has a space before the comma", () => {
-  // "BAKER II , ROBERT" still splits on ", ", but the surname keeps a trailing space.
-  assert.equal(displayName("BAKER II , ROBERT"), "Robert Baker II ");
+test("displayName splits a name with a space before the comma", () => {
+  assert.equal(displayName("BAKER II , ROBERT"), "Robert Baker II");
 });
 
-test("KNOWN BUG: formatBand drops .0 and can mix units in one range", () => {
+test("formatBand keeps one unit and one decimal at both ends", () => {
   const band = (low, high) =>
     formatBand({
       date: "2026-12-21",
@@ -30,19 +27,22 @@ test("KNOWN BUG: formatBand drops .0 and can mix units in one range", () => {
       high,
       model_version: "1.1",
     });
-  assert.equal(band(4_000_000, 5_700_000), "€4M–5.7M");
-  assert.equal(band(885_000, 1_300_000), "€885k–1.3M");
+  assert.equal(band(4_000_000, 5_700_000), "€4.0M–5.7M");
+  assert.equal(band(885_000, 1_300_000), "€0.9M–1.3M");
 });
 
-test("KNOWN BUG: trend90 compares across model versions and ignores the 90-day label", () => {
+test("trend90 hides a cross-version comparison and returns the real date", () => {
   const history = [
     { date: "2026-07-29", value_eur: 100, low: 80, high: 120, model_version: "1.0" },
     { date: "2026-12-07", value_eur: 110, low: 90, high: 130, model_version: "1.1" },
     { date: "2026-12-21", value_eur: 121, low: 100, high: 140, model_version: "1.1" },
   ];
-  // Closest point at least 90 days before 2026-12-21 is 2026-07-29, model 1.0.
-  // Market export would return null because the model versions differ.
-  assert.equal(trend90(history), 21);
+  assert.equal(trend90(history), null);
+  const sameVersion = [
+    { date: "2026-09-01", value_eur: 100, low: 80, high: 120, model_version: "1.1" },
+    { date: "2026-12-21", value_eur: 120, low: 100, high: 140, model_version: "1.1" },
+  ];
+  assert.deepEqual(trend90(sameVersion), { pct: 20, comparedTo: "2026-09-01" });
 });
 
 test("trend90 returns null when history is shorter than two points", () => {
@@ -50,4 +50,22 @@ test("trend90 returns null when history is shorter than two points", () => {
     trend90([{ date: "2026-12-21", value_eur: 100, low: 80, high: 120, model_version: "1.1" }]),
     null,
   );
+});
+
+test("season and date labels", () => {
+  assert.equal(formatSeason("E2026"), "2026-27");
+  assert.equal(formatDay("2026-12-22", 2026), "22 Dec");
+  assert.equal(formatDay("2025-12-22", 2026), "22 Dec 2025");
+});
+
+test("movement badge says Detected and player page hides an empty NBA section", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const movement = await readFile(new URL("../src/components/MovementRow.astro", import.meta.url), "utf8");
+  const player = await readFile(new URL("../src/pages/player/[id].astro", import.meta.url), "utf8");
+  assert.match(movement, /detected: "Detected"/);
+  assert.doesNotMatch(movement, /Confirmed/);
+  assert.match(player, /nbaSeasons\.length > 0/);
+  assert.doesNotMatch(player, /No NBA seasons linked yet/);
+  assert.match(player, /Listed country/);
+  assert.doesNotMatch(player, /Nationality: \$\{player\.country\}/);
 });

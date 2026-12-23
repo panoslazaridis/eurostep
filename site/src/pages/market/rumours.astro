@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import MarketSubnav from "../../components/MarketSubnav.astro";
 import { getMarket } from "../../lib/exports";
-import { displayName } from "../../lib/format";
+import { displayName, formatDay } from "../../lib/format";
 import { claimOutlets } from "../../lib/view";
 
 const market = getMarket();
@@ -56,7 +56,7 @@ const rows = trending.map((c) => {
               {outlets.length === 0 && "Unattributed"}
               {" · "}
               {c.claim_type}
-              {c.published_at ? ` · ${c.published_at}` : ""}
+              {c.published_at ? ` · ${formatDay(c.published_at)}` : ""}
               {multi && <span class="badge">multi-source</span>}
             </span>
           </div>

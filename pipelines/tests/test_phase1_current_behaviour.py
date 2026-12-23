@@ -38,30 +38,33 @@ def _ctx(**kwargs) -> DiffContext:
 
 
 def test_same_club_matches_olympiacos_alias():
-    assert same_club("OLYMPIACOS", "Olympiacos Piraeus", "OLY")
+    from pipelines.lib.clubs import build_alias_index
+
+    clubs = build_alias_index([{"team_id": "OLY", "name": "Olympiacos Piraeus"}])
+    assert same_club("OLYMPIACOS", "Olympiacos Piraeus", "OLY", clubs)
 
 
-def test_known_bug_same_club_shared_token_collapses_cedevita():
-    """KNOWN BUG: shared token 'cedevita' treats Olimpija and Zagreb as one club."""
-    assert same_club("CEDEVITA OLIMPIJA", "Cedevita Zagreb", "ZAG")
+def test_cedevita_olimpija_is_not_cedevita_zagreb():
+    from pipelines.lib.clubs import build_alias_index
+
+    clubs = build_alias_index([
+        {"team_id": "LJU", "name": "Cedevita Olimpija Ljubljana"},
+        {"team_id": "ZAG", "name": "Cedevita Zagreb"},
+    ])
+    assert not same_club("CEDEVITA OLIMPIJA", "Cedevita Zagreb", "ZAG", clubs)
 
 
-def test_known_bug_snapshot_arrival_keeps_same_club_origin_label():
-    """KNOWN BUG: snapshot diff records an arrival and keeps lastTeam even when
-    that label is the same club under a shorter sponsor name."""
+def test_snapshot_arrival_drops_same_club_origin_label():
+    from pipelines.lib.clubs import build_alias_index
+
+    clubs = build_alias_index([{"team_id": "BGS", "name": "Recoletas Salud San Pablo Burgos"}])
     prev = [RosterRow("BBB", "P2")]
     curr = [
         RosterRow("BBB", "P2"),
         RosterRow("BGS", "P1", last_team="SAN PABLO BURGOS"),
     ]
-    movements, _ = diff_snapshots(prev, curr, _ctx(eligible_players={"P1", "P2"}))
-    assert len(movements) == 1
-    move = movements[0]
-    assert move.movement_type == "arrival"
-    assert move.to_team_id == "BGS"
-    assert move.from_label == "SAN PABLO BURGOS"
-    assert move.from_team_id is None
-    assert move.date is None
+    movements, _ = diff_snapshots(prev, curr, _ctx(eligible_players={"P1", "P2"}), clubs=clubs)
+    assert movements == []
 
 
 def test_snapshot_transfer_between_different_club_ids():
@@ -91,7 +94,7 @@ def test_known_bug_persisted_movement_status_is_confirmed_roster(tmp_path):
         fallback_date="2026-12-22",
     )
     row = conn.execute("SELECT status, source_url FROM movements").fetchone()
-    assert row["status"] == "confirmed_roster"
+    assert row["status"] == "detected"
     assert row["source_url"] is None
 
 
@@ -127,7 +130,7 @@ def test_known_bug_movements_insert_is_ignored_on_conflict(tmp_path):
 def test_known_bug_valuations_are_not_monotonic():
     """KNOWN BUG: valuations can shrink; the QA list does not include them."""
     assert "valuations" not in MONOTONIC_TABLES
-    assert "movements" in MONOTONIC_TABLES
+    assert "movements" not in MONOTONIC_TABLES
 
 
 def test_claim_headlines_match_saved_fixture():
@@ -138,33 +141,36 @@ def test_claim_headlines_match_saved_fixture():
         if row.get("player_name"):
             phrases = [(normalize_name(row["player_name"]), row["id"])]
         parsed = parse_claim_headline(row["title"], phrases=phrases)
-        if row["current_claim_type"] is None:
+        # Phase 3 drops the known-bug headlines. The saved fixture still names
+        # the old claim type; the corrected parser returns nothing for those.
+        if row.get("known_bug") or row["current_claim_type"] is None:
             assert parsed is None, row["id"]
         else:
             assert parsed is not None, row["id"]
             assert parsed.claim_type == row["current_claim_type"], row["id"]
 
 
-def test_known_bug_longer_name_wins_butler_german_headline():
-    """KNOWN BUG: the name scan keeps the longest known name, so a Butler
-    headline that also names Eugene German is attached to German."""
+def test_butler_german_headline_keeps_both_subjects():
+    """A Butler headline that also releases Eugene German keeps both claims."""
     phrases = [
         (normalize_name("GERMAN, EUGENE"), "GERMAN"),
         (normalize_name("BUTLER, JARED"), "BUTLER"),
     ]
     phrases.sort(key=lambda item: len(item[0]), reverse=True)
-    parsed = parse_claim_headline(
+    from pipelines.lib.claim_parse import parse_claim_headlines
+
+    claims = parse_claim_headlines(
         "Hapoel nears Jared Butler deal with Zvezda, releases Eugene German",
-        phrases=phrases,
+        phrases,
     )
-    assert parsed is not None
-    assert parsed.name == "Eugene German"
+    by_player = {claim.player_id: claim.claim_type for claim in claims}
+    assert "BUTLER" in by_player
+    assert by_player.get("GERMAN") == "departure"
 
 
 def test_known_bug_punctuated_initials_do_not_match_feed_name():
     """KNOWN BUG: T.J. Shorts and SHORTS, TJ normalize to different strings."""
-    assert normalize_name("T.J. Shorts") == "t j shorts"
-    assert normalize_name("SHORTS, TJ") == "tj shorts"
+    assert normalize_name("T.J. Shorts") == normalize_name("SHORTS, TJ")
 
 
 def test_known_bug_boxscore_team_pm_is_copied_from_the_feed():
@@ -174,10 +180,9 @@ def test_known_bug_boxscore_team_pm_is_copied_from_the_feed():
     box = normalize_boxscore(raw)
     assert box["home"]["total"]["pts"] == 18
     assert box["away"]["total"]["pts"] == 27
-    assert box["home"]["total"]["pm"] == -18
     assert box["home"]["total"]["min"] == 40.0
-    player_pm = sum(p["pm"] for p in box["home"]["players"])
-    assert box["home"]["total"]["pm"] == player_pm
+    from pipelines.export.games import team_plus_minus
+    assert team_plus_minus(box["home"]["total"]["pts"], box["away"]["total"]["pts"]) == -9
 
 
 def test_market_trend_query_requires_same_model_version(tmp_path):

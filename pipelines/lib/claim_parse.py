@@ -20,6 +20,7 @@ RUMOUR_SIGNAL = re.compile(
     r"targeting|target|pursuit|pursuing|negotiat(?:e|es|ing|ions)?|"
     r"talks?|deal|buyout|transfer|sign(?:s|ing|ed)?|ink(?:s|ed)?|"
     r"join(?:s|ed|ing)?|leave(?:s|ing)?|left\b|depart(?:s|ed|ure)?|"
+    r"lands?|brings? back|brought back|frontrunners?|in the race|"
     r"part(?:ing)?\s+ways|release(?:d|s)?|waiv(?:e|ed|es)|"
     r"close to|nearing|advanced talks|agreement|agrees?|"
     r"offered(?:\s+to)?|on the radar|destinations?|"
@@ -36,10 +37,22 @@ RUMOUR_SIGNAL = re.compile(
 # Skip pure game / medical noise even if a player is named.
 _SKIP = re.compile(
     r"\b("
-    r"injury report|injury concern|box score|recap|final score|highlights|fantasy|"
+    r"injury report|injury concern|injury|injured|hamstring|ankle|strain|"
+    r"concussion|sidelines|sidelined|box score|recap|final score|highlights|fantasy|"
     r"preview|power ranking|standings|mvp ladder|quarter[ -]?final|"
     r"photo gallery|watch live|starting five|misses .{0,40} win|"
-    r"ruled out|sidelined \d"
+    r"ruled out|sidelined \d|monster game|exclusive nba club"
+    r")\b",
+    re.I,
+)
+
+_UNCLEAR = re.compile(
+    r"\b("
+    r"hope to sign|hopes to sign|breaks silence|comments on|"
+    r"reveals how close|feeling sad|recommended|shares advice|"
+    r"no official .{0,40} offer|is another signing necessary|"
+    r"best deal|addresses the possibility|announces suspension|"
+    r"hypothetical|landing spots|potential .{0,20} destinations"
     r")\b",
     re.I,
 )
@@ -136,7 +149,10 @@ def _clean_title(title: str) -> str:
 
 def classify_rumour_type(text: str) -> str:
     t = text.lower()
-    if re.search(r"\b(den(?:y|ies|ied)|no negotiations|categorically deny)\b", t):
+    if re.search(
+        r"\b(den(?:y|ies|ied)|no negotiations|categorically deny|shuts? down|dismisses)\b",
+        t,
+    ):
         return "denial"
     if re.search(r"\b(agrees?|agreement|handshake|deal agreed)\b", t):
         return "agreement"
@@ -145,8 +161,8 @@ def classify_rumour_type(text: str) -> str:
     ):
         return "signing"
     if re.search(
-        r"\b(leaves?|leaving|left|depart|part(?:ing)? ways|buyout|out of (?:the )?plans|"
-        r"not in (?:the )?rotation|future at)\b",
+        r"\b(leaves?|leaving|left|depart(?:s|ed|ing|ure)?|part(?:ing)? ways|buyout|release[sd]?|"
+        r"out of (?:the )?plans|not in (?:the )?rotation|future at)\b",
         t,
     ):
         return "departure"
@@ -186,6 +202,54 @@ def find_known_players(
     return hits
 
 
+@dataclass(frozen=True)
+class PlayerClaim:
+    name: str
+    player_id: str
+    claim_type: str
+    summary: str
+
+
+def _clause_for(text: str, display_name: str) -> str:
+    """Keep the clause that names this player, so a second player is judged on
+    the words about them."""
+    parts = re.split(r"\s*(?:,|;|\band\b|\bamid\b)\s*", text)
+    named = [part for part in parts if normalize_name(display_name) in normalize_name(part) or display_name.lower() in part.lower()]
+    if named:
+        return " ".join(named)
+    # Fall back to a window around the surname.
+    surname = display_name.split()[-1]
+    match = re.search(rf".{{0,48}}{re.escape(surname)}.{{0,48}}", text, re.I)
+    return match.group(0) if match else text
+
+
+def parse_claim_headlines(
+    title: str,
+    phrases: list[tuple[str, str]] | None = None,
+) -> list[PlayerClaim]:
+    """Return one claim per player the headline actually makes a claim about."""
+    clean = _clean_title(title)
+    if _UNCLEAR.search(clean) or _BUSINESS_SKIP.search(clean):
+        return []
+    if not phrases or not RUMOUR_SIGNAL.search(clean):
+        return []
+    hits = find_known_players(clean, phrases)
+    claims = []
+    for display, pid in hits:
+        clause = clean if len(hits) == 1 else _clause_for(clean, display)
+        if _SKIP.search(clause) or not RUMOUR_SIGNAL.search(clause):
+            continue
+        claims.append(
+            PlayerClaim(
+                name=display,
+                player_id=pid,
+                claim_type=classify_rumour_type(clause),
+                summary=clean,
+            )
+        )
+    return claims
+
+
 def parse_claim_headline(
     title: str,
     phrases: list[tuple[str, str]] | None = None,
@@ -194,8 +258,13 @@ def parse_claim_headline(
 
     If `phrases` (known players) is provided, prefer name-scan over regex.
     """
+    found = parse_claim_headlines(title, phrases)
+    if found:
+        first = found[0]
+        return ParsedClaim(name=first.name, claim_type=first.claim_type, summary=first.summary)
+
     clean = _clean_title(title)
-    if _SKIP.search(clean):
+    if _SKIP.search(clean) or _UNCLEAR.search(clean):
         return None
     # Ownership / league-business stories even when they mention a person
     if _BUSINESS_SKIP.search(clean):
@@ -206,19 +275,6 @@ def parse_claim_headline(
             return None
 
     has_signal = bool(RUMOUR_SIGNAL.search(clean))
-
-    # --- Name-first path ---
-    if phrases and has_signal:
-        found = find_known_players(clean, phrases)
-        if found:
-            # Prefer the first (longest) match
-            name, _pid = found[0]
-            return ParsedClaim(
-                name=name,
-                claim_type=classify_rumour_type(clean),
-                summary=clean,
-            )
-
     if not has_signal and phrases:
         # No keyword — still allow tight "Player to Club" / denial templates below
         pass
@@ -254,6 +310,111 @@ def parse_claim_headline(
             summary=clean,
         )
     return None
+
+
+def club_key_words(name: str | None) -> list[str]:
+    from pipelines.lib.clubs import club_key
+    return [word for word in club_key(name).split() if len(word) >= 5]
+
+
+def row_words(text: str) -> list[str]:
+    from pipelines.lib.clubs import club_key
+    return club_key(text).split()
+
+
+def _mentioned_clubs(text: str, clubs: list[dict], index: dict[str, str]) -> set[str]:
+    """Clubs named in the headline.
+
+    A unique alias phrase counts. So does a set of two or more name words that
+    belongs to only one club, which catches 'Hapoel Tel Aviv' when the official
+    name inserts a sponsor.
+    """
+    from pipelines.lib.clubs import club_key
+
+    hay_words = set(club_key(text).split())
+    hay = f" {' '.join(club_key(text).split())} "
+    found: set[str] = set()
+    for phrase, team_id in index.items():
+        words = phrase.split()
+        if len(words) < 2 and len(phrase) < 5:
+            continue
+        if f" {phrase} " in hay:
+            found.add(team_id)
+    token_sets = {
+        club["team_id"]: {word for word in club_key(club.get("name")).split() if len(word) >= 3 or word in {"tel"}}
+        for club in clubs
+    }
+    for team_id, tokens in token_sets.items():
+        shared = hay_words & tokens
+        if len(shared) < 2:
+            continue
+        owners = [other for other, other_tokens in token_sets.items() if shared <= other_tokens]
+        if owners == [team_id]:
+            found.add(team_id)
+    return found
+
+
+def group_rumour_claims(rows: list[dict], clubs: list[dict]) -> list[list[dict]]:
+    """Group stories about the same move.
+
+    Same player, and club mentions that meet through a shared club. A leave
+    and a later signing at another club stay separate when no headline names
+    both clubs.
+    """
+    from pipelines.lib.clubs import build_alias_index
+
+    index = build_alias_index(clubs)
+    parent = list(range(len(rows)))
+
+    def find(i: int) -> int:
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def union(a: int, b: int) -> None:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    clubs_of = [_mentioned_clubs(row.get("summary") or "", clubs, index) for row in rows]
+    token_owners: dict[str, set[str]] = {}
+    for club in clubs:
+        for word in club_key_words(club.get("name")):
+            token_owners.setdefault(word, set()).add(club["team_id"])
+    by_player_idx: dict[str, list[int]] = {}
+    for i, row in enumerate(rows):
+        by_player_idx.setdefault(row["player_id"], []).append(i)
+    for indexes in by_player_idx.values():
+        known = set().union(*(clubs_of[i] for i in indexes)) if indexes else set()
+        for i in indexes:
+            words = set((row_words(rows[i].get("summary") or "")))
+            for word, owners in token_owners.items():
+                if word in words and len(owners) > 1 and len(owners & known) == 1:
+                    clubs_of[i] |= owners & known
+    for i, row in enumerate(rows):
+        for j in range(i):
+            if rows[j]["player_id"] != row["player_id"]:
+                continue
+            left, right = clubs_of[j], clubs_of[i]
+            if left and right and left & right:
+                union(i, j)
+    # A headline that names no club joins the player's only club group.
+    by_player: dict[str, list[int]] = {}
+    for i, row in enumerate(rows):
+        by_player.setdefault(row["player_id"], []).append(i)
+    for indexes in by_player.values():
+        club_roots = {find(i) for i in indexes if clubs_of[i]}
+        if len(club_roots) != 1:
+            continue
+        root = next(iter(club_roots))
+        for i in indexes:
+            if not clubs_of[i]:
+                union(root, i)
+    grouped: dict[int, list[dict]] = {}
+    for i, row in enumerate(rows):
+        grouped.setdefault(find(i), []).append(row)
+    return list(grouped.values())
 
 
 def claim_base_confidence(claim_type: str, outlet: str) -> float:

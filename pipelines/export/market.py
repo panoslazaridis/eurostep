@@ -4,15 +4,18 @@ from __future__ import annotations
 from pipelines.export.helpers import (
     claim_entry,
     claim_sources,
-    latest_team,
+    current_club_map,
     movement_entry,
     write_json,
 )
+from pipelines.lib.claim_parse import group_rumour_claims
 
 
 def write_market(conn, out, teams, players, stats_by_player, seasons, player_index, current_year):
+    clubs = current_club_map(conn, stats_by_player, seasons, current_year)
+
     def club_of(player_id: str):
-        return latest_team(player_id, stats_by_player, seasons)
+        return clubs.get(player_id)
 
     # Keep the full current-season window (from 1 July), not just 90 days —
     # summer + in-season arrivals/departures all belong on The Market.
@@ -31,7 +34,7 @@ def write_market(conn, out, teams, players, stats_by_player, seasons, player_ind
     # (same model version, so a recalibration never fakes a market move).
     def trend(player_id: str, latest: dict) -> float | None:
         row = conn.execute(
-            """SELECT value_eur FROM valuations
+            """SELECT value_eur, valuation_date FROM valuations
                WHERE player_id = ? AND model_version = ?
                  AND valuation_date <= date(?, '-90 days')
                ORDER BY valuation_date DESC LIMIT 1""",
@@ -39,20 +42,25 @@ def write_market(conn, out, teams, players, stats_by_player, seasons, player_ind
         ).fetchone()
         if not row or not row["value_eur"]:
             return None
-        return round(100 * (latest["value_eur"] - row["value_eur"]) / row["value_eur"], 1)
+        return {
+            "pct": round(100 * (latest["value_eur"] - row["value_eur"]) / row["value_eur"], 1),
+            "compared_to": row["valuation_date"],
+        }
 
     values = []
     for p in (q for q in player_index if q["valuation"]):
         change = trend(p["id"], p["valuation"])
-        values.append({**p, "change_90d_pct": change})
+        values.append({
+            **p,
+            "change_90d_pct": None if change is None else change["pct"],
+            "change_90d_date": None if change is None else change["compared_to"],
+        })
     values.sort(key=lambda p: -p["valuation"]["value_eur"])
     movers = sorted(
         (p for p in values if p["change_90d_pct"] is not None),
         key=lambda p: p["change_90d_pct"],
     )
-    # Rumour feed: one row per article (not collapsed to one per player),
-    # so competing reports (e.g. Dorsey→PAOK + Olympiacos denial) both show.
-    # Sibling outlets for the same player still attach on `sources`.
+    # Rumour feed: one item per player and claim type, with that story's sources.
     trending_rows = [
         dict(r)
         for r in conn.execute(
@@ -66,21 +74,11 @@ def write_market(conn, out, teams, players, stats_by_player, seasons, player_ind
     for r in trending_rows:
         by_player_all.setdefault(r["player_id"], []).append(r)
 
+    club_rows = [{"team_id": team_id, "name": team["name"]} for team_id, team in teams.items()]
     trending_claims = []
-    seen_urls: set[str] = set()
-    seen_story: set[tuple[str, str]] = set()  # (player_id, summary) across mirror URLs
-    for r in trending_rows:
-        url = r["source_url"] or ""
-        if url in seen_urls:
-            continue
-        story_key = (r["player_id"], (r["summary"] or "").strip().lower())
-        if story_key in seen_story:
-            continue
-        seen_urls.add(url)
-        seen_story.add(story_key)
-        siblings = by_player_all.get(r["player_id"], [r])
-        sources = claim_sources(siblings)
-        trending_claims.append(claim_entry(r, sources, market=True))
+    for rows in group_rumour_claims(trending_rows, club_rows):
+        primary = rows[0]
+        trending_claims.append(claim_entry(primary, claim_sources(rows), market=True))
     trending_claims = trending_claims[:80]
 
     write_json(out / "market.json", {

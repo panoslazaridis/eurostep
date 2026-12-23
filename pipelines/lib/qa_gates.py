@@ -19,8 +19,9 @@ MAX_MOVEMENTS_PER_DAY = 50
 MONOTONIC_TABLES = (
     "players", "teams", "seasons", "team_seasons",
     "player_season_stats", "games", "game_boxscores",
-    "roster_snapshots", "movements",
+    "roster_snapshots",
 )
+# movements may shrink when a corrected detector removes fake or duplicate rows.
 
 
 @dataclass

@@ -1,7 +1,6 @@
 ---
 import { type Movement } from "../lib/exports";
-import { displayName } from "../lib/format";
-import ProvenanceChip from "./ProvenanceChip.astro";
+import { displayName, formatDay } from "../lib/format";
 
 interface Props {
   movement: Movement;
@@ -10,9 +9,11 @@ interface Props {
 const { movement: m, showPlayer = true } = Astro.props;
 
 const STATUS_LABELS: Record<string, string> = {
-  confirmed_roster: "confirmed",
-  reported: "reported",
-  rumour: "rumour",
+  detected: "Detected",
+  confirmed_roster: "Detected",
+  reported: "Reported",
+  official: "Official",
+  rumour: "Detected",
 };
 
 const fee = m.fee_eur ? `€${(m.fee_eur / 1_000_000).toFixed(1)}M fee` : null;
@@ -22,7 +23,7 @@ const lowConfidenceTitle =
 ---
 
 <div class:list={["card", "move", { muted: m.low_confidence }]}>
-  <span class="date tabular">{m.date}</span>
+  <span class="date tabular">{formatDay(m.date)}</span>
   <span class="what">
     {showPlayer && m.player && (
       <a href={`/player/${m.player_id}/`} class="player">{displayName(m.player)}</a>
@@ -37,11 +38,13 @@ const lowConfidenceTitle =
     )}
   </span>
   <span class="chips">
-    <span class:list={["chip", "status", m.status]}>{STATUS_LABELS[m.status]}</span>
+    <span class:list={["chip", "status", m.status]}>{STATUS_LABELS[m.status] ?? "Detected"}</span>
     {m.low_confidence && (
       <span class="chip low-conf" title={lowConfidenceTitle}>low confidence</span>
     )}
-    <ProvenanceChip kind="derived" />
+    {m.status === "reported" || m.status === "official" ? (
+      m.source_url ? <a href={m.source_url} rel="noopener noreferrer" target="_blank">Source</a> : null
+    ) : null}
   </span>
 </div>
 

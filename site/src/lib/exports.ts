@@ -73,7 +73,7 @@ export interface Movement {
   date: string;
   season_id: string | null;
   type: "transfer" | "arrival" | "departure";
-  status: "confirmed_roster" | "reported" | "rumour";
+  status: "detected" | "confirmed_roster" | "reported" | "official" | "rumour";
   from_team_id: string | null;
   from: string | null;
   to_team_id: string | null;
@@ -129,6 +129,8 @@ interface Player {
   name: string;
   birth_date: string | null;
   country: string | null;
+  birth_country?: string | null;
+  nationalities?: string[];
   position: string | null;
   height_cm: number | null;
   team_id: string | null;
@@ -310,7 +312,7 @@ export const getTeamsByValue = () => {
     return [] as TeamValue[];
   }
 };
-type MarketEntry = PlayerIndexEntry & { change_90d_pct: number | null };
+type MarketEntry = PlayerIndexEntry & { change_90d_pct: number | null; change_90d_date?: string | null };
 
 export const getMarket = () =>
   read<{

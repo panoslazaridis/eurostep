@@ -32,6 +32,7 @@ def upsert_player_bio(conn, entry: dict, *, keep_existing_name: bool) -> str | N
         "full_name": full_name,
         "birth_date": _date_part(person.get("birthDate")),
         "country": (person.get("country") or {}).get("name"),
+        "birth_country": (person.get("birthCountry") or {}).get("name"),
         "position": entry.get("positionName"),
         "height_cm": person.get("height") or None,
     })

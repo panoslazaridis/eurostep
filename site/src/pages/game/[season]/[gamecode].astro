@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import TeamLogo from "../../../components/TeamLogo.astro";
 import { getGameDetail, listGames, type BoxscorePlayer, type BoxscoreSide } from "../../../lib/exports";
+import { displayName, formatDay, formatSeason } from "../../../lib/format";
 import { COMPETITION_NAMES, shortTeamName } from "../../../lib/view";
 
 export function getStaticPaths() {
@@ -17,7 +18,7 @@ const compName = COMPETITION_NAMES[comp] ?? comp;
 
 const homeName = game ? shortTeamName(game.home_team_id, game.home) : "—";
 const awayName = game ? shortTeamName(game.away_team_id, game.away) : "—";
-const date = (game?.utc_date ?? "").slice(0, 10);
+const date = formatDay(game?.utc_date);
 const title = game ? `${homeName} vs ${awayName}` : "Game";
 const scoreLine =
   game?.played && game.home_score != null && game.away_score != null
@@ -36,8 +37,7 @@ function pct(made: number | null | undefined, att: number | null | undefined): s
 
 function playerLabel(p: BoxscorePlayer): string {
   const name = p.player ?? p.player_id ?? "—";
-  // Feed is "SURNAME, FIRST" — show as-is for scanability with EL box scores.
-  return name;
+  return displayName(name);
 }
 
 const sides: Array<{ key: "home" | "away"; label: string; side: BoxscoreSide | undefined }> =
@@ -59,7 +59,7 @@ const sides: Array<{ key: "home" | "away"; label: string; side: BoxscoreSide | u
 
 <Base
   title={title}
-  description={`${compName} ${season}: ${homeName} vs ${awayName}${date ? ` · ${date}` : ""}.`}
+  description={`${compName} ${formatSeason(season)}: ${homeName} vs ${awayName}${date ? ` · ${date}` : ""}.`}
 >
   {!game ? (
     <p class="empty">Game not found in exports.</p>
@@ -68,7 +68,7 @@ const sides: Array<{ key: "home" | "away"; label: string; side: BoxscoreSide | u
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="/league/">League</a>
         <span aria-hidden="true">/</span>
-        <a href={`/competition/${comp}/${season}/`}>{compName} {season.slice(1)}</a>
+        <a href={`/competition/${comp}/${season}/`}>{compName} {formatSeason(season)}</a>
         <span aria-hidden="true">/</span>
         <span>Game</span>
       </nav>

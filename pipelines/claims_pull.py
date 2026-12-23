@@ -18,7 +18,7 @@ from collections import defaultdict
 from urllib.parse import quote_plus, urlparse
 
 from pipelines.lib import db, httputil
-from pipelines.lib.claim_parse import claim_base_confidence, parse_claim_headline
+from pipelines.lib.claim_parse import claim_base_confidence, parse_claim_headlines
 from pipelines.lib.identity import normalize_name
 from pipelines.lib.rss import rss_items
 from pipelines.lib.resolve import (
@@ -174,15 +174,8 @@ def main() -> None:
             if not url or url in seen_urls:
                 continue
             seen_urls.add(url)
-            parsed = parse_claim_headline(title, phrases=phrases)
-            if not parsed:
-                skipped += 1
-                continue
-            # Prefer exact phrase hit from name-scan; fall back to resolver
-            pid = phrase_to_pid.get(normalize_name(parsed.name))
-            if not pid:
-                pid = resolve_player(parsed.name, index, surname_index)
-            if not pid:
+            parsed_claims = parse_claim_headlines(title, phrases=phrases)
+            if not parsed_claims:
                 skipped += 1
                 continue
             outlet = _outlet(url, title)
@@ -190,52 +183,59 @@ def main() -> None:
                 skipped += 1
                 continue
             published = _parse_pub(item["pub"], today_s)
-            conf = claim_base_confidence(parsed.claim_type, outlet) * _decay(
-                published, today
-            )
-            status = (
-                "reported"
-                if parsed.claim_type in ("agreement", "signing")
-                else "rumour"
-            )
-            existing = conn.execute(
-                "SELECT claim_id FROM claims WHERE player_id=? AND source_url=?",
-                (pid, url),
-            ).fetchone()
-            if existing:
-                conn.execute(
-                    """UPDATE claims SET claim_type=?, summary=?, status=?,
-                       source_outlet=?, published_at=?, confidence=?, language='en'
-                       WHERE claim_id=?""",
-                    (
-                        parsed.claim_type,
-                        parsed.summary,
-                        status,
-                        outlet,
-                        published,
-                        conf,
-                        existing["claim_id"],
-                    ),
+            for parsed in parsed_claims:
+                pid = parsed.player_id or phrase_to_pid.get(normalize_name(parsed.name))
+                if not pid:
+                    pid = resolve_player(parsed.name, index, surname_index)
+                if not pid:
+                    skipped += 1
+                    continue
+                conf = claim_base_confidence(parsed.claim_type, outlet) * _decay(
+                    published, today
                 )
-            else:
-                conn.execute(
-                    """INSERT INTO claims
-                       (player_id, claim_type, summary, status, source_outlet,
-                        source_url, published_at, ingested_at, language, confidence, trending)
-                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'en', ?, 0)""",
-                    (
-                        pid,
-                        parsed.claim_type,
-                        parsed.summary,
-                        status,
-                        outlet,
-                        url,
-                        published,
-                        today_s,
-                        conf,
-                    ),
+                status = (
+                    "reported"
+                    if parsed.claim_type in ("agreement", "signing")
+                    else "rumour"
                 )
-            written += 1
+                existing = conn.execute(
+                    "SELECT claim_id FROM claims WHERE player_id=? AND source_url=?",
+                    (pid, url),
+                ).fetchone()
+                if existing:
+                    conn.execute(
+                        """UPDATE claims SET claim_type=?, summary=?, status=?,
+                           source_outlet=?, published_at=?, confidence=?, language='en'
+                           WHERE claim_id=?""",
+                        (
+                            parsed.claim_type,
+                            parsed.summary,
+                            status,
+                            outlet,
+                            published,
+                            conf,
+                            existing["claim_id"],
+                        ),
+                    )
+                else:
+                    conn.execute(
+                        """INSERT INTO claims
+                           (player_id, claim_type, summary, status, source_outlet,
+                            source_url, published_at, ingested_at, language, confidence, trending)
+                           VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'en', ?, 0)""",
+                        (
+                            pid,
+                            parsed.claim_type,
+                            parsed.summary,
+                            status,
+                            outlet,
+                            url,
+                            published,
+                            today_s,
+                            conf,
+                        ),
+                    )
+                written += 1
 
     conn.execute("UPDATE claims SET trending = 0")
     by_player: dict[str, list] = defaultdict(list)

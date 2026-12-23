@@ -11,8 +11,17 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=8.0"]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.17.8",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["pipelines/tests"]
 pythonpath = ["."]
+
+[tool.ruff.lint]
+# Phase 1 lint gate: unused imports, unused variables, redefined names.
+# Broader style rules are left for a later cleanup so this phase does not
+# mix a lint rewrite with the safety net.
+select = ["F"]

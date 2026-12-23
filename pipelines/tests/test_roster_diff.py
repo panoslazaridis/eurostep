@@ -2,7 +2,6 @@ import datetime as dt
 
 from pipelines.roster_diff import (
     DiffContext,
-    Movement,
     RosterRow,
     diff_snapshots,
     is_season_end_placeholder,

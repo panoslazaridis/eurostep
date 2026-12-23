@@ -7,7 +7,6 @@ No salaries. No human review — unresolved or weak headlines are dropped.
 from __future__ import annotations
 
 import datetime as dt
-import re
 import sys
 import xml.etree.ElementTree as ET
 from urllib.parse import quote_plus

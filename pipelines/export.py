@@ -308,9 +308,6 @@ def main() -> None:
     teams = {r["team_id"]: dict(r) for r in conn.execute("SELECT * FROM teams")}
     players = {r["player_id"]: dict(r) for r in conn.execute("SELECT * FROM players")}
     all_stats = [dict(r) for r in conn.execute("SELECT * FROM player_season_stats")]
-    all_movements = [
-        dict(r) for r in conn.execute("SELECT * FROM movements ORDER BY date_detected DESC, movement_id")
-    ]
 
     stats_by_player: dict[str, list] = {}
     for row in all_stats:

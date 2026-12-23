@@ -1,0 +1,61 @@
+{
+  "local": {
+    "players": [
+      {
+        "player": {
+          "person": { "code": "P1", "name": "HOME, ONE" },
+          "club": { "code": "AAA", "name": "Home Club" },
+          "dorsal": "4"
+        },
+        "stats": {
+          "startFive": true,
+          "timePlayed": 1800,
+          "points": 10,
+          "plusMinus": -9
+        }
+      },
+      {
+        "player": {
+          "person": { "code": "P2", "name": "HOME, TWO" },
+          "club": { "code": "AAA", "name": "Home Club" },
+          "dorsal": "5"
+        },
+        "stats": {
+          "startFive": true,
+          "timePlayed": 1200,
+          "points": 8,
+          "plusMinus": -9
+        }
+      }
+    ],
+    "total": {
+      "timePlayed": 2400,
+      "points": 18,
+      "plusMinus": -18,
+      "totalRebounds": 12
+    }
+  },
+  "road": {
+    "players": [
+      {
+        "player": {
+          "person": { "code": "P3", "name": "AWAY, ONE" },
+          "club": { "code": "BBB", "name": "Away Club" },
+          "dorsal": "7"
+        },
+        "stats": {
+          "startFive": true,
+          "timePlayed": 1600,
+          "points": 14,
+          "plusMinus": 9
+        }
+      }
+    ],
+    "total": {
+      "timePlayed": 2400,
+      "points": 27,
+      "plusMinus": 9,
+      "totalRebounds": 14
+    }
+  }
+}

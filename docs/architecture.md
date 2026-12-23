@@ -1,0 +1,33 @@
+# Architecture
+
+Basket Index is a static Astro site. Pipelines write SQLite, then `pipelines/export.py` writes `data/exports/*.json`. The site build reads only those JSON files.
+
+This table lists the shared modules that already exist. New shared modules are added here before they are created.
+
+| Name | Purpose | Location |
+| --- | --- | --- |
+| Site data readers and formatters | Read export JSON; format names, value bands, and the player-page 90-day change | `site/src/lib/data.ts` |
+| Design tokens | Navy, gold, text, glass, radii, and layout values | `site/src/styles/tokens.css` |
+| Global styles | Page shell, cards, chips, and tabular figures | `site/src/styles/global.css` |
+| Base layout | Header, footer, and mobile tab bar | `site/src/layouts/Base.astro` |
+| Player row | One valued player link | `site/src/components/PlayerCard.astro` |
+| Movement row | One detected move | `site/src/components/MovementRow.astro` |
+| Club crest | Logo or initials | `site/src/components/TeamLogo.astro` |
+| Career table | Season stats on a player page | `site/src/components/StatTable.astro` |
+| Value chart | Valuation history | `site/src/components/ValueTrend.astro` |
+| Provenance chip | official / derived / model | `site/src/components/ProvenanceChip.astro` |
+| Freshness bar | Footer as-of dates | `site/src/components/FreshnessBar.astro` |
+| SQLite helpers | Connect, migrate, upsert, scratch copy, promote | `pipelines/lib/db.py` |
+| QA gates | Refuse to promote a scratch DB that fails a check | `pipelines/lib/qa_gates.py` |
+| Health table | Parse and update `HEALTH.md` | `pipelines/lib/health.py` |
+| HTTP helper | Shared request headers and GET | `pipelines/lib/httputil.py` |
+| EuroLeague client | Fetch EL/EC feeds | `pipelines/lib/euroleague_client.py` |
+| Name identity | Normalize player names for matching | `pipelines/lib/identity.py` |
+| Name resolve | Map a headline name onto a player id | `pipelines/lib/resolve.py` |
+| Claim parse | Classify a rumour headline | `pipelines/lib/claim_parse.py` |
+| Contract parse | Read a contract end year from a headline | `pipelines/lib/contract_parse.py` |
+| Injury parse | Read status rows from an injury article | `pipelines/lib/injury_parse.py` |
+| Export writer | Turn the database into the JSON the site reads | `pipelines/export.py` |
+| Roster diff | Snapshot rosters and record movements | `pipelines/roster_diff.py` |
+
+Phase 2 may split or replace rows in this table. A replaced module is deleted in the same phase.

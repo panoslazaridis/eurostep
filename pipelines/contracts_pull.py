@@ -13,7 +13,7 @@ from urllib.parse import quote_plus
 
 from pipelines.lib import db, httputil
 from pipelines.lib.contract_parse import parse_contract_headline
-from pipelines.lib.qa_gates import run_gates
+from pipelines.lib.rss import rss_items
 from pipelines.lib.resolve import build_name_index, resolve_player
 
 FEEDS = [
@@ -35,18 +35,6 @@ FEEDS = [
         + "&hl=en-US&gl=US&ceid=US:en"
     ),
 ]
-
-
-def _items(xml_text: str) -> list[dict]:
-    root = ET.fromstring(xml_text)
-    out = []
-    for item in root.findall("./channel/item"):
-        out.append({
-            "title": (item.findtext("title") or "").strip(),
-            "link": (item.findtext("link") or "").strip(),
-            "pub": (item.findtext("pubDate") or "").strip(),
-        })
-    return out
 
 
 def _outlet(url: str, title: str) -> str:
@@ -73,7 +61,7 @@ def main() -> None:
             print(f"warn: feed failed {feed}: {exc}", file=sys.stderr)
             continue
         try:
-            items = _items(xml)
+            items = rss_items(xml)
         except ET.ParseError as exc:
             print(f"warn: bad XML {feed}: {exc}", file=sys.stderr)
             continue
@@ -114,14 +102,7 @@ def main() -> None:
             )
             written += 1
 
-    conn.commit()
-    failures = run_gates(conn, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, baseline_path=db.DB_PATH)
     print(f"ok: contracts wrote {written} (dropped unresolved {skipped})")
 
 

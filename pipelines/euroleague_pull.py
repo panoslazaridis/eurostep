@@ -16,7 +16,7 @@ import sys
 
 from pipelines.lib import db
 from pipelines.lib.euroleague_client import EuroleagueClient, pick
-from pipelines.lib.qa_gates import run_gates
+from pipelines.lib.people import upsert_player_bio
 
 SEASON_FLOOR = 2016
 
@@ -33,10 +33,6 @@ def current_season_year(today: dt.date | None = None) -> int:
 
 def season_label(year: int) -> str:
     return f"{year}-{str(year + 1)[2:]}"
-
-
-def _date_part(value: str | None) -> str | None:
-    return value[:10] if value else None
 
 
 def _stat_int(value) -> int | None:
@@ -299,23 +295,7 @@ def pull_season(client: EuroleagueClient, conn, year: int) -> None:
     # season stats do not carry. Players only (type 'J').
     for club in clubs:
         for entry in client.get_people(year, club["code"]):
-            if entry.get("type") != "J":
-                continue
-            person = entry.get("person") or {}
-            code = person.get("code")
-            if not code:
-                continue
-            existing = conn.execute(
-                "SELECT full_name FROM players WHERE player_id = ?", (code,)
-            ).fetchone()
-            db.upsert(conn, "players", ["player_id"], {
-                "player_id": code,
-                "full_name": person.get("name") or (existing and existing["full_name"]) or code,
-                "birth_date": _date_part(person.get("birthDate")),
-                "country": (person.get("country") or {}).get("name"),
-                "position": entry.get("positionName"),
-                "height_cm": person.get("height") or None,
-            })
+            upsert_player_bio(conn, entry, keep_existing_name=True)
 
     # Standings only exist for regular-season rounds; playoff rounds 404.
     last_round = conn.execute(
@@ -380,21 +360,13 @@ def main() -> None:
             else:
                 pull_season(client, conn, year)
             season_ids.append(client.season_id(year))
-    conn.commit()
-
     # Games-only skips club/stats churn; still enforce minutes + nondecreasing rows.
-    failures = run_gates(
+    db.promote_if_clean(
         conn,
+        scratch,
         season_ids=None if args.games_only else season_ids,
         baseline_path=db.DB_PATH,
     )
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-
-    conn.close()
-    db.promote(scratch)
     print(f"ok: pulled {', '.join(season_ids)}")
 
 

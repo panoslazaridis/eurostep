@@ -20,7 +20,7 @@ from urllib.parse import quote_plus, urlparse
 from pipelines.lib import db, httputil
 from pipelines.lib.claim_parse import claim_base_confidence, parse_claim_headline
 from pipelines.lib.identity import normalize_name
-from pipelines.lib.qa_gates import run_gates
+from pipelines.lib.rss import rss_items
 from pipelines.lib.resolve import (
     build_active_surname_index,
     build_name_index,
@@ -96,18 +96,6 @@ FEED_WINDOW_DAYS = 21
 FEED_PLAYER_CAP = 80
 
 
-def _items(xml_text: str) -> list[dict]:
-    root = ET.fromstring(xml_text)
-    return [
-        {
-            "title": (item.findtext("title") or "").strip(),
-            "link": (item.findtext("link") or "").strip(),
-            "pub": (item.findtext("pubDate") or "").strip(),
-        }
-        for item in root.findall("./channel/item")
-    ]
-
-
 def _outlet(url: str, title: str) -> str:
     host = urlparse(url).netloc.lower().removeprefix("www.")
     blob = f"{host} {title}".lower()
@@ -177,7 +165,7 @@ def main() -> None:
             print(f"warn: feed failed {feed[:80]}: {exc}", file=sys.stderr)
             continue
         try:
-            items = _items(xml)
+            items = rss_items(xml)
         except ET.ParseError as exc:
             print(f"warn: bad XML {feed[:80]}: {exc}", file=sys.stderr)
             continue
@@ -284,14 +272,7 @@ def main() -> None:
                 "UPDATE claims SET trending = 1 WHERE claim_id = ?", (row["claim_id"],)
             )
 
-    conn.commit()
-    failures = run_gates(conn, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, baseline_path=db.DB_PATH)
     print(
         f"ok: claims wrote/updated {written}, skipped {skipped}, "
         f"rumour-feed players {len(top_players)}"

@@ -21,7 +21,10 @@ This table lists the shared modules that already exist. New shared modules are a
 | Value chart | Valuation history | `site/src/components/ValueTrend.astro` |
 | Provenance chip | official / derived / model | `site/src/components/ProvenanceChip.astro` |
 | Freshness bar | Footer as-of dates | `site/src/components/FreshnessBar.astro` |
-| SQLite helpers | Connect, migrate, upsert, scratch copy, promote | `pipelines/lib/db.py` |
+| SQLite helpers | Connect, migrate, upsert, scratch copy, promote after QA | `pipelines/lib/db.py` |
+| RSS items | Shared headline, link, and date parse for claims and contracts | `pipelines/lib/rss.py` |
+| Club names | Current same-club match used by roster diff | `pipelines/lib/clubs.py` |
+| People bios | One people-feed upsert, with each caller's name fallback | `pipelines/lib/people.py` |
 | QA gates | Refuse to promote a scratch DB that fails a check | `pipelines/lib/qa_gates.py` |
 | Health table | Parse and update `HEALTH.md` | `pipelines/lib/health.py` |
 | HTTP helper | Shared request headers and GET | `pipelines/lib/httputil.py` |

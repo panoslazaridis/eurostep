@@ -16,7 +16,6 @@ from urllib.parse import quote_plus
 
 from pipelines.lib import db, httputil
 from pipelines.lib.injury_parse import parse_injury_text, strip_html
-from pipelines.lib.qa_gates import run_gates
 from pipelines.lib.resolve import build_name_index, resolve_player
 from pipelines.euroleague_pull import current_season_year
 
@@ -93,14 +92,7 @@ def main() -> None:
             written += 1
         print(f"{url}: {len(rows)} parsed, title={title[:60]!r}")
 
-    conn.commit()
-    failures = run_gates(conn, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, baseline_path=db.DB_PATH)
     print(f"ok: injury_status wrote {written} (dropped unresolved {skipped})")
 
 

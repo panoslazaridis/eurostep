@@ -12,7 +12,6 @@ from __future__ import annotations
 
 import datetime as dt
 import json
-import sys
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -20,7 +19,6 @@ import yaml
 
 from pipelines.lib import db
 from pipelines.lib.identity import load_nba_pedigree_minutes
-from pipelines.lib.qa_gates import run_gates
 
 CALIBRATION_PATH = Path(__file__).resolve().parents[1] / "model" / "calibration.yaml"
 
@@ -322,15 +320,7 @@ def main() -> None:
         )
         written += 1
 
-    conn.commit()
-    failures = run_gates(conn, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, baseline_path=db.DB_PATH)
     print(f"ok: {written} valuations written for {today} (model {cal['model_version']}, anchor {anchor_year})")
 
 

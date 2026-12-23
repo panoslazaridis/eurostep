@@ -247,3 +247,20 @@ def scratch_copy() -> Path:
 def promote(scratch: Path) -> None:
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     scratch.replace(DB_PATH)
+
+
+def promote_if_clean(conn, scratch: Path, **gate_kwargs) -> None:
+    """Commit the scratch DB and promote it only when every QA gate passes."""
+    import sys
+
+    from pipelines.lib.qa_gates import run_gates
+
+    conn.commit()
+    failures = run_gates(conn, **gate_kwargs)
+    if failures:
+        for failure in failures:
+            print(f"QA GATE FAILED [{failure.gate}] {failure.detail}", file=sys.stderr)
+        conn.close()
+        sys.exit(1)
+    conn.close()
+    promote(scratch)

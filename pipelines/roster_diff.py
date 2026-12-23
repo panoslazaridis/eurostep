@@ -30,13 +30,12 @@ not empty when only one daily snapshot exists yet.
 from __future__ import annotations
 
 import datetime as dt
-import re
-import sys
 from dataclasses import dataclass, field
 
 from pipelines.lib import db
+from pipelines.lib.clubs import same_club
 from pipelines.lib.euroleague_client import EuroleagueClient
-from pipelines.lib.qa_gates import run_gates
+from pipelines.lib.people import upsert_player_bio
 from pipelines.euroleague_pull import current_season_year
 
 MATCHING_WINDOW_DAYS = 21
@@ -46,27 +45,6 @@ def _date_only(value: str | None) -> str | None:
     if not value:
         return None
     return value[:10]
-
-
-def _norm_club(text: str | None) -> str:
-    if not text:
-        return ""
-    t = re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
-    # Drop common legal / city noise for same-club re-registration checks.
-    for noise in (
-        " bc",
-        " basketball",
-        " club",
-        " sk",
-        " kk",
-        " piraeus",
-        " istanbul",
-        " athens",
-        " milano",
-        " munich",
-    ):
-        t = t.replace(noise.strip(), " ")
-    return " ".join(t.split())
 
 
 def is_season_end_placeholder(end: str | None) -> bool:
@@ -79,21 +57,6 @@ def is_season_end_placeholder(end: str | None) -> bool:
     except ValueError:
         return True
     return parsed.month == 6 and parsed.day == 30
-
-
-def same_club(last_team: str | None, club_name: str | None, club_code: str) -> bool:
-    lt = _norm_club(last_team)
-    if not lt or lt in {"", "--", "-"}:
-        return False
-    if lt == _norm_club(club_code):
-        return True
-    cn = _norm_club(club_name)
-    if cn and (lt in cn or cn in lt):
-        return True
-    # Shared tokens (e.g. "olympiacos" vs "olympiacos piraeus")
-    lt_toks = set(lt.split())
-    cn_toks = set(cn.split())
-    return bool(lt_toks & cn_toks) and len(lt_toks & cn_toks) >= 1
 
 
 def movements_from_people_stints(
@@ -325,30 +288,12 @@ def snapshot_competition(
                 },
             )
             # Always refresh bios for leavers still on the people feed
-            db.upsert(conn, "players", ["player_id"], {
-                "player_id": code,
-                "full_name": person.get("name") or code,
-                "birth_date": (person.get("birthDate") or "")[:10] or None,
-                "country": (person.get("country") or {}).get("name"),
-                "position": entry.get("positionName"),
-                "height_cm": person.get("height") or None,
-            })
+            upsert_player_bio(conn, entry, keep_existing_name=False)
         # Inactive players (leavers) — still upsert into players for movement links
         for entry in people:
             if entry.get("type") != "J" or entry.get("active", True):
                 continue
-            person = entry.get("person") or {}
-            code = person.get("code")
-            if not code:
-                continue
-            db.upsert(conn, "players", ["player_id"], {
-                "player_id": code,
-                "full_name": person.get("name") or code,
-                "birth_date": (person.get("birthDate") or "")[:10] or None,
-                "country": (person.get("country") or {}).get("name"),
-                "position": entry.get("positionName"),
-                "height_cm": person.get("height") or None,
-            })
+            upsert_player_bio(conn, entry, keep_existing_name=False)
     return rows, stint_moves
 
 
@@ -455,15 +400,7 @@ def main() -> None:
             f"{len(movements)} snapshot diffs, {len(stint_moves)} stint moves"
         )
 
-    conn.commit()
-    failures = run_gates(conn, movement_date=today, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, movement_date=today, baseline_path=db.DB_PATH)
     print("ok: roster snapshot + diff complete")
 
 

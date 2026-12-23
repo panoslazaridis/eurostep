@@ -23,7 +23,6 @@ import time
 
 from pipelines.lib import db
 from pipelines.lib.identity import load_overrides, match_nba, normalize_name
-from pipelines.lib.qa_gates import run_gates
 
 RATE_LIMIT_SECONDS = 2.0
 MAX_CONSECUTIVE_FAILURES = 3
@@ -247,15 +246,7 @@ def main() -> None:
 
 def _finish(conn, scratch) -> None:
     """Commit and promote — but never past a failing QA gate."""
-    conn.commit()
-    failures = run_gates(conn, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        conn.close()
-        sys.exit(1)
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, baseline_path=db.DB_PATH)
 
 
 if __name__ == "__main__":

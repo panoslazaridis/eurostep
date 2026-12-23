@@ -15,7 +15,6 @@ import time
 import requests
 
 from pipelines.lib import db
-from pipelines.lib.qa_gates import run_gates
 from pipelines.lib.httputil import HEADERS
 
 SPARQL = "https://query.wikidata.org/sparql"
@@ -149,14 +148,7 @@ def main() -> None:
     if os.environ.get("BALLDONTLIE_API_KEY"):
         print("note: BALLDONTLIE_API_KEY set; stats pull not yet wired (identity-only pass)")
 
-    conn.commit()
-    failures = run_gates(conn, baseline_path=db.DB_PATH)
-    if failures:
-        for f in failures:
-            print(f"QA GATE FAILED [{f.gate}] {f.detail}", file=sys.stderr)
-        sys.exit(1)
-    conn.close()
-    db.promote(scratch)
+    db.promote_if_clean(conn, scratch, baseline_path=db.DB_PATH)
     print(f"ok: wikidata linked {linked} / considered {len(players)}")
 
 

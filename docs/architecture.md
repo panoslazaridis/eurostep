@@ -6,7 +6,10 @@ This table lists the shared modules that already exist. New shared modules are a
 
 | Name | Purpose | Location |
 | --- | --- | --- |
-| Site data readers and formatters | Read export JSON; format names, value bands, and the player-page 90-day change | `site/src/lib/data.ts` |
+| Export readers | Read `data/exports` JSON and the freshness files | `site/src/lib/exports.ts` |
+| Formatters | Names and the current money strings, including FFP and chart amounts | `site/src/lib/format.ts` |
+| View helpers | 90-day change, age, club short names, game links, claim outlets | `site/src/lib/view.ts` |
+| Data re-exports | Temporary barrel while pages still import `lib/data` | `site/src/lib/data.ts` |
 | Design tokens | Navy, gold, text, glass, radii, and layout values | `site/src/styles/tokens.css` |
 | Global styles | Page shell, cards, chips, and tabular figures | `site/src/styles/global.css` |
 | Base layout | Header, footer, and mobile tab bar | `site/src/layouts/Base.astro` |

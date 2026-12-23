@@ -1,5 +1,5 @@
 ---
-import type { Valuation } from "../lib/data";
+import type { Valuation } from "../lib/exports";
 
 /** Line chart of valuation history. Chart.js loads lazily (only when the
     canvas scrolls into view) — no framework island. Model-version changes
@@ -25,6 +25,8 @@ const points = history.map((v) => ({
 )}
 
 <script>
+  import { formatChartAxis, formatChartBand } from "../lib/format";
+
   const canvases = document.querySelectorAll<HTMLCanvasElement>(".trend canvas");
 
   async function render(canvas: HTMLCanvasElement) {
@@ -63,10 +65,8 @@ const points = history.map((v) => ({
             callbacks: {
               label: (ctx) => {
                 const p = points[ctx.dataIndex];
-                const fmt = (n: number) =>
-                  n >= 1e6 ? `€${(n / 1e6).toFixed(1)}M` : `€${Math.round(n / 1e3)}k`;
                 const note = versionChanges.includes(p) ? ` · model ${p.version}` : "";
-                return `${fmt(p.low)}–${fmt(p.high)}${note}`;
+                return `${formatChartBand(p.low, p.high)}${note}`;
               },
             },
           },
@@ -76,7 +76,7 @@ const points = history.map((v) => ({
           y: {
             ticks: {
               color: muted,
-              callback: (v) => `€${((v as number) / 1e6).toFixed(1)}M`,
+              callback: (v) => formatChartAxis(v as number),
             },
             grid: { color: grid },
           },

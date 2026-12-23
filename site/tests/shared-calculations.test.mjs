@@ -5,11 +5,8 @@
  */
 import assert from "node:assert/strict";
 import test from "node:test";
-import {
-  displayName,
-  formatBand,
-  trend90,
-} from "../src/lib/data.ts";
+import { displayName, formatBand } from "../src/lib/format.ts";
+import { trend90 } from "../src/lib/view.ts";
 
 test("displayName reorders a normal feed name", () => {
   assert.equal(displayName("PARRA, JOEL"), "Joel Parra");

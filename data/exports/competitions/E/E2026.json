@@ -2883,80 +2883,80 @@
   },
   {
    "away": "Fenerbahce Tarfin Istanbul",
-   "away_score": null,
+   "away_score": 90,
    "away_team_id": "ULK",
    "game_id": "E2026_181",
    "gamecode": 181,
    "home": "Besiktas Fuzul Istanbul",
-   "home_score": null,
+   "home_score": 71,
    "home_team_id": "BES",
    "id": "E2026_181",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-22T17:00:00Z"
   },
   {
    "away": "Partizan Mozzart Bet Belgrade",
-   "away_score": null,
+   "away_score": 90,
    "away_team_id": "PAR",
    "game_id": "E2026_182",
    "gamecode": 182,
    "home": "Hapoel IBI Tel Aviv",
-   "home_score": null,
+   "home_score": 101,
    "home_team_id": "HTA",
    "id": "E2026_182",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-22T18:45:00Z"
   },
   {
    "away": "FC Barcelona",
-   "away_score": null,
+   "away_score": 93,
    "away_team_id": "BAR",
    "game_id": "E2026_183",
    "gamecode": 183,
    "home": "LDLC ASVEL Villeurbanne",
-   "home_score": null,
+   "home_score": 85,
    "home_team_id": "ASV",
    "id": "E2026_183",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-22T19:00:00Z"
   },
   {
    "away": "Olympiacos Piraeus",
-   "away_score": null,
+   "away_score": 94,
    "away_team_id": "OLY",
    "game_id": "E2026_184",
    "gamecode": 184,
    "home": "FC Bayern Munich",
-   "home_score": null,
+   "home_score": 71,
    "home_team_id": "MUN",
    "id": "E2026_184",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-22T19:00:00Z"
   },
   {
    "away": "Real Madrid",
-   "away_score": null,
+   "away_score": 105,
    "away_team_id": "MAD",
    "game_id": "E2026_185",
    "gamecode": 185,
    "home": "Virtus Bologna",
-   "home_score": null,
+   "home_score": 113,
    "home_team_id": "VIR",
    "id": "E2026_185",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-22T19:30:00Z"
@@ -6086,12 +6086,12 @@
  "leaders": {
   "ast": [
    {
-    "games": 18,
+    "games": 19,
     "player": "JONES, CARLIK",
     "player_id": "013369",
     "team": "Partizan Mozzart Bet Belgrade",
     "team_id": "PAR",
-    "value": 6.2
+    "value": 6.1
    },
    {
     "games": 18,
@@ -6111,6 +6111,14 @@
    },
    {
     "games": 15,
+    "player": "MICIC, VASILIJE",
+    "player_id": "002580",
+    "team": "Hapoel IBI Tel Aviv",
+    "team_id": "HTA",
+    "value": 5.2
+   },
+   {
+    "games": 15,
     "player": "PAYNE, CAMERON",
     "player_id": "014213",
     "team": "Anadolu Efes Istanbul",
@@ -6118,19 +6126,11 @@
     "value": 5.0
    },
    {
-    "games": 17,
-    "player": "MILLER-MCINTYRE, CODI",
-    "player_id": "009048",
-    "team": "Olympiacos Piraeus",
-    "team_id": "OLY",
-    "value": 4.8
-   },
-   {
-    "games": 14,
-    "player": "MICIC, VASILIJE",
-    "player_id": "002580",
-    "team": "Hapoel IBI Tel Aviv",
-    "team_id": "HTA",
+    "games": 18,
+    "player": "CARR, MARCUS",
+    "player_id": "012707",
+    "team": "Virtus Bologna",
+    "team_id": "VIR",
     "value": 4.8
    },
    {
@@ -6142,9 +6142,9 @@
     "value": 4.8
    },
    {
-    "games": 13,
-    "player": "CAMPAZZO, FACUNDO",
-    "player_id": "005928",
+    "games": 16,
+    "player": "MALEDON, THEO",
+    "player_id": "007027",
     "team": "Real Madrid",
     "team_id": "MAD",
     "value": 4.8
@@ -6158,30 +6158,30 @@
     "value": 4.7
    },
    {
-    "games": 15,
-    "player": "MALEDON, THEO",
-    "player_id": "007027",
-    "team": "Real Madrid",
-    "team_id": "MAD",
+    "games": 18,
+    "player": "BALDWIN IV, WADE",
+    "player_id": "009863",
+    "team": "Fenerbahce Tarfin Istanbul",
+    "team_id": "ULK",
     "value": 4.7
    }
   ],
   "pir": [
    {
-    "games": 16,
+    "games": 17,
     "player": "VEZENKOV, SASHA",
     "player_id": "003469",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
-    "value": 23.0
+    "value": 22.9
    },
    {
-    "games": 15,
+    "games": 16,
     "player": "MALEDON, THEO",
     "player_id": "007027",
     "team": "Real Madrid",
     "team_id": "MAD",
-    "value": 22.2
+    "value": 22.1
    },
    {
     "games": 6,
@@ -6192,20 +6192,28 @@
     "value": 20.3
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
     "team_id": "VIR",
-    "value": 20.0
+    "value": 20.3
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "BRYANT, ELIJAH",
     "player_id": "009846",
     "team": "Hapoel IBI Tel Aviv",
     "team_id": "HTA",
     "value": 19.9
+   },
+   {
+    "games": 19,
+    "player": "JONES, CARLIK",
+    "player_id": "013369",
+    "team": "Partizan Mozzart Bet Belgrade",
+    "team_id": "PAR",
+    "value": 19.3
    },
    {
     "games": 18,
@@ -6238,14 +6246,6 @@
     "team": "Zalgiris Kaunas",
     "team_id": "ZAL",
     "value": 18.7
-   },
-   {
-    "games": 18,
-    "player": "JONES, CARLIK",
-    "player_id": "013369",
-    "team": "Partizan Mozzart Bet Belgrade",
-    "team_id": "PAR",
-    "value": 18.6
    }
   ],
   "pts": [
@@ -6258,15 +6258,15 @@
     "value": 19.8
    },
    {
-    "games": 16,
+    "games": 17,
     "player": "VEZENKOV, SASHA",
     "player_id": "003469",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
-    "value": 19.7
+    "value": 19.6
    },
    {
-    "games": 15,
+    "games": 16,
     "player": "MALEDON, THEO",
     "player_id": "007027",
     "team": "Real Madrid",
@@ -6282,14 +6282,6 @@
     "value": 16.8
    },
    {
-    "games": 16,
-    "player": "WASHINGTON, DUANE",
-    "player_id": "013370",
-    "team": "FC Bayern Munich",
-    "team_id": "MUN",
-    "value": 16.6
-   },
-   {
     "games": 18,
     "player": "SHORTS, TJ",
     "player_id": "012608",
@@ -6298,12 +6290,20 @@
     "value": 16.6
    },
    {
-    "games": 15,
-    "player": "FOURNIER, EVAN",
-    "player_id": "013380",
-    "team": "Olympiacos Piraeus",
-    "team_id": "OLY",
+    "games": 19,
+    "player": "JONES, CARLIK",
+    "player_id": "013369",
+    "team": "Partizan Mozzart Bet Belgrade",
+    "team_id": "PAR",
     "value": 16.3
+   },
+   {
+    "games": 17,
+    "player": "WASHINGTON, DUANE",
+    "player_id": "013370",
+    "team": "FC Bayern Munich",
+    "team_id": "MUN",
+    "value": 15.9
    },
    {
     "games": 18,
@@ -6314,20 +6314,20 @@
     "value": 15.8
    },
    {
+    "games": 16,
+    "player": "FOURNIER, EVAN",
+    "player_id": "013380",
+    "team": "Olympiacos Piraeus",
+    "team_id": "OLY",
+    "value": 15.8
+   },
+   {
     "games": 6,
     "player": "MONTERO, JEAN",
     "player_id": "010042",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
     "value": 15.5
-   },
-   {
-    "games": 18,
-    "player": "JONES, CARLIK",
-    "player_id": "013369",
-    "team": "Partizan Mozzart Bet Belgrade",
-    "team_id": "PAR",
-    "value": 15.4
    }
   ],
   "reb": [
@@ -6356,7 +6356,7 @@
     "value": 7.7
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "TAVARES, WALTER",
     "player_id": "005791",
     "team": "Real Madrid",
@@ -6372,12 +6372,12 @@
     "value": 7.0
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
     "team_id": "VIR",
-    "value": 6.9
+    "value": 6.8
    },
    {
     "games": 12,
@@ -6404,12 +6404,12 @@
     "value": 6.6
    },
    {
-    "games": 16,
+    "games": 17,
     "player": "WILEY, AUSTIN",
     "player_id": "013278",
     "team": "FC Bayern Munich",
     "team_id": "MUN",
-    "value": 6.2
+    "value": 6.4
    }
   ]
  },
@@ -6422,26 +6422,26 @@
  "season_id": "E2026",
  "standings": [
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 4,
-   "points_against": 1409,
-   "points_for": 1550,
+   "points_against": 1480,
+   "points_for": 1644,
    "position": 1,
    "team": "Olympiacos Piraeus",
    "team_id": "OLY",
-   "wins": 14
+   "wins": 15
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 5,
-   "points_against": 1396,
-   "points_for": 1517,
+   "points_against": 1467,
+   "points_for": 1607,
    "position": 2,
    "team": "Fenerbahce Tarfin Istanbul",
    "team_id": "ULK",
-   "wins": 13
+   "wins": 14
   },
   {
    "games": 18,
@@ -6491,31 +6491,9 @@
    "games": 18,
    "group": "Regular Season",
    "losses": 8,
-   "points_against": 1603,
-   "points_for": 1705,
-   "position": 7,
-   "team": "Real Madrid",
-   "team_id": "MAD",
-   "wins": 10
-  },
-  {
-   "games": 18,
-   "group": "Regular Season",
-   "losses": 8,
-   "points_against": 1400,
-   "points_for": 1408,
-   "position": 8,
-   "team": "Partizan Mozzart Bet Belgrade",
-   "team_id": "PAR",
-   "wins": 10
-  },
-  {
-   "games": 18,
-   "group": "Regular Season",
-   "losses": 8,
    "points_against": 1604,
    "points_for": 1594,
-   "position": 9,
+   "position": 7,
    "team": "Zalgiris Kaunas",
    "team_id": "ZAL",
    "wins": 10
@@ -6526,43 +6504,65 @@
    "losses": 8,
    "points_against": 1599,
    "points_for": 1570,
-   "position": 10,
+   "position": 8,
    "team": "Paris Basketball",
    "team_id": "PRS",
    "wins": 10
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 9,
-   "points_against": 1609,
-   "points_for": 1611,
-   "position": 11,
-   "team": "Virtus Bologna",
-   "team_id": "VIR",
-   "wins": 9
+   "points_against": 1716,
+   "points_for": 1810,
+   "position": 9,
+   "team": "Real Madrid",
+   "team_id": "MAD",
+   "wins": 10
   },
   {
-   "games": 18,
+   "games": 19,
+   "group": "Regular Season",
+   "losses": 9,
+   "points_against": 1714,
+   "points_for": 1724,
+   "position": 10,
+   "team": "Virtus Bologna",
+   "team_id": "VIR",
+   "wins": 10
+  },
+  {
+   "games": 19,
+   "group": "Regular Season",
+   "losses": 9,
+   "points_against": 1501,
+   "points_for": 1498,
+   "position": 11,
+   "team": "Partizan Mozzart Bet Belgrade",
+   "team_id": "PAR",
+   "wins": 10
+  },
+  {
+   "games": 19,
    "group": "Regular Season",
    "losses": 10,
-   "points_against": 1591,
-   "points_for": 1612,
+   "points_against": 1681,
+   "points_for": 1713,
    "position": 12,
    "team": "Hapoel IBI Tel Aviv",
    "team_id": "HTA",
-   "wins": 8
+   "wins": 9
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 10,
-   "points_against": 1561,
-   "points_for": 1548,
+   "points_against": 1646,
+   "points_for": 1641,
    "position": 13,
    "team": "FC Barcelona",
    "team_id": "BAR",
-   "wins": 8
+   "wins": 9
   },
   {
    "games": 18,
@@ -6598,22 +6598,22 @@
    "wins": 6
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
-   "losses": 12,
-   "points_against": 1628,
-   "points_for": 1512,
+   "losses": 13,
+   "points_against": 1718,
+   "points_for": 1583,
    "position": 17,
    "team": "Besiktas Fuzul Istanbul",
    "team_id": "BES",
    "wins": 6
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
-   "losses": 13,
-   "points_against": 1668,
-   "points_for": 1548,
+   "losses": 14,
+   "points_against": 1762,
+   "points_for": 1619,
    "position": 18,
    "team": "FC Bayern Munich",
    "team_id": "MUN",
@@ -6631,16 +6631,16 @@
    "wins": 4
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
-   "losses": 14,
-   "points_against": 1746,
-   "points_for": 1557,
+   "losses": 15,
+   "points_against": 1839,
+   "points_for": 1642,
    "position": 20,
    "team": "LDLC ASVEL Villeurbanne",
    "team_id": "ASV",
    "wins": 4
   }
  ],
- "standings_round": 18
+ "standings_round": 19
 }

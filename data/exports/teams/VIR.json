@@ -204,6 +204,22 @@
  "name": "Virtus Bologna",
  "recent_games": [
   {
+   "away": "Real Madrid",
+   "away_score": 105,
+   "away_team_id": "MAD",
+   "game_id": "E2026_185",
+   "gamecode": 185,
+   "home": "Virtus Bologna",
+   "home_score": 113,
+   "home_team_id": "VIR",
+   "id": "E2026_185",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-22T19:30:00Z"
+  },
+  {
    "away": "Virtus Bologna",
    "away_score": 106,
    "away_team_id": "VIR",
@@ -314,22 +330,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T20:00:00Z"
-  },
-  {
-   "away": "Virtus Bologna",
-   "away_score": 91,
-   "away_team_id": "VIR",
-   "game_id": "E2026_109",
-   "gamecode": 109,
-   "home": "Anadolu Efes Istanbul",
-   "home_score": 103,
-   "home_team_id": "IST",
-   "id": "E2026_109",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-13T17:30:00Z"
   }
  ],
  "roster": [
@@ -1116,22 +1116,6 @@
  "short_code": "Virtus Bologna",
  "upcoming_games": [
   {
-   "away": "Real Madrid",
-   "away_score": null,
-   "away_team_id": "MAD",
-   "game_id": "E2026_185",
-   "gamecode": 185,
-   "home": "Virtus Bologna",
-   "home_score": null,
-   "home_team_id": "VIR",
-   "id": "E2026_185",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-22T19:30:00Z"
-  },
-  {
    "away": "Armani Olimpia Milan",
    "away_score": null,
    "away_team_id": "MIL",
@@ -1242,6 +1226,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-02T19:05:00Z"
+  },
+  {
+   "away": "Virtus Bologna",
+   "away_score": null,
+   "away_team_id": "VIR",
+   "game_id": "E2026_261",
+   "gamecode": 261,
+   "home": "Dubai Basketball",
+   "home_score": null,
+   "home_team_id": "DUB",
+   "id": "E2026_261",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-04T16:00:00Z"
   }
  ]
 }

@@ -258,6 +258,22 @@
  "name": "FC Barcelona",
  "recent_games": [
   {
+   "away": "FC Barcelona",
+   "away_score": 93,
+   "away_team_id": "BAR",
+   "game_id": "E2026_183",
+   "gamecode": 183,
+   "home": "LDLC ASVEL Villeurbanne",
+   "home_score": 85,
+   "home_team_id": "ASV",
+   "id": "E2026_183",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-22T19:00:00Z"
+  },
+  {
    "away": "Virtus Bologna",
    "away_score": 106,
    "away_team_id": "VIR",
@@ -368,22 +384,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T19:30:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": 76,
-   "away_team_id": "BAR",
-   "game_id": "E2026_110",
-   "gamecode": 110,
-   "home": "Panathinaikos AKTOR Athens",
-   "home_score": 74,
-   "home_team_id": "PAN",
-   "id": "E2026_110",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-13T19:15:00Z"
   }
  ],
  "roster": [
@@ -1297,22 +1297,6 @@
    "away": "FC Barcelona",
    "away_score": null,
    "away_team_id": "BAR",
-   "game_id": "E2026_183",
-   "gamecode": 183,
-   "home": "LDLC ASVEL Villeurbanne",
-   "home_score": null,
-   "home_team_id": "ASV",
-   "id": "E2026_183",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-22T19:00:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": null,
-   "away_team_id": "BAR",
    "game_id": "E2026_197",
    "gamecode": 197,
    "home": "Anadolu Efes Istanbul",
@@ -1420,6 +1404,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-03T19:30:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": null,
+   "away_team_id": "BAR",
+   "game_id": "E2026_268",
+   "gamecode": 268,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_268",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-05T19:45:00Z"
   }
  ]
 }

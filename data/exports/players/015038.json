@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 33.3,
-   "fg3_pct": 21.1,
-   "ft_pct": 83.3,
-   "games": 6,
-   "games_started": 1,
+   "fg2_pct": 66.7,
+   "fg3_pct": 28.6,
+   "ft_pct": 84.6,
+   "games": 7,
+   "games_started": 2,
    "label": "2026-27",
-   "minutes": 108.0,
+   "minutes": 138.2,
    "per36": {
-    "ast": 1.7,
+    "ast": 1.6,
     "blk": 0.3,
-    "pir": 3.3,
-    "pts": 8.0,
-    "reb": 2.0,
-    "stl": 2.3,
-    "tov": 3.3
+    "pir": 6.0,
+    "pts": 9.6,
+    "reb": 2.1,
+    "stl": 1.8,
+    "tov": 3.1
    },
    "per_game": {
-    "ast": 0.8,
-    "blk": 0.2,
-    "minutes": 18.0,
-    "pir": 1.7,
-    "pts": 4.0,
-    "reb": 1.0,
-    "stl": 1.2,
+    "ast": 0.9,
+    "blk": 0.1,
+    "minutes": 19.7,
+    "pir": 3.3,
+    "pts": 5.3,
+    "reb": 1.1,
+    "stl": 1.0,
     "tov": 1.7
    },
    "provenance": "official",
@@ -46,13 +46,13 @@
    "team": "Balkan Botevgrad",
    "team_id": "BLK",
    "totals": {
-    "ast": 5.0,
+    "ast": 6.0,
     "blk": 1.0,
-    "pir": 10.0,
-    "pts": 24.0,
-    "reb": 6.0,
+    "pir": 23.0,
+    "pts": 37.0,
+    "reb": 8.0,
     "stl": 7.0,
-    "tov": 10.0
+    "tov": 12.0
    }
   }
  ],

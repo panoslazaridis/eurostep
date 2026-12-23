@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 61.2,
-   "ft_pct": 80.0,
-   "games": 10,
-   "games_started": 10,
+   "fg2_pct": 61.5,
+   "ft_pct": 75.0,
+   "games": 11,
+   "games_started": 11,
    "label": "2026-27",
-   "minutes": 193.8,
+   "minutes": 213.5,
    "per36": {
-    "ast": 1.5,
-    "blk": 2.2,
-    "pir": 16.3,
-    "pts": 12.6,
-    "reb": 10.8,
+    "ast": 2.0,
+    "blk": 2.0,
+    "pir": 16.9,
+    "pts": 12.3,
+    "reb": 11.0,
     "stl": 0.7,
-    "tov": 3.2
+    "tov": 3.0
    },
    "per_game": {
-    "ast": 0.8,
-    "blk": 1.2,
+    "ast": 1.1,
+    "blk": 1.1,
     "minutes": 19.4,
-    "pir": 8.8,
-    "pts": 6.8,
-    "reb": 5.8,
+    "pir": 9.1,
+    "pts": 6.6,
+    "reb": 5.9,
     "stl": 0.4,
-    "tov": 1.7
+    "tov": 1.6
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -45,13 +45,13 @@
    "team": "Baglietto Derthona Tortona",
    "team_id": "TRT",
    "totals": {
-    "ast": 8.0,
+    "ast": 12.0,
     "blk": 12.0,
-    "pir": 88.0,
-    "pts": 68.0,
-    "reb": 58.0,
+    "pir": 100.0,
+    "pts": 73.0,
+    "reb": 65.0,
     "stl": 4.0,
-    "tov": 17.0
+    "tov": 18.0
    }
   }
  ],

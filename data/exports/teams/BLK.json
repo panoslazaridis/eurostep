@@ -330,6 +330,22 @@
  "name": "Balkan Botevgrad",
  "recent_games": [
   {
+   "away": "Balkan Botevgrad",
+   "away_score": 90,
+   "away_team_id": "BLK",
+   "game_id": "U2026_173",
+   "gamecode": 173,
+   "home": "Lietkabelis Panevezys",
+   "home_score": 92,
+   "home_team_id": "LKB",
+   "id": "U2026_173",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T17:00:00Z"
+  },
+  {
    "away": "Roma Basketball",
    "away_score": 79,
    "away_team_id": "BCR",
@@ -440,22 +456,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-20T16:00:00Z"
-  },
-  {
-   "away": "Balkan Botevgrad",
-   "away_score": 72,
-   "away_team_id": "BLK",
-   "game_id": "U2026_48",
-   "gamecode": 48,
-   "home": "Roma Basketball",
-   "home_score": 77,
-   "home_team_id": "BCR",
-   "id": "U2026_48",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-13T18:00:00Z"
   }
  ],
  "roster": [
@@ -1040,22 +1040,6 @@
  ],
  "short_code": "Balkan",
  "upcoming_games": [
-  {
-   "away": "Balkan Botevgrad",
-   "away_score": null,
-   "away_team_id": "BLK",
-   "game_id": "U2026_173",
-   "gamecode": 173,
-   "home": "Lietkabelis Panevezys",
-   "home_score": null,
-   "home_team_id": "LKB",
-   "id": "U2026_173",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-22T17:00:00Z"
-  },
   {
    "away": "Balkan Botevgrad",
    "away_score": null,

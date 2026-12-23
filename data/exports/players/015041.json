@@ -32,30 +32,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 52.3,
+   "fg2_pct": 50.0,
    "fg3_pct": 33.3,
    "ft_pct": 50.0,
-   "games": 10,
-   "games_started": 10,
+   "games": 11,
+   "games_started": 11,
    "label": "2026-27",
-   "minutes": 299.5,
+   "minutes": 330.7,
    "per36": {
-    "ast": 7.8,
+    "ast": 7.5,
     "blk": 0.0,
-    "pir": 16.9,
-    "pts": 13.8,
-    "reb": 4.7,
-    "stl": 2.2,
-    "tov": 2.0
+    "pir": 15.6,
+    "pts": 13.1,
+    "reb": 4.5,
+    "stl": 2.0,
+    "tov": 2.1
    },
    "per_game": {
-    "ast": 6.5,
+    "ast": 6.3,
     "blk": 0.0,
-    "minutes": 29.9,
-    "pir": 14.1,
-    "pts": 11.5,
-    "reb": 3.9,
-    "stl": 1.8,
+    "minutes": 30.1,
+    "pir": 13.0,
+    "pts": 10.9,
+    "reb": 3.7,
+    "stl": 1.6,
     "tov": 1.7
    },
    "provenance": "official",
@@ -65,13 +65,13 @@
    "team": "Slask Wroclaw",
    "team_id": "WRO",
    "totals": {
-    "ast": 65.0,
+    "ast": 69.0,
     "blk": 0.0,
-    "pir": 141.0,
-    "pts": 115.0,
-    "reb": 39.0,
+    "pir": 143.0,
+    "pts": 120.0,
+    "reb": 41.0,
     "stl": 18.0,
-    "tov": 17.0
+    "tov": 19.0
    }
   }
  ],

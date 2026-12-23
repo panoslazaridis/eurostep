@@ -276,6 +276,22 @@
  "name": "Slask Wroclaw",
  "recent_games": [
   {
+   "away": "NINERS Chemnitz",
+   "away_score": 90,
+   "away_team_id": "NIN",
+   "game_id": "U2026_169",
+   "gamecode": 169,
+   "home": "Slask Wroclaw",
+   "home_score": 81,
+   "home_team_id": "WRO",
+   "id": "U2026_169",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T18:00:00Z"
+  },
+  {
    "away": "Slask Wroclaw",
    "away_score": 75,
    "away_team_id": "WRO",
@@ -386,22 +402,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T17:00:00Z"
-  },
-  {
-   "away": "Napoli Basketball",
-   "away_score": 86,
-   "away_team_id": "NAP",
-   "game_id": "U2026_41",
-   "gamecode": 41,
-   "home": "Slask Wroclaw",
-   "home_score": 82,
-   "home_team_id": "WRO",
-   "id": "U2026_41",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T17:00:00Z"
   }
  ],
  "roster": [
@@ -1031,22 +1031,6 @@
  ],
  "short_code": "Slask",
  "upcoming_games": [
-  {
-   "away": "NINERS Chemnitz",
-   "away_score": null,
-   "away_team_id": "NIN",
-   "game_id": "U2026_169",
-   "gamecode": 169,
-   "home": "Slask Wroclaw",
-   "home_score": null,
-   "home_team_id": "WRO",
-   "id": "U2026_169",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-22T18:00:00Z"
-  },
   {
    "away": "Slask Wroclaw",
    "away_score": null,

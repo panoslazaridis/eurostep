@@ -114,6 +114,22 @@
  "name": "Bahcesehir College Istanbul",
  "recent_games": [
   {
+   "away": "BOSNA BH Telecom Sarajevo",
+   "away_score": 95,
+   "away_team_id": "BOS",
+   "game_id": "U2026_175",
+   "gamecode": 175,
+   "home": "Bahcesehir College Istanbul",
+   "home_score": 93,
+   "home_team_id": "BAH",
+   "id": "U2026_175",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T16:00:00Z"
+  },
+  {
    "away": "Bahcesehir College Istanbul",
    "away_score": 77,
    "away_team_id": "BAH",
@@ -224,22 +240,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T17:30:00Z"
-  },
-  {
-   "away": "Kids&Us Manresa",
-   "away_score": 88,
-   "away_team_id": "MAN",
-   "game_id": "U2026_47",
-   "gamecode": 47,
-   "home": "Bahcesehir College Istanbul",
-   "home_score": 100,
-   "home_team_id": "BAH",
-   "id": "U2026_47",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-13T16:00:00Z"
   }
  ],
  "roster": [
@@ -940,22 +940,6 @@
  ],
  "short_code": "Bahcesehir",
  "upcoming_games": [
-  {
-   "away": "BOSNA BH Telecom Sarajevo",
-   "away_score": null,
-   "away_team_id": "BOS",
-   "game_id": "U2026_175",
-   "gamecode": 175,
-   "home": "Bahcesehir College Istanbul",
-   "home_score": null,
-   "home_team_id": "BAH",
-   "id": "U2026_175",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-22T16:00:00Z"
-  },
   {
    "away": "Bahcesehir College Istanbul",
    "away_score": null,

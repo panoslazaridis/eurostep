@@ -132,6 +132,22 @@
  "name": "Buducnost VOLI Podgorica",
  "recent_games": [
   {
+   "away": "Buducnost VOLI Podgorica",
+   "away_score": 96,
+   "away_team_id": "BUD",
+   "game_id": "U2026_171",
+   "gamecode": 171,
+   "home": "Neptunas Klaipeda",
+   "home_score": 75,
+   "home_team_id": "KLA",
+   "id": "U2026_171",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T17:00:00Z"
+  },
+  {
    "away": "Tofas Bursa",
    "away_score": 90,
    "away_team_id": "BUR",
@@ -242,22 +258,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-20T17:00:00Z"
-  },
-  {
-   "away": "Buducnost VOLI Podgorica",
-   "away_score": 85,
-   "away_team_id": "BUD",
-   "game_id": "U2026_42",
-   "gamecode": 42,
-   "home": "Tofas Bursa",
-   "home_score": 90,
-   "home_team_id": "BUR",
-   "id": "U2026_42",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T17:00:00Z"
   }
  ],
  "roster": [
@@ -972,22 +972,6 @@
  ],
  "short_code": "Buducnost VOLI",
  "upcoming_games": [
-  {
-   "away": "Buducnost VOLI Podgorica",
-   "away_score": null,
-   "away_team_id": "BUD",
-   "game_id": "U2026_171",
-   "gamecode": 171,
-   "home": "Neptunas Klaipeda",
-   "home_score": null,
-   "home_team_id": "KLA",
-   "id": "U2026_171",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-22T17:00:00Z"
-  },
   {
    "away": "Dolomiti Energia Trento",
    "away_score": null,

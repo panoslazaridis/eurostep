@@ -222,10 +222,53 @@
     "stl": 21.0,
     "tov": 8.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "ft_pct": 50.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 10.8,
+   "per36": {
+    "ast": 3.3,
+    "blk": 0.0,
+    "pir": 3.3,
+    "pts": 3.3,
+    "reb": 0.0,
+    "stl": 3.3,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "minutes": 10.8,
+    "pir": 1.0,
+    "pts": 1.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Cosea JL Bourg-en-Bresse",
+   "team_id": "BOU",
+   "totals": {
+    "ast": 1.0,
+    "blk": 0.0,
+    "pir": 1.0,
+    "pts": 1.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 0.0
+   }
   }
  ],
- "team": "LDLC ASVEL Villeurbanne",
- "team_id": "ASV",
+ "team": "Cosea JL Bourg-en-Bresse",
+ "team_id": "BOU",
  "valuation": null,
  "valuation_history": []
 }

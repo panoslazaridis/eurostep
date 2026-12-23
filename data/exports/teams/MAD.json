@@ -186,6 +186,22 @@
  "name": "Real Madrid",
  "recent_games": [
   {
+   "away": "Real Madrid",
+   "away_score": 105,
+   "away_team_id": "MAD",
+   "game_id": "E2026_185",
+   "gamecode": 185,
+   "home": "Virtus Bologna",
+   "home_score": 113,
+   "home_team_id": "VIR",
+   "id": "E2026_185",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-22T19:30:00Z"
+  },
+  {
    "away": "Valencia Basket",
    "away_score": 101,
    "away_team_id": "PAM",
@@ -296,22 +312,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-18T17:00:00Z"
-  },
-  {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": 84,
-   "away_team_id": "RED",
-   "game_id": "E2026_106",
-   "gamecode": 106,
-   "home": "Real Madrid",
-   "home_score": 105,
-   "home_team_id": "MAD",
-   "id": "E2026_106",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-12T20:00:00Z"
   }
  ],
  "roster": [
@@ -1325,22 +1325,6 @@
  "short_code": "Real Madrid",
  "upcoming_games": [
   {
-   "away": "Real Madrid",
-   "away_score": null,
-   "away_team_id": "MAD",
-   "game_id": "E2026_185",
-   "gamecode": 185,
-   "home": "Virtus Bologna",
-   "home_score": null,
-   "home_team_id": "VIR",
-   "id": "E2026_185",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-22T19:30:00Z"
-  },
-  {
    "away": "Dubai Basketball",
    "away_score": null,
    "away_team_id": "DUB",
@@ -1451,6 +1435,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-02T19:45:00Z"
+  },
+  {
+   "away": "Paris Basketball",
+   "away_score": null,
+   "away_team_id": "PRS",
+   "game_id": "E2026_264",
+   "gamecode": 264,
+   "home": "Real Madrid",
+   "home_score": null,
+   "home_team_id": "MAD",
+   "id": "E2026_264",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-04T19:45:00Z"
   }
  ]
 }

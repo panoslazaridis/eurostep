@@ -276,6 +276,22 @@
  "name": "NINERS Chemnitz",
  "recent_games": [
   {
+   "away": "NINERS Chemnitz",
+   "away_score": 90,
+   "away_team_id": "NIN",
+   "game_id": "U2026_169",
+   "gamecode": 169,
+   "home": "Slask Wroclaw",
+   "home_score": 81,
+   "home_team_id": "WRO",
+   "id": "U2026_169",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-22T18:00:00Z"
+  },
+  {
    "away": "Dolomiti Energia Trento",
    "away_score": 129,
    "away_team_id": "TRN",
@@ -386,22 +402,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T17:00:00Z"
-  },
-  {
-   "away": "NINERS Chemnitz",
-   "away_score": 88,
-   "away_team_id": "NIN",
-   "game_id": "U2026_44",
-   "gamecode": 44,
-   "home": "Dolomiti Energia Trento",
-   "home_score": 80,
-   "home_team_id": "TRN",
-   "id": "U2026_44",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-13T18:00:00Z"
   }
  ],
  "roster": [
@@ -947,22 +947,6 @@
  ],
  "short_code": "Chemnitz",
  "upcoming_games": [
-  {
-   "away": "NINERS Chemnitz",
-   "away_score": null,
-   "away_team_id": "NIN",
-   "game_id": "U2026_169",
-   "gamecode": 169,
-   "home": "Slask Wroclaw",
-   "home_score": null,
-   "home_team_id": "WRO",
-   "id": "U2026_169",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-22T18:00:00Z"
-  },
   {
    "away": "NINERS Chemnitz",
    "away_score": null,

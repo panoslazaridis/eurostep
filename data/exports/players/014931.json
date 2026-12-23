@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 36.0,
-   "fg3_pct": 35.7,
-   "ft_pct": 79.6,
-   "games": 10,
-   "games_started": 2,
+   "fg2_pct": 38.2,
+   "fg3_pct": 35.5,
+   "ft_pct": 81.1,
+   "games": 11,
+   "games_started": 3,
    "label": "2026-27",
-   "minutes": 238.8,
+   "minutes": 267.0,
    "per36": {
-    "ast": 5.3,
-    "blk": 0.2,
-    "pir": 17.9,
-    "pts": 22.6,
-    "reb": 3.6,
+    "ast": 5.7,
+    "blk": 0.1,
+    "pir": 19.0,
+    "pts": 22.4,
+    "reb": 3.8,
     "stl": 2.0,
-    "tov": 3.9
+    "tov": 3.8
    },
    "per_game": {
-    "ast": 3.5,
+    "ast": 3.8,
     "blk": 0.1,
-    "minutes": 23.9,
-    "pir": 11.9,
-    "pts": 15.0,
-    "reb": 2.4,
-    "stl": 1.3,
-    "tov": 2.6
+    "minutes": 24.3,
+    "pir": 12.8,
+    "pts": 15.1,
+    "reb": 2.5,
+    "stl": 1.4,
+    "tov": 2.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,13 +65,13 @@
    "team": "NINERS Chemnitz",
    "team_id": "NIN",
    "totals": {
-    "ast": 35.0,
+    "ast": 42.0,
     "blk": 1.0,
-    "pir": 119.0,
-    "pts": 150.0,
-    "reb": 24.0,
-    "stl": 13.0,
-    "tov": 26.0
+    "pir": 141.0,
+    "pts": 166.0,
+    "reb": 28.0,
+    "stl": 15.0,
+    "tov": 28.0
    }
   }
  ],

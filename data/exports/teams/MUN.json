@@ -132,6 +132,22 @@
  "name": "FC Bayern Munich",
  "recent_games": [
   {
+   "away": "Olympiacos Piraeus",
+   "away_score": 94,
+   "away_team_id": "OLY",
+   "game_id": "E2026_184",
+   "gamecode": 184,
+   "home": "FC Bayern Munich",
+   "home_score": 71,
+   "home_team_id": "MUN",
+   "id": "E2026_184",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-22T19:00:00Z"
+  },
+  {
    "away": "Panathinaikos AKTOR Athens",
    "away_score": 85,
    "away_team_id": "PAN",
@@ -242,22 +258,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T18:00:00Z"
-  },
-  {
-   "away": "FC Bayern Munich",
-   "away_score": 87,
-   "away_team_id": "MUN",
-   "game_id": "E2026_105",
-   "gamecode": 105,
-   "home": "Valencia Basket",
-   "home_score": 102,
-   "home_team_id": "PAM",
-   "id": "E2026_105",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-12T19:30:00Z"
   }
  ],
  "roster": [
@@ -1065,22 +1065,6 @@
  "short_code": "Bayern Munich",
  "upcoming_games": [
   {
-   "away": "Olympiacos Piraeus",
-   "away_score": null,
-   "away_team_id": "OLY",
-   "game_id": "E2026_184",
-   "gamecode": 184,
-   "home": "FC Bayern Munich",
-   "home_score": null,
-   "home_team_id": "MUN",
-   "id": "E2026_184",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-22T19:00:00Z"
-  },
-  {
    "away": "Besiktas Fuzul Istanbul",
    "away_score": null,
    "away_team_id": "BES",
@@ -1191,6 +1175,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-03T19:00:00Z"
+  },
+  {
+   "away": "FC Bayern Munich",
+   "away_score": null,
+   "away_team_id": "MUN",
+   "game_id": "E2026_270",
+   "gamecode": 270,
+   "home": "Olympiacos Piraeus",
+   "home_score": null,
+   "home_team_id": "OLY",
+   "id": "E2026_270",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-05T18:30:00Z"
   }
  ]
 }

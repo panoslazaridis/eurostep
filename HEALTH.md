@@ -9,7 +9,7 @@ update these — check the Actions tab for run status).
 | rosters | 2026-12-23 |
 | nba | 2026-12-21 |
 | valuation | 2026-12-21 |
-| injuries | 2026-12-22 |
-| contracts | 2026-12-22 |
-| claims | 2026-12-22 |
+| injuries | 2026-12-23 |
+| contracts | 2026-12-23 |
+| claims | 2026-12-23 |
 | wikidata | 2026-12-22 |

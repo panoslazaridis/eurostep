@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "2001-07-27",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "interest",
+   "confidence": 16.0,
+   "published_at": "2026-12-09",
+   "source_outlet": "Basketballsphere",
+   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6czhha2t4SWp0Z3JQODlKenp2Z3VzX1hQaDh4YUhsTFRyY0FhZGV1bnpIQXZLV3FzYlV6a1cwemsxeE5KOHFPeVlyR2FLaTJoY1Q1S1dGbUVVWUw4TlFYUlhxNm5PXzJZU2RxTWMzV0g3elN5OGVNZ2FGT2s?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6czhha2t4SWp0Z3JQODlKenp2Z3VzX1hQaDh4YUhsTFRyY0FhZGV1bnpIQXZLV3FzYlV6a1cwemsxeE5KOHFPeVlyR2FLaTJoY1Q1S1dGbUVVWUw4TlFYUlhxNm5PXzJZU2RxTWMzV0g3elN5OGVNZ2FGT2s?oc=5"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Justin Robinson shares advice for Killian Hayes after tough outing for Barcelona",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "France",
  "height_cm": 196,

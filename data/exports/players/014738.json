@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Sweden",
  "birth_date": "2003-03-06",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Virtus Bologna",
    "to_team_id": "VIR",
    "type": "arrival"
   }
  ],
  "name": "KLINTMAN, BO",
+ "nationalities": [
+  "Sweden"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
    "type": "arrival"
@@ -33,9 +33,27 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Tofas Bursa",
+   "from_team_id": "BUR",
+   "low_confidence": false,
+   "player": "BLAZEVIC, MAREK",
+   "player_id": "008186",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Zalgiris Kaunas",
+   "to_team_id": "ZAL",
    "type": "arrival"
   },
   {
@@ -51,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
    "type": "arrival"
@@ -69,61 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Tofas Bursa",
-   "to_team_id": "BUR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "SIG STRASBOURG",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BROWN, GABRIEL",
-   "player_id": "014945",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Tofas Bursa",
-   "to_team_id": "BUR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "LONDON LIONS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "REYNOLDS JR, SHAVAR",
-   "player_id": "014097",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Tofas Bursa",
-   "to_team_id": "BUR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "ARIS THESSALONIKI BETSSON",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "JONES, BRYCE",
-   "player_id": "012621",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
    "type": "arrival"
@@ -141,7 +105,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
    "type": "arrival"
@@ -150,16 +114,34 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "CHOLET BASKET",
+   "from": "ARIS THESSALONIKI BETSSON",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "MCNEACE, JAMUNI",
-   "player_id": "014942",
+   "player": "JONES, BRYCE",
+   "player_id": "012621",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "London Lions",
+   "from_team_id": "LLI",
+   "low_confidence": false,
+   "player": "REYNOLDS JR, SHAVAR",
+   "player_id": "014097",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
    "type": "arrival"
@@ -177,7 +159,43 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CHOLET BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MCNEACE, JAMUNI",
+   "player_id": "014942",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SIG STRASBOURG",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROWN, GABRIEL",
+   "player_id": "014945",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Tofas Bursa",
    "to_team_id": "BUR",
    "type": "arrival"
@@ -317,6 +335,42 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1983-02-07",
+   "country": "United States of America",
+   "id": "001946",
+   "name": "MEJIA, SAMMY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-06-21",
+   "country": "United States of America",
+   "id": "003381",
+   "name": "HARPER, DEMONTE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-07-24",
+   "country": "United States of America",
+   "id": "003608",
+   "name": "LOJESKI, MATT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-08-31",
+   "country": "United States of America",
+   "id": "005935",
+   "name": "WHITE, DJ",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-02-27",
    "country": "Turkiye",
    "id": "006693",
@@ -399,6 +453,33 @@
   },
   {
    "availability": null,
+   "birth_date": "2000-04-02",
+   "country": "Turkiye",
+   "id": "007918",
+   "name": "KONUK, MERT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-12-31",
+   "country": "Turkiye",
+   "id": "007919",
+   "name": "YASAR, MUHSIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-02-10",
+   "country": "Turkiye",
+   "id": "007991",
+   "name": "MUSTAFA, MUHAYMIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1993-02-05",
    "country": "United States of America",
    "id": "008038",
@@ -445,6 +526,15 @@
     "provenance": "model",
     "value_eur": 207957
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-03-07",
+   "country": "United States of America",
+   "id": "008906",
+   "name": "WITHEY, JEFF",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -502,6 +592,33 @@
     "provenance": "model",
     "value_eur": 383007
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-05-31",
+   "country": "United States of America",
+   "id": "009465",
+   "name": "WILLIAMS, DEVIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-01-04",
+   "country": "Turkiye",
+   "id": "009900",
+   "name": "TUNA, BATIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-03-04",
+   "country": "Turkiye",
+   "id": "009901",
+   "name": "SATIR, BORA",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -1027,6 +1144,15 @@
     "provenance": "model",
     "value_eur": 202221
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-01-03",
+   "country": "Turkiye",
+   "id": "JIR",
+   "name": "ERMIS, BARIS",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Turkiye",
  "birth_date": "2007-03-07",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
   }
  ],
  "name": "USTUN, DERIN CAN",
+ "nationalities": [
+  "Turkey",
+  "Canada"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

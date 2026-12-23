@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
@@ -31,12 +31,12 @@
    "player_id": "007853",
    "provenance": "derived",
    "salary_eur": null,
-   "season_id": "U2026",
+   "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
+   "status": "detected",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "transfer"
   },
   {
    "contract_years": null,
@@ -51,25 +51,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Turk Telekom Ankara",
-   "to_team_id": "TTK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-10",
-   "fee_eur": null,
-   "from": "RYTAS VILNIUS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HARDING, JERRICK",
-   "player_id": "015097",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
@@ -87,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
@@ -105,7 +87,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Turk Telekom Ankara",
+   "to_team_id": "TTK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "Rytas Vilnius",
+   "from_team_id": "LIE",
+   "low_confidence": false,
+   "player": "HARDING, JERRICK",
+   "player_id": "015097",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
@@ -114,8 +114,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "OLYMPIACOS PIRAEUS",
-   "from_team_id": null,
+   "from": "Olympiacos Piraeus",
+   "from_team_id": "OLY",
    "low_confidence": false,
    "player": "MCKISSIC, SHAQUIELLE",
    "player_id": "007853",
@@ -123,7 +123,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
@@ -141,7 +141,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
@@ -150,8 +150,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "HAPOEL MIDTOWN JERUSALEM",
-   "from_team_id": null,
+   "from": "Hapoel Midtown Jerusalem",
+   "from_team_id": "JER",
    "low_confidence": false,
    "player": "LAMB, ANTHONY",
    "player_id": "013272",
@@ -159,9 +159,45 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Turk Telekom Ankara",
+   "from_team_id": "TTK",
+   "low_confidence": false,
+   "player": "SMITH, JALEEN",
+   "player_id": "011192",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Hapoel Midtown Jerusalem",
+   "to_team_id": "JER",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Turk Telekom Ankara",
+   "from_team_id": "TTK",
+   "low_confidence": false,
+   "player": "SIMONOVIC, MARKO",
+   "player_id": "012711",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Roma Basketball",
+   "to_team_id": "BCR",
    "type": "arrival"
   }
  ],
@@ -299,6 +335,33 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1986-02-23",
+   "country": "Turkiye",
+   "id": "000109",
+   "name": "CETIN, SERHAT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-07-01",
+   "country": "Turkiye",
+   "id": "000497",
+   "name": "YAGMUR, MEHMET",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-05-18",
+   "country": "Turkiye",
+   "id": "004094",
+   "name": "DEMIR, BERK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-07-03",
    "country": "Turkiye",
    "id": "004096",
@@ -345,6 +408,15 @@
     "provenance": "model",
     "value_eur": 463340
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-06-26",
+   "country": "Germany",
+   "id": "004619",
+   "name": "AGVA, MAHIR",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -397,6 +469,42 @@
   },
   {
    "availability": null,
+   "birth_date": "1996-04-10",
+   "country": "Turkiye",
+   "id": "004801",
+   "name": "ULUSOY, ISMAIL CEM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-10-08",
+   "country": "Turkiye",
+   "id": "004991",
+   "name": "SONSIRMA, YUNUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-05-25",
+   "country": "Turkiye",
+   "id": "005000",
+   "name": "ULUBAY, OKBEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-07-09",
+   "country": "Turkiye",
+   "id": "005685",
+   "name": "AKYEL, METEHAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1990-08-09",
    "country": "United States of America",
    "id": "005850",
@@ -435,6 +543,15 @@
     "provenance": "model",
     "value_eur": 105061
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-02-08",
+   "country": "United States of America",
+   "id": "005893",
+   "name": "JOHNSON, JAJUAN",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -484,6 +601,42 @@
     "provenance": "model",
     "value_eur": 317598
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-04-27",
+   "country": "Turkiye",
+   "id": "006373",
+   "name": "YILDIRIM, NUSRET",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-01-23",
+   "country": "United States of America",
+   "id": "006441",
+   "name": "CAMPBELL, TJ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-03-03",
+   "country": "Turkiye",
+   "id": "006573",
+   "name": "GULASLAN, ERDI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-02-15",
+   "country": "Canada",
+   "id": "006598",
+   "name": "HANLAN, OLIVIER",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -544,6 +697,74 @@
   },
   {
    "availability": null,
+   "birth_date": "1990-05-27",
+   "country": "United States of America",
+   "id": "006883",
+   "name": "JONES, JARROD",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-06-24",
+   "country": "Nigeria",
+   "id": "007360",
+   "name": "ERIC, MICHAEL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-07",
+   "country": "Turkiye",
+   "id": "007494",
+   "name": "DONAT, SAADETTIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-07-17",
+   "country": "Turkiye",
+   "id": "007653",
+   "name": "GULTEKIN, YAVUZ",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.626,
+     "blended_production": 2.626,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 224849,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 67.5,
+       "minutes_share": 0.187,
+       "pir_per36": 6.94,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 156251,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 190550
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2000-12-05",
    "country": "Serbia",
    "id": "007673",
@@ -590,6 +811,64 @@
     "provenance": "model",
     "value_eur": 575510
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-02-20",
+   "country": "Turkiye",
+   "id": "007917",
+   "name": "DURMAZ, BERKAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.59,
+     "blended_production": 3.403,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 340438,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 248.3,
+       "minutes_share": 0.282,
+       "pir_per36": 19.86,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 246.2,
+       "minutes_share": 0.308,
+       "pir_per36": 15.21,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 236575,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 288507
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-07-15",
+   "country": "Germany",
+   "id": "008259",
+   "name": "BRUHNKE, KAY PATRICK",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -650,6 +929,218 @@
   },
   {
    "availability": null,
+   "birth_date": "1993-03-10",
+   "country": "United States of America",
+   "id": "009580",
+   "name": "ELLIS, OCTAVIUS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-07-01",
+   "country": "United States of America",
+   "id": "009752",
+   "name": "PEREZ, ALEX",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-08-12",
+   "country": "United States of America",
+   "id": "009845",
+   "name": "SAV, TROY SELIM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-08-14",
+   "country": "United States of America",
+   "id": "010477",
+   "name": "BROWN, BRANDON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-06-07",
+   "country": "Turkiye",
+   "id": "010811",
+   "name": "TARLA, KAAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-11-29",
+   "country": "Turkiye",
+   "id": "011081",
+   "name": "ENGINDENIZ, DORUKHAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-01-23",
+   "country": "Turkiye",
+   "id": "011082",
+   "name": "OGUT, CAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-07-27",
+   "country": "Turkiye",
+   "id": "011083",
+   "name": "GOZENELI, BURAK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-10-30",
+   "country": "Turkiye",
+   "id": "011271",
+   "name": "ACAR, BATUHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-08-23",
+   "country": "Turkiye",
+   "id": "011272",
+   "name": "DOGAN, MELIH",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-02-10",
+   "country": "United States of America",
+   "id": "011309",
+   "name": "TERRELL, JARED",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-07-31",
+   "country": "United States of America",
+   "id": "011834",
+   "name": "PALMER JR., JAMES",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-11-21",
+   "country": "Turkiye",
+   "id": "011975",
+   "name": "GULER, BORAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-05-07",
+   "country": "Turkiye",
+   "id": "011977",
+   "name": "OZDOGAN, ARDA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-04-03",
+   "country": "Turkiye",
+   "id": "011978",
+   "name": "BICER, ATAKAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.245,
+     "blended_production": 3.245,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 310463,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 3.3,
+       "minutes_share": 0.083,
+       "pir_per36": 0.0,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 215746,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 263105
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-07-11",
+   "country": "Turkiye",
+   "id": "011979",
+   "name": "DEMIR, ALIHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-12-11",
+   "country": "United States of America",
+   "id": "012056",
+   "name": "ADAMS, JALEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-05",
+   "country": "United States of America",
+   "id": "012259",
+   "name": "HEIDEGGER, MAX",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-10-13",
+   "country": "Turkiye",
+   "id": "012415",
+   "name": "TUNCA, MELIH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-09-06",
+   "country": "United States of America",
+   "id": "012697",
+   "name": "MC DUFFIE, MARKIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-06-11",
    "country": "United States of America",
    "id": "012760",
@@ -695,6 +1186,64 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 900071
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-09-03",
+   "country": "Turkiye",
+   "id": "012771",
+   "name": "LIF, ERIM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-02-21",
+   "country": "United States of America",
+   "id": "013265",
+   "name": "USHER, JORDAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.492,
+     "blended_production": 5.446,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 722399,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 551.1,
+       "minutes_share": 0.599,
+       "pir_per36": 13.91,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 429.9,
+       "minutes_share": 0.597,
+       "pir_per36": 14.15,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 502006,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 612203
    }
   },
   {
@@ -771,6 +1320,47 @@
    "name": "ALYANAK, ANIL",
    "position": "Forward",
    "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-12-17",
+   "country": "United States of America",
+   "id": "013922",
+   "name": "DEVOE, MICHAEL JADEN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.084,
+     "blended_production": 6.084,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 890909,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 406.5,
+       "minutes_share": 0.508,
+       "pir_per36": 18.42,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 619106,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 755008
+   }
   },
   {
    "availability": null,
@@ -878,6 +1468,42 @@
    "id": "015576",
    "name": "YEBOAH, AKWASI",
    "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1980-08-02",
+   "country": "Turkiye",
+   "id": "ARV",
+   "name": "PEKER, KAYA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-01-06",
+   "country": "Turkiye",
+   "id": "JRI",
+   "name": "KAYA, POLAT",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-01-30",
+   "country": "Turkiye",
+   "id": "JVE",
+   "name": "AKIN, CAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-07-28",
+   "country": "Turkiye",
+   "id": "JYB",
+   "name": "ERDEN, SEMIH",
+   "position": "Center",
    "valuation": null
   }
  ],

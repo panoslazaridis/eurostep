@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Serbia",
  "birth_date": "2002-04-08",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Lietkabelis Panevezys",
    "to_team_id": "LKB",
    "type": "arrival"
   }
  ],
  "name": "ILIC, VELJKO",
+ "nationalities": [
+  "Serbia"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Lietkabelis Panevezys",
+ "team_id": "LKB",
  "valuation": null,
  "valuation_history": []
 }

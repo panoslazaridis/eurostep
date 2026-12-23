@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1993-11-19",
  "claims": [
   {
@@ -28,8 +29,8 @@
    "contract_years": null,
    "date": "2026-12-07",
    "fee_eur": null,
-   "from": "DUBAI BASKETBALL",
-   "from_team_id": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
    "low_confidence": false,
    "player": "ANDERSON, JUSTIN",
    "player_id": "012795",
@@ -37,7 +38,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "PAOK Thessaloniki",
    "to_team_id": "PAO",
    "type": "arrival"
@@ -55,13 +56,14 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
   }
  ],
  "name": "ANDERSON, JUSTIN",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

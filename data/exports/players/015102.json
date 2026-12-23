@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Ukraine",
  "birth_date": "2002-06-25",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-12-18",
    "fee_eur": null,
-   "from": "REAL MADRID",
-   "from_team_id": null,
+   "from": "Real Madrid",
+   "from_team_id": "MAD",
    "low_confidence": false,
    "player": "SHULGA, MAKSYM",
    "player_id": "015102",
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
@@ -38,13 +39,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Real Madrid",
    "to_team_id": "MAD",
    "type": "arrival"
   }
  ],
  "name": "SHULGA, MAKSYM",
+ "nationalities": [
+  "Ukraine"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

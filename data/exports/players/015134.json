@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Greece",
  "birth_date": "2011-01-14",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "PAOK Thessaloniki",
    "to_team_id": "PAO",
    "type": "arrival"
   }
  ],
  "name": "CHARALAMPIDIS, GEORGIOS",
+ "nationalities": [
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Canada",
  "birth_date": "1993-08-03",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "PAOK Thessaloniki",
    "to_team_id": "PAO",
    "type": "arrival"
   }
  ],
  "name": "MITROU LONG, NAZ",
+ "nationalities": [
+  "Canada",
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

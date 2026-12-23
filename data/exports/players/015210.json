@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Austria",
  "birth_date": "2008-12-02",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Skyliners Frankfurt",
    "to_team_id": "FRA",
    "type": "arrival"
   }
  ],
  "name": "BENCZAK, LENNY",
+ "nationalities": [
+  "Austria"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Skyliners Frankfurt",
+ "team_id": "FRA",
  "valuation": null,
  "valuation_history": []
 }

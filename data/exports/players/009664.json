@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1995-06-21",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-04",
    "fee_eur": null,
-   "from": "PARIS BASKETBALL",
-   "from_team_id": null,
+   "from": "Paris Basketball",
+   "from_team_id": "PRS",
    "low_confidence": false,
    "player": "WILLIS, DEREK",
    "player_id": "009664",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
   }
  ],
  "name": "WILLIS, DEREK",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

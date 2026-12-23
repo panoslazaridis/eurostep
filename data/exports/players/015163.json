@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Australia",
  "birth_date": "1988-08-11",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "LDLC ASVEL Villeurbanne",
    "to_team_id": "ASV",
    "type": "arrival"
   }
  ],
  "name": "MILLS, PATTY",
+ "nationalities": [
+  "Australia"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

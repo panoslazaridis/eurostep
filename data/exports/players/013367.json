@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1998-06-12",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-04",
    "fee_eur": null,
-   "from": "KOSNER BASKONIA VITORIA-GASTEIZ",
-   "from_team_id": null,
+   "from": "Kosner Baskonia Vitoria-Gasteiz",
+   "from_team_id": "BAS",
    "low_confidence": false,
    "player": "FORREST, TRENT",
    "player_id": "013367",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
   }
  ],
  "name": "FORREST, TRENT",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

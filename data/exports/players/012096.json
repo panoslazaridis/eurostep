@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Brazil",
  "birth_date": "1995-09-21",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "DUBAI",
-   "from_team_id": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
    "low_confidence": false,
    "player": "CABOCLO, BRUNO",
    "player_id": "012096",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel IBI Tel Aviv",
    "to_team_id": "HTA",
    "type": "arrival"
   }
  ],
  "name": "CABOCLO, BRUNO",
+ "nationalities": [
+  "Brazil"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

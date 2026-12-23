@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1996-10-12",
  "claims": [
   {
@@ -37,7 +38,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -55,13 +56,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
   }
  ],
  "name": "LIVINGSTON II, OTIS",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

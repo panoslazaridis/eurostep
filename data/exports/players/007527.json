@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Senegal",
  "birth_date": "1999-02-17",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-10",
    "fee_eur": null,
-   "from": "VALENCIA BASKET",
-   "from_team_id": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
    "low_confidence": false,
    "player": "BADIO, BRANCOU",
    "player_id": "007527",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
   }
  ],
  "name": "BADIO, BRANCOU",
+ "nationalities": [
+  "Senegal"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

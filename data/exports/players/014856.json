@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Italy",
  "birth_date": "2009-01-01",
  "claims": [],
  "contract": null,
@@ -20,18 +21,19 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
   }
  ],
  "name": "FLAUTO, COSIMO",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Dolomiti Energia Trento",
+ "team_id": "TRN",
  "valuation": null,
  "valuation_history": []
 }

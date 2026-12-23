@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Scotland",
  "birth_date": "2003-09-09",
  "claims": [],
  "contract": null,
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -38,13 +39,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "NINERS Chemnitz",
    "to_team_id": "NIN",
    "type": "arrival"
   }
  ],
  "name": "RICHARDSON, ALEXANDER",
+ "nationalities": [
+  "United Kingdom",
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

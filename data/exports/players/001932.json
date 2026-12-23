@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1989-02-07",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "PARTIZAN MOZZART BET",
-   "from_team_id": null,
+   "from": "Partizan Mozzart Bet Belgrade",
+   "from_team_id": "PAR",
    "low_confidence": false,
    "player": "CALATHES, NICK",
    "player_id": "001932",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "PAOK Thessaloniki",
    "to_team_id": "PAO",
    "type": "arrival"
   }
  ],
  "name": "CALATHES, NICK",
+ "nationalities": [
+  "Greece",
+  "United States"
+ ],
  "nba_person_id": 201979,
  "position": "Guard",
  "seasons": [

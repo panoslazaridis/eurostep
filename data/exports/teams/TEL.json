@@ -6,8 +6,8 @@
    "contract_years": null,
    "date": "2026-11-16",
    "fee_eur": null,
-   "from": "BAYERN MUNICH",
-   "from_team_id": null,
+   "from": "FC Bayern Munich",
+   "from_team_id": "MUN",
    "low_confidence": false,
    "player": "BALDWIN, KAMAR",
    "player_id": "012597",
@@ -15,10 +15,10 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
-   "type": "arrival"
+   "type": "transfer"
   },
   {
    "contract_years": null,
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
    "type": "arrival"
@@ -42,8 +42,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "MONACO",
-   "from_team_id": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
    "low_confidence": false,
    "player": "THEIS, DANIEL",
    "player_id": "004132",
@@ -51,7 +51,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
    "type": "arrival"
@@ -60,8 +60,8 @@
    "contract_years": null,
    "date": "2026-09-10",
    "fee_eur": null,
-   "from": "FENERBAHCE",
-   "from_team_id": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
    "low_confidence": false,
    "player": "COLSON, BONZIE",
    "player_id": "009783",
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
    "type": "arrival"
@@ -87,7 +87,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
    "type": "arrival"
@@ -96,8 +96,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "FENERBAHCE",
-   "from_team_id": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
    "low_confidence": false,
    "player": "BACOT JR., ARMANDO",
    "player_id": "014015",
@@ -105,7 +105,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
    "type": "arrival"
@@ -245,6 +245,42 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1983-04-12",
+   "country": "United States of America",
+   "id": "001274",
+   "name": "SMITH, DEVIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-10-15",
+   "country": "Israel",
+   "id": "002753",
+   "name": "YIVZORI, DAGAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-03-17",
+   "country": "United States of America",
+   "id": "002834",
+   "name": "PARGO, JEREMY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-05-06",
+   "country": "United States of America",
+   "id": "003413",
+   "name": "JACKSON, AARON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1992-04-04",
    "country": "Germany",
    "id": "004132",
@@ -302,10 +338,91 @@
   },
   {
    "availability": null,
+   "birth_date": "1994-03-05",
+   "country": "Israel",
+   "id": "004233",
+   "name": "MENCO, RAFI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-11-17",
+   "country": "Croatia",
+   "id": "004549",
+   "name": "BENDER, DRAGAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-08-29",
+   "country": "United States of America",
+   "id": "005112",
+   "name": "JACKSON, PIERRE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-09-25",
+   "country": "Israel",
+   "id": "005145",
+   "name": "COHEN, JAKE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-07-28",
+   "country": "United States of America",
+   "id": "005771",
+   "name": "CALOIARO, ANGELO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-06-10",
+   "country": "United States of America",
+   "id": "005781",
+   "name": "KANE, DEANDRE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-10-06",
    "country": "Israel",
    "id": "006020",
    "name": "EBO, AMIT",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-12-26",
+   "country": "Israel",
+   "id": "006195",
+   "name": "ALEXANDER, JOE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-11-18",
+   "country": "United States of America",
+   "id": "006657",
+   "name": "MILLER, QUINCY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-01-25",
+   "country": "Israel",
+   "id": "006785",
+   "name": "ALBER, EIDAN",
    "position": "Guard",
    "valuation": null
   },
@@ -368,6 +485,78 @@
   },
   {
    "availability": null,
+   "birth_date": "1982-11-16",
+   "country": "United States of America",
+   "id": "007069",
+   "name": "STOUDEMIRE, AMAR'E",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-26",
+   "country": "Israel",
+   "id": "007674",
+   "name": "ATIAS, YONATAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-03",
+   "country": "Israel",
+   "id": "007675",
+   "name": "AVDIJA, DENI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-08",
+   "country": "Israel",
+   "id": "007679",
+   "name": "SAHAR, DORI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-09-08",
+   "country": "United States of America",
+   "id": "007765",
+   "name": "SIMPSON, DIAMON",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-01-29",
+   "country": "France",
+   "id": "007855",
+   "name": "KABA, ALPHA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-12-30",
+   "country": "United States of America",
+   "id": "007942",
+   "name": "REYNOLDS, JALEN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-01-02",
+   "country": "United States of America",
+   "id": "007988",
+   "name": "BOLDEN, JONAH",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1991-06-20",
    "country": "Israel",
    "id": "007990",
@@ -425,6 +614,33 @@
   },
   {
    "availability": null,
+   "birth_date": "1991-08-09",
+   "country": "Israel",
+   "id": "008015",
+   "name": "MASHOUR, KARAM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-04-13",
+   "country": "United States of America",
+   "id": "008989",
+   "name": "HILLIARD, DARRUN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-04-11",
+   "country": "United States of America",
+   "id": "009030",
+   "name": "SESSIONS, RAMON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1996-01-12",
    "country": "United States of America",
    "id": "009783",
@@ -479,6 +695,15 @@
     "provenance": "model",
     "value_eur": 1149962
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-09-22",
+   "country": "United States of America",
+   "id": "009848",
+   "name": "COHEN, SANDY",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": {
@@ -660,6 +885,69 @@
   },
   {
    "availability": null,
+   "birth_date": "1995-07-09",
+   "country": "Israel",
+   "id": "011220",
+   "name": "ZIV, IFTAH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-02-15",
+   "country": "Israel",
+   "id": "011263",
+   "name": "BRANDWEIN, ODED",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-05-08",
+   "country": "United States of America",
+   "id": "011313",
+   "name": "THOMAS, KHYRI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-10-08",
+   "country": "Israel",
+   "id": "011433",
+   "name": "MAYER, OMER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-05-24",
+   "country": "United States of America",
+   "id": "011967",
+   "name": "MARTIN, JARELL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-08-19",
+   "country": "United States of America",
+   "id": "011971",
+   "name": "WEBB III, JAMES",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-10-19",
+   "country": "Nigeria",
+   "id": "012203",
+   "name": "BRAIMOH, SULEIMAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1997-09-15",
    "country": "United States of America",
    "id": "012597",
@@ -713,6 +1001,64 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 719721
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-02-02",
+   "country": "United States of America",
+   "id": "012744",
+   "name": "CLEVELAND, ANTONIUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-07-27",
+   "country": "United States of America",
+   "id": "013304",
+   "name": "HANKINS, ZACHARY",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 7.254,
+     "blended_production": 6.452,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 1071716,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 103.0,
+       "minutes_share": 0.258,
+       "pir_per36": 16.08,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 429.6,
+       "minutes_share": 0.537,
+       "pir_per36": 20.78,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 744751,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 908234
    }
   },
   {
@@ -978,6 +1324,47 @@
   },
   {
    "availability": null,
+   "birth_date": "2001-10-11",
+   "country": "Nigeria",
+   "id": "014121",
+   "name": "OMORUYI, CLIFFORD",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 6.565,
+     "blended_production": 6.565,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 1120080,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 16.1,
+       "minutes_share": 0.134,
+       "pir_per36": 6.71,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 778361,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 949221
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1998-06-20",
    "country": "Canada",
    "id": "014127",
@@ -1072,6 +1459,24 @@
    "country": "United States of America",
    "id": "015398",
    "name": "HUNTER, SHANE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-06-22",
+   "country": "Israel",
+   "id": "JFO",
+   "name": "CASSPI, OMRI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-09-04",
+   "country": "Israel",
+   "id": "LKX",
+   "name": "PNINI, GUY",
    "position": "Forward",
    "valuation": null
   }

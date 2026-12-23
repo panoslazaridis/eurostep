@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1994-03-26",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Skyliners Frankfurt",
    "to_team_id": "FRA",
    "type": "arrival"
   }
  ],
  "name": "ARCIDIACONO, RYAN",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Spain",
  "birth_date": "2005-10-25",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "ratiopharm ulm",
    "to_team_id": "ULM",
    "type": "arrival"
   }
  ],
  "name": "FAILENSCHMID, NIL",
+ "nationalities": [
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "ratiopharm ulm",
+ "team_id": "ULM",
  "valuation": null,
  "valuation_history": []
 }

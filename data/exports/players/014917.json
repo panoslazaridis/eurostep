@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1998-12-11",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "ratiopharm ulm",
    "to_team_id": "ULM",
    "type": "arrival"
   }
  ],
  "name": "SIMS, JAYLEN",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2003-07-21",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Virtus Bologna",
    "to_team_id": "VIR",
    "type": "arrival"
   }
  ],
  "name": "BELLO, RASHEED",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

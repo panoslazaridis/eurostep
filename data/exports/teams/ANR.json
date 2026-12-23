@@ -1,7 +1,44 @@
 {
  "id": "ANR",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "MoraBanc Andorra",
+   "from_team_id": "ANR",
+   "low_confidence": false,
+   "player": "GUERRERO, RUBEN",
+   "player_id": "004487",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Recoletas Salud San Pablo Burgos",
+   "to_team_id": "BGS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MoraBanc Andorra",
+   "from_team_id": "ANR",
+   "low_confidence": false,
+   "player": "RICE, SIR'JABARI",
+   "player_id": "014835",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Umana Reyer Venice",
+   "to_team_id": "VNC",
+   "type": "arrival"
+  }
+ ],
  "name": "MoraBanc Andorra",
  "recent_games": [
   {

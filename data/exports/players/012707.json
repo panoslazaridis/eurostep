@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Canada",
  "birth_date": "1999-06-06",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Virtus Bologna",
    "to_team_id": "VIR",
    "type": "arrival"
   }
  ],
  "name": "CARR, MARCUS",
+ "nationalities": [
+  "Canada"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

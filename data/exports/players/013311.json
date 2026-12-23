@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2000-01-17",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Lietkabelis Panevezys",
    "to_team_id": "LKB",
    "type": "arrival"
   }
  ],
  "name": "KENNEDY, KEONDRE",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

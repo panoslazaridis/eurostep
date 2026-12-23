@@ -6,24 +6,6 @@
    "contract_years": null,
    "date": "2026-11-16",
    "fee_eur": null,
-   "from": "FENERBAHCE",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "SILVA, CHRIS",
-   "player_id": "014220",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Partizan Mozzart Bet Belgrade",
-   "to_team_id": "PAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-11-16",
-   "fee_eur": null,
    "from": "Partizan Mozzart Bet Belgrade",
    "from_team_id": "PAR",
    "low_confidence": false,
@@ -33,10 +15,28 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-11-16",
+   "fee_eur": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
+   "low_confidence": false,
+   "player": "SILVA, CHRIS",
+   "player_id": "014220",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "transfer"
   },
   {
    "contract_years": null,
@@ -51,7 +51,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
@@ -87,7 +87,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
@@ -96,8 +96,8 @@
    "contract_years": null,
    "date": "2026-09-28",
    "fee_eur": null,
-   "from": "PARIS BASKETBALL",
-   "from_team_id": null,
+   "from": "Paris Basketball",
+   "from_team_id": "PRS",
    "low_confidence": false,
    "player": "SY, BANDJA",
    "player_id": "005793",
@@ -105,9 +105,27 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Partizan Mozzart Bet Belgrade",
+   "from_team_id": "PAR",
+   "low_confidence": false,
+   "player": "CALATHES, NICK",
+   "player_id": "001932",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
    "type": "arrival"
   },
   {
@@ -123,7 +141,25 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Buducnost VOLI Podgorica",
+   "from_team_id": "BUD",
+   "low_confidence": false,
+   "player": "TANASKOVIC, NIKOLA",
+   "player_id": "005637",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
@@ -141,97 +177,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Partizan Mozzart Bet Belgrade",
-   "to_team_id": "PAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "PARIS BASKETBALL",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "WILLIS, DEREK",
-   "player_id": "009664",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Partizan Mozzart Bet Belgrade",
-   "to_team_id": "PAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "AS MONACO",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HAYES, KEVARRIUS",
-   "player_id": "010390",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Partizan Mozzart Bet Belgrade",
-   "to_team_id": "PAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "PARIS BASKETBALL",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "STEVENS, LAMAR",
-   "player_id": "014009",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Partizan Mozzart Bet Belgrade",
-   "to_team_id": "PAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "BUDUCNOST VOLI",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "TANASKOVIC, NIKOLA",
-   "player_id": "005637",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Partizan Mozzart Bet Belgrade",
-   "to_team_id": "PAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "NBA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "THOMPSON, ETHAN",
-   "player_id": "014742",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
@@ -249,7 +195,43 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Paris Basketball",
+   "from_team_id": "PRS",
+   "low_confidence": false,
+   "player": "WILLIS, DEREK",
+   "player_id": "009664",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "HAYES, KEVARRIUS",
+   "player_id": "010390",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
@@ -267,7 +249,43 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Paris Basketball",
+   "from_team_id": "PRS",
+   "low_confidence": false,
+   "player": "STEVENS, LAMAR",
+   "player_id": "014009",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "NBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "THOMPSON, ETHAN",
+   "player_id": "014742",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
@@ -406,6 +424,100 @@
  ],
  "roster": [
   {
+   "availability": null,
+   "birth_date": "1988-05-13",
+   "country": "Serbia",
+   "id": "000230",
+   "name": "CAKAREVIC, MARKO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-02-13",
+   "country": "Serbia",
+   "id": "002579",
+   "name": "JANKOVIC, NIKOLA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-08-04",
+   "country": "Bosnia and Herzegovina",
+   "id": "003290",
+   "name": "TOMIC, OBRAD",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-09-18",
+   "country": "Serbia",
+   "id": "003712",
+   "name": "SALIC, DOKO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-08-12",
+   "country": "Serbia",
+   "id": "003975",
+   "name": "ZAGORAC, RADE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-09-30",
+   "country": "France",
+   "id": "004194",
+   "name": "LAUVERGNE, JOFFREY",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 11.937,
+     "blended_production": 7.85,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2026",
+      "E2024"
+     ]
+    },
+    "high": 895582,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 54.9,
+       "minutes_share": 0.172,
+       "pir_per36": 1.97,
+       "season_id": "E2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 384.7,
+       "minutes_share": 0.506,
+       "pir_per36": 23.58,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 622353,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 758968
+   }
+  },
+  {
    "availability": {
     "as_of": "2026-12-23",
     "provenance": "reported",
@@ -471,6 +583,33 @@
   },
   {
    "availability": null,
+   "birth_date": "1988-07-18",
+   "country": "United States of America",
+   "id": "004844",
+   "name": "REDDING, REGGIE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-07-02",
+   "country": "Serbia",
+   "id": "004864",
+   "name": "STEVANOVIC, ANDREJA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-01-24",
+   "country": "Serbia",
+   "id": "005617",
+   "name": "ARANITOVIC, ALEKSANDAR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1997-10-21",
    "country": "Serbia",
    "id": "005637",
@@ -525,6 +664,24 @@
     "provenance": "model",
     "value_eur": 996864
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-02-19",
+   "country": "Serbia",
+   "id": "005649",
+   "name": "JOVANOVIC, SLOBODAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-08-02",
+   "country": "Latvia",
+   "id": "005922",
+   "name": "PEINERS, ZANIS",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -585,6 +742,24 @@
   },
   {
    "availability": null,
+   "birth_date": "1999-04-22",
+   "country": "Serbia",
+   "id": "007011",
+   "name": "TADIC, TADIJA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-07-14",
+   "country": "United States of America",
+   "id": "007400",
+   "name": "NUNNALLY, JAMES",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2001-06-14",
    "country": "Serbia",
    "id": "007632",
@@ -639,6 +814,15 @@
     "provenance": "model",
     "value_eur": 448942
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-02-23",
+   "country": "Serbia",
+   "id": "007688",
+   "name": "TANASKOVIC, DUSAN",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -699,6 +883,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1991-07-25",
+   "country": "United States of America",
+   "id": "007870",
+   "name": "DAVIES, BRANDON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-08-11",
    "country": "Italy",
    "id": "007947",
@@ -753,6 +946,118 @@
     "provenance": "model",
     "value_eur": 801533
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-08-04",
+   "country": "Serbia",
+   "id": "007961",
+   "name": "JANKOVIC, STEFAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-04-05",
+   "country": "Serbia",
+   "id": "007977",
+   "name": "GAVRILOVIC, STRAHINJA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-12-26",
+   "country": "Serbia",
+   "id": "008232",
+   "name": "POKUSEVSKI, ALEKSEJ",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.267,
+     "blended_production": 3.225,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 302483,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 325.9,
+       "minutes_share": 0.302,
+       "pir_per36": 8.62,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 345.2,
+       "minutes_share": 0.32,
+       "pir_per36": 13.35,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 210200,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 256342
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-04-27",
+   "country": "Serbia",
+   "id": "008307",
+   "name": "STEFANOVIC, LAZAR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-09-11",
+   "country": "United States of America",
+   "id": "008819",
+   "name": "PAIGE, MARCUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-01-04",
+   "country": "United States of America",
+   "id": "008932",
+   "name": "MCADOO, JAMES",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-10-27",
+   "country": "United States of America",
+   "id": "009047",
+   "name": "MOORE, DALLAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-03-11",
+   "country": "Serbia",
+   "id": "009212",
+   "name": "VUKCEVIC, TRISTAN",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -862,6 +1167,33 @@
   },
   {
    "availability": null,
+   "birth_date": "1994-08-15",
+   "country": "United States of America",
+   "id": "009867",
+   "name": "THOMAS, RASHAWN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-06-22",
+   "country": "United States of America",
+   "id": "009868",
+   "name": "MOSLEY , WILLIAM",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-03-13",
+   "country": "Serbia",
+   "id": "010303",
+   "name": "RADOVANOVIC, NIKOLA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1997-03-05",
    "country": "United States of America",
    "id": "010390",
@@ -916,6 +1248,24 @@
     "provenance": "model",
     "value_eur": 1614247
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-08-25",
+   "country": "United States of America",
+   "id": "010770",
+   "name": "PERKINS, JOSHUA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-07-13",
+   "country": "Australia",
+   "id": "011302",
+   "name": "EXUM, DANTE",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -976,12 +1326,201 @@
   },
   {
    "availability": null,
+   "birth_date": "2006-08-24",
+   "country": "Serbia",
+   "id": "012167",
+   "name": "BOSNJAKOVIC, MITAR",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 5.161,
+     "blended_production": 5.038,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 591557,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 9.4,
+       "minutes_share": 0.078,
+       "pir_per36": 0.0,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 35.8,
+       "minutes_share": 0.224,
+       "pir_per36": 5.03,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 411082,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 501320
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2007-09-15",
    "country": "Serbia",
    "id": "012453",
    "name": "DANILOVIC, UROS",
    "position": "Forward",
    "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-04-04",
+   "country": "United States of America",
+   "id": "012743",
+   "name": "KAMINSKY, FRANK",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-03-15",
+   "country": "United States of America",
+   "id": "012745",
+   "name": "PARKER, JABARI",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 11.192,
+     "blended_production": 7.09,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1032308,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 288.6,
+       "minutes_share": 0.481,
+       "pir_per36": 9.48,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 1061.3,
+       "minutes_share": 0.68,
+       "pir_per36": 16.45,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 717367,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 874838
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2008-03-06",
+   "country": "Serbia",
+   "id": "012943",
+   "name": "MIJAILOVIC, UROS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 4.514,
+     "blended_production": 4.514,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 393355,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 12.2,
+       "minutes_share": 0.061,
+       "pir_per36": -17.7,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 273348,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 333352
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-03-04",
+   "country": "Finland",
+   "id": "012997",
+   "name": "MUURINEN, MIIKKA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 4.751,
+     "blended_production": 4.751,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 473293,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 10.9,
+       "minutes_share": 0.046,
+       "pir_per36": 0.0,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 328898,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 401096
+   }
   },
   {
    "availability": null,
@@ -1267,6 +1806,15 @@
     "provenance": "model",
     "value_eur": 812692
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-10-05",
+   "country": "Serbia",
+   "id": "JNN",
+   "name": "VELICKOVIC, NOVICA",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

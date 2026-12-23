@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2002-03-11",
  "claims": [],
  "contract": null,
@@ -20,18 +21,19 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Rostock Seawolves",
    "to_team_id": "RTK",
    "type": "arrival"
   }
  ],
  "name": "OWENS, ISAYAH",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Rostock Seawolves",
+ "team_id": "RTK",
  "valuation": null,
  "valuation_history": []
 }

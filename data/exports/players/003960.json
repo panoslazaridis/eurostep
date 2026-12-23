@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1995-05-20",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Bahcesehir College Istanbul",
    "to_team_id": "BAH",
    "type": "arrival"
   }
  ],
  "name": "INGLIS, DAMIEN",
+ "nationalities": [
+  "France",
+  "Saint Lucia"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

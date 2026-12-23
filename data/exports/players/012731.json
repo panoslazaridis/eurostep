@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Senegal",
  "birth_date": "1999-01-04",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-11",
    "fee_eur": null,
-   "from": "ASVEL",
-   "from_team_id": null,
+   "from": "LDLC ASVEL Villeurbanne",
+   "from_team_id": "ASV",
    "low_confidence": false,
    "player": "NDIAYE, MBAYE",
    "player_id": "012731",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Olympiacos Piraeus",
    "to_team_id": "OLY",
    "type": "arrival"
   }
  ],
  "name": "NDIAYE, MBAYE",
+ "nationalities": [
+  "Senegal"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

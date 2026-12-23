@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1994-11-24",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "TURK TELEKOM",
-   "from_team_id": null,
+   "from": "Turk Telekom Ankara",
+   "from_team_id": "TTK",
    "low_confidence": false,
    "player": "SMITH, JALEEN",
    "player_id": "011192",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel Midtown Jerusalem",
    "to_team_id": "JER",
    "type": "arrival"
   }
  ],
  "name": "SMITH, JALEEN",
+ "nationalities": [
+  "United States",
+  "Croatia"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

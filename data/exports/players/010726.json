@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Denmark",
  "birth_date": "2004-05-08",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-04",
    "fee_eur": null,
-   "from": "RATIOPHARM ULM",
-   "from_team_id": null,
+   "from": "ratiopharm ulm",
+   "from_team_id": "ULM",
    "low_confidence": false,
    "player": "JENSEN, TOBIAS",
    "player_id": "010726",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Bayern Munich",
    "to_team_id": "MUN",
    "type": "arrival"
   }
  ],
  "name": "JENSEN, TOBIAS",
+ "nationalities": [
+  "Kingdom of Denmark"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

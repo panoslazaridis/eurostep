@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Lithuania",
  "birth_date": "1997-01-21",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Riga Zelli",
    "to_team_id": "RIG",
    "type": "arrival"
   }
  ],
  "name": "VARNAS, MARTYNAS",
+ "nationalities": [
+  "Lithuania"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

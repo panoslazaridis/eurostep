@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Brazil",
  "birth_date": "2002-11-02",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Kosner Baskonia Vitoria-Gasteiz",
    "to_team_id": "BAS",
    "type": "arrival"
   }
  ],
  "name": "SANTOS, MARCIO",
+ "nationalities": [
+  "Brazil"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

@@ -4,24 +4,6 @@
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "LONG ISLAND NETS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "DAINJA, DAIN",
-   "player_id": "015573",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
    "date": "2026-12-16",
    "fee_eur": null,
    "from": "LONG ISLAND NETS",
@@ -33,7 +15,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
@@ -51,7 +33,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
@@ -60,62 +42,26 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "AS MONACO",
-   "from_team_id": null,
+   "from": "FC Barcelona",
+   "from_team_id": "BAR",
    "low_confidence": false,
-   "player": "MAKOUNDOU, YOAN",
-   "player_id": "011935",
+   "player": "SATORANSKY, TOMAS",
+   "player_id": "002939",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
+   "status": "detected",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
    "type": "arrival"
   },
   {
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "OLIMPIA MILANO",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "NEBO, JOSH",
-   "player_id": "011199",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "OSCEOLA MAGIC",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MINAYA, JUSTIN",
-   "player_id": "015142",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "UNICAJA MALAGA",
-   "from_team_id": null,
+   "from": "Unicaja Malaga",
+   "from_team_id": "MAL",
    "low_confidence": false,
    "player": "BALCEROWSKI, OLEK",
    "player_id": "007553",
@@ -123,43 +69,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "CHARLOTTE HORNETS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "EVBUOMWAN, TOSAN",
-   "player_id": "015141",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "PALLACANESTRO VARESE",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "NKAMHOUA, OLIVIER",
-   "player_id": "015140",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
@@ -177,7 +87,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
@@ -186,8 +96,62 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "PARIS BASKETBALL",
+   "from": "OLIMPIA MILANO",
    "from_team_id": null,
+   "low_confidence": false,
+   "player": "NEBO, JOSH",
+   "player_id": "011199",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "MAKOUNDOU, YOAN",
+   "player_id": "011935",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Cedevita Olimpija Ljubljana",
+   "from_team_id": "LJU",
+   "low_confidence": false,
+   "player": "GIBSON, UMOJA",
+   "player_id": "013855",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Paris Basketball",
+   "from_team_id": "PRS",
    "low_confidence": false,
    "player": "ROBINSON, JUSTIN",
    "player_id": "014008",
@@ -195,25 +159,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "FC Barcelona",
-   "to_team_id": "BAR",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "SAN ANTONIO SPURS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "UMUDE, STANLEY",
-   "player_id": "015139",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
@@ -231,7 +177,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
@@ -240,18 +186,108 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
+   "from": "SAN ANTONIO SPURS",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "GIBSON, UMOJA",
-   "player_id": "013855",
+   "player": "UMUDE, STANLEY",
+   "player_id": "015139",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "PALLACANESTRO VARESE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "NKAMHOUA, OLIVIER",
+   "player_id": "015140",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "CHARLOTTE HORNETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EVBUOMWAN, TOSAN",
+   "player_id": "015141",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "OSCEOLA MAGIC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MINAYA, JUSTIN",
+   "player_id": "015142",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "FC Barcelona",
+   "from_team_id": "BAR",
+   "low_confidence": false,
+   "player": "CLYBURN, WILL",
+   "player_id": "004888",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Fenerbahce Tarfin Istanbul",
+   "to_team_id": "ULK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-03",
+   "fee_eur": null,
+   "from": "FC Barcelona",
+   "from_team_id": "BAR",
+   "low_confidence": false,
+   "player": "SHENGELIA, TORNIKE",
+   "player_id": "001133",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
    "type": "arrival"
   }
  ],
@@ -389,6 +425,301 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1990-04-24",
+   "country": "Czech Republic",
+   "id": "000925",
+   "name": "VESELY, JAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.48,
+     "best_euro_signal": 10.463,
+     "blended_production": 9.223,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 605861,
+    "inputs": {
+     "age": 36,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 804.2,
+       "minutes_share": 0.529,
+       "pir_per36": 16.02,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 508.2,
+       "minutes_share": 0.529,
+       "pir_per36": 19.77,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 421022,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 513442
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-12-07",
+   "country": "France",
+   "id": "001948",
+   "name": "SERAPHIN, KEVIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-04-11",
+   "country": "Spain",
+   "id": "001972",
+   "name": "OLESON, BRAD",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-05-27",
+   "country": "Spain",
+   "id": "003196",
+   "name": "HERNANGOMEZ, WILLY",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 9.688,
+     "blended_production": 7.571,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1272884,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 528.0,
+       "minutes_share": 0.338,
+       "pir_per36": 18.61,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 538.5,
+       "minutes_share": 0.396,
+       "pir_per36": 24.47,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 884547,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1078716
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-05-20",
+   "country": "Spain",
+   "id": "003204",
+   "name": "PAULI,  ORIOL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-08-01",
+   "country": "Spain",
+   "id": "003478",
+   "name": "ABRINES, ALEX",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-12-16",
+   "country": "United States of America",
+   "id": "003508",
+   "name": "DORSEY, JOEY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-03-07",
+   "country": "Spain",
+   "id": "004535",
+   "name": "GARCIA, MARC",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-07-08",
+   "country": "United States of America",
+   "id": "005001",
+   "name": "SANDERS, RAKIM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-08-25",
+   "country": "Slovakia",
+   "id": "005789",
+   "name": "KURIC, KYLE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-01-31",
+   "country": "Italy",
+   "id": "006435",
+   "name": "LAPROVITTOLA, NICOLAS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.48,
+     "best_euro_signal": 7.174,
+     "blended_production": 6.768,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 326494,
+    "inputs": {
+     "age": 36,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 336.7,
+       "minutes_share": 0.421,
+       "pir_per36": 15.5,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 88.1,
+       "minutes_share": 0.551,
+       "pir_per36": 21.66,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 226885,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 276690
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-06-14",
+   "country": "United States of America",
+   "id": "006450",
+   "name": "HIGGINS, CORY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-01-12",
+   "country": "France",
+   "id": "006568",
+   "name": "FALL, YOUSSOUPHA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 5.792,
+     "blended_production": 5.366,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 772085,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 134.8,
+       "minutes_share": 0.187,
+       "pir_per36": 22.96,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 302.9,
+       "minutes_share": 0.261,
+       "pir_per36": 17.83,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 536534,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 654310
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-05-10",
+   "country": "Spain",
+   "id": "006768",
+   "name": "MARTINEZ, SERGI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-12-09",
+   "country": "United States of America",
+   "id": "007434",
+   "name": "HOLMES, JONATHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2000-04-04",
    "country": "Spain",
    "id": "007464",
@@ -484,6 +815,24 @@
     "provenance": "model",
     "value_eur": 1386702
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-02-17",
+   "country": "United States of America",
+   "id": "007997",
+   "name": "PRESSEY, PHIL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-06-21",
+   "country": "Spain",
+   "id": "009132",
+   "name": "CAICEDO, MICHAEL",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -588,6 +937,56 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 1941379
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-10-13",
+   "country": "Senegal",
+   "id": "009947",
+   "name": "BADJI, IBOU",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-07-06",
+   "country": "Italy",
+   "id": "009948",
+   "name": "MARCOS, JUANI",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 1.615,
+     "blended_production": 1.615,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 106728,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 266.4,
+       "minutes_share": 0.215,
+       "pir_per36": 5.81,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 74167,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 90448
    }
   },
   {
@@ -754,6 +1153,15 @@
    }
   },
   {
+   "availability": null,
+   "birth_date": "2004-08-14",
+   "country": "Nigeria",
+   "id": "010641",
+   "name": "NNAJI, JAMES",
+   "position": "Center",
+   "valuation": null
+  },
+  {
    "availability": {
     "as_of": "2026-12-23",
     "provenance": "reported",
@@ -818,6 +1226,15 @@
    }
   },
   {
+   "availability": null,
+   "birth_date": "2006-06-04",
+   "country": "Italy",
+   "id": "011666",
+   "name": "SARR, DAME",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
    "availability": {
     "as_of": "2026-12-23",
     "provenance": "reported",
@@ -875,6 +1292,33 @@
   },
   {
    "availability": null,
+   "birth_date": "2007-06-02",
+   "country": "Germany",
+   "id": "012103",
+   "name": "GRUJICIC, MATHIEU",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-05-29",
+   "country": "Lithuania",
+   "id": "012197",
+   "name": "JAKUCIONIS, KASPARAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-10-13",
+   "country": "Spain",
+   "id": "012317",
+   "name": "VILLAR, RAUL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2009-01-20",
    "country": "Mali",
    "id": "012879",
@@ -913,6 +1357,65 @@
     "provenance": "model",
     "value_eur": 751108
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2008-03-01",
+   "country": "Mali",
+   "id": "012885",
+   "name": "KEITA, SAYON",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 6.056,
+     "blended_production": 6.056,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 735214,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 51.6,
+       "minutes_share": 0.215,
+       "pir_per36": 10.47,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 510911,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 623063
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-03-22",
+   "country": "Nigeria",
+   "id": "013379",
+   "name": "METU, CHIMEZIE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-05-19",
+   "country": "Italy",
+   "id": "013505",
+   "name": "NETO, RAUL",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -1010,6 +1513,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 2202145
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2009-04-30",
+   "country": "Serbia",
+   "id": "014128",
+   "name": "KUSTURICA, NIKOLA",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 4.98,
+     "blended_production": 4.98,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 460273,
+    "inputs": {
+     "age": 17,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 1.1,
+       "minutes_share": 0.028,
+       "pir_per36": -63.53,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 319850,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 390062
    }
   },
   {
@@ -1275,6 +1819,33 @@
     "provenance": "model",
     "value_eur": 986428
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1980-07-06",
+   "country": "Spain",
+   "id": "ADF",
+   "name": "GASOL, PAU",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1980-06-13",
+   "country": "Spain",
+   "id": "ADI",
+   "name": "NAVARRO, JUAN CARLOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-10-21",
+   "country": "Spain",
+   "id": "LFW",
+   "name": "RUBIO, RICKY",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

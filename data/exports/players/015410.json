@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Spain",
  "birth_date": "2008-04-16",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
   }
  ],
  "name": "SEGUI, JAUME",
+ "nationalities": [
+  "Spain"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "La Laguna Tenerife",
+ "team_id": "TNF",
  "valuation": null,
  "valuation_history": []
 }

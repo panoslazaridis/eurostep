@@ -1,7 +1,44 @@
 {
  "id": "JOV",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-18",
+   "fee_eur": null,
+   "from": "Joventut Badalona",
+   "from_team_id": "JOV",
+   "low_confidence": false,
+   "player": "NDIAYE, ELI",
+   "player_id": "009213",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Real Madrid",
+   "to_team_id": "MAD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Joventut Badalona",
+   "from_team_id": "JOV",
+   "low_confidence": false,
+   "player": "DRELL, HENRI",
+   "player_id": "008260",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Neptunas Klaipeda",
+   "to_team_id": "KLA",
+   "type": "arrival"
+  }
+ ],
  "name": "Joventut Badalona",
  "recent_games": [
   {

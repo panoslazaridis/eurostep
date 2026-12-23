@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Bosnia and Herzegovina",
  "birth_date": "1994-01-27",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "BOSNA BH Telecom Sarajevo",
    "to_team_id": "BOS",
    "type": "arrival"
   }
  ],
  "name": "VRABAC, ADIN",
+ "nationalities": [
+  "Bosnia and Herzegovina",
+  "Serbia"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

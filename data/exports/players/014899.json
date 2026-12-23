@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Estonia",
  "birth_date": "2000-05-09",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "BURSASPOR",
-   "from_team_id": null,
+   "from": "Frutti Extra Bursaspor",
+   "from_team_id": "BBU",
    "low_confidence": false,
    "player": "KONONTSUK, ARTUR",
    "player_id": "014899",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Rostock Seawolves",
    "to_team_id": "RTK",
    "type": "arrival"
   }
  ],
  "name": "KONONTSUK, ARTUR",
+ "nationalities": [
+  "Estonia"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

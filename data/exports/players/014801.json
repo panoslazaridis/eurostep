@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Brazil",
  "birth_date": "2000-08-28",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Paris Basketball",
    "to_team_id": "PRS",
    "type": "arrival"
   }
  ],
  "name": "PEREIRA, MAOZINHA",
+ "nationalities": [
+  "Brazil"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

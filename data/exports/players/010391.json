@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1995-12-12",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Crvena Zvezda Meridianbet Belgrade",
    "to_team_id": "RED",
    "type": "arrival"
   }
  ],
  "name": "WEILER-BABB, NICK",
+ "nationalities": [
+  "United States",
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

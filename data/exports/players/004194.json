@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1991-09-30",
  "claims": [],
  "contract": null,
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -38,13 +39,14 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
    "type": "arrival"
   }
  ],
  "name": "LAUVERGNE, JOFFREY",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

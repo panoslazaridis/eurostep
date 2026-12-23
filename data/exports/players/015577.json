@@ -1,37 +1,20 @@
 {
  "availability": null,
+ "birth_country": "Spain",
  "birth_date": "2007-10-04",
  "claims": [],
  "contract": null,
  "country": "Spain",
  "height_cm": 188,
  "id": "015577",
- "movements": [
-  {
-   "contract_years": null,
-   "date": "2026-12-22",
-   "fee_eur": null,
-   "from": "SAN PABLO BURGOS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MARTIN, SAMUEL",
-   "player_id": "015577",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Recoletas Salud San Pablo Burgos",
-   "to_team_id": "BGS",
-   "type": "arrival"
-  }
- ],
+ "movements": [],
  "name": "MARTIN, SAMUEL",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Recoletas Salud San Pablo Burgos",
+ "team_id": "BGS",
  "valuation": null,
  "valuation_history": []
 }

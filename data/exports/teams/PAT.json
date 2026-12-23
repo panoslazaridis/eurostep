@@ -1,7 +1,26 @@
 {
  "id": "PAT",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Promitheas Patras",
+   "from_team_id": "PAT",
+   "low_confidence": false,
+   "player": "BAZINAS, ATHANASIOS",
+   "player_id": "009577",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
+   "type": "arrival"
+  }
+ ],
  "name": "Promitheas Patras",
  "recent_games": [
   {

@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
    "type": "arrival"
@@ -42,8 +42,8 @@
    "contract_years": null,
    "date": "2026-11-16",
    "fee_eur": null,
-   "from": "ZALGIRIS KAUNAS",
-   "from_team_id": null,
+   "from": "Zalgiris Kaunas",
+   "from_team_id": "ZAL",
    "low_confidence": false,
    "player": "GRUNKIS, DOMINYKAS",
    "player_id": "013621",
@@ -51,9 +51,27 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-10-26",
+   "fee_eur": null,
+   "from": "London Lions",
+   "from_team_id": "LLI",
+   "low_confidence": false,
+   "player": "EVANS, KEENAN",
+   "player_id": "011218",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Zalgiris Kaunas",
+   "to_team_id": "ZAL",
    "type": "arrival"
   },
   {
@@ -69,7 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -78,16 +96,16 @@
    "contract_years": null,
    "date": "2026-09-14",
    "fee_eur": null,
-   "from": "DZIKI WARSAW",
-   "from_team_id": null,
+   "from": "Olympiacos Piraeus",
+   "from_team_id": "OLY",
    "low_confidence": false,
-   "player": "HORTON, LANDRIUS",
-   "player_id": "015122",
+   "player": "EVANS, KEENAN",
+   "player_id": "011218",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
    "type": "arrival"
@@ -96,34 +114,16 @@
    "contract_years": null,
    "date": "2026-09-14",
    "fee_eur": null,
-   "from": "CAL STATE UNI NORTHBRIDGE",
-   "from_team_id": null,
+   "from": "Dolomiti Energia Trento",
+   "from_team_id": "TRN",
    "low_confidence": false,
-   "player": "O'GARRO, JOSHUA",
-   "player_id": "015121",
+   "player": "JONES, DEVANTE",
+   "player_id": "013260",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "London Lions",
-   "to_team_id": "LLI",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-14",
-   "fee_eur": null,
-   "from": "JUVENTUS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "LEWIS III, MAXWELL",
-   "player_id": "015120",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
    "type": "arrival"
@@ -141,7 +141,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
    "type": "arrival"
@@ -150,16 +150,16 @@
    "contract_years": null,
    "date": "2026-09-14",
    "fee_eur": null,
-   "from": "OLYMPIACOS",
+   "from": "JUVENTUS",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "EVANS, KEENAN",
-   "player_id": "011218",
+   "player": "LEWIS III, MAXWELL",
+   "player_id": "015120",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
    "type": "arrival"
@@ -168,18 +168,72 @@
    "contract_years": null,
    "date": "2026-09-14",
    "fee_eur": null,
-   "from": "TRENTO",
+   "from": "CAL STATE UNI NORTHBRIDGE",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "JONES, DEVANTE",
-   "player_id": "013260",
+   "player": "O'GARRO, JOSHUA",
+   "player_id": "015121",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "London Lions",
    "to_team_id": "LLI",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "DZIKI WARSAW",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HORTON, LANDRIUS",
+   "player_id": "015122",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "London Lions",
+   "to_team_id": "LLI",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "London Lions",
+   "from_team_id": "LLI",
+   "low_confidence": false,
+   "player": "LUKOSIUNAS, KAROLIS",
+   "player_id": "006158",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Siauliai Basketball",
+   "to_team_id": "SIA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "London Lions",
+   "from_team_id": "LLI",
+   "low_confidence": false,
+   "player": "REYNOLDS JR, SHAVAR",
+   "player_id": "014097",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Tofas Bursa",
+   "to_team_id": "BUR",
    "type": "arrival"
   }
  ],
@@ -317,6 +371,24 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1993-01-24",
+   "country": "United Kingdom",
+   "id": "001971",
+   "name": "VAN OOSTRUM, DEVON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-08-22",
+   "country": "Lithuania",
+   "id": "003850",
+   "name": "GUSTYS, ROKAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-07-12",
    "country": "United Kingdom",
    "id": "004479",
@@ -363,6 +435,83 @@
     "provenance": "model",
     "value_eur": 233361
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-06-29",
+   "country": "United Kingdom",
+   "id": "004773",
+   "name": "NELSON, LUKE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-09-30",
+   "country": "United States of America",
+   "id": "005247",
+   "name": "TAYLOR, JORDAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-12-29",
+   "country": "United Kingdom",
+   "id": "006600",
+   "name": "OLASENI, GABE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-02-07",
+   "country": "England",
+   "id": "007133",
+   "name": "SOKO, OVIE",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 3.142,
+     "blended_production": 3.142,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 177173,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 8.3,
+       "minutes_share": 0.208,
+       "pir_per36": -8.67,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 123120,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 150147
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-03-30",
+   "country": "United Kingdom",
+   "id": "008274",
+   "name": "QUEELEY, KAREEM",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -420,6 +569,142 @@
     "provenance": "model",
     "value_eur": 671760
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-02-24",
+   "country": "United States of America",
+   "id": "009766",
+   "name": "KOUFOS, KOSTA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-05-22",
+   "country": "United States of America",
+   "id": "009878",
+   "name": "WILLIAMS, JOHNATHAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 6.21,
+     "blended_production": 6.21,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 975415,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 354.9,
+       "minutes_share": 0.683,
+       "pir_per36": 14.0,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 677830,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 826623
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-01-25",
+   "country": "United Kingdom",
+   "id": "012001",
+   "name": "WARD-HIBBERT, JOSH",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-09-28",
+   "country": "United Kingdom",
+   "id": "012020",
+   "name": "SHARMA, JOSH",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-11-15",
+   "country": "United Kingdom",
+   "id": "012303",
+   "name": "KOMAGUM, JONATHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-11-09",
+   "country": "United Kingdom",
+   "id": "012584",
+   "name": "SANDY, CIARAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.865,
+     "blended_production": 2.865,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 258471,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 49.4,
+       "minutes_share": 0.154,
+       "pir_per36": 10.92,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 179616,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 219044
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-03-19",
+   "country": "United States of America",
+   "id": "012586",
+   "name": "GRANTHAM, DONTE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-01-14",
+   "country": "United States of America",
+   "id": "012797",
+   "name": "NWABA, DAVID",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -619,6 +904,47 @@
   },
   {
    "availability": null,
+   "birth_date": "1997-10-03",
+   "country": "United Kingdom",
+   "id": "014096",
+   "name": "ADAMU, AMIN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 1.554,
+     "blended_production": 1.554,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 100359,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 216.0,
+       "minutes_share": 0.3,
+       "pir_per36": 4.0,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 69741,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 85050
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1996-09-23",
    "country": "United Kingdom",
    "id": "014098",
@@ -717,6 +1043,88 @@
   },
   {
    "availability": null,
+   "birth_date": "2005-10-19",
+   "country": "United Kingdom",
+   "id": "014101",
+   "name": "GOODWIN, MATTHEW",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.402,
+     "blended_production": 3.402,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 345827,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 9.3,
+       "minutes_share": 0.078,
+       "pir_per36": 7.73,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 240320,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 293074
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-09-09",
+   "country": "United States of America",
+   "id": "014111",
+   "name": "MCGUSTY, KAMERON",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 9.07,
+     "blended_production": 9.07,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 1634080,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 294.7,
+       "minutes_share": 0.737,
+       "pir_per36": 19.18,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 1135547,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1384814
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2001-10-01",
    "country": "United Kingdom",
    "id": "014135",
@@ -762,6 +1170,88 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 251407
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-04-10",
+   "country": "United States of America",
+   "id": "014224",
+   "name": "HAWKINS , NIGEL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.838,
+     "blended_production": 2.838,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 263051,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 41.0,
+       "minutes_share": 0.205,
+       "pir_per36": -3.51,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 182798,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 222925
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-12-04",
+   "country": "United States of America",
+   "id": "014225",
+   "name": "BROWN JR, CHAUNDEE",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.426,
+     "blended_production": 4.426,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 518541,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 124.8,
+       "minutes_share": 0.624,
+       "pir_per36": 13.85,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 360342,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 439442
    }
   },
   {
@@ -930,6 +1420,47 @@
   },
   {
    "availability": null,
+   "birth_date": "2001-03-04",
+   "country": "Nigeria",
+   "id": "015417",
+   "name": "ADEBAYO, ADE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.521,
+     "blended_production": 3.521,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 365389,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 12.7,
+       "minutes_share": 0.317,
+       "pir_per36": 14.19,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 253914,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 309652
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2001-02-14",
    "country": "United States of America",
    "id": "015418",
@@ -968,6 +1499,24 @@
     "provenance": "model",
     "value_eur": 280919
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-08-29",
+   "country": "Czech Republic",
+   "id": "LFC",
+   "name": "HRUBAN, VOJTECH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-01-17",
+   "country": "Croatia",
+   "id": "LJP",
+   "name": "ZUBCIC, TOMISLAV",
+   "position": "Forward",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

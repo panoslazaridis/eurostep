@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Serbia",
  "birth_date": "1993-04-13",
  "claims": [],
  "contract": null,
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -38,13 +39,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
   }
  ],
  "name": "DANGUBIC, NEMANJA",
+ "nationalities": [
+  "Serbia"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

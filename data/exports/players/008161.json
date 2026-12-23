@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "2002-08-07",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-10-12",
    "fee_eur": null,
-   "from": "AS MONACO",
-   "from_team_id": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
    "low_confidence": false,
    "player": "BEGARIN, JUHANN",
    "player_id": "008161",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "LDLC ASVEL Villeurbanne",
    "to_team_id": "ASV",
    "type": "arrival"
   }
  ],
  "name": "BEGARIN, JUHANN",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [
@@ -163,8 +167,8 @@
    }
   }
  ],
- "team": "AS Monaco",
- "team_id": "MCO",
+ "team": "LDLC ASVEL Villeurbanne",
+ "team_id": "ASV",
  "valuation": {
   "date": "2026-12-21",
   "factors": {

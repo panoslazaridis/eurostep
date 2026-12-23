@@ -1,7 +1,26 @@
 {
  "id": "SOP",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Asseco Arka Gdynia",
+   "from_team_id": "SOP",
+   "low_confidence": false,
+   "player": "TUBUTIS, EINARAS",
+   "player_id": "006856",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Neptunas Klaipeda",
+   "to_team_id": "KLA",
+   "type": "arrival"
+  }
+ ],
  "name": "Asseco Arka Gdynia",
  "recent_games": [
   {

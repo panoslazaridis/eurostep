@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Brazil",
  "birth_date": "1983-05-25",
  "claims": [],
  "contract": null,
@@ -11,24 +12,6 @@
    "contract_years": null,
    "date": "2026-11-16",
    "fee_eur": null,
-   "from": "CB 1939 CANARIAS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HUERTAS, MARCELINHO",
-   "player_id": "JUJ",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dubai Basketball",
-   "to_team_id": "DUB",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-11-16",
-   "fee_eur": null,
    "from": "La Laguna Tenerife",
    "from_team_id": "TNF",
    "low_confidence": false,
@@ -36,15 +19,19 @@
    "player_id": "JUJ",
    "provenance": "derived",
    "salary_eur": null,
-   "season_id": "U2026",
+   "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
+   "status": "detected",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
+   "type": "transfer"
   }
  ],
  "name": "HUERTAS, MARCELINHO",
+ "nationalities": [
+  "Brazil",
+  "Italy"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [
@@ -225,8 +212,8 @@
    }
   }
  ],
- "team": "La Laguna Tenerife",
- "team_id": "TNF",
+ "team": "Dubai Basketball",
+ "team_id": "DUB",
  "valuation": {
   "date": "2026-12-21",
   "factors": {

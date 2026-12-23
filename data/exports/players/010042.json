@@ -8,6 +8,7 @@
   "source_url": "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/",
   "status": "out"
  },
+ "birth_country": "Dominican Republic",
  "birth_date": "2003-07-03",
  "claims": [],
  "contract": null,
@@ -19,8 +20,8 @@
    "contract_years": null,
    "date": "2026-09-15",
    "fee_eur": null,
-   "from": "VALENCIA",
-   "from_team_id": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
    "low_confidence": false,
    "player": "MONTERO, JEAN",
    "player_id": "010042",
@@ -28,13 +29,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Olympiacos Piraeus",
    "to_team_id": "OLY",
    "type": "arrival"
   }
  ],
  "name": "MONTERO, JEAN",
+ "nationalities": [
+  "Dominican Republic"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

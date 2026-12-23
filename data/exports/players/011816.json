@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Italy",
  "birth_date": "1995-11-07",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-07",
    "fee_eur": null,
-   "from": "VIRTUS BOLOGNA",
-   "from_team_id": null,
+   "from": "Virtus Bologna",
+   "from_team_id": "VIR",
    "low_confidence": false,
    "player": "AKELE, NICOLA",
    "player_id": "011816",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
   }
  ],
  "name": "AKELE, NICOLA",
+ "nationalities": [
+  "Italy"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

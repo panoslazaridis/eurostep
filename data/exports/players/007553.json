@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Poland",
  "birth_date": "2000-11-19",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "UNICAJA MALAGA",
-   "from_team_id": null,
+   "from": "Unicaja Malaga",
+   "from_team_id": "MAL",
    "low_confidence": false,
    "player": "BALCEROWSKI, OLEK",
    "player_id": "007553",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
   }
  ],
  "name": "BALCEROWSKI, OLEK",
+ "nationalities": [
+  "Poland"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

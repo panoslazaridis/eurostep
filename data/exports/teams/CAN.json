@@ -1,7 +1,62 @@
 {
  "id": "CAN",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "Dreamland Gran Canaria",
+   "from_team_id": "CAN",
+   "low_confidence": false,
+   "player": "URBANIAK, JAKUB",
+   "player_id": "012777",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "Dreamland Gran Canaria",
+   "from_team_id": "CAN",
+   "low_confidence": false,
+   "player": "SAMAR, ZIGA",
+   "player_id": "007550",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Recoletas Salud San Pablo Burgos",
+   "to_team_id": "BGS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Dreamland Gran Canaria",
+   "from_team_id": "CAN",
+   "low_confidence": false,
+   "player": "VILA, ERIC",
+   "player_id": "006082",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Kids&Us Manresa",
+   "to_team_id": "MAN",
+   "type": "arrival"
+  }
+ ],
  "name": "Dreamland Gran Canaria",
  "recent_games": [
   {

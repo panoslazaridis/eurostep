@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Ukraine",
  "birth_date": "2003-05-23",
  "claims": [],
  "contract": null,
@@ -7,24 +8,6 @@
  "height_cm": 201,
  "id": "010268",
  "movements": [
-  {
-   "contract_years": null,
-   "date": "2026-12-08",
-   "fee_eur": null,
-   "from": "OREGON DUCKS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KOBZYSTYI, OLEKSANDR",
-   "player_id": "010268",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Riga Zelli",
-   "to_team_id": "RIG",
-   "type": "arrival"
-  },
   {
    "contract_years": null,
    "date": "2026-12-07",
@@ -38,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Riga Zelli",
    "to_team_id": "RIG",
    "type": "arrival"
   }
  ],
  "name": "KOBZYSTYI, OLEKSANDR",
+ "nationalities": [
+  "Ukraine"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

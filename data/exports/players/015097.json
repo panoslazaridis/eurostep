@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1998-04-13",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-10",
    "fee_eur": null,
-   "from": "RYTAS VILNIUS",
-   "from_team_id": null,
+   "from": "Rytas Vilnius",
+   "from_team_id": "LIE",
    "low_confidence": false,
    "player": "HARDING, JERRICK",
    "player_id": "015097",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
   }
  ],
  "name": "HARDING, JERRICK",
+ "nationalities": [
+  "United States",
+  "Poland"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Spain",
  "birth_date": "2004-08-09",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "BASKONIA",
-   "from_team_id": null,
+   "from": "Kosner Baskonia Vitoria-Gasteiz",
+   "from_team_id": "BAS",
    "low_confidence": false,
    "player": "VILLAR, RAFA",
    "player_id": "010035",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Kids&Us Manresa",
    "to_team_id": "MAN",
    "type": "arrival"
   }
  ],
  "name": "VILLAR, RAFA",
+ "nationalities": [
+  "Spain"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

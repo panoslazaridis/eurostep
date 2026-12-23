@@ -1,24 +1,8 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1997-10-15",
- "claims": [
-  {
-   "claim_type": "interest",
-   "confidence": 36.0,
-   "published_at": "2026-12-20",
-   "source_outlet": "Sportando",
-   "source_url": "https://sportando.basketball/en/valencia-ankle-injury-for-tj-shorts-he-will-miss-tenerife-game/",
-   "sources": [
-    {
-     "source_outlet": "Sportando",
-     "source_url": "https://sportando.basketball/en/valencia-ankle-injury-for-tj-shorts-he-will-miss-tenerife-game/"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Valencia, ankle injury for TJ Shorts: he will miss Tenerife game",
-   "trending": true
-  }
- ],
+ "claims": [],
  "contract": null,
  "country": "North Macedonia",
  "height_cm": 175,
@@ -37,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Valencia Basket",
    "to_team_id": "PAM",
    "type": "arrival"
   }
  ],
  "name": "SHORTS, TJ",
+ "nationalities": [
+  "United States",
+  "North Macedonia"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

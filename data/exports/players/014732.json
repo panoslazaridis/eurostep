@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2000-10-12",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Bayern Munich",
    "to_team_id": "MUN",
    "type": "arrival"
   }
  ],
  "name": "BEAUCHAMP, MARJON",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

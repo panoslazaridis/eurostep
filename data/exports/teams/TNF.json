@@ -6,8 +6,8 @@
    "contract_years": null,
    "date": "2026-12-18",
    "fee_eur": null,
-   "from": "REAL MADRID",
-   "from_team_id": null,
+   "from": "Real Madrid",
+   "from_team_id": "MAD",
    "low_confidence": false,
    "player": "SHULGA, MAKSYM",
    "player_id": "015102",
@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
@@ -31,12 +31,12 @@
    "player_id": "JUJ",
    "provenance": "derived",
    "salary_eur": null,
-   "season_id": "U2026",
+   "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
+   "status": "detected",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
+   "type": "transfer"
   },
   {
    "contract_years": null,
@@ -51,7 +51,43 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
+   "low_confidence": false,
+   "player": "LOPEZ-AROSTEGUI, XABI",
+   "player_id": "005356",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Lokomotiv Kuban Krasnodar",
+   "from_team_id": "TIV",
+   "low_confidence": false,
+   "player": "HUNTER, VINCE",
+   "player_id": "007018",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
@@ -69,7 +105,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
@@ -78,26 +114,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "LOKOMOTIV KUBAN",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HUNTER, VINCE",
-   "player_id": "007018",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "La Laguna Tenerife",
-   "to_team_id": "TNF",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "SAN PABLO BURGOS",
-   "from_team_id": null,
+   "from": "Recoletas Salud San Pablo Burgos",
+   "from_team_id": "BGS",
    "low_confidence": false,
    "player": "HAPP, ETHAN",
    "player_id": "009864",
@@ -105,25 +123,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "La Laguna Tenerife",
-   "to_team_id": "TNF",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "VALENCIA BASKET",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "LOPEZ-AROSTEGUI, XABI",
-   "player_id": "005356",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
@@ -141,7 +141,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
@@ -159,9 +159,27 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "La Laguna Tenerife",
+   "from_team_id": "TNF",
+   "low_confidence": false,
+   "player": "FRIDRIKSSON, ELVAR",
+   "player_id": "014907",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Neptunas Klaipeda",
+   "to_team_id": "KLA",
    "type": "arrival"
   }
  ],
@@ -893,47 +911,6 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 420488
-   }
-  },
-  {
-   "availability": null,
-   "birth_date": "2002-06-25",
-   "country": "Ukraine",
-   "id": "015102",
-   "name": "SHULGA, MAKSYM",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-12-21",
-    "factors": {
-     "age_factor": 0.98,
-     "best_euro_signal": 4.582,
-     "blended_production": 4.582,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 0.98,
-     "seasons_used": [
-      "E2026"
-     ]
-    },
-    "high": 530589,
-    "inputs": {
-     "age": 24,
-     "nba_career_minutes": 0.0,
-     "position": "Forward",
-     "seasons": [
-      {
-       "competition": "E",
-       "minutes": 20.9,
-       "minutes_share": 0.131,
-       "pir_per36": 1.72,
-       "season_id": "E2026"
-      }
-     ]
-    },
-    "low": 368714,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 449652
    }
   },
   {

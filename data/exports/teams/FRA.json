@@ -15,25 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Skyliners Frankfurt",
-   "to_team_id": "FRA",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-14",
-   "fee_eur": null,
-   "from": "GLINT MANISA BASKET",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MINTZ, JUDAH",
-   "player_id": "015124",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Skyliners Frankfurt",
    "to_team_id": "FRA",
    "type": "arrival"
@@ -51,7 +33,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Skyliners Frankfurt",
+   "to_team_id": "FRA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-14",
+   "fee_eur": null,
+   "from": "GLINT MANISA BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MINTZ, JUDAH",
+   "player_id": "015124",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Skyliners Frankfurt",
    "to_team_id": "FRA",
    "type": "arrival"
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Skyliners Frankfurt",
    "to_team_id": "FRA",
    "type": "arrival"
@@ -78,26 +78,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "NINERS CHEMNITZ",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BEDIME, ROMAN",
-   "player_id": "013897",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Skyliners Frankfurt",
-   "to_team_id": "FRA",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "RATIOPHARM ULM",
-   "from_team_id": null,
+   "from": "ratiopharm ulm",
+   "from_team_id": "ULM",
    "low_confidence": false,
    "player": "KLEPEISZ, THOMAS",
    "player_id": "010582",
@@ -105,7 +87,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Skyliners Frankfurt",
+   "to_team_id": "FRA",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "NINERS Chemnitz",
+   "from_team_id": "NIN",
+   "low_confidence": false,
+   "player": "BEDIME, ROMAN",
+   "player_id": "013897",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Skyliners Frankfurt",
    "to_team_id": "FRA",
    "type": "arrival"
@@ -245,10 +245,64 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1984-05-05",
+   "country": "Finland",
+   "id": "001141",
+   "name": "HUFF, SHAWN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-12-16",
+   "country": "United States of America",
+   "id": "003480",
+   "name": "ROBERTSON, QUANTEZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-04-29",
+   "country": "Germany",
+   "id": "004845",
+   "name": "VARGAS, AKEEM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-08-31",
+   "country": "Germany",
+   "id": "005424",
+   "name": "FREUDENBERG, RICHARD",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1997-11-30",
    "country": "Germany",
    "id": "006254",
    "name": "POELKING, MOSES",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-10-26",
+   "country": "United States of America",
+   "id": "006623",
+   "name": "MURPHY, ERIK",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-05-22",
+   "country": "Germany",
+   "id": "006923",
+   "name": "KAYSER, AARON",
    "position": "Center",
    "valuation": null
   },
@@ -295,6 +349,60 @@
   },
   {
    "availability": null,
+   "birth_date": "1998-07-03",
+   "country": "Sweden",
+   "id": "008410",
+   "name": "CLARANCE, ELIJAH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-04-06",
+   "country": "Germany",
+   "id": "008412",
+   "name": "ZEEB, GARAI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-06-19",
+   "country": "Canada",
+   "id": "008413",
+   "name": "HESLIP, BRADY THOMAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-01-16",
+   "country": "United States of America",
+   "id": "008414",
+   "name": "CLARK, JASON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-09-10",
+   "country": "Germany",
+   "id": "008415",
+   "name": "TRTOVAC, ARMIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-01-06",
+   "country": "Germany",
+   "id": "008416",
+   "name": "VOELLER, MARCO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2001-02-27",
    "country": "Germany",
    "id": "009077",
@@ -333,6 +441,15 @@
     "provenance": "model",
     "value_eur": 444255
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-09-27",
+   "country": "United States of America",
+   "id": "009272",
+   "name": "HOLDER, TRA",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,

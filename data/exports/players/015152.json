@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1997-12-02",
  "claims": [
   {
@@ -28,50 +29,18 @@
     {
      "source_outlet": "Basketballsphere",
      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmNuajVVSDVCZHBqTHgwU1VjWWhHcWRYV1haQjRoWVJ6S2E1N0VQZGxGRG43QmpPbnJrU1IyOUdxaUdoeFFwS05IMVNqcy1QbUxFMnhHX0lDOXlLQlpBMlg3V1FqZFBVMWstM2V4a0VZU2tZcnZvc1Z1aHJDOUluXzZySmhub2E4TlE?oc=5"
+    },
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGJla1NtLW95NlpqOTJNWS1TM3dmWHVDVXZsQmlMYWxBZVA0d0dXcFpHYnNvYzllT1Y0UlpZOUs3X3hnSm8tRHZocmtiMzdzbTEyM1p2dFFnR1JvQi1rTUFEdTlQUTRJb3dBWFI1bno5Q2V0VTVYaUpjd05hS1VTYV9rZmFoaUJTX1FrVEtaNG9YMzg0aG1EYkJ5c0R2MHpheUpGLXdJSQ?oc=5"
+    },
+    {
+     "source_outlet": "Eurohoops",
+     "source_url": "https://www.eurohoops.net/en/euroleague/2051789/ofer-yannay-talks-jared-butler-hapoel-zvezda-euroleague/"
     }
    ],
    "status": "rumour",
    "summary": "Eugene German leaves Hapoel Tel Aviv amid expected Jared Butler arrival",
-   "trending": true
-  },
-  {
-   "claim_type": "interest",
-   "confidence": 30.44765810407269,
-   "published_at": "2026-12-18",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGJla1NtLW95NlpqOTJNWS1TM3dmWHVDVXZsQmlMYWxBZVA0d0dXcFpHYnNvYzllT1Y0UlpZOUs3X3hnSm8tRHZocmtiMzdzbTEyM1p2dFFnR1JvQi1rTUFEdTlQUTRJb3dBWFI1bno5Q2V0VTVYaUpjd05hS1VTYV9rZmFoaUJTX1FrVEtaNG9YMzg0aG1EYkJ5c0R2MHpheUpGLXdJSQ?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGJla1NtLW95NlpqOTJNWS1TM3dmWHVDVXZsQmlMYWxBZVA0d0dXcFpHYnNvYzllT1Y0UlpZOUs3X3hnSm8tRHZocmtiMzdzbTEyM1p2dFFnR1JvQi1rTUFEdTlQUTRJb3dBWFI1bno5Q2V0VTVYaUpjd05hS1VTYV9rZmFoaUJTX1FrVEtaNG9YMzg0aG1EYkJ5c0R2MHpheUpGLXdJSQ?oc=5"
-    },
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://www.eurohoops.net/en/euroleague/2051789/ofer-yannay-talks-jared-butler-hapoel-zvezda-euroleague/"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Hapoel nears Jared Butler deal with Zvezda, releases Eugene German",
-   "trending": true
-  },
-  {
-   "claim_type": "interest",
-   "confidence": 37.116110967414166,
-   "published_at": "2026-12-18",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://www.eurohoops.net/en/euroleague/2051789/ofer-yannay-talks-jared-butler-hapoel-zvezda-euroleague/",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGJla1NtLW95NlpqOTJNWS1TM3dmWHVDVXZsQmlMYWxBZVA0d0dXcFpHYnNvYzllT1Y0UlpZOUs3X3hnSm8tRHZocmtiMzdzbTEyM1p2dFFnR1JvQi1rTUFEdTlQUTRJb3dBWFI1bno5Q2V0VTVYaUpjd05hS1VTYV9rZmFoaUJTX1FrVEtaNG9YMzg0aG1EYkJ5c0R2MHpheUpGLXdJSQ?oc=5"
-    },
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://www.eurohoops.net/en/euroleague/2051789/ofer-yannay-talks-jared-butler-hapoel-zvezda-euroleague/"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Hapoel nears Jared Butler deal with Zvezda, releases Eugene German",
    "trending": true
   }
  ],
@@ -93,7 +62,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -111,13 +80,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel IBI Tel Aviv",
    "to_team_id": "HTA",
    "type": "arrival"
   }
  ],
  "name": "GERMAN, EUGENE",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

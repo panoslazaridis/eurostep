@@ -4,6 +4,24 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
+   "low_confidence": false,
+   "player": "ANDERSON, JUSTIN",
+   "player_id": "012795",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-03",
    "fee_eur": null,
    "from": "Dubai Basketball",
@@ -15,17 +33,35 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
   },
   {
    "contract_years": null,
+   "date": "2026-11-23",
+   "fee_eur": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
+   "low_confidence": false,
+   "player": "ABASS, AWUDU",
+   "player_id": "003527",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Virtus Bologna",
+   "to_team_id": "VIR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-11-16",
    "fee_eur": null,
-   "from": "CB 1939 CANARIAS",
-   "from_team_id": null,
+   "from": "La Laguna Tenerife",
+   "from_team_id": "TNF",
    "low_confidence": false,
    "player": "HUERTAS, MARCELINHO",
    "player_id": "JUJ",
@@ -33,28 +69,10 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "Dubai Basketball",
-   "from_team_id": "DUB",
-   "low_confidence": false,
-   "player": "KAMENJAS, KENAN",
-   "player_id": "008325",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
+   "type": "transfer"
   },
   {
    "contract_years": null,
@@ -69,10 +87,46 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
+   "low_confidence": false,
+   "player": "KAMENJAS, KENAN",
+   "player_id": "008325",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
+   "low_confidence": false,
+   "player": "CABOCLO, BRUNO",
+   "player_id": "012096",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Hapoel IBI Tel Aviv",
+   "to_team_id": "HTA",
+   "type": "arrival"
   },
   {
    "contract_years": null,
@@ -87,7 +141,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -105,7 +159,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -123,17 +177,35 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
   },
   {
    "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "Dubai Basketball",
+   "from_team_id": "DUB",
+   "low_confidence": false,
+   "player": "RYAN, MATT",
+   "player_id": "014177",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-09-03",
    "fee_eur": null,
-   "from": "FC BARCELONA",
-   "from_team_id": null,
+   "from": "FC Barcelona",
+   "from_team_id": "BAR",
    "low_confidence": false,
    "player": "SHENGELIA, TORNIKE",
    "player_id": "001133",
@@ -141,7 +213,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -159,7 +231,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -177,7 +249,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -195,28 +267,10 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-08-12",
-   "fee_eur": null,
-   "from": null,
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KAMENJAS, KENAN",
-   "player_id": "008325",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dubai Basketball",
-   "to_team_id": "DUB",
-   "type": "arrival"
   },
   {
    "contract_years": null,
@@ -231,7 +285,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -249,7 +303,25 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Dubai Basketball",
+   "to_team_id": "DUB",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-08-12",
+   "fee_eur": null,
+   "from": null,
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "KAMENJAS, KENAN",
+   "player_id": "008325",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
@@ -1127,6 +1199,88 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 400377
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-01-15",
+   "country": "Australia",
+   "id": "014141",
+   "name": "ARMSTRONG, TARAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.263,
+     "blended_production": 4.263,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 488202,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 40.0,
+       "minutes_share": 0.143,
+       "pir_per36": -3.6,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 339259,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 413731
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-12-12",
+   "country": "United States of America",
+   "id": "014157",
+   "name": "ELLIS, BOOGIE",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.154,
+     "blended_production": 6.154,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 907332,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 88.8,
+       "minutes_share": 0.444,
+       "pir_per36": 17.42,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 630519,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 768926
    }
   },
   {

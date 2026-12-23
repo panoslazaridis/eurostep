@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Germany",
  "birth_date": "1995-02-28",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-10",
    "fee_eur": null,
-   "from": "RATIOPHARM ULM",
-   "from_team_id": null,
+   "from": "ratiopharm ulm",
+   "from_team_id": "ULM",
    "low_confidence": false,
    "player": "SENGFELDER, CHRISTIAN",
    "player_id": "013917",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Recoletas Salud San Pablo Burgos",
    "to_team_id": "BGS",
    "type": "arrival"
   }
  ],
  "name": "SENGFELDER, CHRISTIAN",
+ "nationalities": [
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1990-08-17",
  "claims": [
   {
@@ -28,24 +29,6 @@
    "contract_years": null,
    "date": "2026-12-17",
    "fee_eur": null,
-   "from": "TURK TELEKOM",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MCKISSIC, SHAQUIELLE",
-   "player_id": "007853",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Olympiacos Piraeus",
-   "to_team_id": "OLY",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
    "from": "Turk Telekom Ankara",
    "from_team_id": "TTK",
    "low_confidence": false,
@@ -53,19 +36,19 @@
    "player_id": "007853",
    "provenance": "derived",
    "salary_eur": null,
-   "season_id": "U2026",
+   "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
+   "status": "detected",
+   "to": "Olympiacos Piraeus",
+   "to_team_id": "OLY",
+   "type": "transfer"
   },
   {
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "OLYMPIACOS PIRAEUS",
-   "from_team_id": null,
+   "from": "Olympiacos Piraeus",
+   "from_team_id": "OLY",
    "low_confidence": false,
    "player": "MCKISSIC, SHAQUIELLE",
    "player_id": "007853",
@@ -73,13 +56,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
   }
  ],
  "name": "MCKISSIC, SHAQUIELLE",
+ "nationalities": [
+  "United States",
+  "Azerbaijan"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

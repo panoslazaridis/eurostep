@@ -8,6 +8,7 @@
   "source_url": "https://www.eurohoops.net/en/euroleague/2051694/injury-report-round-18-punter-questionable-hayes-davis-walker-out-vezenkov-returns-euroleague/",
   "status": "out"
  },
+ "birth_country": "France",
  "birth_date": "2000-08-09",
  "claims": [],
  "contract": null,
@@ -19,8 +20,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "AS MONACO",
-   "from_team_id": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
    "low_confidence": false,
    "player": "MAKOUNDOU, YOAN",
    "player_id": "011935",
@@ -28,13 +29,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "FC Barcelona",
    "to_team_id": "BAR",
    "type": "arrival"
   }
  ],
  "name": "MAKOUNDOU, YOAN",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [
@@ -215,8 +219,8 @@
    }
   }
  ],
- "team": "AS Monaco",
- "team_id": "MCO",
+ "team": "FC Barcelona",
+ "team_id": "BAR",
  "valuation": {
   "date": "2026-12-21",
   "factors": {

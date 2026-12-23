@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Germany",
  "birth_date": "2003-10-12",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "ALBA BERLIN",
-   "from_team_id": null,
+   "from": "ALBA Berlin",
+   "from_team_id": "BER",
    "low_confidence": false,
    "player": "RATAJ, MICHAEL",
    "player_id": "010072",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "ratiopharm ulm",
    "to_team_id": "ULM",
    "type": "arrival"
   }
  ],
  "name": "RATAJ, MICHAEL",
+ "nationalities": [
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

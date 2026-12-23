@@ -1,7 +1,26 @@
 {
  "id": "MBA",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "Mornar Bar",
+   "from_team_id": "MBA",
+   "low_confidence": false,
+   "player": "ISLAMOVIC, ALIJA",
+   "player_id": "015051",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  }
+ ],
  "name": "Mornar Bar",
  "recent_games": [
   {

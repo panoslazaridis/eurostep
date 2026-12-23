@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1992-09-17",
  "claims": [],
  "contract": null,
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -38,13 +39,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "NINERS Chemnitz",
    "to_team_id": "NIN",
    "type": "arrival"
   }
  ],
  "name": "ATKINS, DARION",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

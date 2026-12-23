@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1995-05-30",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
   }
  ],
  "name": "GAUDOUX, LIONEL",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

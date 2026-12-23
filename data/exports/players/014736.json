@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2000-08-03",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Kosner Baskonia Vitoria-Gasteiz",
    "to_team_id": "BAS",
    "type": "arrival"
   }
  ],
  "name": "BAUGH, DAMION",
+ "nationalities": [
+  "United States",
+  "Democratic Republic of the Congo"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

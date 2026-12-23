@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1992-12-30",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dubai Basketball",
    "to_team_id": "DUB",
    "type": "arrival"
   }
  ],
  "name": "WALKUP, THOMAS",
+ "nationalities": [
+  "United States",
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

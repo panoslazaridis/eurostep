@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Germany",
  "birth_date": "1997-09-01",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
   }
  ],
  "name": "SCHNEIDER, TIM",
+ "nationalities": [
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

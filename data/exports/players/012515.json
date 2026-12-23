@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1994-03-02",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-07",
    "fee_eur": null,
-   "from": "AS MONACO",
-   "from_team_id": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
    "low_confidence": false,
    "player": "TARPEY, TERRY",
    "player_id": "012515",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Paris Basketball",
    "to_team_id": "PRS",
    "type": "arrival"
   }
  ],
  "name": "TARPEY, TERRY",
+ "nationalities": [
+  "France",
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

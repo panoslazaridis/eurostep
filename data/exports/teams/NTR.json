@@ -1,7 +1,44 @@
 {
  "id": "NTR",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "Nanterre 92",
+   "from_team_id": "NTR",
+   "low_confidence": false,
+   "player": "DOSSOU-YOVO, MATHIS",
+   "player_id": "007483",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Nanterre 92",
+   "from_team_id": "NTR",
+   "low_confidence": false,
+   "player": "FISCHER, LUCAS",
+   "player_id": "014918",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "ratiopharm ulm",
+   "to_team_id": "ULM",
+   "type": "arrival"
+  }
+ ],
  "name": "Nanterre 92",
  "recent_games": [
   {

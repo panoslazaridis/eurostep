@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Serbia",
  "birth_date": "1995-09-01",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
+   "from": "Cedevita Olimpija Ljubljana",
+   "from_team_id": "LJU",
    "low_confidence": false,
    "player": "JARAMAZ, OGNJEN",
    "player_id": "004058",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Lietkabelis Panevezys",
    "to_team_id": "LKB",
    "type": "arrival"
   }
  ],
  "name": "JARAMAZ, OGNJEN",
+ "nationalities": [
+  "Serbia",
+  "Serbia and Montenegro"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

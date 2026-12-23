@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -51,7 +51,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -87,61 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "U-BT Cluj-Napoca",
-   "to_team_id": "CLU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "PARTIZAN KK BELGRADE",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "ILLES, LUCA-IONUT",
-   "player_id": "012461",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "U-BT Cluj-Napoca",
-   "to_team_id": "CLU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "BC LIETKABELIS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KULLAMAE, KRISTIAN",
-   "player_id": "007729",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "U-BT Cluj-Napoca",
-   "to_team_id": "CLU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "CSM CSU ORADEA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "NICOLESCU, BOBE",
-   "player_id": "014845",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -159,7 +105,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -168,16 +114,16 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "NBA G LEAGUE",
+   "from": "BC LIETKABELIS",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "HILL, MALCOLM",
-   "player_id": "014844",
+   "player": "KULLAMAE, KRISTIAN",
+   "player_id": "007729",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -186,70 +132,16 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "IGOKEA MTEL",
+   "from": "PARTIZAN KK BELGRADE",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "BESS, JAVON",
-   "player_id": "013300",
+   "player": "ILLES, LUCA-IONUT",
+   "player_id": "012461",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "U-BT Cluj-Napoca",
-   "to_team_id": "CLU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "GALATASARAY ISTANBUL",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BISHOP, CHRISTIAN",
-   "player_id": "014843",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "U-BT Cluj-Napoca",
-   "to_team_id": "CLU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "CBC SIROKI BRIJEG",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MC CREARY, JALYN",
-   "player_id": "014841",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "U-BT Cluj-Napoca",
-   "to_team_id": "CLU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "BC AVTODOR SARATOV",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BESLAC, DUSAN",
-   "player_id": "014840",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -267,9 +159,81 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "U-BT Cluj-Napoca",
+   "from_team_id": "CLU",
+   "low_confidence": false,
+   "player": "WOODBURY, TREY",
+   "player_id": "013251",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "IGOKEA MTEL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BESS, JAVON",
+   "player_id": "013300",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "U-BT Cluj-Napoca",
+   "from_team_id": "CLU",
+   "low_confidence": false,
+   "player": "MOLINAR, IVERSON",
+   "player_id": "013926",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "U-BT Cluj-Napoca",
+   "from_team_id": "CLU",
+   "low_confidence": false,
+   "player": "CEASER, NIGHAEL",
+   "player_id": "014185",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "NINERS Chemnitz",
+   "to_team_id": "NIN",
    "type": "arrival"
   },
   {
@@ -285,7 +249,97 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BC AVTODOR SARATOV",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BESLAC, DUSAN",
+   "player_id": "014840",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CBC SIROKI BRIJEG",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MC CREARY, JALYN",
+   "player_id": "014841",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "GALATASARAY ISTANBUL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BISHOP, CHRISTIAN",
+   "player_id": "014843",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "NBA G LEAGUE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HILL, MALCOLM",
+   "player_id": "014844",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "U-BT Cluj-Napoca",
+   "to_team_id": "CLU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CSM CSU ORADEA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "NICOLESCU, BOBE",
+   "player_id": "014845",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "U-BT Cluj-Napoca",
    "to_team_id": "CLU",
    "type": "arrival"
@@ -425,6 +479,115 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1988-09-25",
+   "country": "Serbia",
+   "id": "000531",
+   "name": "GORDIC, NEMANJA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-02-14",
+   "country": "Lithuania",
+   "id": "001694",
+   "name": "KULVIETIS, SAULIUS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 2.041,
+     "blended_production": 2.041,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 88862,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 165.5,
+       "minutes_share": 0.243,
+       "pir_per36": 7.4,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 61751,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 75307
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-05-14",
+   "country": "Lithuania",
+   "id": "002012",
+   "name": "ORELIK, GEDIMINAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-06-11",
+   "country": "Finland",
+   "id": "002820",
+   "name": "SALIN, SASU",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-04-04",
+   "country": "Romania",
+   "id": "002875",
+   "name": "ALTIT, BEN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 3.326,
+     "blended_production": 3.326,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 323910,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 47.2,
+       "minutes_share": 0.091,
+       "pir_per36": -3.81,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 225090,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 274500
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1995-04-04",
    "country": "Spain",
    "id": "003540",
@@ -463,6 +626,33 @@
     "provenance": "model",
     "value_eur": 511820
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-11-28",
+   "country": "United States of America",
+   "id": "004862",
+   "name": "SEELEY, DENNIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-07-30",
+   "country": "Romania",
+   "id": "005373",
+   "name": "CATE, EMANUEL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-09-02",
+   "country": "Latvia",
+   "id": "005714",
+   "name": "MEJERIS, MAREKS",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -523,6 +713,64 @@
   },
   {
    "availability": null,
+   "birth_date": "1989-05-23",
+   "country": "Sweden",
+   "id": "006546",
+   "name": "TAYLOR, JEFFERY",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.4,
+     "best_euro_signal": 3.803,
+     "blended_production": 2.523,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 59000,
+    "inputs": {
+     "age": 37,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 325.0,
+       "minutes_share": 0.508,
+       "pir_per36": 5.32,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 320.7,
+       "minutes_share": 0.573,
+       "pir_per36": 10.22,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 41000,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 50000
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-10-09",
+   "country": "United States of America",
+   "id": "006618",
+   "name": "STEPHENS, DE'SHAWN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-05-25",
    "country": "Estonia",
    "id": "007729",
@@ -569,6 +817,136 @@
     "provenance": "model",
     "value_eur": 428717
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-05-27",
+   "country": "United States of America",
+   "id": "009298",
+   "name": "JONES, JALEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-02-16",
+   "country": "United States of America",
+   "id": "010446",
+   "name": "SANDERS, VICTOR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-10-30",
+   "country": "United States of America",
+   "id": "010569",
+   "name": "EDDIE, JARELL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-07-09",
+   "country": "United States of America",
+   "id": "010651",
+   "name": "HERVEY, KEVIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-11-08",
+   "country": "Romania",
+   "id": "010997",
+   "name": "LAPUSTE, DAVID",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-07-18",
+   "country": "Mali",
+   "id": "010999",
+   "name": "DIABY, MODIBO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-02-07",
+   "country": "Cuba",
+   "id": "011797",
+   "name": "GUZMAN, KAREL",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 6.305,
+     "blended_production": 5.827,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 754168,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 438.1,
+       "minutes_share": 0.608,
+       "pir_per36": 15.94,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 359.1,
+       "minutes_share": 0.598,
+       "pir_per36": 12.93,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 524083,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 639126
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-01-04",
+   "country": "Romania",
+   "id": "011798",
+   "name": "SZENTKUTI, AKOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-01-10",
+   "country": "Romania",
+   "id": "011799",
+   "name": "KUTI, NANDOR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-03-20",
+   "country": "Italy",
+   "id": "011800",
+   "name": "MEINDL, LEONARDO",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -629,6 +1007,24 @@
   },
   {
    "availability": null,
+   "birth_date": "2003-06-20",
+   "country": "Romania",
+   "id": "011907",
+   "name": "ROSCHNAFSKY, EDUARD",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-06-05",
+   "country": "United States of America",
+   "id": "012093",
+   "name": "SHEPHERD, KASEY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2007-01-08",
    "country": "Romania",
    "id": "012461",
@@ -670,6 +1066,64 @@
   },
   {
    "availability": null,
+   "birth_date": "2000-05-25",
+   "country": "Romania",
+   "id": "012620",
+   "name": "MACIUCA, MIHAI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-06-09",
+   "country": "Romania",
+   "id": "012684",
+   "name": "PETRIC, ALEXIS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 3.228,
+     "blended_production": 3.204,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 251987,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 2.3,
+       "minutes_share": 0.029,
+       "pir_per36": -46.62,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 1.6,
+       "minutes_share": 0.04,
+       "pir_per36": -45.47,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 175110,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 213549
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1999-06-03",
    "country": "United States of America",
    "id": "012801",
@@ -707,6 +1161,122 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 946504
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-04-01",
+   "country": "United States of America",
+   "id": "013300",
+   "name": "BESS, JAVON",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.598,
+     "blended_production": 3.271,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "U2024"
+     ]
+    },
+    "high": 309453,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 168.7,
+       "minutes_share": 0.469,
+       "pir_per36": 8.11,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 460.0,
+       "minutes_share": 0.575,
+       "pir_per36": 9.63,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 215044,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 262249
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-06-15",
+   "country": "Romania",
+   "id": "013301",
+   "name": "SOMACESCU, TUDOR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-02-11",
+   "country": "United States of America",
+   "id": "013302",
+   "name": "SIMPSON, ZAVIER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2009-02-05",
+   "country": "Romania",
+   "id": "013303",
+   "name": "MIRON, DARIUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 3.523,
+     "blended_production": 3.4,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 258173,
+    "inputs": {
+     "age": 17,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 5.7,
+       "minutes_share": 0.036,
+       "pir_per36": -25.19,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 2.0,
+       "minutes_share": 0.025,
+       "pir_per36": 17.7,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 179408,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 218791
    }
   },
   {
@@ -760,12 +1330,143 @@
   },
   {
    "availability": null,
+   "birth_date": "1998-04-09",
+   "country": "Ghana",
+   "id": "013514",
+   "name": "MENSAH, NATHAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.771,
+     "blended_production": 5.635,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025",
+      "E2024"
+     ]
+    },
+    "high": 891313,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 133.0,
+       "minutes_share": 0.416,
+       "pir_per36": 19.49,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 5.6,
+       "minutes_share": 0.07,
+       "pir_per36": -6.45,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 619387,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 755350
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-04-27",
+   "country": "Australia",
+   "id": "013927",
+   "name": "CREEK, MITCHELL",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.86,
+     "best_euro_signal": 11.608,
+     "blended_production": 11.608,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 1904935,
+    "inputs": {
+     "age": 34,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 574.9,
+       "minutes_share": 0.756,
+       "pir_per36": 23.61,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 1323768,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1614352
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2009-01-01",
    "country": "Romania",
    "id": "013936",
    "name": "TANCAU, TUDOR",
    "position": "Center",
    "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-10-12",
+   "country": "United States of America",
+   "id": "014838",
+   "name": "LIVINGSTON II, OTIS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 4.656,
+     "blended_production": 4.656,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 562280,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 140.8,
+       "minutes_share": 0.586,
+       "pir_per36": 14.58,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 390737,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 476509
+   }
   },
   {
    "availability": null,

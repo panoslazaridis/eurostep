@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1997-03-09",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "LDLC ASVEL VILLEURBANNE",
-   "from_team_id": null,
+   "from": "LDLC ASVEL Villeurbanne",
+   "from_team_id": "ASV",
    "low_confidence": false,
    "player": "WATSON, GLYNN",
    "player_id": "014013",
@@ -20,13 +21,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Umana Reyer Venice",
    "to_team_id": "VNC",
    "type": "arrival"
   }
  ],
  "name": "WATSON, GLYNN",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

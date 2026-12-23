@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "2007-12-06",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "LDLC ASVEL VILLEURBANNE",
-   "from_team_id": null,
+   "from": "LDLC ASVEL Villeurbanne",
+   "from_team_id": "ASV",
    "low_confidence": false,
    "player": "ATAMNA, ADAM",
    "player_id": "012268",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "ratiopharm ulm",
    "to_team_id": "ULM",
    "type": "arrival"
   }
  ],
  "name": "ATAMNA, ADAM",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

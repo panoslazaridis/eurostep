@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Canada",
  "birth_date": "1991-07-20",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
   }
  ],
  "name": "POWELL, DWIGHT",
+ "nationalities": [
+  "Canada"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

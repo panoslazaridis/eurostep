@@ -1,7 +1,26 @@
 {
  "id": "TIV",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Lokomotiv Kuban Krasnodar",
+   "from_team_id": "TIV",
+   "low_confidence": false,
+   "player": "HUNTER, VINCE",
+   "player_id": "007018",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "La Laguna Tenerife",
+   "to_team_id": "TNF",
+   "type": "arrival"
+  }
+ ],
  "name": "Lokomotiv Kuban Krasnodar",
  "recent_games": [
   {

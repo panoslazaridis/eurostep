@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Germany",
  "birth_date": "1997-04-13",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "VIRTUS BOLOGNA",
-   "from_team_id": null,
+   "from": "Virtus Bologna",
+   "from_team_id": "VIR",
    "low_confidence": false,
    "player": "JALLOW, KARIM",
    "player_id": "005422",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Baglietto Derthona Tortona",
    "to_team_id": "TRT",
    "type": "arrival"
   }
  ],
  "name": "JALLOW, KARIM",
+ "nationalities": [
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

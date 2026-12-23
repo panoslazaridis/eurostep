@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Spain",
  "birth_date": "1997-05-19",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "VALENCIA BASKET",
-   "from_team_id": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
    "low_confidence": false,
    "player": "LOPEZ-AROSTEGUI, XABI",
    "player_id": "005356",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "La Laguna Tenerife",
    "to_team_id": "TNF",
    "type": "arrival"
   }
  ],
  "name": "LOPEZ-AROSTEGUI, XABI",
+ "nationalities": [
+  "Spain"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

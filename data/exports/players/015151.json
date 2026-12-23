@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2000-05-08",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel IBI Tel Aviv",
    "to_team_id": "HTA",
    "type": "arrival"
   }
  ],
  "name": "TOPPIN, JACOB",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Mali",
  "birth_date": "2009-11-02",
  "claims": [],
  "contract": null,
@@ -20,18 +21,19 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Real Madrid",
    "to_team_id": "MAD",
    "type": "arrival"
   }
  ],
  "name": "DOLO, SEYDOU",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Real Madrid",
+ "team_id": "MAD",
  "valuation": null,
  "valuation_history": []
 }

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": null,
  "birth_date": "1994-10-10",
  "claims": [
   {
@@ -21,26 +22,6 @@
    "status": "reported",
    "summary": "Official: Unicaja signs Mike Tobey through end of season",
    "trending": true
-  },
-  {
-   "claim_type": "signing",
-   "confidence": 53.0,
-   "published_at": "2026-12-17",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://www.eurohoops.net/en/fiba-champions-league/2051320/after-nemanja-nedovic-unicaja-lands-mike-tobey/",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://www.eurohoops.net/en/fiba-champions-league/2051320/after-nemanja-nedovic-unicaja-lands-mike-tobey/"
-    },
-    {
-     "source_outlet": "Sportando",
-     "source_url": "https://sportando.basketball/en/official-unicaja-signs-mike-tobey-through-end-of-season/"
-    }
-   ],
-   "status": "reported",
-   "summary": "After Nemanja Nedovic, Unicaja lands Mike Tobey",
-   "trending": true
   }
  ],
  "contract": null,
@@ -49,6 +30,7 @@
  "id": "008966",
  "movements": [],
  "name": "TOBEY, MIKE",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

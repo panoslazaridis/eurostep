@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
@@ -33,63 +33,27 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
   },
   {
    "contract_years": null,
-   "date": "2026-09-08",
+   "date": "2026-09-14",
    "fee_eur": null,
-   "from": "ALBA FEHERVAR",
-   "from_team_id": null,
+   "from": "Dolomiti Energia Trento",
+   "from_team_id": "TRN",
    "low_confidence": false,
-   "player": "BIGELOW, ISAIAH",
-   "player_id": "014857",
+   "player": "JONES, DEVANTE",
+   "player_id": "013260",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dolomiti Energia Trento",
-   "to_team_id": "TRN",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "PISTOIA BASKET 2000",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "FLAUTO, COSIMO",
-   "player_id": "014856",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dolomiti Energia Trento",
-   "to_team_id": "TRN",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "PORTLAND TRAIL BLAZERS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "OLIVARI, QUINCY",
-   "player_id": "014855",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dolomiti Energia Trento",
-   "to_team_id": "TRN",
+   "status": "detected",
+   "to": "London Lions",
+   "to_team_id": "LLI",
    "type": "arrival"
   },
   {
@@ -105,25 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Dolomiti Energia Trento",
-   "to_team_id": "TRN",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "GIGANTES DE SAN FRANCISCO",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BROWN JR, CHARLIE",
-   "player_id": "014854",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
@@ -141,7 +87,79 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "GIGANTES DE SAN FRANCISCO",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BROWN JR, CHARLIE",
+   "player_id": "014854",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PORTLAND TRAIL BLAZERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "OLIVARI, QUINCY",
+   "player_id": "014855",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "PISTOIA BASKET 2000",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "FLAUTO, COSIMO",
+   "player_id": "014856",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Dolomiti Energia Trento",
+   "to_team_id": "TRN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "ALBA FEHERVAR",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "BIGELOW, ISAIAH",
+   "player_id": "014857",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
@@ -281,6 +299,51 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1992-11-12",
+   "country": "Italy",
+   "id": "000880",
+   "name": "GENTILE, ALESSANDRO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-11-17",
+   "country": "Italy",
+   "id": "001479",
+   "name": "UDOM, MATTIA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-06-03",
+   "country": "Lithuania",
+   "id": "002387",
+   "name": "ZUKAUSKAS, EIGIRDAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-11-05",
+   "country": "Italy",
+   "id": "005059",
+   "name": "ALVITI, DAVIDE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-06-09",
+   "country": "United States of America",
+   "id": "006371",
+   "name": "JOHNSON, DOMINIQUE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1986-03-20",
    "country": "Italy",
    "id": "006382",
@@ -335,6 +398,33 @@
     "provenance": "model",
     "value_eur": 50000
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-12-10",
+   "country": "United States of America",
+   "id": "006383",
+   "name": "LOCKETT, TRENT",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-12-14",
+   "country": "Italy",
+   "id": "006385",
+   "name": "PASCOLO, DAVIDE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-02-12",
+   "country": "United States of America",
+   "id": "006468",
+   "name": "CRAFT, AARON",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -395,6 +485,240 @@
   },
   {
    "availability": null,
+   "birth_date": "1998-07-10",
+   "country": "Lithuania",
+   "id": "006853",
+   "name": "JOGELA, MATAS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.98,
+     "blended_production": 5.557,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 746174,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 405.3,
+       "minutes_share": 0.563,
+       "pir_per36": 16.34,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 318.8,
+       "minutes_share": 0.469,
+       "pir_per36": 15.92,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 518527,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 632351
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-09-24",
+   "country": "United States of America",
+   "id": "007827",
+   "name": "BEHANAN, CHANE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-12-20",
+   "country": "Italy",
+   "id": "007828",
+   "name": "CONTI, LUCA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-02-05",
+   "country": "Portugal",
+   "id": "007835",
+   "name": "GOMES, BETO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-12-27",
+   "country": "Mexico",
+   "id": "007837",
+   "name": "GUTIERREZ, JORGE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-02-07",
+   "country": "Italy",
+   "id": "008441",
+   "name": "MIAN, FABIO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-12-29",
+   "country": "Italy",
+   "id": "008444",
+   "name": "VOLTOLINI, ALESSANDRO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-12-06",
+   "country": "Italy",
+   "id": "008446",
+   "name": "LADURNER, MAXIMILIAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-04-25",
+   "country": "United States of America",
+   "id": "009560",
+   "name": "BLACKMON, JAMES",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-01-13",
+   "country": "United States of America",
+   "id": "009562",
+   "name": "KNOX, JUSTIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-01-15",
+   "country": "United States of America",
+   "id": "009563",
+   "name": "KING, GEORGE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-05-31",
+   "country": "Italy",
+   "id": "009903",
+   "name": "BILIGHA, PAUL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-09-08",
+   "country": "Italy",
+   "id": "010146",
+   "name": "CALAMITA, ALESSIO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-10-18",
+   "country": "United States of America",
+   "id": "010254",
+   "name": "CRAWFORD, DREW",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-06-16",
+   "country": "United States of America",
+   "id": "010395",
+   "name": "SAUNDERS, WESLEY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-11-10",
+   "country": "United States of America",
+   "id": "010402",
+   "name": "ALDRIDGE, PEYTON",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 5.119,
+     "blended_production": 5.119,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 612899,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 511.4,
+       "minutes_share": 0.639,
+       "pir_per36": 12.32,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 425912,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 519406
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-09-10",
+   "country": "United States of America",
+   "id": "010430",
+   "name": "MARTIN, KELVIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-03-07",
+   "country": "United States of America",
+   "id": "010433",
+   "name": "MAYE, LUKE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2002-12-26",
    "country": "Italy",
    "id": "010597",
@@ -433,6 +757,51 @@
     "provenance": "model",
     "value_eur": 295782
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-04-12",
+   "country": "United States of America",
+   "id": "011041",
+   "name": "BRADFORD, DESONTA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-07-17",
+   "country": "Italy",
+   "id": "011043",
+   "name": "MORINA, RICHARD",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-05-11",
+   "country": "Italy",
+   "id": "011045",
+   "name": "DELL'ANNA, LORENZO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-01-15",
+   "country": "United States of America",
+   "id": "011046",
+   "name": "CAROLINE, JORDAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-01-27",
+   "country": "Romania",
+   "id": "012114",
+   "name": "BADALAU, DENIS",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -482,6 +851,65 @@
     "provenance": "model",
     "value_eur": 118191
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-03-22",
+   "country": "Italy",
+   "id": "012289",
+   "name": "AIRHIENBUWA, THEO",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.935,
+     "best_euro_signal": 2.731,
+     "blended_production": 2.731,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 215000,
+    "inputs": {
+     "age": 20,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 65.4,
+       "minutes_share": 0.163,
+       "pir_per36": 10.46,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 149407,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 182204
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-01-01",
+   "country": "United States of America",
+   "id": "012594",
+   "name": "STEPHENS, MYLES",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-08-23",
+   "country": "United States of America",
+   "id": "012596",
+   "name": "COOKE JR, DEREK",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -580,6 +1008,33 @@
     "provenance": "model",
     "value_eur": 631441
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-02-21",
+   "country": "Italy",
+   "id": "013273",
+   "name": "PLACINSCHI, CESARE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2009-04-13",
+   "country": "Italy",
+   "id": "013520",
+   "name": "MACHETTI, MARIO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-03-09",
+   "country": "Italy",
+   "id": "013521",
+   "name": "TRIGGIANI, TOBIA",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -727,6 +1182,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 178802
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-06-24",
+   "country": "United States of America",
+   "id": "014030",
+   "name": "BATTLE, KHALIF",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 1.463,
+     "blended_production": 1.463,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 91049,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 319.8,
+       "minutes_share": 0.571,
+       "pir_per36": 3.94,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 63272,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 77161
    }
   },
   {
@@ -1074,6 +1570,15 @@
     "provenance": "model",
     "value_eur": 317716
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-01-23",
+   "country": "Italy",
+   "id": "BFQ",
+   "name": "LECHTHALER, LUCA",
+   "position": "Center",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

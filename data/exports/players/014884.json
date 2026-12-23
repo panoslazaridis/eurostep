@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Lithuania",
  "birth_date": "2001-09-17",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "RYTAS VILNIUS",
-   "from_team_id": null,
+   "from": "Rytas Vilnius",
+   "from_team_id": "LIE",
    "low_confidence": false,
    "player": "NEMEIKSA, GYTIS",
    "player_id": "014884",
@@ -20,13 +21,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Lietkabelis Panevezys",
    "to_team_id": "LKB",
    "type": "arrival"
   }
  ],
  "name": "NEMEIKSA, GYTIS",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

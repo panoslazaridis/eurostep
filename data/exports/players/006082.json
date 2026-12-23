@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Spain",
  "birth_date": "1998-05-15",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "DREAMLAND GRAN CANARIA",
-   "from_team_id": null,
+   "from": "Dreamland Gran Canaria",
+   "from_team_id": "CAN",
    "low_confidence": false,
    "player": "VILA, ERIC",
    "player_id": "006082",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Kids&Us Manresa",
    "to_team_id": "MAN",
    "type": "arrival"
   }
  ],
  "name": "VILA, ERIC",
+ "nationalities": [
+  "Spain"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

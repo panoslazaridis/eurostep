@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1992-02-23",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "OLYMPIACOS PIRAEUS",
-   "from_team_id": null,
+   "from": "Olympiacos Piraeus",
+   "from_team_id": "OLY",
    "low_confidence": false,
    "player": "FALL, MOUSTAPHA",
    "player_id": "008811",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
   }
  ],
  "name": "FALL, MOUSTAPHA",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

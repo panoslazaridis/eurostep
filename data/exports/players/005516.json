@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Lithuania",
  "birth_date": "1996-06-24",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "NAPOLI",
-   "from_team_id": null,
+   "from": "Napoli Basketball",
+   "from_team_id": "NAP",
    "low_confidence": false,
    "player": "ZEMAITIS, KRISTUPAS",
    "player_id": "005516",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Neptunas Klaipeda",
    "to_team_id": "KLA",
    "type": "arrival"
   }
  ],
  "name": "ZEMAITIS, KRISTUPAS",
+ "nationalities": [
+  "Lithuania"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

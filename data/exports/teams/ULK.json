@@ -15,10 +15,10 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "transfer"
   },
   {
    "contract_years": null,
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
@@ -42,8 +42,8 @@
    "contract_years": null,
    "date": "2026-09-12",
    "fee_eur": null,
-   "from": "ANADOLU EFES ISTANBUL",
-   "from_team_id": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
    "low_confidence": false,
    "player": "LARKIN, SHANE",
    "player_id": "007200",
@@ -51,9 +51,27 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-12",
+   "fee_eur": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
+   "low_confidence": false,
+   "player": "JANTUNEN, MIKAEL",
+   "player_id": "012613",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Real Madrid",
+   "to_team_id": "MAD",
    "type": "arrival"
   },
   {
@@ -69,7 +87,61 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Fenerbahce Tarfin Istanbul",
+   "to_team_id": "ULK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-10",
+   "fee_eur": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
+   "low_confidence": false,
+   "player": "COLSON, BONZIE",
+   "player_id": "009783",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Maccabi Rapyd Tel Aviv",
+   "to_team_id": "TEL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
+   "low_confidence": false,
+   "player": "BACOT JR., ARMANDO",
+   "player_id": "014015",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Maccabi Rapyd Tel Aviv",
+   "to_team_id": "TEL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "FC Barcelona",
+   "from_team_id": "BAR",
+   "low_confidence": false,
+   "player": "CLYBURN, WILL",
+   "player_id": "004888",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
@@ -87,7 +159,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
@@ -105,7 +177,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
@@ -114,44 +186,8 @@
    "contract_years": null,
    "date": "2026-09-04",
    "fee_eur": null,
-   "from": "FC BARCELONA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "CLYBURN, WILL",
-   "player_id": "004888",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Fenerbahce Tarfin Istanbul",
-   "to_team_id": "ULK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "VALENCIA BASKET",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KEY, BRAXTON",
-   "player_id": "014168",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Fenerbahce Tarfin Istanbul",
-   "to_team_id": "ULK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "KOSNER BASKONIA VITORIA-GASTEIZ",
-   "from_team_id": null,
+   "from": "Kosner Baskonia Vitoria-Gasteiz",
+   "from_team_id": "BAS",
    "low_confidence": false,
    "player": "FORREST, TRENT",
    "player_id": "013367",
@@ -159,7 +195,43 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Fenerbahce Tarfin Istanbul",
+   "to_team_id": "ULK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "UNICS Kazan",
+   "from_team_id": "UNK",
+   "low_confidence": false,
+   "player": "BINGHAM, MARCUS",
+   "player_id": "013506",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Fenerbahce Tarfin Istanbul",
+   "to_team_id": "ULK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
+   "low_confidence": false,
+   "player": "KEY, BRAXTON",
+   "player_id": "014168",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
@@ -177,25 +249,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Fenerbahce Tarfin Istanbul",
-   "to_team_id": "ULK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "UNICS KAZAN",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "BINGHAM, MARCUS",
-   "player_id": "013506",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Fenerbahce Tarfin Istanbul",
    "to_team_id": "ULK",
    "type": "arrival"
@@ -333,6 +387,42 @@
   }
  ],
  "roster": [
+  {
+   "availability": null,
+   "birth_date": "1993-05-22",
+   "country": "Turkiye",
+   "id": "000981",
+   "name": "CANDAN, BERKAY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-04-10",
+   "country": "United States of America",
+   "id": "001324",
+   "name": "MUHAMMED, ALI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-05-09",
+   "country": "Serbia",
+   "id": "001413",
+   "name": "BJELICA, NEMANJA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-08-18",
+   "country": "Serbia",
+   "id": "002821",
+   "name": "BOGDANOVIC, BOGDAN",
+   "position": "Guard",
+   "valuation": null
+  },
   {
    "availability": null,
    "birth_date": "1991-01-26",
@@ -506,6 +596,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1991-10-24",
+   "country": "Germany",
+   "id": "003490",
+   "name": "BARTHEL, DANILO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1990-05-17",
    "country": "United States of America",
    "id": "004888",
@@ -563,6 +662,33 @@
   },
   {
    "availability": null,
+   "birth_date": "1988-01-22",
+   "country": "United States of America",
+   "id": "005216",
+   "name": "MCCOLLUM, ERRICK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-07-25",
+   "country": "United States of America",
+   "id": "005838",
+   "name": "WANAMAKER, BRAD",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-05-20",
+   "country": "United States of America",
+   "id": "006503",
+   "name": "UDOH, EKPE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-09-11",
    "country": "Lithuania",
    "id": "006896",
@@ -601,6 +727,64 @@
     "provenance": "model",
     "value_eur": 441061
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-28",
+   "country": "Turkiye",
+   "id": "006961",
+   "name": "BIBEROVIC, TARIK",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 7.565,
+     "blended_production": 7.515,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1190177,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 997.8,
+       "minutes_share": 0.608,
+       "pir_per36": 12.3,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 832.0,
+       "minutes_share": 0.562,
+       "pir_per36": 13.46,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 827072,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1008625
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-01-12",
+   "country": "Turkiye",
+   "id": "007122",
+   "name": "GEYIK, SAMET",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -658,6 +842,24 @@
     "provenance": "model",
     "value_eur": 1556477
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-01-01",
+   "country": "Turkiye",
+   "id": "007497",
+   "name": "TIRPANCI, ERGI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-03-14",
+   "country": "Canada",
+   "id": "007615",
+   "name": "BENNETT, ANTHONY",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -775,6 +977,82 @@
   },
   {
    "availability": null,
+   "birth_date": "1986-07-21",
+   "country": "United States of America",
+   "id": "007998",
+   "name": "THOMPSON, JASON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-04-21",
+   "country": "Latvia",
+   "id": "008104",
+   "name": "ZAGARS, ARTURS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.236,
+     "blended_production": 5.168,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 686103,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 56.4,
+       "minutes_share": 0.282,
+       "pir_per36": 13.41,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 328.1,
+       "minutes_share": 0.373,
+       "pir_per36": 14.04,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 476784,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 581444
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-01-02",
+   "country": "Turkiye",
+   "id": "008174",
+   "name": "EKSIOGLU, MERT",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-04-26",
+   "country": "Serbia",
+   "id": "008177",
+   "name": "SANCAKLI, EKREM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1996-03-29",
    "country": "United States of America",
    "id": "009863",
@@ -829,6 +1107,33 @@
     "provenance": "model",
     "value_eur": 2260090
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-11-17",
+   "country": "Canada",
+   "id": "010560",
+   "name": "PIERRE, DYSHAWN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-03-26",
+   "country": "United States of America",
+   "id": "010776",
+   "name": "O'QUINN, KYLE BRANDON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-04-22",
+   "country": "Turkiye",
+   "id": "012724",
+   "name": "MESTOGLU, HAMZA",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -934,6 +1239,56 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 648271
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-01-06",
+   "country": "Angola",
+   "id": "013696",
+   "name": "BANGO, JILSON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-11-28",
+   "country": "United States of America",
+   "id": "014016",
+   "name": "BOSTON JR., BRANDON",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.439,
+     "blended_production": 3.439,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 351962,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 331.3,
+       "minutes_share": 0.296,
+       "pir_per36": 11.63,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 244583,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 298273
    }
   },
   {
@@ -1122,6 +1477,24 @@
     "provenance": "model",
     "value_eur": 666133
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-03-26",
+   "country": "Turkiye",
+   "id": "LIM",
+   "name": "HERSEK, BARIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-08-15",
+   "country": "Serbia",
+   "id": "LMG",
+   "name": "MARJANOVIC, BOBAN",
+   "position": "Center",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Bahcesehir College Istanbul",
    "to_team_id": "BAH",
    "type": "arrival"
@@ -24,8 +24,8 @@
    "contract_years": null,
    "date": "2026-09-21",
    "fee_eur": null,
-   "from": "LE MANS SARTHE",
-   "from_team_id": null,
+   "from": "Le Mans Sarthe Basket",
+   "from_team_id": "LEM",
    "low_confidence": false,
    "player": "DILEO, DAVID",
    "player_id": "015183",
@@ -33,27 +33,27 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Bahcesehir College Istanbul",
    "to_team_id": "BAH",
    "type": "arrival"
   },
   {
    "contract_years": null,
-   "date": "2026-09-08",
+   "date": "2026-09-15",
    "fee_eur": null,
-   "from": "BAYERN MUNCHEN",
-   "from_team_id": null,
+   "from": "Bahcesehir College Istanbul",
+   "from_team_id": "BAH",
    "low_confidence": false,
-   "player": "MIKE, ISIAHA",
-   "player_id": "011836",
+   "player": "KORKMAZ, FURKAN",
+   "player_id": "005763",
    "provenance": "derived",
    "salary_eur": null,
-   "season_id": "U2026",
+   "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Bahcesehir College Istanbul",
-   "to_team_id": "BAH",
+   "status": "detected",
+   "to": "Besiktas Fuzul Istanbul",
+   "to_team_id": "BES",
    "type": "arrival"
   },
   {
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Bahcesehir College Istanbul",
    "to_team_id": "BAH",
    "type": "arrival"
@@ -87,7 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Bahcesehir College Istanbul",
    "to_team_id": "BAH",
    "type": "arrival"
@@ -105,7 +105,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Bahcesehir College Istanbul",
+   "to_team_id": "BAH",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BAYERN MUNCHEN",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MIKE, ISIAHA",
+   "player_id": "011836",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Bahcesehir College Istanbul",
    "to_team_id": "BAH",
    "type": "arrival"
@@ -498,6 +516,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1990-10-23",
+   "country": "Turkiye",
+   "id": "004999",
+   "name": "KILICLI, DENIZ",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-05-26",
    "country": "Turkiye",
    "id": "005275",
@@ -552,6 +579,33 @@
     "provenance": "model",
     "value_eur": 382588
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-01-05",
+   "country": "Turkiye",
+   "id": "005348",
+   "name": "ARNA, EGEHAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-03-17",
+   "country": "United States of America",
+   "id": "008003",
+   "name": "ROBINSON, THOMAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-01",
+   "country": "Turkiye",
+   "id": "008282",
+   "name": "ILYASOGLU, OMERCAN",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -612,6 +666,51 @@
   },
   {
    "availability": null,
+   "birth_date": "1993-02-17",
+   "country": "United States of America",
+   "id": "010398",
+   "name": "JONES, JAMAL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-10-11",
+   "country": "Turkiye",
+   "id": "010399",
+   "name": "OZDEMIR, HADI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-01-15",
+   "country": "Belgium",
+   "id": "010401",
+   "name": "AKYAZILI, THOMAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-09-25",
+   "country": "Turkiye",
+   "id": "010543",
+   "name": "YUCEORAL, ALI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-08-06",
+   "country": "Turkiye",
+   "id": "010544",
+   "name": "YILMAZ, AHMET",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-04-21",
    "country": "United States of America",
    "id": "010769",
@@ -650,6 +749,64 @@
     "provenance": "model",
     "value_eur": 706399
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-11-27",
+   "country": "United States of America",
+   "id": "011251",
+   "name": "HOMESLEY, CALEB",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 5.788,
+     "blended_production": 5.72,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 781518,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 459.3,
+       "minutes_share": 0.604,
+       "pir_per36": 14.73,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 476.8,
+       "minutes_share": 0.497,
+       "pir_per36": 17.37,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 543089,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 662304
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-04-14",
+   "country": "United States of America",
+   "id": "011821",
+   "name": "MASSINBURG, CJ",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -824,6 +981,145 @@
   },
   {
    "availability": null,
+   "birth_date": "1999-03-18",
+   "country": "United States of America",
+   "id": "012622",
+   "name": "MITCHELL, MATTHEW",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.566,
+     "blended_production": 3.125,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "E2024"
+     ]
+    },
+    "high": 297018,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 454.0,
+       "minutes_share": 0.54,
+       "pir_per36": 10.15,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 417.0,
+       "minutes_share": 0.359,
+       "pir_per36": 6.65,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 206403,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 251711
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-05-26",
+   "country": "United States of America",
+   "id": "013270",
+   "name": "FORD, JORDAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 9.36,
+     "blended_production": 5.42,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 740450,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 87.9,
+       "minutes_share": 0.244,
+       "pir_per36": 12.7,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 447.8,
+       "minutes_share": 0.622,
+       "pir_per36": 23.15,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 514550,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 627500
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-04-23",
+   "country": "Turkiye",
+   "id": "013519",
+   "name": "COSKUN, CENGIZ SARP",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 3.482,
+     "blended_production": 3.482,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 297271,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 1.9,
+       "minutes_share": 0.046,
+       "pir_per36": -19.46,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 206578,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 251925
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1998-05-09",
    "country": "Turkiye",
    "id": "013908",
@@ -869,6 +1165,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 1245798
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-25",
+   "country": "United States of America",
+   "id": "013909",
+   "name": "HALE, HUNTER",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.705,
+     "blended_production": 3.705,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 402894,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 353.7,
+       "minutes_share": 0.421,
+       "pir_per36": 13.54,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 279977,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 341436
    }
   },
   {

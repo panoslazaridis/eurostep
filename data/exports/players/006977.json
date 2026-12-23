@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Serbia",
  "birth_date": "1998-12-04",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "SLASK WROCLAW",
-   "from_team_id": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
    "low_confidence": false,
    "player": "DORDEVIC, STEFAN",
    "player_id": "006977",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Buducnost VOLI Podgorica",
    "to_team_id": "BUD",
    "type": "arrival"
   }
  ],
  "name": "DORDEVIC, STEFAN",
+ "nationalities": [
+  "Serbia",
+  "Serbia and Montenegro"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

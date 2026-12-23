@@ -1,7 +1,26 @@
 {
  "id": "DYR",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "Zenit St Petersburg",
+   "from_team_id": "DYR",
+   "low_confidence": false,
+   "player": "FRAZIER, TRENT",
+   "player_id": "015029",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Virtus Bologna",
+   "to_team_id": "VIR",
+   "type": "arrival"
+  }
+ ],
  "name": "Zenit St Petersburg",
  "recent_games": [
   {

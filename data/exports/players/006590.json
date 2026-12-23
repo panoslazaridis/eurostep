@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1988-02-24",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-12-17",
    "fee_eur": null,
-   "from": "ANADOLU EFES",
-   "from_team_id": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
    "low_confidence": false,
    "player": "BEAUBOIS, RODRIGUE",
    "player_id": "006590",
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Paris Basketball",
    "to_team_id": "PRS",
    "type": "arrival"
@@ -29,8 +30,8 @@
    "contract_years": null,
    "date": "2026-12-09",
    "fee_eur": null,
-   "from": "ANADOLU EFES",
-   "from_team_id": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
    "low_confidence": false,
    "player": "BEAUBOIS, RODRIGUE",
    "player_id": "006590",
@@ -38,13 +39,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Paris Basketball",
    "to_team_id": "PRS",
    "type": "arrival"
   }
  ],
  "name": "BEAUBOIS, RODRIGUE",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

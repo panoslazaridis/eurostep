@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Buducnost VOLI Podgorica",
    "to_team_id": "BUD",
    "type": "arrival"
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -42,8 +42,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "SLASK WROCLAW",
-   "from_team_id": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
    "low_confidence": false,
    "player": "DORDEVIC, STEFAN",
    "player_id": "006977",
@@ -51,43 +51,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Buducnost VOLI Podgorica",
-   "to_team_id": "BUD",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "U-BT CLUJ-NAPOCA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MOLINAR, IVERSON",
-   "player_id": "013926",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Buducnost VOLI Podgorica",
-   "to_team_id": "BUD",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "SC DERBI",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HADZIBEGOVIC, EMIR",
-   "player_id": "014847",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Buducnost VOLI Podgorica",
    "to_team_id": "BUD",
    "type": "arrival"
@@ -105,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Buducnost VOLI Podgorica",
    "to_team_id": "BUD",
    "type": "arrival"
@@ -123,9 +87,63 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Buducnost VOLI Podgorica",
    "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "U-BT Cluj-Napoca",
+   "from_team_id": "CLU",
+   "low_confidence": false,
+   "player": "MOLINAR, IVERSON",
+   "player_id": "013926",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SC DERBI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HADZIBEGOVIC, EMIR",
+   "player_id": "014847",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Buducnost VOLI Podgorica",
+   "to_team_id": "BUD",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Buducnost VOLI Podgorica",
+   "from_team_id": "BUD",
+   "low_confidence": false,
+   "player": "TANASKOVIC, NIKOLA",
+   "player_id": "005637",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
    "type": "arrival"
   }
  ],
@@ -263,6 +281,78 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1987-02-19",
+   "country": "Montenegro",
+   "id": "000202",
+   "name": "SEHOVIC, SUAD",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-04-16",
+   "country": "Serbia",
+   "id": "000529",
+   "name": "MICOV, VLADIMIR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-05-09",
+   "country": "United States of America",
+   "id": "001257",
+   "name": "REYNOLDS, JR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-09-10",
+   "country": "United States of America",
+   "id": "001335",
+   "name": "JAMES, SHAWN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-02-03",
+   "country": "United States of America",
+   "id": "001832",
+   "name": "DOELLMAN, JUSTIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-04-08",
+   "country": "Montenegro",
+   "id": "002551",
+   "name": "NIKOLIC, DANILO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-08-10",
+   "country": "Montenegro",
+   "id": "002740",
+   "name": "MIHAILOVIC, VLADIMIR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-07-29",
+   "country": "Montenegro",
+   "id": "002741",
+   "name": "BAROVIC, FILIP",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-04-14",
    "country": "France",
    "id": "003840",
@@ -317,6 +407,155 @@
     "provenance": "model",
     "value_eur": 818629
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-08-16",
+   "country": "Belgium",
+   "id": "003875",
+   "name": "LECOMTE, EMMANUEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-10-03",
+   "country": "Serbia",
+   "id": "003945",
+   "name": "APIC, DRAGAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-12-03",
+   "country": "United States of America",
+   "id": "004212",
+   "name": "WILLIAMS, MARCUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-05-06",
+   "country": "Slovenia",
+   "id": "004222",
+   "name": "OMIC, ALEN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-04-04",
+   "country": "Canada",
+   "id": "004305",
+   "name": "LANDRY, KYLE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-05-15",
+   "country": "Croatia",
+   "id": "004397",
+   "name": "JAGODIC-KURIDZA, MARKO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-06-10",
+   "country": "Serbia",
+   "id": "004573",
+   "name": "LAZIC, ALEKSANDAR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-04-29",
+   "country": "Croatia",
+   "id": "004585",
+   "name": "BOZIC, LUKA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-04-01",
+   "country": "Montenegro",
+   "id": "005357",
+   "name": "NIKOLIC, ZORAN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.671,
+     "blended_production": 3.671,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 434800,
+    "inputs": {
+     "age": 30,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 59.9,
+       "minutes_share": 0.214,
+       "pir_per36": 6.01,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 302149,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 368475
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-05-11",
+   "country": "Montenegro",
+   "id": "005584",
+   "name": "BACOVIC, VASILIJE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-05-22",
+   "country": "United States of America",
+   "id": "005897",
+   "name": "GIBSON, KYLE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-09-10",
+   "country": "United States of America",
+   "id": "006505",
+   "name": "WHITE, AARON",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-09-17",
+   "country": "Montenegro",
+   "id": "006561",
+   "name": "ILIC, ALEKSA",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -377,6 +616,33 @@
   },
   {
    "availability": null,
+   "birth_date": "1999-07-20",
+   "country": "Georgia",
+   "id": "006809",
+   "name": "BITADZE, GOGA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-04-21",
+   "country": "Montenegro",
+   "id": "006953",
+   "name": "DROBNJAK, IGOR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-11-27",
+   "country": "Bosnia and Herzegovina",
+   "id": "006970",
+   "name": "KOCIC, SRDAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1998-12-04",
    "country": "Serbia",
    "id": "006977",
@@ -426,6 +692,60 @@
   },
   {
    "availability": null,
+   "birth_date": "1992-07-04",
+   "country": "United States of America",
+   "id": "007050",
+   "name": "CLARKE, COTY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-08-12",
+   "country": "United States of America",
+   "id": "007359",
+   "name": "BAMFORTH, SCOTT",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-09-13",
+   "country": "Montenegro",
+   "id": "007398",
+   "name": "POPOVIC, PETAR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-03-03",
+   "country": "Montenegro",
+   "id": "007999",
+   "name": "BOJIC, BOGDAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-01-28",
+   "country": "Montenegro",
+   "id": "008000",
+   "name": "STAROVLAH, MILIC",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-09-05",
+   "country": "Canada",
+   "id": "008411",
+   "name": "BELL-HAYNES, TRAE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1992-12-16",
    "country": "France",
    "id": "008923",
@@ -472,6 +792,51 @@
     "provenance": "model",
     "value_eur": 557080
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-09-16",
+   "country": "Montenegro",
+   "id": "009214",
+   "name": "GRBOVIC, ANDRIJA",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-09-04",
+   "country": "United States of America",
+   "id": "009472",
+   "name": "WILEY, JACOB",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-04-08",
+   "country": "United States of America",
+   "id": "009558",
+   "name": "O'BRIEN, JALEEL",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-05-16",
+   "country": "United States of America",
+   "id": "009946",
+   "name": "REED, WILLIE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-12-29",
+   "country": "United States of America",
+   "id": "010248",
+   "name": "JONES, MARVIN",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -532,6 +897,149 @@
   },
   {
    "availability": null,
+   "birth_date": "1994-10-30",
+   "country": "United States of America",
+   "id": "010389",
+   "name": "FREEMAN, ALLERIK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-08-16",
+   "country": "United States of America",
+   "id": "010412",
+   "name": "VAUGHN, RASHAD",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-12-23",
+   "country": "United States of America",
+   "id": "010413",
+   "name": "PERRY, KENDRICK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-06-12",
+   "country": "United States of America",
+   "id": "010432",
+   "name": "WILLIAMS, JACOREY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-02-07",
+   "country": "United States of America",
+   "id": "011042",
+   "name": "REYNOLDS, CAMERON",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-03-09",
+   "country": "United States of America",
+   "id": "011150",
+   "name": "SULAIMON, RASHEED",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.93,
+     "best_euro_signal": 7.205,
+     "blended_production": 6.993,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 991222,
+    "inputs": {
+     "age": 32,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 464.6,
+       "minutes_share": 0.611,
+       "pir_per36": 17.28,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 546.1,
+       "minutes_share": 0.719,
+       "pir_per36": 15.43,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 688815,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 840019
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-07-26",
+   "country": "Canada",
+   "id": "011202",
+   "name": "SHAYOK, MARIAL",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 3.87,
+     "blended_production": 3.466,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026",
+      "E2024"
+     ]
+    },
+    "high": 328378,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 49.7,
+       "minutes_share": 0.311,
+       "pir_per36": 13.77,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "E",
+       "minutes": 302.1,
+       "minutes_share": 0.378,
+       "pir_per36": 10.25,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 228195,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 278287
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1993-05-09",
    "country": "United States of America",
    "id": "011281",
@@ -586,6 +1094,24 @@
     "provenance": "model",
     "value_eur": 1122785
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-12-31",
+   "country": "United States of America",
+   "id": "011808",
+   "name": "BOOTH, PHIL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-10-22",
+   "country": "United States of America",
+   "id": "012605",
+   "name": "ROSS, COLBEY",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -760,6 +1286,24 @@
   },
   {
    "availability": null,
+   "birth_date": "1999-03-08",
+   "country": "Croatia",
+   "id": "013258",
+   "name": "DREZNJAK, MATEO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-09-17",
+   "country": "United States of America",
+   "id": "013259",
+   "name": "AZUBUIKE, UDOKA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-03-01",
    "country": "United States of America",
    "id": "013276",
@@ -813,6 +1357,96 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 805543
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-09-05",
+   "country": "United States of America",
+   "id": "013396",
+   "name": "MAYS, SKYLAR",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.912,
+     "blended_production": 5.164,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025",
+      "E2024"
+     ]
+    },
+    "high": 663646,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 314.5,
+       "minutes_share": 0.414,
+       "pir_per36": 21.98,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 141.8,
+       "minutes_share": 0.253,
+       "pir_per36": 10.92,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 461177,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 562412
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-01-18",
+   "country": "United States of America",
+   "id": "013854",
+   "name": "THOMPSON, JAMES",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 2.823,
+     "blended_production": 2.823,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 276222,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 182.2,
+       "minutes_share": 0.325,
+       "pir_per36": 7.51,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 191951,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 234087
    }
   },
   {
@@ -953,6 +1587,24 @@
    "id": "015493",
    "name": "JOCOVIC, LUKA",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-06-18",
+   "country": "Serbia",
+   "id": "JMR",
+   "name": "SAVOVIC, BORIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-12-17",
+   "country": "Montenegro",
+   "id": "LUP",
+   "name": "SUBOTIC, BOJAN",
+   "position": "Forward",
    "valuation": null
   }
  ],

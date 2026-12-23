@@ -1,7 +1,26 @@
 {
  "id": "RIS",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-11-02",
+   "fee_eur": null,
+   "from": "Maccabi Rishon LeZion",
+   "from_team_id": "RIS",
+   "low_confidence": false,
+   "player": "KUTA, NATHAN",
+   "player_id": "015403",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Le Mans Sarthe Basket",
+   "to_team_id": "LEM",
+   "type": "arrival"
+  }
+ ],
  "name": "Maccabi Rishon LeZion",
  "recent_games": [
   {

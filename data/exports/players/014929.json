@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Canada",
  "birth_date": "1999-06-27",
  "claims": [],
  "contract": null,
@@ -20,13 +21,18 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "NINERS Chemnitz",
    "to_team_id": "NIN",
    "type": "arrival"
   }
  ],
  "name": "SMITH, STEFAN",
+ "nationalities": [
+  "United States",
+  "Canada",
+  "Jamaica"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

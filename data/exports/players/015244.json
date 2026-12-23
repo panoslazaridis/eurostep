@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2004-04-18",
  "claims": [
   {
@@ -37,13 +38,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Real Madrid",
    "to_team_id": "MAD",
    "type": "arrival"
   }
  ],
  "name": "SMITH JR, NICK",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Greece",
  "birth_date": "2010-05-01",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
   }
  ],
  "name": "VARVARITIS, IASON",
+ "nationalities": [
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Panathinaikos AKTOR Athens",
+ "team_id": "PAN",
  "valuation": null,
  "valuation_history": []
 }

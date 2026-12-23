@@ -15,35 +15,35 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
   },
   {
    "contract_years": null,
-   "date": "2026-09-07",
+   "date": "2026-09-21",
    "fee_eur": null,
-   "from": "INDIANA PACERS",
-   "from_team_id": null,
+   "from": "Armani Olimpia Milan",
+   "from_team_id": "MIL",
    "low_confidence": false,
-   "player": "MATHEWS, GARRISON",
-   "player_id": "014783",
+   "player": "SESTINA, NATHAN",
+   "player_id": "011980",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Armani Olimpia Milan",
-   "to_team_id": "MIL",
+   "status": "detected",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
    "type": "arrival"
   },
   {
    "contract_years": null,
    "date": "2026-09-07",
    "fee_eur": null,
-   "from": "VIRTUS BOLOGNA",
-   "from_team_id": null,
+   "from": "Virtus Bologna",
+   "from_team_id": "VIR",
    "low_confidence": false,
    "player": "AKELE, NICOLA",
    "player_id": "011816",
@@ -51,7 +51,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
@@ -87,7 +87,25 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Armani Olimpia Milan",
+   "to_team_id": "MIL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "INDIANA PACERS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MATHEWS, GARRISON",
+   "player_id": "014783",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
@@ -96,8 +114,8 @@
    "contract_years": null,
    "date": "2026-09-02",
    "fee_eur": null,
-   "from": "OLYMPIACOS PIRAEUS",
-   "from_team_id": null,
+   "from": "Olympiacos Piraeus",
+   "from_team_id": "OLY",
    "low_confidence": false,
    "player": "PETERS, ALEC",
    "player_id": "008829",
@@ -105,7 +123,25 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Armani Olimpia Milan",
+   "to_team_id": "MIL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-02",
+   "fee_eur": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
+   "low_confidence": false,
+   "player": "THOMPSON, DARIUS",
+   "player_id": "011078",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
@@ -123,7 +159,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
@@ -132,26 +168,8 @@
    "contract_years": null,
    "date": "2026-09-02",
    "fee_eur": null,
-   "from": "VALENCIA BASKET",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "THOMPSON, DARIUS",
-   "player_id": "011078",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Armani Olimpia Milan",
-   "to_team_id": "MIL",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-02",
-   "fee_eur": null,
-   "from": "ZALGIRIS KAUNAS",
-   "from_team_id": null,
+   "from": "Zalgiris Kaunas",
+   "from_team_id": "ZAL",
    "low_confidence": false,
    "player": "WRIGHT, MOSES",
    "player_id": "012878",
@@ -159,7 +177,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Armani Olimpia Milan",
    "to_team_id": "MIL",
    "type": "arrival"
@@ -299,6 +317,15 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1987-06-16",
+   "country": "France",
+   "id": "001392",
+   "name": "CAUSEUR, FABIEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1991-09-27",
    "country": "Italy",
    "id": "001518",
@@ -353,6 +380,24 @@
     "provenance": "model",
     "value_eur": 185819
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-09-02",
+   "country": "United States of America",
+   "id": "002812",
+   "name": "HINES, KYLE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-02-05",
+   "country": "United States of America",
+   "id": "003067",
+   "name": "JERRELLS, CURTIS",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -413,6 +458,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1989-03-11",
+   "country": "United States of America",
+   "id": "004331",
+   "name": "DELANEY, MALCOLM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1996-04-05",
    "country": "Italy",
    "id": "005670",
@@ -467,6 +521,15 @@
     "provenance": "model",
     "value_eur": 487513
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-12-11",
+   "country": "United States of America",
+   "id": "005775",
+   "name": "BARON, BILLY",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -705,6 +768,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1993-09-06",
+   "country": "United States of America",
+   "id": "009960",
+   "name": "POYTHRESS, ALEX",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-05-04",
    "country": "Italy",
    "id": "011078",
@@ -819,6 +891,24 @@
   },
   {
    "availability": null,
+   "birth_date": "1991-07-15",
+   "country": "United States of America",
+   "id": "011206",
+   "name": "DANIELS, TROY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-04-05",
+   "country": "United States of America",
+   "id": "011307",
+   "name": "KELL, TREY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-11-07",
    "country": "Italy",
    "id": "011816",
@@ -872,6 +962,64 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 384408
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-14",
+   "country": "United States of America",
+   "id": "011941",
+   "name": "GILLESPIE, FREDDIE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-04-01",
+   "country": "United Kingdom",
+   "id": "012593",
+   "name": "ELLIS, QUINN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 10.15,
+     "blended_production": 8.236,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 1366183,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 911.8,
+       "minutes_share": 0.633,
+       "pir_per36": 16.03,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 405.5,
+       "minutes_share": 0.634,
+       "pir_per36": 12.25,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 949382,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1157783
    }
   },
   {
@@ -1126,6 +1274,33 @@
    "id": "015557",
    "name": "ONYEMA, ZE'RIK",
    "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1980-04-30",
+   "country": "Spain",
+   "id": "AJG",
+   "name": "SCOLA, LUIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-11-27",
+   "country": "Italy",
+   "id": "CCD",
+   "name": "DATOME, LUIGI",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-06-21",
+   "country": "Italy",
+   "id": "KIW",
+   "name": "CINCIARINI, ANDREA",
+   "position": "Guard",
    "valuation": null
   }
  ],

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Canada",
  "birth_date": "1999-12-27",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "SLASK WROCLAW",
-   "from_team_id": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
    "low_confidence": false,
    "player": "KIRKWOOD, NOAH",
    "player_id": "013920",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
   }
  ],
  "name": "KIRKWOOD, NOAH",
+ "nationalities": [
+  "Canada"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

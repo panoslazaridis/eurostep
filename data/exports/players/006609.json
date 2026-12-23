@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Latvia",
  "birth_date": "1998-10-23",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Roma Basketball",
    "to_team_id": "BCR",
    "type": "arrival"
   }
  ],
  "name": "STRAUTINS, ARTURS",
+ "nationalities": [
+  "Latvia"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

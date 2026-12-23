@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "England",
  "birth_date": "2007-04-13",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Slask Wroclaw",
    "to_team_id": "WRO",
    "type": "arrival"
   }
  ],
  "name": "DUNIN-WASOWICZ, LEON",
+ "nationalities": [
+  "Bosnia and Herzegovina"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Slask Wroclaw",
+ "team_id": "WRO",
  "valuation": null,
  "valuation_history": []
 }

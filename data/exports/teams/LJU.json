@@ -4,132 +4,6 @@
  "movements": [
   {
    "contract_years": null,
-   "date": "2026-12-18",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "CIPERLE, MAKS",
-   "player_id": "013858",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "HEGIC, TIM",
-   "player_id": "014150",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KURANOVIC, BENJAMIN",
-   "player_id": "015571",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "LUKANU, DAN MATONDO",
-   "player_id": "015570",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KEITA, LAMIN",
-   "player_id": "015569",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "ROZNIK, NEJC",
-   "player_id": "014258",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-17",
-   "fee_eur": null,
-   "from": "CEDEVITA OLIMPIJA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "JAGODNIK, JAKA",
-   "player_id": "014251",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
    "date": "2026-12-14",
    "fee_eur": null,
    "from": "Cedevita Olimpija Ljubljana",
@@ -141,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -159,7 +33,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
@@ -177,7 +51,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -186,8 +60,8 @@
    "contract_years": null,
    "date": "2026-09-24",
    "fee_eur": null,
-   "from": "NEPTUNAS",
-   "from_team_id": null,
+   "from": "Neptunas Klaipeda",
+   "from_team_id": "KLA",
    "low_confidence": false,
    "player": "LOMAZS, RIHARDS",
    "player_id": "005553",
@@ -195,25 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-23",
-   "fee_eur": null,
-   "from": "DENVER NUGGETS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "OSIFO, OSAYI",
-   "player_id": "015207",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
@@ -231,27 +87,63 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
   },
   {
    "contract_years": null,
-   "date": "2026-09-08",
+   "date": "2026-09-23",
    "fee_eur": null,
-   "from": "GLINT MANISA BASKET",
+   "from": "DENVER NUGGETS",
    "from_team_id": null,
    "low_confidence": false,
-   "player": "JOHNSON, JAYCE",
-   "player_id": "014850",
+   "player": "OSIFO, OSAYI",
+   "player_id": "015207",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "Cedevita Olimpija Ljubljana",
+   "from_team_id": "LJU",
+   "low_confidence": false,
+   "player": "GIBSON, UMOJA",
+   "player_id": "013855",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Cedevita Olimpija Ljubljana",
+   "from_team_id": "LJU",
+   "low_confidence": false,
+   "player": "JARAMAZ, OGNJEN",
+   "player_id": "004058",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Lietkabelis Panevezys",
+   "to_team_id": "LKB",
    "type": "arrival"
   },
   {
@@ -267,25 +159,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cedevita Olimpija Ljubljana",
-   "to_team_id": "LJU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "SLASK WROCLAW",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "KIRKWOOD, NOAH",
-   "player_id": "013920",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
@@ -303,7 +177,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
+   "low_confidence": false,
+   "player": "KIRKWOOD, NOAH",
+   "player_id": "013920",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
@@ -321,7 +213,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Cedevita Olimpija Ljubljana",
+   "to_team_id": "LJU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "GLINT MANISA BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JOHNSON, JAYCE",
+   "player_id": "014850",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
@@ -461,6 +371,69 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1988-04-16",
+   "country": "Slovenia",
+   "id": "000437",
+   "name": "MULALIC, MIRKO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-08-19",
+   "country": "Slovenia",
+   "id": "001235",
+   "name": "KLOBUCAR, JAKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-11-27",
+   "country": "Slovenia",
+   "id": "001739",
+   "name": "MARINKOVIC, IVAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-04-25",
+   "country": "Serbia",
+   "id": "002561",
+   "name": "RADICEVIC, NIKOLA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-11-07",
+   "country": "Austria",
+   "id": "003042",
+   "name": "MAHALBASIC, RASID",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-05-20",
+   "country": "Slovenia",
+   "id": "003283",
+   "name": "RUPNIK, LUKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-02-20",
+   "country": "Slovenia",
+   "id": "003288",
+   "name": "DIMEC, ZIGA",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1990-06-30",
    "country": "Slovenia",
    "id": "003452",
@@ -518,6 +491,100 @@
   },
   {
    "availability": null,
+   "birth_date": "1989-06-22",
+   "country": "Slovenia",
+   "id": "003514",
+   "name": "DRAGIC, ZORAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-11-27",
+   "country": "Slovenia",
+   "id": "003515",
+   "name": "MURIC, EDO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-02-21",
+   "country": "Slovenia",
+   "id": "003703",
+   "name": "NIKOLIC, ALEKSEJ",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 9.857,
+     "blended_production": 8.563,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 1441987,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 476.6,
+       "minutes_share": 0.596,
+       "pir_per36": 25.45,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 482.6,
+       "minutes_share": 0.603,
+       "pir_per36": 16.33,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 1002058,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1222023
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-01-24",
+   "country": "Slovenia",
+   "id": "004055",
+   "name": "REBEC, MATIC",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-01-13",
+   "country": "Slovenia",
+   "id": "004221",
+   "name": "BUBNIC, DRAZEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-11-10",
+   "country": "United States of America",
+   "id": "004355",
+   "name": "PULLEN, JACOB",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-02-26",
    "country": "Croatia",
    "id": "004639",
@@ -567,6 +634,33 @@
   },
   {
    "availability": null,
+   "birth_date": "1990-01-02",
+   "country": "United States of America",
+   "id": "005224",
+   "name": "CARMICHAEL, JACKIE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-12",
+   "country": "Slovenia",
+   "id": "005375",
+   "name": "MESICEK, BLAZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-04-22",
+   "country": "Slovenia",
+   "id": "005380",
+   "name": "JURCEK, ZIGA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1996-04-13",
    "country": "Latvia",
    "id": "005553",
@@ -613,6 +707,123 @@
     "provenance": "model",
     "value_eur": 1233618
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-04-03",
+   "country": "Serbia",
+   "id": "005615",
+   "name": "RADOVANOVIC, MARKO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-08-18",
+   "country": "Slovenia",
+   "id": "005865",
+   "name": "HROVAT, GREGOR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-03-04",
+   "country": "Canada",
+   "id": "005896",
+   "name": "EJIM, MELVIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-03-16",
+   "country": "United States of America",
+   "id": "005969",
+   "name": "COBBS, JUSTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-03-25",
+   "country": "United States of America",
+   "id": "007066",
+   "name": "JONES, SHAWN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-09-30",
+   "country": "Slovenia",
+   "id": "007287",
+   "name": "BARBARIC, JAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-03-26",
+   "country": "Switzerland",
+   "id": "007289",
+   "name": "MLADJAN, MARKO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-05-17",
+   "country": "Slovenia",
+   "id": "007291",
+   "name": "PELKO, JURE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-12-27",
+   "country": "United States of America",
+   "id": "007436",
+   "name": "BOATRIGHT, RYAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-04-18",
+   "country": "Croatia",
+   "id": "007641",
+   "name": "GNJIDIC, LOVRO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-11-16",
+   "country": "United States of America",
+   "id": "007872",
+   "name": "ADAMS, JOSH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-08-26",
+   "country": "United States of America",
+   "id": "008883",
+   "name": "ARMAND, SEAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-10-28",
+   "country": "United States of America",
+   "id": "008930",
+   "name": "HARRISON, AARON",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -673,6 +884,64 @@
   },
   {
    "availability": null,
+   "birth_date": "2001-03-30",
+   "country": "Croatia",
+   "id": "009395",
+   "name": "MATKOVIC, KARLO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-08-10",
+   "country": "Slovenia",
+   "id": "009431",
+   "name": "DANEU, ZIGA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 3.792,
+     "blended_production": 3.644,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025",
+      "U2024"
+     ]
+    },
+    "high": 429620,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 40.9,
+       "minutes_share": 0.128,
+       "pir_per36": 6.16,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 78.3,
+       "minutes_share": 0.218,
+       "pir_per36": 5.51,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 298549,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 364085
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2001-11-09",
    "country": "Slovenia",
    "id": "009432",
@@ -722,6 +991,87 @@
   },
   {
    "availability": null,
+   "birth_date": "1993-06-23",
+   "country": "United States of America",
+   "id": "009568",
+   "name": "HOPKINS, MIKAEL",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-10-20",
+   "country": "Lithuania",
+   "id": "009753",
+   "name": "GEBEN, MARTINAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-09-03",
+   "country": "United States of America",
+   "id": "009817",
+   "name": "BROWN, RION",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-08-11",
+   "country": "Slovenia",
+   "id": "010415",
+   "name": "HODZIC, ALEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-11-23",
+   "country": "Serbia",
+   "id": "010551",
+   "name": "JEREMIC, MARKO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-02-26",
+   "country": "Russian Federation",
+   "id": "010771",
+   "name": "SHASHKOV, ALEXANDER",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-04-14",
+   "country": "Slovenia",
+   "id": "010912",
+   "name": "TODOROVIC, VUKASIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-04-29",
+   "country": "Slovenia",
+   "id": "011261",
+   "name": "GLAS, GREGOR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-12-13",
+   "country": "Slovenia",
+   "id": "011299",
+   "name": "HABOT, BLAZ",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2006-03-28",
    "country": "Slovenia",
    "id": "011688",
@@ -760,6 +1110,15 @@
     "provenance": "model",
     "value_eur": 311375
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-10-18",
+   "country": "Slovenia",
+   "id": "011812",
+   "name": "KOSI, JAN",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -812,6 +1171,64 @@
   },
   {
    "availability": null,
+   "birth_date": "2007-03-07",
+   "country": "Canada",
+   "id": "012812",
+   "name": "USTUN, DERIN CAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 3.394,
+     "blended_production": 3.306,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026",
+      "U2025"
+     ]
+    },
+    "high": 273672,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 18.4,
+       "minutes_share": 0.092,
+       "pir_per36": 5.87,
+       "season_id": "U2026"
+      },
+      {
+       "competition": "U",
+       "minutes": 14.6,
+       "minutes_share": 0.091,
+       "pir_per36": 14.78,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 190179,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 231926
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-11-11",
+   "country": "France",
+   "id": "012996",
+   "name": "BERINGER, JOAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2008-01-10",
    "country": "France",
    "id": "013063",
@@ -857,6 +1274,106 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 377340
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-08-05",
+   "country": "Slovenia",
+   "id": "013262",
+   "name": "PREPELIC, BINE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-07-15",
+   "country": "Serbia",
+   "id": "013518",
+   "name": "TASIC, DANILO",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-11-27",
+   "country": "United States of America",
+   "id": "013856",
+   "name": "GIRARD III, JOSEPH",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 2.658,
+     "blended_production": 2.658,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 236788,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 265.4,
+       "minutes_share": 0.369,
+       "pir_per36": 10.44,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 164547,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 200668
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-06-26",
+   "country": "Austria",
+   "id": "013857",
+   "name": "BRAJKOVIC, LUKA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.468,
+     "blended_production": 4.468,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 614965,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 101.8,
+       "minutes_share": 0.318,
+       "pir_per36": 20.5,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 427348,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 521157
    }
   },
   {
@@ -966,6 +1483,47 @@
    "name": "HEGIC, TIM",
    "position": "Center",
    "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-05-25",
+   "country": "United States of America",
+   "id": "014166",
+   "name": "MCNAIR JR, WILLIAM",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.244,
+     "blended_production": 4.244,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 566398,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 75.9,
+       "minutes_share": 0.379,
+       "pir_per36": 11.39,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 393599,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 479999
+   }
   },
   {
    "availability": null,
@@ -1159,6 +1717,47 @@
   },
   {
    "availability": null,
+   "birth_date": "2000-04-06",
+   "country": "South Africa",
+   "id": "015207",
+   "name": "OSIFO, OSAYI",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.247,
+     "blended_production": 3.247,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 369023,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 65.5,
+       "minutes_share": 0.234,
+       "pir_per36": -3.85,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 256440,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 312732
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2007-04-30",
    "country": "Slovenia",
    "id": "015395",
@@ -1223,6 +1822,42 @@
    "id": "015571",
    "name": "KURANOVIC, BENJAMIN",
    "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-12-05",
+   "country": "Croatia",
+   "id": "CJA",
+   "name": "UKIC, ROKO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-10-03",
+   "country": "Montenegro",
+   "id": "JPP",
+   "name": "MILOSEVIC, STEVAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-11-28",
+   "country": "Russian Federation",
+   "id": "LCL",
+   "name": "SHASHKOV, SEMEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-03-18",
+   "country": "Croatia",
+   "id": "LEE",
+   "name": "KRUSLIN, FILIP",
+   "position": "Guard",
    "valuation": null
   }
  ],

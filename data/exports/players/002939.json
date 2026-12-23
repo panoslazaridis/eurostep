@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Czech Republic",
  "birth_date": "1991-10-30",
  "claims": [
   {
@@ -28,8 +29,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "BARCELONA",
-   "from_team_id": null,
+   "from": "FC Barcelona",
+   "from_team_id": "BAR",
    "low_confidence": false,
    "player": "SATORANSKY, TOMAS",
    "player_id": "002939",
@@ -37,13 +38,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel IBI Tel Aviv",
    "to_team_id": "HTA",
    "type": "arrival"
   }
  ],
  "name": "SATORANSKY, TOMAS",
+ "nationalities": [
+  "Czech Republic"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

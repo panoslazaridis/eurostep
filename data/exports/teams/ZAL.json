@@ -4,10 +4,28 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-11-16",
+   "fee_eur": null,
+   "from": "Zalgiris Kaunas",
+   "from_team_id": "ZAL",
+   "low_confidence": false,
+   "player": "GRUNKIS, DOMINYKAS",
+   "player_id": "013621",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "London Lions",
+   "to_team_id": "LLI",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-10-26",
    "fee_eur": null,
-   "from": "LONDON LIONS",
-   "from_team_id": null,
+   "from": "London Lions",
+   "from_team_id": "LLI",
    "low_confidence": false,
    "player": "EVANS, KEENAN",
    "player_id": "011218",
@@ -15,7 +33,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
    "type": "arrival"
@@ -33,7 +51,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
    "type": "arrival"
@@ -42,8 +60,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "TOFAS BURSA",
-   "from_team_id": null,
+   "from": "Tofas Bursa",
+   "from_team_id": "BUR",
    "low_confidence": false,
    "player": "BLAZEVIC, MAREK",
    "player_id": "008186",
@@ -51,9 +69,27 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "Zalgiris Kaunas",
+   "from_team_id": "ZAL",
+   "low_confidence": false,
+   "player": "FRANCISCO, SYLVAIN",
+   "player_id": "007975",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
    "type": "arrival"
   },
   {
@@ -69,7 +105,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
    "type": "arrival"
@@ -78,26 +114,8 @@
    "contract_years": null,
    "date": "2026-09-04",
    "fee_eur": null,
-   "from": "ANADOLU EFES ISTANBUL",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "LEE, SABEN",
-   "player_id": "013389",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Zalgiris Kaunas",
-   "to_team_id": "ZAL",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "VIRTUS BOLOGNA",
-   "from_team_id": null,
+   "from": "Virtus Bologna",
+   "from_team_id": "VIR",
    "low_confidence": false,
    "player": "EDWARDS, CARSEN",
    "player_id": "011987",
@@ -105,25 +123,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Zalgiris Kaunas",
-   "to_team_id": "ZAL",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-04",
-   "fee_eur": null,
-   "from": "DALLAS MAVERICKS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "AKOBUNDU-EHIOGU, KAODIRICHI",
-   "player_id": "013845",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
    "type": "arrival"
@@ -141,9 +141,63 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
+   "low_confidence": false,
+   "player": "LEE, SABEN",
+   "player_id": "013389",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Zalgiris Kaunas",
+   "to_team_id": "ZAL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "DALLAS MAVERICKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "AKOBUNDU-EHIOGU, KAODIRICHI",
+   "player_id": "013845",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Zalgiris Kaunas",
+   "to_team_id": "ZAL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-02",
+   "fee_eur": null,
+   "from": "Zalgiris Kaunas",
+   "from_team_id": "ZAL",
+   "low_confidence": false,
+   "player": "WRIGHT, MOSES",
+   "player_id": "012878",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Armani Olimpia Milan",
+   "to_team_id": "MIL",
    "type": "arrival"
   }
  ],
@@ -279,6 +333,24 @@
   }
  ],
  "roster": [
+  {
+   "availability": null,
+   "birth_date": "1989-09-01",
+   "country": "Latvia",
+   "id": "000046",
+   "name": "STRELNIEKS, JANIS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-09-19",
+   "country": "Lithuania",
+   "id": "000399",
+   "name": "KAVALIAUSKAS, ANTANAS",
+   "position": "Center",
+   "valuation": null
+  },
   {
    "availability": null,
    "birth_date": "1992-05-06",
@@ -500,6 +572,100 @@
   },
   {
    "availability": null,
+   "birth_date": "1994-03-30",
+   "country": "Lithuania",
+   "id": "003210",
+   "name": "LEKAVICIUS, LUKAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-01-02",
+   "country": "Lithuania",
+   "id": "003211",
+   "name": "DIMSA, TOMAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-08-27",
+   "country": "Lithuania",
+   "id": "005504",
+   "name": "BIRUTIS, LAURYNAS",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.897,
+     "blended_production": 4.786,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 686402,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 409.7,
+       "minutes_share": 0.25,
+       "pir_per36": 18.89,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 442.7,
+       "minutes_share": 0.326,
+       "pir_per36": 15.04,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 476991,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 581697
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-02-22",
+   "country": "Lithuania",
+   "id": "005519",
+   "name": "SAJUS, MARTYNAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-05-05",
+   "country": "Germany",
+   "id": "005846",
+   "name": "HARTENSTEIN, ISAIAH",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-08-06",
+   "country": "Lithuania",
+   "id": "006900",
+   "name": "ULECKAS, LUKAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2000-06-10",
    "country": "Lithuania",
    "id": "007029",
@@ -678,6 +844,15 @@
   },
   {
    "availability": null,
+   "birth_date": "2000-07-10",
+   "country": "Lithuania",
+   "id": "007516",
+   "name": "ARLAUSKAS, MARTYNAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1994-09-16",
    "country": "United States of America",
    "id": "007982",
@@ -732,6 +907,15 @@
     "provenance": "model",
     "value_eur": 889484
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-05-17",
+   "country": "Italy",
+   "id": "007994",
+   "name": "GARINO, PATRICIO",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -833,6 +1017,87 @@
   },
   {
    "availability": null,
+   "birth_date": "1995-02-10",
+   "country": "United States of America",
+   "id": "008198",
+   "name": "VASTURIA, STEVE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-10-25",
+   "country": "Australia",
+   "id": "008820",
+   "name": "LANDALE, JOCK",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-05-29",
+   "country": "New Zealand",
+   "id": "008961",
+   "name": "WEBSTER, TAI",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-01-02",
+   "country": "Estonia",
+   "id": "009328",
+   "name": "KRIISA, KERR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-11-08",
+   "country": "United States of America",
+   "id": "009917",
+   "name": "HOLLINS, AUSTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-07-24",
+   "country": "Lithuania",
+   "id": "010184",
+   "name": "BUTKA, DOVYDAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-12-01",
+   "country": "Lithuania",
+   "id": "010185",
+   "name": "KRIVAS, MOTIEJUS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-09-02",
+   "country": "Lithuania",
+   "id": "010824",
+   "name": "KUBLICKAS, KAJUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-03-05",
+   "country": "United States of America",
+   "id": "011200",
+   "name": "MUDIAY, EMMANUEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1996-08-23",
    "country": "United States of America",
    "id": "011218",
@@ -879,6 +1144,24 @@
     "provenance": "model",
     "value_eur": 622854
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-01-03",
+   "country": "Lithuania",
+   "id": "011330",
+   "name": "BUIKA, DOVYDAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-06-10",
+   "country": "United States of America",
+   "id": "011925",
+   "name": "WALLACE, TYRONE",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -935,6 +1218,55 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 674379
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-01-08",
+   "country": "Lithuania",
+   "id": "011983",
+   "name": "BRAZDEIKIS, IGNAS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.797,
+     "blended_production": 4.31,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 496926,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 561.7,
+       "minutes_share": 0.37,
+       "pir_per36": 7.63,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 512.0,
+       "minutes_share": 0.441,
+       "pir_per36": 15.4,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 345321,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 421124
    }
   },
   {
@@ -996,6 +1328,24 @@
   },
   {
    "availability": null,
+   "birth_date": "2006-11-16",
+   "country": "Lithuania",
+   "id": "012181",
+   "name": "JUZENAS, MANTAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-09-04",
+   "country": "United States of America",
+   "id": "012715",
+   "name": "MANEK, BRADY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-02-10",
    "country": "United States of America",
    "id": "012720",
@@ -1049,6 +1399,65 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 1345050
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-09-15",
+   "country": "Lithuania",
+   "id": "012784",
+   "name": "MONTVILA, NEDAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-12-31",
+   "country": "United States of America",
+   "id": "012787",
+   "name": "SUMNER, EDMOND",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-01-29",
+   "country": "Lithuania",
+   "id": "012977",
+   "name": "MIKALAUSKAS, KAJUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 5.368,
+     "blended_production": 5.368,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 594251,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 18.1,
+       "minutes_share": 0.227,
+       "pir_per36": 17.85,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 412954,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 503603
    }
   },
   {
@@ -1110,6 +1519,15 @@
   },
   {
    "availability": null,
+   "birth_date": "2001-01-28",
+   "country": "United States of America",
+   "id": "013775",
+   "name": "WONG, ISAIAH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-10-07",
    "country": "United States of America",
    "id": "013845",
@@ -1156,6 +1574,60 @@
     "provenance": "model",
     "value_eur": 739375
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1982-07-05",
+   "country": "Slovenia",
+   "id": "AGP",
+   "name": "UDRIH, BENO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1980-03-20",
+   "country": "Lithuania",
+   "id": "BVE",
+   "name": "JAVTOKAS, ROBERTAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-04-29",
+   "country": "Lithuania",
+   "id": "BWI",
+   "name": "JANKUNAS, PAULIUS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-09-06",
+   "country": "Lithuania",
+   "id": "JBX",
+   "name": "KALNIETIS, MANTAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-07-23",
+   "country": "Lithuania",
+   "id": "KNO",
+   "name": "SEIBUTIS, RENALDAS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-06-16",
+   "country": "Lithuania",
+   "id": "KPD",
+   "name": "MILAKNIS, ARTURAS",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

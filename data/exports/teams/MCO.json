@@ -1,7 +1,116 @@
 {
  "id": "MCO",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-10-12",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "BEGARIN, JUHANN",
+   "player_id": "008161",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-21",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "MIROTIC, NIKOLA",
+   "player_id": "000796",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Valencia Basket",
+   "to_team_id": "PAM",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "THEIS, DANIEL",
+   "player_id": "004132",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Maccabi Rapyd Tel Aviv",
+   "to_team_id": "TEL",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "MAKOUNDOU, YOAN",
+   "player_id": "011935",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "FC Barcelona",
+   "to_team_id": "BAR",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "TARPEY, TERRY",
+   "player_id": "012515",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Paris Basketball",
+   "to_team_id": "PRS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
+   "low_confidence": false,
+   "player": "HAYES, KEVARRIUS",
+   "player_id": "010390",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Partizan Mozzart Bet Belgrade",
+   "to_team_id": "PAR",
+   "type": "arrival"
+  }
+ ],
  "name": "AS Monaco",
  "recent_games": [
   {
@@ -343,55 +452,6 @@
   },
   {
    "availability": null,
-   "birth_date": "2002-08-07",
-   "country": "France",
-   "id": "008161",
-   "name": "BEGARIN, JUHANN",
-   "position": "Forward",
-   "valuation": {
-    "date": "2026-12-21",
-    "factors": {
-     "age_factor": 0.98,
-     "best_euro_signal": 3.802,
-     "blended_production": 3.529,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 0.98,
-     "seasons_used": [
-      "E2025",
-      "E2024"
-     ]
-    },
-    "high": 349395,
-    "inputs": {
-     "age": 24,
-     "nba_career_minutes": 0.0,
-     "position": "Forward",
-     "seasons": [
-      {
-       "competition": "E",
-       "minutes": 309.9,
-       "minutes_share": 0.337,
-       "pir_per36": 9.99,
-       "season_id": "E2025"
-      },
-      {
-       "competition": "E",
-       "minutes": 42.6,
-       "minutes_share": 0.107,
-       "pir_per36": -4.22,
-       "season_id": "E2024"
-      }
-     ]
-    },
-    "low": 242800,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 296098
-   }
-  },
-  {
-   "availability": null,
    "birth_date": "2002-02-26",
    "country": "France",
    "id": "008163",
@@ -536,62 +596,6 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 2106234
-   }
-  },
-  {
-   "availability": {
-    "as_of": "2026-12-23",
-    "provenance": "reported",
-    "round": 18,
-    "source_outlet": "Eurohoops",
-    "source_url": "https://www.eurohoops.net/en/euroleague/2051694/injury-report-round-18-punter-questionable-hayes-davis-walker-out-vezenkov-returns-euroleague/",
-    "status": "out"
-   },
-   "birth_date": "2000-08-09",
-   "country": "France",
-   "id": "011935",
-   "name": "MAKOUNDOU, YOAN",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-12-21",
-    "factors": {
-     "age_factor": 1.0,
-     "best_euro_signal": 7.283,
-     "blended_production": 7.214,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 1.08,
-     "seasons_used": [
-      "E2025",
-      "U2024"
-     ]
-    },
-    "high": 1323292,
-    "inputs": {
-     "age": 26,
-     "nba_career_minutes": 0.0,
-     "position": "Center",
-     "seasons": [
-      {
-       "competition": "E",
-       "minutes": 37.5,
-       "minutes_share": 0.187,
-       "pir_per36": 36.5,
-       "season_id": "E2025"
-      },
-      {
-       "competition": "U",
-       "minutes": 452.9,
-       "minutes_share": 0.566,
-       "pir_per36": 19.79,
-       "season_id": "U2024"
-      }
-     ]
-    },
-    "low": 919575,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 1121434
    }
   },
   {

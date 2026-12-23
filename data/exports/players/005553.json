@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Latvia",
  "birth_date": "1996-04-13",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-24",
    "fee_eur": null,
-   "from": "NEPTUNAS",
-   "from_team_id": null,
+   "from": "Neptunas Klaipeda",
+   "from_team_id": "KLA",
    "low_confidence": false,
    "player": "LOMAZS, RIHARDS",
    "player_id": "005553",
@@ -20,13 +21,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cedevita Olimpija Ljubljana",
    "to_team_id": "LJU",
    "type": "arrival"
   }
  ],
  "name": "LOMAZS, RIHARDS",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

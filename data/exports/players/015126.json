@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Greece",
  "birth_date": "2002-04-13",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Olympiacos Piraeus",
    "to_team_id": "OLY",
    "type": "arrival"
   }
  ],
  "name": "KARAGIANNIDIS, ANTONIS",
+ "nationalities": [
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Olympiacos Piraeus",
+ "team_id": "OLY",
  "valuation": null,
  "valuation_history": []
 }

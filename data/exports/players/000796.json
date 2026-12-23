@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Montenegro",
  "birth_date": "1991-02-11",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-21",
    "fee_eur": null,
-   "from": "AS MONACO",
-   "from_team_id": null,
+   "from": "AS Monaco",
+   "from_team_id": "MCO",
    "low_confidence": false,
    "player": "MIROTIC, NIKOLA",
    "player_id": "000796",
@@ -20,13 +21,20 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Valencia Basket",
    "to_team_id": "PAM",
    "type": "arrival"
   }
  ],
  "name": "MIROTIC, NIKOLA",
+ "nationalities": [
+  "Spain",
+  "Montenegro",
+  "Serbia and Montenegro",
+  "Federal Republic of Yugoslavia",
+  "Socialist Federal Republic of Yugoslavia"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

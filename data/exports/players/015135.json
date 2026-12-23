@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Greece",
  "birth_date": "2010-01-26",
  "claims": [],
  "contract": null,
@@ -20,18 +21,21 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "PAOK Thessaloniki",
    "to_team_id": "PAO",
    "type": "arrival"
   }
  ],
  "name": "SPANOS, IOANNIS",
+ "nationalities": [
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "PAOK Thessaloniki",
+ "team_id": "PAO",
  "valuation": null,
  "valuation_history": []
 }

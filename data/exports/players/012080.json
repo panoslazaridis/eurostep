@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1995-05-09",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-12",
    "fee_eur": null,
-   "from": "KOSNER BASKONIA VITORIA-GASTEIZ",
-   "from_team_id": null,
+   "from": "Kosner Baskonia Vitoria-Gasteiz",
+   "from_team_id": "BAS",
    "low_confidence": false,
    "player": "LUWAWU-CABARROT, TIMOTHE",
    "player_id": "012080",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Real Madrid",
    "to_team_id": "MAD",
    "type": "arrival"
   }
  ],
  "name": "LUWAWU-CABARROT, TIMOTHE",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

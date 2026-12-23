@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Gabon",
  "birth_date": "1996-09-19",
  "claims": [],
  "contract": null,
@@ -20,31 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-11-16",
-   "fee_eur": null,
-   "from": "FENERBAHCE",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "SILVA, CHRIS",
-   "player_id": "014220",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Partizan Mozzart Bet Belgrade",
    "to_team_id": "PAR",
-   "type": "arrival"
+   "type": "transfer"
   }
  ],
  "name": "SILVA, CHRIS",
+ "nationalities": [
+  "Gabon"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [
@@ -135,8 +121,8 @@
    }
   }
  ],
- "team": null,
- "team_id": "ULK;PAR",
+ "team": "Partizan Mozzart Bet Belgrade",
+ "team_id": "PAR",
  "valuation": {
   "date": "2026-12-21",
   "factors": {

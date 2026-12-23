@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Bosnia and Herzegovina",
  "birth_date": "2006-01-28",
  "claims": [],
  "contract": null,
@@ -20,7 +21,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -38,13 +39,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "BOSNA BH Telecom Sarajevo",
    "to_team_id": "BOS",
    "type": "arrival"
   }
  ],
  "name": "MANDZUKIC, ADIN",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [],

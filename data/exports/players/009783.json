@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1996-01-12",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-10",
    "fee_eur": null,
-   "from": "FENERBAHCE",
-   "from_team_id": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
    "low_confidence": false,
    "player": "COLSON, BONZIE",
    "player_id": "009783",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maccabi Rapyd Tel Aviv",
    "to_team_id": "TEL",
    "type": "arrival"
   }
  ],
  "name": "COLSON, BONZIE",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

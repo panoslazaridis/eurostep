@@ -15,28 +15,10 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-12-21",
-   "fee_eur": null,
-   "from": "Cosea JL Bourg-en-Bresse",
-   "from_team_id": "BOU",
-   "low_confidence": false,
-   "player": "CAMPBELL, TYGER",
-   "player_id": "015262",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": null,
-   "to_team_id": null,
-   "type": "departure"
   },
   {
    "contract_years": null,
@@ -51,7 +33,25 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-21",
+   "fee_eur": null,
+   "from": "Cosea JL Bourg-en-Bresse",
+   "from_team_id": "BOU",
+   "low_confidence": false,
+   "player": "CAMPBELL, TYGER",
+   "player_id": "015262",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
@@ -87,7 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
@@ -105,45 +105,45 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
   },
   {
    "contract_years": null,
-   "date": "2026-09-08",
+   "date": "2026-09-21",
    "fee_eur": null,
-   "from": "BOULAZAC",
-   "from_team_id": null,
+   "from": "Cosea JL Bourg-en-Bresse",
+   "from_team_id": "BOU",
    "low_confidence": false,
-   "player": "ROBINEAU, HUGO",
-   "player_id": "014925",
+   "player": "GACH, BOTH",
+   "player_id": "013900",
    "provenance": "derived",
    "salary_eur": null,
-   "season_id": "U2026",
+   "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cosea JL Bourg-en-Bresse",
-   "to_team_id": "BOU",
+   "status": "detected",
+   "to": "LDLC ASVEL Villeurbanne",
+   "to_team_id": "ASV",
    "type": "arrival"
   },
   {
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "HAPOEL GILBOA GALIL",
-   "from_team_id": null,
+   "from": "Cosea JL Bourg-en-Bresse",
+   "from_team_id": "BOU",
    "low_confidence": false,
-   "player": "SHEDRICK, KADIN",
-   "player_id": "014924",
+   "player": "MOKOKA, ADAM",
+   "player_id": "012698",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cosea JL Bourg-en-Bresse",
-   "to_team_id": "BOU",
+   "status": "detected",
+   "to": "Aris Thessaloniki",
+   "to_team_id": "ARI",
    "type": "arrival"
   },
   {
@@ -159,7 +159,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
@@ -168,62 +168,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "CHALON SUR SAONE",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "GAUDOUX, LIONEL",
-   "player_id": "014923",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cosea JL Bourg-en-Bresse",
-   "to_team_id": "BOU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "MELBOURNE UNITED",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "WALKER, TYSON",
-   "player_id": "014922",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cosea JL Bourg-en-Bresse",
-   "to_team_id": "BOU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "VANCOUVER",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "SAMUEL, TYRESE",
-   "player_id": "014921",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Cosea JL Bourg-en-Bresse",
-   "to_team_id": "BOU",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "CLUJ",
-   "from_team_id": null,
+   "from": "U-BT Cluj-Napoca",
+   "from_team_id": "CLU",
    "low_confidence": false,
    "player": "WOODBURY, TREY",
    "player_id": "013251",
@@ -231,7 +177,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
    "type": "arrival"
@@ -249,9 +195,117 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Cosea JL Bourg-en-Bresse",
    "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "VANCOUVER",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SAMUEL, TYRESE",
+   "player_id": "014921",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "MELBOURNE UNITED",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "WALKER, TYSON",
+   "player_id": "014922",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "CHALON SUR SAONE",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "GAUDOUX, LIONEL",
+   "player_id": "014923",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "HAPOEL GILBOA GALIL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SHEDRICK, KADIN",
+   "player_id": "014924",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "BOULAZAC",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ROBINEAU, HUGO",
+   "player_id": "014925",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Cosea JL Bourg-en-Bresse",
+   "to_team_id": "BOU",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-04",
+   "fee_eur": null,
+   "from": "Cosea JL Bourg-en-Bresse",
+   "from_team_id": "BOU",
+   "low_confidence": false,
+   "player": "KOKILA, KEVIN",
+   "player_id": "011837",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Virtus Bologna",
+   "to_team_id": "VIR",
    "type": "arrival"
   }
  ],
@@ -389,11 +443,65 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1983-05-18",
+   "country": "Bulgaria",
+   "id": "000498",
+   "name": "ROWLAND, EARL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-02-05",
+   "country": "Bosnia and Herzegovina",
+   "id": "001820",
+   "name": "WRIGHT, ZACK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1993-10-25",
    "country": "France",
    "id": "002534",
    "name": "HOWARD, WILLIAM",
    "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-11-22",
+   "country": "France",
+   "id": "002671",
+   "name": "CHASSANG, ALEXANDRE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-05-06",
+   "country": "Croatia",
+   "id": "004187",
+   "name": "BUVA, IVAN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-05-06",
+   "country": "Belarus",
+   "id": "004525",
+   "name": "SALASH, MAKSIM",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-04-30",
+   "country": "United States of America",
+   "id": "004945",
+   "name": "PAUL, BRANDON",
+   "position": "Guard",
    "valuation": null
   },
   {
@@ -447,6 +555,195 @@
   },
   {
    "availability": null,
+   "birth_date": "1991-02-08",
+   "country": "United States of America",
+   "id": "006058",
+   "name": "CHERRY, WILL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.72,
+     "best_euro_signal": 3.341,
+     "blended_production": 3.341,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 201887,
+    "inputs": {
+     "age": 35,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 73.0,
+       "minutes_share": 0.365,
+       "pir_per36": 10.36,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 140294,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 171091
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-11-25",
+   "country": "United States of America",
+   "id": "007288",
+   "name": "JEFFERSON, BRANDON",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-03-24",
+   "country": "France",
+   "id": "007931",
+   "name": "ROOS, MAXIME",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-04-13",
+   "country": "Australia",
+   "id": "008062",
+   "name": "MCDOWELL-WHITE, WILL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.3,
+     "blended_production": 5.775,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025",
+      "E2024"
+     ]
+    },
+    "high": 819623,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 325.8,
+       "minutes_share": 0.543,
+       "pir_per36": 15.47,
+       "season_id": "U2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 419.1,
+       "minutes_share": 0.476,
+       "pir_per36": 13.23,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 569568,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 694596
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-01-05",
+   "country": "United States of America",
+   "id": "008983",
+   "name": "MIKA, ERIC",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-08-20",
+   "country": "France",
+   "id": "009552",
+   "name": "PANSA, JEAN-MARC",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-01-17",
+   "country": "Haiti",
+   "id": "009750",
+   "name": "MASSENAT, FRANTZ",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-01-15",
+   "country": "United States of America",
+   "id": "010447",
+   "name": "ALLEN, KADEEM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-01-04",
+   "country": "France",
+   "id": "010448",
+   "name": "REY, THEO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-11-23",
+   "country": "France",
+   "id": "010450",
+   "name": "COURBY, MAXIME",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-01-10",
+   "country": "France",
+   "id": "010451",
+   "name": "ASCERIC, LUKA",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-10-13",
+   "country": "United States of America",
+   "id": "010453",
+   "name": "PEACOCK, ZACHERY",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-09-26",
+   "country": "United Kingdom",
+   "id": "010454",
+   "name": "SCRUBB, THOMAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1992-10-30",
    "country": "Canada",
    "id": "010464",
@@ -485,6 +782,15 @@
     "provenance": "model",
     "value_eur": 239445
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-12-15",
+   "country": "France",
+   "id": "010470",
+   "name": "DAVAL-BRAQUET, THIBAULT",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -534,6 +840,159 @@
     "provenance": "model",
     "value_eur": 553851
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-02-18",
+   "country": "France",
+   "id": "010552",
+   "name": "DARY-SAGNES, TOM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-10-08",
+   "country": "France",
+   "id": "010659",
+   "name": "SIMON, ARTHUR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-06-03",
+   "country": "France",
+   "id": "010674",
+   "name": "VUCEVIC, VUK",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-04-08",
+   "country": "France",
+   "id": "010718",
+   "name": "RISACHER, ZACCHARIE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-02-19",
+   "country": "United States of America",
+   "id": "011151",
+   "name": "HARRIS JR., CALVIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-07-27",
+   "country": "France",
+   "id": "011161",
+   "name": "JULIEN, AXEL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-08-19",
+   "country": "France",
+   "id": "011163",
+   "name": "COSSE, HUGO",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-11-05",
+   "country": "France",
+   "id": "011164",
+   "name": "FALCOZ, CORENTIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-04-26",
+   "country": "France",
+   "id": "011252",
+   "name": "BENITEZ, ELIAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-06-20",
+   "country": "United States of America",
+   "id": "011268",
+   "name": "DALTON, HAYDEN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-08-01",
+   "country": "France",
+   "id": "011303",
+   "name": "BOUBA, ARTHUR",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-04-10",
+   "country": "France",
+   "id": "011550",
+   "name": "JACQUES, WILSON",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-05-22",
+   "country": "United States of America",
+   "id": "011833",
+   "name": "FLOYD, JORDAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-06-09",
+   "country": "France",
+   "id": "011842",
+   "name": "GALIN, MAXIME",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-09-07",
+   "country": "United States of America",
+   "id": "012617",
+   "name": "LEWIS, JEQUAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-10-09",
+   "country": "Nigeria",
+   "id": "012619",
+   "name": "OMENAKA, GODWIN",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-01-10",
+   "country": "France",
+   "id": "012755",
+   "name": "SOW, MOULAYE",
+   "position": "Center",
+   "valuation": null
   },
   {
    "availability": null,
@@ -684,6 +1143,56 @@
   },
   {
    "availability": null,
+   "birth_date": "2000-03-26",
+   "country": "United States of America",
+   "id": "013266",
+   "name": "CASTANEDA, XAVIER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-03-08",
+   "country": "France",
+   "id": "013267",
+   "name": "KANE, KHADIM",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 2.83,
+     "blended_production": 2.83,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 249441,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 21.4,
+       "minutes_share": 0.059,
+       "pir_per36": -5.05,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 173340,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 211391
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2006-06-23",
    "country": "France",
    "id": "013351",
@@ -733,6 +1242,334 @@
   },
   {
    "availability": null,
+   "birth_date": "2007-12-31",
+   "country": "France",
+   "id": "013497",
+   "name": "GUEDEGBE, ISAAC",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.825,
+     "best_euro_signal": 3.299,
+     "blended_production": 3.299,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 246017,
+    "inputs": {
+     "age": 18,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 9.5,
+       "minutes_share": 0.06,
+       "pir_per36": -7.55,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 170960,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 208489
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-06-02",
+   "country": "United States of America",
+   "id": "013859",
+   "name": "MCGHEE, DARIUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.867,
+     "blended_production": 6.867,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 1081428,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 579.3,
+       "minutes_share": 0.63,
+       "pir_per36": 16.78,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 751501,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 916465
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-06-28",
+   "country": "United States of America",
+   "id": "013860",
+   "name": "SHUMATE, JAY",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.222,
+     "blended_production": 3.222,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 311934,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 3.3,
+       "minutes_share": 0.082,
+       "pir_per36": -10.91,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 216767,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 264351
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-09-24",
+   "country": "United States of America",
+   "id": "013898",
+   "name": "MITCHELL, VINCENT",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.334,
+     "blended_production": 4.334,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 585709,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 376.6,
+       "minutes_share": 0.428,
+       "pir_per36": 15.58,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 407018,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 496364
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2007-10-05",
+   "country": "France",
+   "id": "013899",
+   "name": "EKANGA, JUWAN",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.88,
+     "best_euro_signal": 3.502,
+     "blended_production": 3.502,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 300002,
+    "inputs": {
+     "age": 19,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 6.3,
+       "minutes_share": 0.053,
+       "pir_per36": 22.68,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 208475,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 254239
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2001-02-23",
+   "country": "France",
+   "id": "013901",
+   "name": "MBAYA, YVANN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 3.279,
+     "blended_production": 3.279,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 368781,
+    "inputs": {
+     "age": 25,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 126.1,
+       "minutes_share": 0.21,
+       "pir_per36": 13.42,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 256272,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 312527
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-09-26",
+   "country": "United States of America",
+   "id": "013902",
+   "name": "LINDO, RICARDO",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 5.241,
+     "blended_production": 5.241,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 679368,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 546.8,
+       "minutes_share": 0.57,
+       "pir_per36": 14.16,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 472103,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 575736
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-11-12",
+   "country": "United States of America",
+   "id": "014182",
+   "name": "AGEE, TAJUAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.706,
+     "blended_production": 3.706,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 390283,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 192.2,
+       "minutes_share": 0.32,
+       "pir_per36": 18.91,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 271214,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 330749
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1998-03-25",
    "country": "United States of America",
    "id": "014920",
@@ -770,6 +1607,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 501081
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-03-10",
+   "country": "Antigua and Barbuda",
+   "id": "014921",
+   "name": "SAMUEL, TYRESE",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.13,
+     "blended_production": 4.13,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 464118,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 113.3,
+       "minutes_share": 0.405,
+       "pir_per36": 21.61,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 322523,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 393321
    }
   },
   {
@@ -1016,6 +1894,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 198541
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-01-09",
+   "country": "United States of America",
+   "id": "015262",
+   "name": "CAMPBELL, TYGER",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.733,
+     "blended_production": 4.733,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 596064,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 108.1,
+       "minutes_share": 0.541,
+       "pir_per36": 19.98,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 414213,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 505139
    }
   }
  ],

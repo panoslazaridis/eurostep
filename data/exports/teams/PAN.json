@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
@@ -24,8 +24,8 @@
    "contract_years": null,
    "date": "2026-09-10",
    "fee_eur": null,
-   "from": "VALENCIA BASKET",
-   "from_team_id": null,
+   "from": "Valencia Basket",
+   "from_team_id": "PAM",
    "low_confidence": false,
    "player": "BADIO, BRANCOU",
    "player_id": "007527",
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
@@ -42,26 +42,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "OLYMPIACOS PIRAEUS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "FALL, MOUSTAPHA",
-   "player_id": "008811",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Panathinaikos AKTOR Athens",
-   "to_team_id": "PAN",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "ZALGIRIS KAUNAS",
-   "from_team_id": null,
+   "from": "Zalgiris Kaunas",
+   "from_team_id": "ZAL",
    "low_confidence": false,
    "player": "FRANCISCO, SYLVAIN",
    "player_id": "007975",
@@ -69,9 +51,45 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "Olympiacos Piraeus",
+   "from_team_id": "OLY",
+   "low_confidence": false,
+   "player": "FALL, MOUSTAPHA",
+   "player_id": "008811",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Panathinaikos AKTOR Athens",
+   "to_team_id": "PAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Panathinaikos AKTOR Athens",
+   "from_team_id": "PAN",
+   "low_confidence": false,
+   "player": "OSMAN, CEDI",
+   "player_id": "004088",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "PAOK Thessaloniki",
+   "to_team_id": "PAO",
    "type": "arrival"
   },
   {
@@ -87,7 +105,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
@@ -105,7 +123,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
@@ -245,6 +263,33 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1990-07-11",
+   "country": "Greece",
+   "id": "000464",
+   "name": "PAPPAS, NIKOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1982-12-17",
+   "country": "Gabon",
+   "id": "001287",
+   "name": "LASME, STEPHANE",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-09-15",
+   "country": "United States of America",
+   "id": "001887",
+   "name": "LANGFORD, KEITH",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1990-01-15",
    "country": "Greece",
    "id": "001926",
@@ -299,6 +344,24 @@
     "provenance": "model",
     "value_eur": 375835
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-06-19",
+   "country": "Lithuania",
+   "id": "003120",
+   "name": "GUDAITIS, ARTURAS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-05-15",
+   "country": "United States of America",
+   "id": "003367",
+   "name": "RICE, TYRESE",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -359,6 +422,159 @@
   },
   {
    "availability": null,
+   "birth_date": "1990-03-20",
+   "country": "United States of America",
+   "id": "004195",
+   "name": "DENMON, MARCUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-12-28",
+   "country": "Greece",
+   "id": "004289",
+   "name": "KAVVADAS, VASILIS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-12-20",
+   "country": "Greece",
+   "id": "004429",
+   "name": "AGRAVANIS, DIMITRIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1995-04-01",
+   "country": "Greece",
+   "id": "004451",
+   "name": "KOUZELOGLOU, IOANNIS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.96,
+     "best_euro_signal": 4.658,
+     "blended_production": 4.658,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 527055,
+    "inputs": {
+     "age": 31,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 16.9,
+       "minutes_share": 0.141,
+       "pir_per36": 0.0,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 366258,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 446657
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-06-01",
+   "country": "Greece",
+   "id": "005146",
+   "name": "KASELAKIS, LEONIDAS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-03-30",
+   "country": "Greece",
+   "id": "005161",
+   "name": "PAPAPETROU, IOANNIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-06-19",
+   "country": "Turkiye",
+   "id": "005353",
+   "name": "YURTSEVEN, OMER",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 8.419,
+     "blended_production": 7.802,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 1500260,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 240.4,
+       "minutes_share": 0.316,
+       "pir_per36": 23.81,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 452.0,
+       "minutes_share": 0.364,
+       "pir_per36": 23.1,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1042553,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1271407
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-08-13",
+   "country": "United States of America",
+   "id": "006336",
+   "name": "WHITE, OKARO",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-28",
+   "country": "Greece",
+   "id": "006487",
+   "name": "DIPLAROS, NIKOS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-02-03",
    "country": "Greece",
    "id": "006544",
@@ -405,6 +621,15 @@
     "provenance": "model",
     "value_eur": 561884
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-05-15",
+   "country": "United States of America",
+   "id": "006555",
+   "name": "WOLTERS, NATE",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -583,6 +808,15 @@
     "provenance": "model",
     "value_eur": 570179
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-02-13",
+   "country": "Cuba",
+   "id": "007869",
+   "name": "SANT-ROOS, HOWARD",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -813,6 +1047,60 @@
   },
   {
    "availability": null,
+   "birth_date": "1991-05-25",
+   "country": "United States of America",
+   "id": "009006",
+   "name": "WILLIAMS, DERRICK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-07-11",
+   "country": "United States of America",
+   "id": "009816",
+   "name": "JOHNSON, WESLEY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-02-25",
+   "country": "United States of America",
+   "id": "009842",
+   "name": "FREDETTE, JIMMER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-04-22",
+   "country": "United States of America",
+   "id": "009902",
+   "name": "MACK, SHELVIN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-12-30",
+   "country": "United States of America",
+   "id": "010093",
+   "name": "SYKES, KEIFER",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-11-02",
+   "country": "Canada",
+   "id": "010150",
+   "name": "RAUTINS, ANDY",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-12-17",
    "country": "France",
    "id": "010357",
@@ -851,6 +1139,15 @@
     "provenance": "model",
     "value_eur": 1653651
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2006-02-04",
+   "country": "Greece",
+   "id": "010798",
+   "name": "AVDALAS, NEOKLIS",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -1032,6 +1329,64 @@
   },
   {
    "availability": null,
+   "birth_date": "1995-11-29",
+   "country": "United States of America",
+   "id": "011236",
+   "name": "MACON JR, DARYL",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-04-20",
+   "country": "Greece",
+   "id": "011442",
+   "name": "SAMODUROV, ALEXANDROS",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.942,
+     "blended_production": 4.584,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 539714,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 80.3,
+       "minutes_share": 0.154,
+       "pir_per36": 16.13,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 25.6,
+       "minutes_share": 0.107,
+       "pir_per36": 22.49,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 375055,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 457385
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1995-09-28",
    "country": "Spain",
    "id": "012712",
@@ -1146,11 +1501,88 @@
   },
   {
    "availability": null,
+   "birth_date": "1993-10-15",
+   "country": "United States of America",
+   "id": "014011",
+   "name": "HOLMES, RICHAUN",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 8.147,
+     "blended_production": 8.147,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 1358391,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 356.2,
+       "minutes_share": 0.469,
+       "pir_per36": 17.38,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 943966,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1151179
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2010-05-01",
    "country": "Greece",
    "id": "015159",
    "name": "VARVARITIS, IASON",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1983-11-17",
+   "country": "Greece",
+   "id": "AQU",
+   "name": "BOUROUSIS, IOANNIS",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1981-04-02",
+   "country": "Greece",
+   "id": "BEZ",
+   "name": "FOTSIS, ANTONIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-11-02",
+   "country": "Germany",
+   "id": "LHK",
+   "name": "PLEISS, TIBOR",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-05-31",
+   "country": "Greece",
+   "id": "TFX",
+   "name": "VOUGIOUKAS, IAN",
+   "position": "Center",
    "valuation": null
   }
  ],

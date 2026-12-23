@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Netherlands",
  "birth_date": "2000-04-28",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-11-02",
    "fee_eur": null,
-   "from": "MACCABI RISHON LEZION",
-   "from_team_id": null,
+   "from": "Maccabi Rishon LeZion",
+   "from_team_id": "RIS",
    "low_confidence": false,
    "player": "KUTA, NATHAN",
    "player_id": "015403",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Le Mans Sarthe Basket",
    "to_team_id": "LEM",
    "type": "arrival"
   }
  ],
  "name": "KUTA, NATHAN",
+ "nationalities": [
+  "Belgium",
+  "Kingdom of the Netherlands"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

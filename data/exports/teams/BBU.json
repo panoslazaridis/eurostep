@@ -1,7 +1,26 @@
 {
  "id": "BBU",
  "logo_url": null,
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "Frutti Extra Bursaspor",
+   "from_team_id": "BBU",
+   "low_confidence": false,
+   "player": "KONONTSUK, ARTUR",
+   "player_id": "014899",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Rostock Seawolves",
+   "to_team_id": "RTK",
+   "type": "arrival"
+  }
+ ],
  "name": "Frutti Extra Bursaspor",
  "recent_games": [
   {

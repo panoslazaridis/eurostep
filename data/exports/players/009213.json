@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Senegal",
  "birth_date": "2004-06-26",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-11-18",
    "fee_eur": null,
-   "from": "JOVENTUT BADALONA",
-   "from_team_id": null,
+   "from": "Joventut Badalona",
+   "from_team_id": "JOV",
    "low_confidence": false,
    "player": "NDIAYE, ELI",
    "player_id": "009213",
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Real Madrid",
    "to_team_id": "MAD",
    "type": "arrival"
   }
  ],
  "name": "NDIAYE, ELI",
+ "nationalities": [
+  "Spain",
+  "Senegal"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

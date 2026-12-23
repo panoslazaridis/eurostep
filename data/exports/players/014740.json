@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Argentina",
  "birth_date": "2002-03-03",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Valencia Basket",
    "to_team_id": "PAM",
    "type": "arrival"
   }
  ],
  "name": "CORBALAN, GONZALO",
+ "nationalities": [
+  "Argentina"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Lithuania",
  "birth_date": "2001-09-01",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-17",
    "fee_eur": null,
-   "from": "TOFAS BURSA",
-   "from_team_id": null,
+   "from": "Tofas Bursa",
+   "from_team_id": "BUR",
    "low_confidence": false,
    "player": "BLAZEVIC, MAREK",
    "player_id": "008186",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Zalgiris Kaunas",
    "to_team_id": "ZAL",
    "type": "arrival"
   }
  ],
  "name": "BLAZEVIC, MAREK",
+ "nationalities": [
+  "Lithuania"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

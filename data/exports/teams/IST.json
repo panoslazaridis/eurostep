@@ -4,6 +4,60 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-17",
+   "fee_eur": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
+   "low_confidence": false,
+   "player": "BEAUBOIS, RODRIGUE",
+   "player_id": "006590",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Paris Basketball",
+   "to_team_id": "PRS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-09",
+   "fee_eur": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
+   "low_confidence": false,
+   "player": "BEAUBOIS, RODRIGUE",
+   "player_id": "006590",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Paris Basketball",
+   "to_team_id": "PRS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-07",
+   "fee_eur": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
+   "low_confidence": false,
+   "player": "RUSSELL, DARON",
+   "player_id": "013943",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Maxima Roma",
+   "to_team_id": "MRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-01",
    "fee_eur": null,
    "from": "Anadolu Efes Istanbul",
@@ -15,7 +69,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -33,43 +87,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Anadolu Efes Istanbul",
-   "to_team_id": "IST",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "AS MONACO BASKET",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "JAMES, MIKE",
-   "player_id": "005985",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Anadolu Efes Istanbul",
-   "to_team_id": "IST",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-17",
-   "fee_eur": null,
-   "from": "AS MONACO BASKET",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "STRAZEL, MATTHEW",
-   "player_id": "008099",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "E2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Anadolu Efes Istanbul",
    "to_team_id": "IST",
    "type": "arrival"
@@ -87,7 +105,79 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "AS MONACO BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "JAMES, MIKE",
+   "player_id": "005985",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-17",
+   "fee_eur": null,
+   "from": "AS MONACO BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "STRAZEL, MATTHEW",
+   "player_id": "008099",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Anadolu Efes Istanbul",
+   "to_team_id": "IST",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-12",
+   "fee_eur": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
+   "low_confidence": false,
+   "player": "LARKIN, SHANE",
+   "player_id": "007200",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Fenerbahce Tarfin Istanbul",
+   "to_team_id": "ULK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-07",
+   "fee_eur": null,
+   "from": "CASADEMONT ZARAGOZA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "YUSTA, SANTI",
+   "player_id": "005368",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Anadolu Efes Istanbul",
    "to_team_id": "IST",
    "type": "arrival"
@@ -105,27 +195,27 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Anadolu Efes Istanbul",
    "to_team_id": "IST",
    "type": "arrival"
   },
   {
    "contract_years": null,
-   "date": "2026-09-07",
+   "date": "2026-09-04",
    "fee_eur": null,
-   "from": "CASADEMONT ZARAGOZA",
-   "from_team_id": null,
+   "from": "Anadolu Efes Istanbul",
+   "from_team_id": "IST",
    "low_confidence": false,
-   "player": "YUSTA, SANTI",
-   "player_id": "005368",
+   "player": "LEE, SABEN",
+   "player_id": "013389",
    "provenance": "derived",
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Anadolu Efes Istanbul",
-   "to_team_id": "IST",
+   "status": "detected",
+   "to": "Zalgiris Kaunas",
+   "to_team_id": "ZAL",
    "type": "arrival"
   },
   {
@@ -141,7 +231,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Anadolu Efes Istanbul",
    "to_team_id": "IST",
    "type": "arrival"
@@ -159,7 +249,7 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Anadolu Efes Istanbul",
    "to_team_id": "IST",
    "type": "arrival"
@@ -299,6 +389,15 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1993-03-23",
+   "country": "Turkiye",
+   "id": "002925",
+   "name": "TUNCER, BUGRAHAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1994-04-08",
    "country": "Croatia",
    "id": "003112",
@@ -336,6 +435,82 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 2427187
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1986-07-08",
+   "country": "United States of America",
+   "id": "003443",
+   "name": "WEEMS, SONNY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-01-21",
+   "country": "Turkiye",
+   "id": "003521",
+   "name": "BALBAY, DOGUS",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-04-22",
+   "country": "Turkiye",
+   "id": "004093",
+   "name": "YILDIZLI, BURAKCAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-10-17",
+   "country": "France",
+   "id": "004887",
+   "name": "POIRIER, VINCENT",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.9,
+     "best_euro_signal": 12.069,
+     "blended_production": 10.494,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025",
+      "E2024"
+     ]
+    },
+    "high": 2036625,
+    "inputs": {
+     "age": 33,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 259.1,
+       "minutes_share": 0.463,
+       "pir_per36": 21.4,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "E",
+       "minutes": 833.1,
+       "minutes_share": 0.534,
+       "pir_per36": 22.6,
+       "season_id": "E2024"
+      }
+     ]
+    },
+    "low": 1415282,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1725954
    }
   },
   {
@@ -435,6 +610,15 @@
     "provenance": "model",
     "value_eur": 902606
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-03-25",
+   "country": "United States of America",
+   "id": "005938",
+   "name": "ANDERSON, JAMES",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": {
@@ -556,6 +740,42 @@
     "provenance": "model",
     "value_eur": 349232
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1989-11-21",
+   "country": "United States of America",
+   "id": "006614",
+   "name": "SINGLETON, CHRIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-08-11",
+   "country": "United States of America",
+   "id": "007121",
+   "name": "COTTON, BRYCE",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-11-14",
+   "country": "United States of America",
+   "id": "007616",
+   "name": "KIRK, ALEX",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1992-09-10",
+   "country": "United States of America",
+   "id": "007969",
+   "name": "LEDO, RICKY",
+   "position": "Guard",
+   "valuation": null
   },
   {
    "availability": null,
@@ -777,6 +997,114 @@
   },
   {
    "availability": null,
+   "birth_date": "2003-03-25",
+   "country": "France",
+   "id": "010318",
+   "name": "DESSERT, BRICE",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.965,
+     "best_euro_signal": 5.526,
+     "blended_production": 5.526,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 816056,
+    "inputs": {
+     "age": 23,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 219.7,
+       "minutes_share": 0.323,
+       "pir_per36": 15.24,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 567089,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 691573
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-02-21",
+   "country": "Turkiye",
+   "id": "010400",
+   "name": "ONCEL, RIDVAN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-06-15",
+   "country": "Turkiye",
+   "id": "010516",
+   "name": "GAZI, ERTEN",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1999-02-15",
+   "country": "Turkiye",
+   "id": "011201",
+   "name": "HAZER, SEHMUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 6.156,
+     "blended_production": 4.542,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "E2025",
+      "U2024"
+     ]
+    },
+    "high": 558042,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 435.1,
+       "minutes_share": 0.33,
+       "pir_per36": 10.84,
+       "season_id": "E2025"
+      },
+      {
+       "competition": "U",
+       "minutes": 486.7,
+       "minutes_share": 0.579,
+       "pir_per36": 16.35,
+       "season_id": "U2024"
+      }
+     ]
+    },
+    "low": 387791,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 472917
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1997-07-02",
    "country": "United States of America",
    "id": "012609",
@@ -955,6 +1283,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1996-05-29",
+   "country": "United States of America",
+   "id": "013364",
+   "name": "JOHNSON, STANLEY",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "2008-04-03",
    "country": "Turkiye",
    "id": "013422",
@@ -1062,6 +1399,47 @@
   },
   {
    "availability": null,
+   "birth_date": "1999-05-08",
+   "country": "United States of America",
+   "id": "014025",
+   "name": "SWIDER, COLE",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 3.657,
+     "blended_production": 3.657,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "E2025"
+     ]
+    },
+    "high": 381964,
+    "inputs": {
+     "age": 27,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "E",
+       "minutes": 270.4,
+       "minutes_share": 0.225,
+       "pir_per36": 15.58,
+       "season_id": "E2025"
+      }
+     ]
+    },
+    "low": 265433,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 323699
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "2001-01-19",
    "country": "Bahamas",
    "id": "014102",
@@ -1157,6 +1535,15 @@
     "provenance": "model",
     "value_eur": 1320982
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-06-24",
+   "country": "Croatia",
+   "id": "CPR",
+   "name": "SIMON, KRUNOSLAV",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

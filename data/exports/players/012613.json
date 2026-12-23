@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Finland",
  "birth_date": "2000-04-20",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-12",
    "fee_eur": null,
-   "from": "FENERBAHCE TARFIN ISTANBUL",
-   "from_team_id": null,
+   "from": "Fenerbahce Tarfin Istanbul",
+   "from_team_id": "ULK",
    "low_confidence": false,
    "player": "JANTUNEN, MIKAEL",
    "player_id": "012613",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Real Madrid",
    "to_team_id": "MAD",
    "type": "arrival"
   }
  ],
  "name": "JANTUNEN, MIKAEL",
+ "nationalities": [
+  "Finland"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

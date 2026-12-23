@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1998-09-08",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-09",
    "fee_eur": null,
-   "from": "ZENIT ST. PETERSBURG",
-   "from_team_id": null,
+   "from": "Zenit St Petersburg",
+   "from_team_id": "DYR",
    "low_confidence": false,
    "player": "FRAZIER, TRENT",
    "player_id": "015029",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Virtus Bologna",
    "to_team_id": "VIR",
    "type": "arrival"
   }
  ],
  "name": "FRAZIER, TRENT",
+ "nationalities": [
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

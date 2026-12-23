@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Bulgaria",
  "birth_date": "1999-07-28",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
   }
  ],
  "name": "ALIPIEV, IVAN",
+ "nationalities": [
+  "Bulgaria"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

@@ -1,24 +1,8 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "2002-06-14",
- "claims": [
-  {
-   "claim_type": "signing",
-   "confidence": 27.845050924310314,
-   "published_at": "2026-12-10",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5"
-    }
-   ],
-   "status": "reported",
-   "summary": "Ilimane Diop signs with Cluj-Napoca, Jaylin Henderson to Trento",
-   "trending": true
-  }
- ],
+ "claims": [],
  "contract": null,
  "country": "United States of America",
  "height_cm": 191,
@@ -37,7 +21,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
@@ -55,13 +39,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Dolomiti Energia Trento",
    "to_team_id": "TRN",
    "type": "arrival"
   }
  ],
  "name": "HENDERSON, JAYLIN",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

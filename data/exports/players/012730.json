@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Nigeria",
  "birth_date": "1994-10-31",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Slask Wroclaw",
    "to_team_id": "WRO",
    "type": "arrival"
   }
  ],
  "name": "EGBUNU, JOHN",
+ "nationalities": [
+  "Nigeria",
+  "United States"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1987-08-03",
  "claims": [
   {
@@ -8,26 +9,6 @@
    "published_at": "2026-12-07",
    "source_outlet": "Eurohoops",
    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1E2cTEzZF9nTEliaDVPZk1CQ2tGTWpyb0NCSUFkWndmSVBZR0lRSHA1eUFZQXEzSmZPRTVOMDIzQnRaQjNhYi1ySUpudUZCRDRMUXl6MGZ3QVRjeHV1d0ViQ1hWS3lNX1JsMERJTHB5WE1OYXFlcHRCcjNrcWZUUzRHQXpza2NkNF9SUnNzbEVjT2JiSmtMbjhMUXlvNm90?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1E2cTEzZF9nTEliaDVPZk1CQ2tGTWpyb0NCSUFkWndmSVBZR0lRSHA1eUFZQXEzSmZPRTVOMDIzQnRaQjNhYi1ySUpudUZCRDRMUXl6MGZ3QVRjeHV1d0ViQ1hWS3lNX1JsMERJTHB5WE1OYXFlcHRCcjNrcWZUUzRHQXpza2NkNF9SUnNzbEVjT2JiSmtMbjhMUXlvNm90?oc=5"
-    },
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://www.eurohoops.net/en/eurocup/2046089/luka-pavicevic-takes-over-as-slask-wroclaw-head-coach/"
-    }
-   ],
-   "status": "reported",
-   "summary": "Slask Wroclaw appoints Luka Pavicevic, signs AJ Slaughter",
-   "trending": true
-  },
-  {
-   "claim_type": "signing",
-   "confidence": 50.43984310956284,
-   "published_at": "2026-12-07",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://www.eurohoops.net/en/eurocup/2046089/luka-pavicevic-takes-over-as-slask-wroclaw-head-coach/",
    "sources": [
     {
      "source_outlet": "Eurohoops",
@@ -61,7 +42,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Slask Wroclaw",
    "to_team_id": "WRO",
    "type": "arrival"
@@ -79,13 +60,14 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Slask Wroclaw",
    "to_team_id": "WRO",
    "type": "arrival"
   }
  ],
  "name": "SLAUGHTER, AJ",
+ "nationalities": [],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

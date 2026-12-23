@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Germany",
  "birth_date": "1998-03-19",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "MANRESA",
-   "from_team_id": null,
+   "from": "Kids&Us Manresa",
+   "from_team_id": "MAN",
    "low_confidence": false,
    "player": "OLINDE, LOUIS",
    "player_id": "006919",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Umana Reyer Venice",
    "to_team_id": "VNC",
    "type": "arrival"
   }
  ],
  "name": "OLINDE, LOUIS",
+ "nationalities": [
+  "Germany"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

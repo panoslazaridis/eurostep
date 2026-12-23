@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "1995-12-17",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Panathinaikos AKTOR Athens",
    "to_team_id": "PAN",
    "type": "arrival"
   }
  ],
  "name": "YABUSELE, GUERSCHON",
+ "nationalities": [
+  "France",
+  "Democratic Republic of the Congo"
+ ],
  "nba_person_id": 1627824,
  "position": "Forward",
  "seasons": [

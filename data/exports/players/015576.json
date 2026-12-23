@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Ghana",
  "birth_date": "1997-06-15",
  "claims": [],
  "contract": null,
@@ -20,18 +21,22 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Turk Telekom Ankara",
    "to_team_id": "TTK",
    "type": "arrival"
   }
  ],
  "name": "YEBOAH, AKWASI",
+ "nationalities": [
+  "United Kingdom",
+  "Ghana"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [],
- "team": null,
- "team_id": null,
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
  "valuation": null,
  "valuation_history": []
 }

@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Greece",
  "birth_date": "1997-01-06",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Aris Thessaloniki",
    "to_team_id": "ARI",
    "type": "arrival"
   }
  ],
  "name": "CHARALAMPOPOULOS, VASILIS",
+ "nationalities": [
+  "Greece"
+ ],
  "nba_person_id": null,
  "position": "Forward",
  "seasons": [

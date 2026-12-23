@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "Lithuania",
  "birth_date": "1990-09-20",
  "claims": [],
  "contract": null,
@@ -11,8 +12,8 @@
    "contract_years": null,
    "date": "2026-10-09",
    "fee_eur": null,
-   "from": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
-   "from_team_id": null,
+   "from": "Crvena Zvezda Meridianbet Belgrade",
+   "from_team_id": "RED",
    "low_confidence": false,
    "player": "MOTIEJUNAS, DONATAS",
    "player_id": "LCZ",
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "PAOK Thessaloniki",
    "to_team_id": "PAO",
    "type": "arrival"
   }
  ],
  "name": "MOTIEJUNAS, DONATAS",
+ "nationalities": [
+  "Lithuania"
+ ],
  "nba_person_id": null,
  "position": "Center",
  "seasons": [

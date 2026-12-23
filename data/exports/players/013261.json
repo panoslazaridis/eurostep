@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "United States of America",
  "birth_date": "1995-01-23",
  "claims": [],
  "contract": null,
@@ -20,13 +21,17 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Maxima Roma",
    "to_team_id": "MRO",
    "type": "arrival"
   }
  ],
  "name": "LEMAR, BRYNTON",
+ "nationalities": [
+  "United States",
+  "Jamaica"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

@@ -15,7 +15,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -33,7 +33,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -51,7 +51,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -69,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -87,7 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": null,
    "to_team_id": null,
    "type": "departure"
@@ -105,7 +105,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -123,7 +123,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -141,79 +141,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "CLEVELAND STATE UNIVERSITY",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "SPIROV, IVAN",
-   "player_id": "015040",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "RINASCITA BASKET RIMINI",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "ALIPIEV, IVAN",
-   "player_id": "015039",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "NBA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "CHOMCHE, ULRICH",
-   "player_id": "015036",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "ELITZUR NETANYA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "MCCOY, JAVANTE",
-   "player_id": "015035",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -231,43 +159,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "BRISBANE BULLETS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "DUCAS, ALEX",
-   "player_id": "015034",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "KK VOJVODINA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "STOIMENOV, ALEKSANDAR",
-   "player_id": "015033",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -285,25 +177,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Balkan Botevgrad",
-   "to_team_id": "BLK",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-09",
-   "fee_eur": null,
-   "from": "DZIKI WARSZAWA",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "EDGE, DARNELL",
-   "player_id": "015032",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -321,7 +195,133 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "DZIKI WARSZAWA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "EDGE, DARNELL",
+   "player_id": "015032",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "KK VOJVODINA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "STOIMENOV, ALEKSANDAR",
+   "player_id": "015033",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "BRISBANE BULLETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "DUCAS, ALEX",
+   "player_id": "015034",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "ELITZUR NETANYA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MCCOY, JAVANTE",
+   "player_id": "015035",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "NBA",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "CHOMCHE, ULRICH",
+   "player_id": "015036",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "RINASCITA BASKET RIMINI",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "ALIPIEV, IVAN",
+   "player_id": "015039",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Balkan Botevgrad",
+   "to_team_id": "BLK",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "CLEVELAND STATE UNIVERSITY",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "SPIROV, IVAN",
+   "player_id": "015040",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Balkan Botevgrad",
    "to_team_id": "BLK",
    "type": "arrival"
@@ -621,6 +621,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 127332
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1997-08-12",
+   "country": "United States of America",
+   "id": "015032",
+   "name": "EDGE, DARNELL",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.856,
+     "blended_production": 4.856,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 621174,
+    "inputs": {
+     "age": 29,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 92.6,
+       "minutes_share": 0.772,
+       "pir_per36": 13.61,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 431663,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 526419
    }
   },
   {
@@ -1031,6 +1072,88 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 208867
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2005-10-22",
+   "country": "Armenia",
+   "id": "015243",
+   "name": "MELIKYAN, YURA",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.99,
+     "best_euro_signal": 4.301,
+     "blended_production": 4.301,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 569210,
+    "inputs": {
+     "age": 21,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 24.9,
+       "minutes_share": 0.311,
+       "pir_per36": 5.79,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 395553,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 482382
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-05-01",
+   "country": "United States of America",
+   "id": "015254",
+   "name": "MATHON, SUKHMAIL",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.675,
+     "blended_production": 4.675,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2026"
+     ]
+    },
+    "high": 660998,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 94.5,
+       "minutes_share": 0.394,
+       "pir_per36": 18.29,
+       "season_id": "U2026"
+      }
+     ]
+    },
+    "low": 459337,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 560168
    }
   }
  ],

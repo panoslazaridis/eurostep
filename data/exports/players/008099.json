@@ -1,5 +1,6 @@
 {
  "availability": null,
+ "birth_country": "France",
  "birth_date": "2002-08-05",
  "claims": [],
  "contract": null,
@@ -20,13 +21,16 @@
    "salary_eur": null,
    "season_id": "E2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Anadolu Efes Istanbul",
    "to_team_id": "IST",
    "type": "arrival"
   }
  ],
  "name": "STRAZEL, MATTHEW",
+ "nationalities": [
+  "France"
+ ],
  "nba_person_id": null,
  "position": "Guard",
  "seasons": [

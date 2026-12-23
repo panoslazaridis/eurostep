@@ -15,9 +15,27 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel Midtown Jerusalem",
    "to_team_id": "JER",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-09",
+   "fee_eur": null,
+   "from": "Hapoel Midtown Jerusalem",
+   "from_team_id": "JER",
+   "low_confidence": false,
+   "player": "LAMB, ANTHONY",
+   "player_id": "013272",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Turk Telekom Ankara",
+   "to_team_id": "TTK",
    "type": "arrival"
   },
   {
@@ -33,43 +51,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Hapoel Midtown Jerusalem",
-   "to_team_id": "JER",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "DENVER NUGGETS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "RODDY, DAVID",
-   "player_id": "014904",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
-   "to": "Hapoel Midtown Jerusalem",
-   "to_team_id": "JER",
-   "type": "arrival"
-  },
-  {
-   "contract_years": null,
-   "date": "2026-09-08",
-   "fee_eur": null,
-   "from": "SHANGHAI SHARKS",
-   "from_team_id": null,
-   "low_confidence": false,
-   "player": "LOFTON JR, KENNY",
-   "player_id": "014903",
-   "provenance": "derived",
-   "salary_eur": null,
-   "season_id": "U2026",
-   "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel Midtown Jerusalem",
    "to_team_id": "JER",
    "type": "arrival"
@@ -87,7 +69,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel Midtown Jerusalem",
    "to_team_id": "JER",
    "type": "arrival"
@@ -96,8 +78,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "TURK TELEKOM",
-   "from_team_id": null,
+   "from": "Turk Telekom Ankara",
+   "from_team_id": "TTK",
    "low_confidence": false,
    "player": "SMITH, JALEEN",
    "player_id": "011192",
@@ -105,7 +87,7 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
    "to": "Hapoel Midtown Jerusalem",
    "to_team_id": "JER",
    "type": "arrival"
@@ -114,8 +96,8 @@
    "contract_years": null,
    "date": "2026-09-08",
    "fee_eur": null,
-   "from": "MANRESA",
-   "from_team_id": null,
+   "from": "Kids&Us Manresa",
+   "from_team_id": "MAN",
    "low_confidence": false,
    "player": "CACOK, DEVONTAE",
    "player_id": "012714",
@@ -123,7 +105,43 @@
    "salary_eur": null,
    "season_id": "U2026",
    "source_url": null,
-   "status": "confirmed_roster",
+   "status": "detected",
+   "to": "Hapoel Midtown Jerusalem",
+   "to_team_id": "JER",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "SHANGHAI SHARKS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "LOFTON JR, KENNY",
+   "player_id": "014903",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
+   "to": "Hapoel Midtown Jerusalem",
+   "to_team_id": "JER",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-09-08",
+   "fee_eur": null,
+   "from": "DENVER NUGGETS",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "RODDY, DAVID",
+   "player_id": "014904",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "detected",
    "to": "Hapoel Midtown Jerusalem",
    "to_team_id": "JER",
    "type": "arrival"
@@ -263,6 +281,69 @@
  "roster": [
   {
    "availability": null,
+   "birth_date": "1983-03-23",
+   "country": "United States of America",
+   "id": "000134",
+   "name": "THOMPSON, DIJON",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-04-24",
+   "country": "Israel",
+   "id": "000622",
+   "name": "OHAYON, YOGEV",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-03-21",
+   "country": "United States of America",
+   "id": "000738",
+   "name": "KINSEY, TARENCE",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-02-23",
+   "country": "United States of America",
+   "id": "002856",
+   "name": "HAIRSTON, MALIK",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-02-08",
+   "country": "United States of America",
+   "id": "002911",
+   "name": "RANDLE, BRIAN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1993-08-14",
+   "country": "Israel",
+   "id": "002916",
+   "name": "ELIAS-POUR, RAM",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1987-05-01",
+   "country": "United States of America",
+   "id": "005803",
+   "name": "DYSON, JEROME",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1998-05-12",
    "country": "Israel",
    "id": "006625",
@@ -320,6 +401,24 @@
   },
   {
    "availability": null,
+   "birth_date": "1985-05-03",
+   "country": "United States of America",
+   "id": "007067",
+   "name": "ROSEFELT, ISAAC",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1988-03-08",
+   "country": "Israel",
+   "id": "007407",
+   "name": "RON, OR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1995-03-24",
    "country": "Israel",
    "id": "007768",
@@ -366,6 +465,24 @@
     "provenance": "model",
     "value_eur": 221249
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1990-09-26",
+   "country": "Israel",
+   "id": "007925",
+   "name": "HOWELL, RICHARD",
+   "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1991-08-05",
+   "country": "United States of America",
+   "id": "008061",
+   "name": "ROBERTS, RONALD",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -426,6 +543,15 @@
   },
   {
    "availability": null,
+   "birth_date": "2002-07-16",
+   "country": "Israel",
+   "id": "009879",
+   "name": "DOVRAT, NOAM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1998-07-30",
    "country": "Serbia",
    "id": "009896",
@@ -472,6 +598,15 @@
     "provenance": "model",
     "value_eur": 1180180
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "1994-11-05",
+   "country": "Israel",
+   "id": "010681",
+   "name": "KOULECHOV, EGOR",
+   "position": "Forward",
+   "valuation": null
   },
   {
    "availability": null,
@@ -528,6 +663,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 918973
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "1998-02-28",
+   "country": "United States of America",
+   "id": "011940",
+   "name": "WINSTON, CASSIUS",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 7.399,
+     "blended_production": 7.399,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 1218326,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 322.1,
+       "minutes_share": 0.474,
+       "pir_per36": 24.03,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 846633,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 1032480
    }
   },
   {
@@ -630,6 +806,15 @@
   },
   {
    "availability": null,
+   "birth_date": "1990-04-29",
+   "country": "United States of America",
+   "id": "013277",
+   "name": "JOHNSON, CHRIS",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
    "birth_date": "1999-12-08",
    "country": "Israel",
    "id": "013279",
@@ -675,6 +860,65 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 462505
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-10-10",
+   "country": "Israel",
+   "id": "013280",
+   "name": "HASSON, YARIN",
+   "position": "Forward",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1996-09-26",
+   "country": "Israel",
+   "id": "013281",
+   "name": "CORNELIUS, OR",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2002-07-24",
+   "country": "Israel",
+   "id": "013903",
+   "name": "PARETSKY, ROY",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 0.98,
+     "best_euro_signal": 2.785,
+     "blended_production": 2.785,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 247024,
+    "inputs": {
+     "age": 24,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 42.2,
+       "minutes_share": 0.117,
+       "pir_per36": 0.0,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 171661,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 209343
    }
   },
   {
@@ -728,6 +972,88 @@
   },
   {
    "availability": null,
+   "birth_date": "1998-05-12",
+   "country": "Ukraine",
+   "id": "013905",
+   "name": "SKAPINTSEV, DMYTRO",
+   "position": "Center",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 4.097,
+     "blended_production": 4.097,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.08,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 535154,
+    "inputs": {
+     "age": 28,
+     "nba_career_minutes": 0.0,
+     "position": "Center",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 148.6,
+       "minutes_share": 0.248,
+       "pir_per36": 22.53,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 371887,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 453521
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2000-09-05",
+   "country": "United States of America",
+   "id": "013906",
+   "name": "JAMES, JOSIAH-JORDAN",
+   "position": "Forward",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.0,
+     "best_euro_signal": 1.201,
+     "blended_production": 1.201,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 0.98,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 64304,
+    "inputs": {
+     "age": 26,
+     "nba_career_minutes": 0.0,
+     "position": "Forward",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 353.9,
+       "minutes_share": 0.466,
+       "pir_per36": 3.97,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 44685,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 54495
+   }
+  },
+  {
+   "availability": null,
    "birth_date": "1996-09-26",
    "country": "United States of America",
    "id": "014007",
@@ -773,6 +1099,47 @@
     "model_version": "1.1",
     "provenance": "model",
     "value_eur": 756789
+   }
+  },
+  {
+   "availability": null,
+   "birth_date": "2004-12-14",
+   "country": "Israel",
+   "id": "014173",
+   "name": "PERRI, NIR",
+   "position": "Guard",
+   "valuation": {
+    "date": "2026-12-21",
+    "factors": {
+     "age_factor": 1.045,
+     "best_euro_signal": 3.532,
+     "blended_production": 3.532,
+     "nba_adapter": 1.0,
+     "nba_career_minutes": 0.0,
+     "scarcity": 1.0,
+     "seasons_used": [
+      "U2025"
+     ]
+    },
+    "high": 400532,
+    "inputs": {
+     "age": 22,
+     "nba_career_minutes": 0.0,
+     "position": "Guard",
+     "seasons": [
+      {
+       "competition": "U",
+       "minutes": 0.6,
+       "minutes_share": 0.014,
+       "pir_per36": 0.0,
+       "season_id": "U2025"
+      }
+     ]
+    },
+    "low": 278335,
+    "model_version": "1.1",
+    "provenance": "model",
+    "value_eur": 339434
    }
   },
   {
@@ -955,6 +1322,24 @@
    "id": "015332",
    "name": "KELLER, YONATAN",
    "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1984-01-24",
+   "country": "Israel",
+   "id": "AOZ",
+   "name": "HALPERIN, YOTAM",
+   "position": "Guard",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "1985-09-09",
+   "country": "Israel",
+   "id": "LGD",
+   "name": "ELIYAHU, LIOR",
+   "position": "Forward",
    "valuation": null
   }
  ],

@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "2000-09-11",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "departure",
+   "confidence": 40.0,
+   "published_at": "2026-12-24",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/leandro-bolmaro-to-leave-hospital-today-after-negative-tests-including-shoulder-mri/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/leandro-bolmaro-to-leave-hospital-today-after-negative-tests-including-shoulder-mri/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Leandro Bolmaro to leave hospital today after negative tests, including shoulder MRI",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "Italy",
  "height_cm": 200,

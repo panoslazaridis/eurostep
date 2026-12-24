@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "2000-06-20",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "interest",
+   "confidence": 30.454244896339826,
+   "published_at": "2026-12-23",
+   "source_outlet": "Basketballsphere",
+   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWhwbkRzQkJiOUtxOUpVajdBUENTUUNBdDVhUTVJLUFfM00tQ3Z3OGtxam5HRm1fZFgtcjN4bUlxOW9GeFJRa2hjRzdDR3BiMTJYNExRb1VuSW5mdktmQmZwcFQ3Tk51dVFIS1AzaHJ1RUwtdTZLQTRxa0l5UC1GVE94ekJSckI3N3RvdzlvaFcxeEhIZEE?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWhwbkRzQkJiOUtxOUpVajdBUENTUUNBdDVhUTVJLUFfM00tQ3Z3OGtxam5HRm1fZFgtcjN4bUlxOW9GeFJRa2hjRzdDR3BiMTJYNExRb1VuSW5mdktmQmZwcFQ3Tk51dVFIS1AzaHJ1RUwtdTZLQTRxa0l5UC1GVE94ekJSckI3N3RvdzlvaFcxeEhIZEE?oc=5"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Crvena Zvezda addresses Chris Jones and Christian Koloko transfer rumors",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "Cameroon",
  "height_cm": 211,

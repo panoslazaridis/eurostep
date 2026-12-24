@@ -1,0 +1,79 @@
+---
+import { displayName, formatBand } from "../lib/format";
+import type { LandingPlayer } from "../lib/landing";
+
+interface Props {
+  players: LandingPlayer[];
+  showChange?: boolean;
+}
+const { players, showChange = false } = Astro.props;
+---
+
+<ol class="board">
+  {players.map((player, index) => (
+    <li>
+      <a href={`/player/${player.id}/`}>
+        <span class="rank tabular">{index + 1}</span>
+        <span class="who">
+          <span class="name">{displayName(player.name)}</span>
+          <span class="meta">{[player.team, player.position].filter(Boolean).join(" · ")}</span>
+        </span>
+        <span class="value tabular">{formatBand(player.valuation)}</span>
+        {showChange && player.change_90d_pct !== null && (
+          <span class:list={["change", "tabular", player.change_90d_pct > 0 ? "up" : "down"]}>
+            {player.change_90d_pct > 0 ? "▲" : "▼"} {Math.abs(player.change_90d_pct)}%
+          </span>
+        )}
+      </a>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .board {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li + li {
+    border-top: 1px solid var(--border-subtle);
+  }
+  a {
+    display: grid;
+    grid-template-columns: 1.5rem 1fr auto;
+    gap: 10px;
+    align-items: center;
+    min-height: 52px;
+    padding: 6px 0;
+  }
+  .rank {
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+  .who {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .name {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .meta {
+    color: var(--text-muted);
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .value {
+    color: var(--accent);
+    font-weight: 600;
+    text-align: right;
+    white-space: nowrap;
+  }
+  .up { color: var(--color-positive); }
+  .down { color: var(--color-negative); }
+</style>

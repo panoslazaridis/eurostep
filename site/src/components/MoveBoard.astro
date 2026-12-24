@@ -1,0 +1,82 @@
+---
+import InitialsTile from "./InitialsTile.astro";
+import TeamLogo from "./TeamLogo.astro";
+import { displayName, formatBand } from "../lib/format";
+import type { Movement, Valuation } from "../lib/exports";
+
+interface Props {
+  move: Movement & { band: Valuation | null };
+}
+const { move } = Astro.props;
+const status = move.status === "reported" || move.status === "official" ? move.status : "detected";
+const statusLabel = status === "detected" ? "Detected" : status === "reported" ? "Reported" : "Official";
+---
+
+<a class="move" href={`/player/${move.player_id}/`}>
+  <span class="who">
+    <span class="name">{displayName(move.player ?? move.player_id)}</span>
+    <span class="route">
+      {move.from_team_id ? <TeamLogo name={move.from ?? ""} id={move.from_team_id} size={18} /> : move.from && <InitialsTile name={move.from} id={move.from} size={18} />}
+      <span>{move.from ?? "Club not listed"}</span>
+      <span aria-hidden="true">→</span>
+      {move.to_team_id ? <TeamLogo name={move.to ?? ""} id={move.to_team_id} size={18} /> : move.to && <InitialsTile name={move.to} id={move.to} size={18} />}
+      <span>{move.to ?? "Club not listed"}</span>
+    </span>
+  </span>
+  <span class="side">
+    {move.band && <span class="value tabular">{formatBand(move.band)}</span>}
+    <span class="status">{statusLabel}</span>
+  </span>
+</a>
+
+<style>
+  .move {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    min-height: 56px;
+    padding: 8px 0;
+    border-top: 1px solid var(--border-subtle);
+  }
+  .who {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .name { font-weight: 600; }
+  .route {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-muted);
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+  .side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+  .value { color: var(--accent); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 520px) {
+    .move {
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+    .side {
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+  }
+  .status {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-overline);
+    color: var(--text-muted);
+  }
+</style>

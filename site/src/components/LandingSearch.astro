@@ -1,0 +1,104 @@
+---
+import { getPlayerIndex, getTeamIndex } from "../lib/exports";
+import { displayName, formatBand } from "../lib/format";
+
+const players = getPlayerIndex()
+  .filter((player) => player.valuation)
+  .map((player) => ({
+    href: `/player/${player.id}/`,
+    label: displayName(player.name),
+    meta: [player.team, player.position, formatBand(player.valuation)].filter(Boolean).join(" · "),
+    hay: `${displayName(player.name)} ${player.name} ${player.team ?? ""}`.toLowerCase(),
+  }));
+const teams = getTeamIndex().map((team) => ({
+  href: `/team/${team.id}/`,
+  label: team.name,
+  meta: "Club",
+  hay: `${team.name} ${team.short_code ?? ""}`.toLowerCase(),
+}));
+const index = [...players, ...teams];
+---
+
+<form class="landing-search" action="/search/" method="get" role="search">
+  <label class="sr-only" for="landing-q">Search players and clubs</label>
+  <input id="landing-q" type="search" name="q" placeholder="Search a player or club" autocomplete="off" />
+  <ul id="landing-suggest" hidden></ul>
+</form>
+
+<script is:inline define:vars={{ index }}>
+  const input = document.getElementById("landing-q");
+  const list = document.getElementById("landing-suggest");
+  if (input && list) {
+    const render = () => {
+      const q = input.value.trim().toLowerCase();
+      list.replaceChildren();
+      if (q.length < 2) {
+        list.hidden = true;
+        return;
+      }
+      const clubs = index.filter((item) => item.meta === "Club" && item.hay.includes(q));
+      const players = index.filter((item) => item.meta !== "Club" && item.hay.includes(q));
+      const hits = clubs.concat(players).slice(0, 6);
+      for (const hit of hits) {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = hit.href;
+        a.textContent = hit.label;
+        const meta = document.createElement("span");
+        meta.textContent = hit.meta;
+        a.appendChild(meta);
+        li.appendChild(a);
+        list.appendChild(li);
+      }
+      list.hidden = hits.length === 0;
+    };
+    input.addEventListener("input", render);
+  }
+</script>
+
+<style>
+  .landing-search {
+    position: relative;
+    margin-top: 12px;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  input {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 16px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface-solid);
+    color: var(--text-primary);
+    font: inherit;
+  }
+  ul {
+    position: absolute;
+    z-index: 5;
+    left: 0;
+    right: 0;
+    margin: 4px 0 0;
+    padding: 6px 0;
+    list-style: none;
+    background: var(--surface-solid);
+    border: 1px solid var(--border-subtle);
+  }
+  a {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+    align-items: center;
+    padding: 0 14px;
+  }
+  span {
+    color: var(--text-muted);
+    font-size: 12px;
+  }
+</style>

@@ -1,0 +1,54 @@
+---
+import TeamLogo from "./TeamLogo.astro";
+import { formatBand } from "../lib/format";
+
+interface Props {
+  id: string;
+  name: string;
+  low: number;
+  high: number;
+  value: number;
+  max: number;
+  rank: number;
+}
+const { id, name, low, high, value, max, rank } = Astro.props;
+const width = max > 0 ? Math.max(8, Math.round((value / max) * 100)) : 0;
+const band = formatBand({ date: "", value_eur: value, low, high, model_version: "" });
+---
+
+<a class="club" href={`/team/${id}/`}>
+  <span class="rank tabular">{rank}</span>
+  <TeamLogo name={name} id={id} size={22} />
+  <span class="name">{name}</span>
+  <span class="value tabular">{band}</span>
+  <span class="bar" aria-hidden="true"><span style={`width:${width}%`}></span></span>
+</a>
+
+<style>
+  .club {
+    display: grid;
+    grid-template-columns: 1.5rem 22px 1fr auto;
+    gap: 4px 10px;
+    align-items: center;
+    min-height: 48px;
+    padding: 8px 0;
+    border-top: 1px solid var(--border-subtle);
+  }
+  .rank { color: var(--text-muted); font-size: 13px; }
+  .name {
+    font-weight: 600;
+    min-width: 0;
+  }
+  .bar {
+    grid-column: 3 / -1;
+    display: block;
+    height: 4px;
+    background: var(--glass-weak);
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  .value { color: var(--accent); font-weight: 600; text-align: right; white-space: nowrap; }
+</style>

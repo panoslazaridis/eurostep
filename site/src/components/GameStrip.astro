@@ -1,0 +1,70 @@
+---
+import { gameHref, shortTeamName } from "../lib/view";
+import type { Game } from "../lib/exports";
+
+interface Props {
+  today: Game[];
+  results: Game[];
+}
+const { today, results } = Astro.props;
+---
+
+<section class="games">
+  <p class="eyebrow">Games</p>
+  {today.length === 0 ? (
+    <p class="note">No fixtures listed for today.</p>
+  ) : (
+    <div class="strip">
+      {today.map((game) => (
+        <a href={gameHref(game)} class="game">
+          <span>{shortTeamName(game.home_team_id, game.home)} vs {shortTeamName(game.away_team_id, game.away)}</span>
+          <time datetime={game.utc_date ?? undefined} data-tip>{(game.utc_date ?? "").slice(11, 16)} UTC</time>
+        </a>
+      ))}
+    </div>
+  )}
+  {results.length > 0 && (
+    <div class="strip">
+      {results.map((game) => (
+        <a href={gameHref(game)} class="game">
+          <span>{shortTeamName(game.home_team_id, game.home)} {game.home_score}–{game.away_score} {shortTeamName(game.away_team_id, game.away)}</span>
+          <span class="note">Final</span>
+        </a>
+      ))}
+    </div>
+  )}
+  <p class="note">Results update daily. <a href="/league/">All games</a></p>
+</section>
+
+<script is:inline>
+  for (const node of document.querySelectorAll("[data-tip]")) {
+    const iso = node.getAttribute("datetime");
+    if (!iso) continue;
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) continue;
+    node.textContent = date.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
+  }
+</script>
+
+<style>
+  .games { margin-top: 28px; }
+  .strip {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 8px 0 4px;
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+  .strip::-webkit-scrollbar { display: none; }
+  .game {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-height: 44px;
+    font-size: 13px;
+  }
+  .note { color: var(--text-muted); font-size: 12px; margin: 6px 0 0; }
+  .note a { color: var(--accent); }
+</style>

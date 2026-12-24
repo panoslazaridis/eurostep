@@ -21,6 +21,12 @@ This table lists the shared modules that already exist. New shared modules are a
 | Value chart | Valuation history | `site/src/components/ValueTrend.astro` |
 | Provenance chip | official / derived / model | `site/src/components/ProvenanceChip.astro` |
 | Freshness bar | Footer as-of dates | `site/src/components/FreshnessBar.astro` |
+| Landing search | Player and club search with suggestions, preview only | `site/src/components/LandingSearch.astro` |
+| Value board | Ranked value rows for the landing previews | `site/src/components/ValueBoard.astro` |
+| Move board | One landing move with clubs, value, and status | `site/src/components/MoveBoard.astro` |
+| Club value bar | One club total with a comparison bar | `site/src/components/ClubValueBar.astro` |
+| Game strip | Landing fixtures and results | `site/src/components/GameStrip.astro` |
+| Landing data | Shared preview rows for values, moves, clubs, and games | `site/src/lib/landing.ts` |
 | SQLite helpers | Connect, migrate, upsert, scratch copy, promote after QA | `pipelines/lib/db.py` |
 | RSS items | Shared headline, link, and date parse for claims and contracts | `pipelines/lib/rss.py` |
 | Club names | Resolve a club label to one club id from the alias list; log names that do not resolve | `pipelines/lib/clubs.py` |

@@ -16,10 +16,12 @@ import FreshnessBar from "../components/FreshnessBar.astro";
 interface Props {
   title: string;
   description?: string;
+  noindex?: boolean;
 }
 const {
   title,
   description = "EuroLeague and EuroCup rosters, values and moves.",
+  noindex = false,
 } = Astro.props;
 const pageTitle = title === "Basket Index" || title === "Home" ? "Basket Index" : `${title} · Basket Index`;
 const ogTitle = title === "Home" ? "Basket Index" : title;
@@ -42,6 +44,7 @@ const navActive = (href: string) =>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#0D1224" />
     <meta property="og:title" content={ogTitle} />
     <meta property="og:description" content={description} />

@@ -168,6 +168,22 @@
  "name": "Armani Olimpia Milan",
  "recent_games": [
   {
+   "away": "Paris Basketball",
+   "away_score": 94,
+   "away_team_id": "PRS",
+   "game_id": "E2026_190",
+   "gamecode": 190,
+   "home": "Armani Olimpia Milan",
+   "home_score": 103,
+   "home_team_id": "MIL",
+   "id": "E2026_190",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T19:30:00Z"
+  },
+  {
    "away": "Armani Olimpia Milan",
    "away_score": 77,
    "away_team_id": "MIL",
@@ -278,22 +294,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T19:30:00Z"
-  },
-  {
-   "away": "Zalgiris Kaunas",
-   "away_score": 86,
-   "away_team_id": "ZAL",
-   "game_id": "E2026_104",
-   "gamecode": 104,
-   "home": "Armani Olimpia Milan",
-   "home_score": 83,
-   "home_team_id": "MIL",
-   "id": "E2026_104",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-12T19:30:00Z"
   }
  ],
  "roster": [
@@ -1146,22 +1146,6 @@
  "short_code": "Milan",
  "upcoming_games": [
   {
-   "away": "Paris Basketball",
-   "away_score": null,
-   "away_team_id": "PRS",
-   "game_id": "E2026_190",
-   "gamecode": 190,
-   "home": "Armani Olimpia Milan",
-   "home_score": null,
-   "home_team_id": "MIL",
-   "id": "E2026_190",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-23T19:30:00Z"
-  },
-  {
    "away": "Armani Olimpia Milan",
    "away_score": null,
    "away_team_id": "MIL",
@@ -1272,6 +1256,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-03T19:45:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_267",
+   "gamecode": 267,
+   "home": "Armani Olimpia Milan",
+   "home_score": null,
+   "home_team_id": "MIL",
+   "id": "E2026_267",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-05T19:30:00Z"
   }
  ]
 }

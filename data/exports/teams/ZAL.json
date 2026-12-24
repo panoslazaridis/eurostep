@@ -150,6 +150,22 @@
  "name": "Zalgiris Kaunas",
  "recent_games": [
   {
+   "away": "Valencia Basket",
+   "away_score": 96,
+   "away_team_id": "PAM",
+   "game_id": "E2026_188",
+   "gamecode": 188,
+   "home": "Zalgiris Kaunas",
+   "home_score": 89,
+   "home_team_id": "ZAL",
+   "id": "E2026_188",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T18:00:00Z"
+  },
+  {
    "away": "Zalgiris Kaunas",
    "away_score": 110,
    "away_team_id": "ZAL",
@@ -260,22 +276,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T18:00:00Z"
-  },
-  {
-   "away": "Zalgiris Kaunas",
-   "away_score": 86,
-   "away_team_id": "ZAL",
-   "game_id": "E2026_104",
-   "gamecode": 104,
-   "home": "Armani Olimpia Milan",
-   "home_score": 83,
-   "home_team_id": "MIL",
-   "id": "E2026_104",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-12T19:30:00Z"
   }
  ],
  "roster": [
@@ -1175,22 +1175,6 @@
  "short_code": "Zalgiris",
  "upcoming_games": [
   {
-   "away": "Valencia Basket",
-   "away_score": null,
-   "away_team_id": "PAM",
-   "game_id": "E2026_188",
-   "gamecode": 188,
-   "home": "Zalgiris Kaunas",
-   "home_score": null,
-   "home_team_id": "ZAL",
-   "id": "E2026_188",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-23T18:00:00Z"
-  },
-  {
    "away": "Zalgiris Kaunas",
    "away_score": null,
    "away_team_id": "ZAL",
@@ -1301,6 +1285,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-02T17:30:00Z"
+  },
+  {
+   "away": "Besiktas Fuzul Istanbul",
+   "away_score": null,
+   "away_team_id": "BES",
+   "game_id": "E2026_262",
+   "gamecode": 262,
+   "home": "Zalgiris Kaunas",
+   "home_score": null,
+   "home_team_id": "ZAL",
+   "id": "E2026_262",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-04T18:00:00Z"
   }
  ]
 }

@@ -187,6 +187,22 @@
  "recent_games": [
   {
    "away": "Valencia Basket",
+   "away_score": 96,
+   "away_team_id": "PAM",
+   "game_id": "E2026_188",
+   "gamecode": 188,
+   "home": "Zalgiris Kaunas",
+   "home_score": 89,
+   "home_team_id": "ZAL",
+   "id": "E2026_188",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T18:00:00Z"
+  },
+  {
+   "away": "Valencia Basket",
    "away_score": 101,
    "away_team_id": "PAM",
    "game_id": "E2026_174",
@@ -296,22 +312,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T19:45:00Z"
-  },
-  {
-   "away": "FC Bayern Munich",
-   "away_score": 87,
-   "away_team_id": "MUN",
-   "game_id": "E2026_105",
-   "gamecode": 105,
-   "home": "Valencia Basket",
-   "home_score": 102,
-   "home_team_id": "PAM",
-   "id": "E2026_105",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-12T19:30:00Z"
   }
  ],
  "roster": [
@@ -1055,22 +1055,6 @@
    "away": "Valencia Basket",
    "away_score": null,
    "away_team_id": "PAM",
-   "game_id": "E2026_188",
-   "gamecode": 188,
-   "home": "Zalgiris Kaunas",
-   "home_score": null,
-   "home_team_id": "ZAL",
-   "id": "E2026_188",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-23T18:00:00Z"
-  },
-  {
-   "away": "Valencia Basket",
-   "away_score": null,
-   "away_team_id": "PAM",
    "game_id": "E2026_192",
    "gamecode": 192,
    "home": "Kosner Baskonia Vitoria-Gasteiz",
@@ -1178,6 +1162,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-03T19:45:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": null,
+   "away_team_id": "BAR",
+   "game_id": "E2026_268",
+   "gamecode": 268,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_268",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-05T19:45:00Z"
   }
  ]
 }

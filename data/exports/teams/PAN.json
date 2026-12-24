@@ -115,6 +115,22 @@
  "recent_games": [
   {
    "away": "Panathinaikos AKTOR Athens",
+   "away_score": 70,
+   "away_team_id": "PAN",
+   "game_id": "E2026_187",
+   "gamecode": 187,
+   "home": "Dubai Basketball",
+   "home_score": 73,
+   "home_team_id": "DUB",
+   "id": "E2026_187",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T16:00:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
    "away_score": 85,
    "away_team_id": "PAN",
    "game_id": "E2026_179",
@@ -224,22 +240,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T20:00:00Z"
-  },
-  {
-   "away": "FC Barcelona",
-   "away_score": 76,
-   "away_team_id": "BAR",
-   "game_id": "E2026_110",
-   "gamecode": 110,
-   "home": "Panathinaikos AKTOR Athens",
-   "home_score": 74,
-   "home_team_id": "PAN",
-   "id": "E2026_110",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-13T19:15:00Z"
   }
  ],
  "roster": [
@@ -1174,22 +1174,6 @@
    "away": "Panathinaikos AKTOR Athens",
    "away_score": null,
    "away_team_id": "PAN",
-   "game_id": "E2026_187",
-   "gamecode": 187,
-   "home": "Dubai Basketball",
-   "home_score": null,
-   "home_team_id": "DUB",
-   "id": "E2026_187",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-23T16:00:00Z"
-  },
-  {
-   "away": "Panathinaikos AKTOR Athens",
-   "away_score": null,
-   "away_team_id": "PAN",
    "game_id": "E2026_193",
    "gamecode": 193,
    "home": "Fenerbahce Tarfin Istanbul",
@@ -1297,6 +1281,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-02T19:15:00Z"
+  },
+  {
+   "away": "Panathinaikos AKTOR Athens",
+   "away_score": null,
+   "away_team_id": "PAN",
+   "game_id": "E2026_267",
+   "gamecode": 267,
+   "home": "Armani Olimpia Milan",
+   "home_score": null,
+   "home_team_id": "MIL",
+   "id": "E2026_267",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-05T19:30:00Z"
   }
  ]
 }

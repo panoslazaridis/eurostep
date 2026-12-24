@@ -150,6 +150,22 @@
  "name": "Siauliai Basketball",
  "recent_games": [
   {
+   "away": "Turk Telekom Ankara",
+   "away_score": 84,
+   "away_team_id": "TTK",
+   "game_id": "U2026_167",
+   "gamecode": 167,
+   "home": "Siauliai Basketball",
+   "home_score": 87,
+   "home_team_id": "SIA",
+   "id": "U2026_167",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T16:30:00Z"
+  },
+  {
    "away": "Siauliai Basketball",
    "away_score": 98,
    "away_team_id": "SIA",
@@ -260,22 +276,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-20T16:30:00Z"
-  },
-  {
-   "away": "U-BT Cluj-Napoca",
-   "away_score": 94,
-   "away_team_id": "CLU",
-   "game_id": "U2026_39",
-   "gamecode": 39,
-   "home": "Siauliai Basketball",
-   "home_score": 75,
-   "home_team_id": "SIA",
-   "id": "U2026_39",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T15:30:00Z"
   }
  ],
  "roster": [
@@ -835,22 +835,6 @@
  ],
  "short_code": "Siauliai ",
  "upcoming_games": [
-  {
-   "away": "Turk Telekom Ankara",
-   "away_score": null,
-   "away_team_id": "TTK",
-   "game_id": "U2026_167",
-   "gamecode": 167,
-   "home": "Siauliai Basketball",
-   "home_score": null,
-   "home_team_id": "SIA",
-   "id": "U2026_167",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T16:30:00Z"
-  },
   {
    "away": "Siauliai Basketball",
    "away_score": null,

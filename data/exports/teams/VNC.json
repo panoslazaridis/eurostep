@@ -168,6 +168,22 @@
  "name": "Umana Reyer Venice",
  "recent_games": [
   {
+   "away": "Maxima Roma",
+   "away_score": 79,
+   "away_team_id": "MRO",
+   "game_id": "U2026_168",
+   "gamecode": 168,
+   "home": "Umana Reyer Venice",
+   "home_score": 86,
+   "home_team_id": "VNC",
+   "id": "U2026_168",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T19:00:00Z"
+  },
+  {
    "away": "Umana Reyer Venice",
    "away_score": 100,
    "away_team_id": "VNC",
@@ -278,22 +294,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T18:30:00Z"
-  },
-  {
-   "away": "Turk Telekom Ankara",
-   "away_score": 65,
-   "away_team_id": "TTK",
-   "game_id": "U2026_38",
-   "gamecode": 38,
-   "home": "Umana Reyer Venice",
-   "home_score": 75,
-   "home_team_id": "VNC",
-   "id": "U2026_38",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T19:00:00Z"
   }
  ],
  "roster": [
@@ -966,22 +966,6 @@
  ],
  "short_code": "Reyer Venice",
  "upcoming_games": [
-  {
-   "away": "Maxima Roma",
-   "away_score": null,
-   "away_team_id": "MRO",
-   "game_id": "U2026_168",
-   "gamecode": 168,
-   "home": "Umana Reyer Venice",
-   "home_score": null,
-   "home_team_id": "VNC",
-   "id": "U2026_168",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T19:00:00Z"
-  },
   {
    "away": "La Laguna Tenerife",
    "away_score": null,

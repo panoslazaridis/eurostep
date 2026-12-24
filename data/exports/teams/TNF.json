@@ -168,6 +168,22 @@
  "name": "La Laguna Tenerife",
  "recent_games": [
   {
+   "away": "Skyliners Frankfurt",
+   "away_score": 76,
+   "away_team_id": "FRA",
+   "game_id": "U2026_165",
+   "gamecode": 165,
+   "home": "La Laguna Tenerife",
+   "home_score": 89,
+   "home_team_id": "TNF",
+   "id": "U2026_165",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T20:00:00Z"
+  },
+  {
    "away": "La Laguna Tenerife",
    "away_score": 85,
    "away_team_id": "TNF",
@@ -278,22 +294,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T17:30:00Z"
-  },
-  {
-   "away": "Maxima Roma",
-   "away_score": 71,
-   "away_team_id": "MRO",
-   "game_id": "U2026_37",
-   "gamecode": 37,
-   "home": "La Laguna Tenerife",
-   "home_score": 96,
-   "home_team_id": "TNF",
-   "id": "U2026_37",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T19:00:00Z"
   }
  ],
  "roster": [
@@ -993,22 +993,6 @@
  ],
  "short_code": "LL Tenerife",
  "upcoming_games": [
-  {
-   "away": "Skyliners Frankfurt",
-   "away_score": null,
-   "away_team_id": "FRA",
-   "game_id": "U2026_165",
-   "gamecode": 165,
-   "home": "La Laguna Tenerife",
-   "home_score": null,
-   "home_team_id": "TNF",
-   "id": "U2026_165",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T20:00:00Z"
-  },
   {
    "away": "La Laguna Tenerife",
    "away_score": null,

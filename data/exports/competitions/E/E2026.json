@@ -2963,80 +2963,80 @@
   },
   {
    "away": "Panathinaikos AKTOR Athens",
-   "away_score": null,
+   "away_score": 70,
    "away_team_id": "PAN",
    "game_id": "E2026_187",
    "gamecode": 187,
    "home": "Dubai Basketball",
-   "home_score": null,
+   "home_score": 73,
    "home_team_id": "DUB",
    "id": "E2026_187",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-23T16:00:00Z"
   },
   {
    "away": "Valencia Basket",
-   "away_score": null,
+   "away_score": 96,
    "away_team_id": "PAM",
    "game_id": "E2026_188",
    "gamecode": 188,
    "home": "Zalgiris Kaunas",
-   "home_score": null,
+   "home_score": 89,
    "home_team_id": "ZAL",
    "id": "E2026_188",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-23T18:00:00Z"
   },
   {
    "away": "Kosner Baskonia Vitoria-Gasteiz",
-   "away_score": null,
+   "away_score": 73,
    "away_team_id": "BAS",
    "game_id": "E2026_186",
    "gamecode": 186,
    "home": "Crvena Zvezda Meridianbet Belgrade",
-   "home_score": null,
+   "home_score": 82,
    "home_team_id": "RED",
    "id": "E2026_186",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-23T19:00:00Z"
   },
   {
    "away": "Anadolu Efes Istanbul",
-   "away_score": null,
+   "away_score": 94,
    "away_team_id": "IST",
    "game_id": "E2026_189",
    "gamecode": 189,
    "home": "Maccabi Rapyd Tel Aviv",
-   "home_score": null,
+   "home_score": 103,
    "home_team_id": "TEL",
    "id": "E2026_189",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-23T19:05:00Z"
   },
   {
    "away": "Paris Basketball",
-   "away_score": null,
+   "away_score": 94,
    "away_team_id": "PRS",
    "game_id": "E2026_190",
    "gamecode": 190,
    "home": "Armani Olimpia Milan",
-   "home_score": null,
+   "home_score": 103,
    "home_team_id": "MIL",
    "id": "E2026_190",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 19,
    "season_id": "E2026",
    "utc_date": "2026-12-23T19:30:00Z"
@@ -6150,20 +6150,20 @@
     "value": 4.8
    },
    {
-    "games": 7,
-    "player": "HUERTAS, MARCELINHO",
-    "player_id": "JUJ",
-    "team": "Dubai Basketball",
-    "team_id": "DUB",
-    "value": 4.7
-   },
-   {
     "games": 18,
     "player": "BALDWIN IV, WADE",
     "player_id": "009863",
     "team": "Fenerbahce Tarfin Istanbul",
     "team_id": "ULK",
     "value": 4.7
+   },
+   {
+    "games": 18,
+    "player": "MILLER-MCINTYRE, CODI",
+    "player_id": "009048",
+    "team": "Olympiacos Piraeus",
+    "team_id": "OLY",
+    "value": 4.6
    }
   ],
   "pir": [
@@ -6274,12 +6274,12 @@
     "value": 18.0
    },
    {
-    "games": 12,
+    "games": 13,
     "player": "NUNN, KENDRICK",
     "player_id": "012774",
     "team": "Panathinaikos AKTOR Athens",
     "team_id": "PAN",
-    "value": 16.8
+    "value": 17.2
    },
    {
     "games": 18,
@@ -6340,12 +6340,12 @@
     "value": 8.5
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "KABENGELE, MFIONDU",
     "player_id": "012796",
     "team": "Dubai Basketball",
     "team_id": "DUB",
-    "value": 8.4
+    "value": 8.1
    },
    {
     "games": 10,
@@ -6444,70 +6444,48 @@
    "wins": 14
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
-   "losses": 5,
-   "points_against": 1412,
-   "points_for": 1531,
+   "losses": 6,
+   "points_against": 1485,
+   "points_for": 1601,
    "position": 3,
    "team": "Panathinaikos AKTOR Athens",
    "team_id": "PAN",
    "wins": 13
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 6,
-   "points_against": 1582,
-   "points_for": 1682,
+   "points_against": 1671,
+   "points_for": 1778,
    "position": 4,
    "team": "Valencia Basket",
    "team_id": "PAM",
-   "wins": 12
+   "wins": 13
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 6,
-   "points_against": 1526,
-   "points_for": 1573,
+   "points_against": 1596,
+   "points_for": 1646,
    "position": 5,
    "team": "Dubai Basketball",
    "team_id": "DUB",
-   "wins": 12
+   "wins": 13
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 7,
-   "points_against": 1492,
-   "points_for": 1573,
+   "points_against": 1565,
+   "points_for": 1655,
    "position": 6,
    "team": "Crvena Zvezda Meridianbet Belgrade",
    "team_id": "RED",
-   "wins": 11
-  },
-  {
-   "games": 18,
-   "group": "Regular Season",
-   "losses": 8,
-   "points_against": 1604,
-   "points_for": 1594,
-   "position": 7,
-   "team": "Zalgiris Kaunas",
-   "team_id": "ZAL",
-   "wins": 10
-  },
-  {
-   "games": 18,
-   "group": "Regular Season",
-   "losses": 8,
-   "points_against": 1599,
-   "points_for": 1570,
-   "position": 8,
-   "team": "Paris Basketball",
-   "team_id": "PRS",
-   "wins": 10
+   "wins": 12
   },
   {
    "games": 19,
@@ -6515,7 +6493,7 @@
    "losses": 9,
    "points_against": 1716,
    "points_for": 1810,
-   "position": 9,
+   "position": 7,
    "team": "Real Madrid",
    "team_id": "MAD",
    "wins": 10
@@ -6526,7 +6504,7 @@
    "losses": 9,
    "points_against": 1714,
    "points_for": 1724,
-   "position": 10,
+   "position": 8,
    "team": "Virtus Bologna",
    "team_id": "VIR",
    "wins": 10
@@ -6537,9 +6515,31 @@
    "losses": 9,
    "points_against": 1501,
    "points_for": 1498,
-   "position": 11,
+   "position": 9,
    "team": "Partizan Mozzart Bet Belgrade",
    "team_id": "PAR",
+   "wins": 10
+  },
+  {
+   "games": 19,
+   "group": "Regular Season",
+   "losses": 9,
+   "points_against": 1700,
+   "points_for": 1683,
+   "position": 10,
+   "team": "Zalgiris Kaunas",
+   "team_id": "ZAL",
+   "wins": 10
+  },
+  {
+   "games": 19,
+   "group": "Regular Season",
+   "losses": 9,
+   "points_against": 1702,
+   "points_for": 1664,
+   "position": 11,
+   "team": "Paris Basketball",
+   "team_id": "PRS",
    "wins": 10
   },
   {
@@ -6565,33 +6565,33 @@
    "wins": 9
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 10,
-   "points_against": 1509,
-   "points_for": 1483,
+   "points_against": 1603,
+   "points_for": 1586,
    "position": 14,
    "team": "Armani Olimpia Milan",
    "team_id": "MIL",
-   "wins": 8
+   "wins": 9
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
-   "losses": 11,
-   "points_against": 1527,
-   "points_for": 1526,
+   "losses": 12,
+   "points_against": 1630,
+   "points_for": 1620,
    "position": 15,
    "team": "Anadolu Efes Istanbul",
    "team_id": "IST",
    "wins": 7
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
-   "losses": 12,
-   "points_against": 1589,
-   "points_for": 1502,
+   "losses": 13,
+   "points_against": 1671,
+   "points_for": 1575,
    "position": 16,
    "team": "Kosner Baskonia Vitoria-Gasteiz",
    "team_id": "BAS",
@@ -6612,23 +6612,23 @@
    "games": 19,
    "group": "Regular Season",
    "losses": 14,
-   "points_against": 1762,
-   "points_for": 1619,
+   "points_against": 1728,
+   "points_for": 1586,
    "position": 18,
-   "team": "FC Bayern Munich",
-   "team_id": "MUN",
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
    "wins": 5
   },
   {
-   "games": 18,
+   "games": 19,
    "group": "Regular Season",
    "losses": 14,
-   "points_against": 1634,
-   "points_for": 1483,
+   "points_against": 1762,
+   "points_for": 1619,
    "position": 19,
-   "team": "Maccabi Rapyd Tel Aviv",
-   "team_id": "TEL",
-   "wins": 4
+   "team": "FC Bayern Munich",
+   "team_id": "MUN",
+   "wins": 5
   },
   {
    "games": 19,

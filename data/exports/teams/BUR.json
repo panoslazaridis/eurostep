@@ -186,6 +186,22 @@
  "name": "Tofas Bursa",
  "recent_games": [
   {
+   "away": "Napoli Basketball",
+   "away_score": 87,
+   "away_team_id": "NAP",
+   "game_id": "U2026_172",
+   "gamecode": 172,
+   "home": "Tofas Bursa",
+   "home_score": 92,
+   "home_team_id": "BUR",
+   "id": "U2026_172",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T17:00:00Z"
+  },
+  {
    "away": "Tofas Bursa",
    "away_score": 90,
    "away_team_id": "BUR",
@@ -296,22 +312,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T18:00:00Z"
-  },
-  {
-   "away": "Buducnost VOLI Podgorica",
-   "away_score": 85,
-   "away_team_id": "BUD",
-   "game_id": "U2026_42",
-   "gamecode": 42,
-   "home": "Tofas Bursa",
-   "home_score": 90,
-   "home_team_id": "BUR",
-   "id": "U2026_42",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T17:00:00Z"
   }
  ],
  "roster": [
@@ -1038,22 +1038,6 @@
  ],
  "short_code": "Tofas Bursa",
  "upcoming_games": [
-  {
-   "away": "Napoli Basketball",
-   "away_score": null,
-   "away_team_id": "NAP",
-   "game_id": "U2026_172",
-   "gamecode": 172,
-   "home": "Tofas Bursa",
-   "home_score": null,
-   "home_team_id": "BUR",
-   "id": "U2026_172",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T17:00:00Z"
-  },
   {
    "away": "Slask Wroclaw",
    "away_score": null,

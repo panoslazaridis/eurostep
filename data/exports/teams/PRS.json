@@ -151,6 +151,22 @@
  "recent_games": [
   {
    "away": "Paris Basketball",
+   "away_score": 94,
+   "away_team_id": "PRS",
+   "game_id": "E2026_190",
+   "gamecode": 190,
+   "home": "Armani Olimpia Milan",
+   "home_score": 103,
+   "home_team_id": "MIL",
+   "id": "E2026_190",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 19,
+   "season_id": "E2026",
+   "utc_date": "2026-12-23T19:30:00Z"
+  },
+  {
+   "away": "Paris Basketball",
    "away_score": 83,
    "away_team_id": "PRS",
    "game_id": "E2026_177",
@@ -260,22 +276,6 @@
    "round": 12,
    "season_id": "E2026",
    "utc_date": "2026-11-17T19:30:00Z"
-  },
-  {
-   "away": "Fenerbahce Tarfin Istanbul",
-   "away_score": 109,
-   "away_team_id": "ULK",
-   "game_id": "E2026_101",
-   "gamecode": 101,
-   "home": "Paris Basketball",
-   "home_score": 111,
-   "home_team_id": "PRS",
-   "id": "E2026_101",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 11,
-   "season_id": "E2026",
-   "utc_date": "2026-11-11T19:45:00Z"
   }
  ],
  "roster": [
@@ -1115,22 +1115,6 @@
  "short_code": "Paris",
  "upcoming_games": [
   {
-   "away": "Paris Basketball",
-   "away_score": null,
-   "away_team_id": "PRS",
-   "game_id": "E2026_190",
-   "gamecode": 190,
-   "home": "Armani Olimpia Milan",
-   "home_score": null,
-   "home_team_id": "MIL",
-   "id": "E2026_190",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 19,
-   "season_id": "E2026",
-   "utc_date": "2026-12-23T19:30:00Z"
-  },
-  {
    "away": "Crvena Zvezda Meridianbet Belgrade",
    "away_score": null,
    "away_team_id": "RED",
@@ -1241,6 +1225,22 @@
    "round": 26,
    "season_id": "E2026",
    "utc_date": "2027-02-02T19:45:00Z"
+  },
+  {
+   "away": "Paris Basketball",
+   "away_score": null,
+   "away_team_id": "PRS",
+   "game_id": "E2026_264",
+   "gamecode": 264,
+   "home": "Real Madrid",
+   "home_score": null,
+   "home_team_id": "MAD",
+   "id": "E2026_264",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 27,
+   "season_id": "E2026",
+   "utc_date": "2027-02-04T19:45:00Z"
   }
  ]
 }

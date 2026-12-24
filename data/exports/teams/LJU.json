@@ -330,6 +330,22 @@
  "name": "Cedevita Olimpija Ljubljana",
  "recent_games": [
   {
+   "away": "Cedevita Olimpija Ljubljana",
+   "away_score": 60,
+   "away_team_id": "LJU",
+   "game_id": "U2026_163",
+   "gamecode": 163,
+   "home": "Le Mans Sarthe Basket",
+   "home_score": 83,
+   "home_team_id": "LEM",
+   "id": "U2026_163",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T19:00:00Z"
+  },
+  {
    "away": "Riga Zelli",
    "away_score": 48,
    "away_team_id": "RIG",
@@ -440,22 +456,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T16:30:00Z"
-  },
-  {
-   "away": "Cedevita Olimpija Ljubljana",
-   "away_score": 79,
-   "away_team_id": "LJU",
-   "game_id": "U2026_34",
-   "gamecode": 34,
-   "home": "Riga Zelli",
-   "home_score": 89,
-   "home_team_id": "RIG",
-   "id": "U2026_34",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-14T16:00:00Z"
   }
  ],
  "roster": [
@@ -1240,22 +1240,6 @@
  ],
  "short_code": "Cedevita Olimp",
  "upcoming_games": [
-  {
-   "away": "Cedevita Olimpija Ljubljana",
-   "away_score": null,
-   "away_team_id": "LJU",
-   "game_id": "U2026_163",
-   "gamecode": 163,
-   "home": "Le Mans Sarthe Basket",
-   "home_score": null,
-   "home_team_id": "LEM",
-   "id": "U2026_163",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T19:00:00Z"
-  },
   {
    "away": "Aris Thessaloniki",
    "away_score": null,

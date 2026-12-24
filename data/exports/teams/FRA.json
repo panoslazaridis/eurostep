@@ -114,6 +114,22 @@
  "name": "Skyliners Frankfurt",
  "recent_games": [
   {
+   "away": "Skyliners Frankfurt",
+   "away_score": 76,
+   "away_team_id": "FRA",
+   "game_id": "U2026_165",
+   "gamecode": 165,
+   "home": "La Laguna Tenerife",
+   "home_score": 89,
+   "home_team_id": "TNF",
+   "id": "U2026_165",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T20:00:00Z"
+  },
+  {
    "away": "London Lions",
    "away_score": 89,
    "away_team_id": "LLI",
@@ -224,22 +240,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T17:30:00Z"
-  },
-  {
-   "away": "Skyliners Frankfurt",
-   "away_score": 81,
-   "away_team_id": "FRA",
-   "game_id": "U2026_40",
-   "gamecode": 40,
-   "home": "London Lions",
-   "home_score": 76,
-   "home_team_id": "LLI",
-   "id": "U2026_40",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-15T18:30:00Z"
   }
  ],
  "roster": [
@@ -902,22 +902,6 @@
  ],
  "short_code": "Skyliners",
  "upcoming_games": [
-  {
-   "away": "Skyliners Frankfurt",
-   "away_score": null,
-   "away_team_id": "FRA",
-   "game_id": "U2026_165",
-   "gamecode": 165,
-   "home": "La Laguna Tenerife",
-   "home_score": null,
-   "home_team_id": "TNF",
-   "id": "U2026_165",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T20:00:00Z"
-  },
   {
    "away": "Skyliners Frankfurt",
    "away_score": null,

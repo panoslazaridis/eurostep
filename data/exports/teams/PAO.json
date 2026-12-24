@@ -258,6 +258,22 @@
  "name": "PAOK Thessaloniki",
  "recent_games": [
   {
+   "away": "PAOK Thessaloniki",
+   "away_score": 81,
+   "away_team_id": "PAO",
+   "game_id": "U2026_176",
+   "gamecode": 176,
+   "home": "ratiopharm ulm",
+   "home_score": 77,
+   "home_team_id": "ULM",
+   "id": "U2026_176",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 11,
+   "season_id": "U2026",
+   "utc_date": "2026-12-23T18:00:00Z"
+  },
+  {
    "away": "Lietkabelis Panevezys",
    "away_score": 78,
    "away_team_id": "LKB",
@@ -368,22 +384,6 @@
    "round": 4,
    "season_id": "U2026",
    "utc_date": "2026-10-21T17:00:00Z"
-  },
-  {
-   "away": "PAOK Thessaloniki",
-   "away_score": 86,
-   "away_team_id": "PAO",
-   "game_id": "U2026_45",
-   "gamecode": 45,
-   "home": "Lietkabelis Panevezys",
-   "home_score": 95,
-   "home_team_id": "LKB",
-   "id": "U2026_45",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 3,
-   "season_id": "U2026",
-   "utc_date": "2026-10-13T16:00:00Z"
   }
  ],
  "roster": [
@@ -1180,22 +1180,6 @@
  ],
  "short_code": "PAOK",
  "upcoming_games": [
-  {
-   "away": "PAOK Thessaloniki",
-   "away_score": null,
-   "away_team_id": "PAO",
-   "game_id": "U2026_176",
-   "gamecode": 176,
-   "home": "ratiopharm ulm",
-   "home_score": null,
-   "home_team_id": "ULM",
-   "id": "U2026_176",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 11,
-   "season_id": "U2026",
-   "utc_date": "2026-12-23T18:00:00Z"
-  },
   {
    "away": "Bahcesehir College Istanbul",
    "away_score": null,

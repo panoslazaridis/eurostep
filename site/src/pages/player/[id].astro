@@ -9,6 +9,7 @@ import { getPlayer, getPlayerIndex, getTeam, getTeamsByValue } from "../../lib/e
 import { displayName, formatBand, formatDay } from "../../lib/format";
 import { age, drivingSentence, trend90, valueRankSentence } from "../../lib/view";
 import { COMPETITION_NAMES } from "../../lib/view";
+import { absoluteUrl, playerIsThin, playerPageTitle } from "../../lib/seo";
 
 export function getStaticPaths() {
   return getPlayerIndex().map((p) => ({ params: { id: p.id } }));
@@ -16,6 +17,7 @@ export function getStaticPaths() {
 
 const player = getPlayer(Astro.params.id);
 const name = displayName(player.name);
+const sharedName = getPlayerIndex().filter((row) => displayName(row.name) === name).length > 1;
 const band = formatBand(player.valuation);
 const change = trend90(player.valuation_history);
 const years = age(player.birth_date);
@@ -92,7 +94,29 @@ const claimsSourceNote =
       : `Sources: ${claimOutlets.join(", ")}`;
 ---
 
-<Base title={name} description={`${name} — estimated value, stats, and transfers.`}>
+<Base
+  title={playerPageTitle(name, player.team, sharedName)}
+  description={band ? `${name}${player.team ? ` at ${player.team}` : ""}: estimated value ${band}, stats and transfers.` : `${name}${player.team ? ` at ${player.team}` : ""}: stats and transfers. No estimate is stored.`}
+  noindex={playerIsThin(player)}
+  image={`/share/players/${player.id}.png`}
+  jsonLd={[
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name,
+      url: absoluteUrl(`/player/${player.id}/`),
+      ...(player.team ? { memberOf: { "@type": "SportsTeam", name: player.team } } : {}),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        ...(player.team_id ? [{ "@type": "ListItem", position: 1, name: player.team ?? "Club", item: absoluteUrl(`/team/${player.team_id}/`) }] : [{ "@type": "ListItem", position: 1, name: "Players", item: absoluteUrl("/market/values/") }]),
+        { "@type": "ListItem", position: 2, name, item: absoluteUrl(`/player/${player.id}/`) },
+      ],
+    },
+  ]}
+>
   <article class="player" data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb">
       {player.team_id ? (

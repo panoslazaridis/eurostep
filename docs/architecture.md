@@ -29,6 +29,9 @@ This table lists the shared modules that already exist. New shared modules are a
 | Landing data | Shared home rows for values, moves, clubs, and games | `site/src/lib/landing.ts` |
 | Player directory | Every valued player, with age, league, and value change | `site/src/lib/directory.ts` |
 | Name search | Accent folding and small-typo matching | `site/src/lib/find.ts` |
+| SEO helpers | Canonical URLs, titles, and the thin-page rule | `site/src/lib/seo.ts` |
+| Structured data | JSON-LD for people, clubs, games, and breadcrumbs | `site/src/components/JsonLd.astro` |
+| Share and sitemap build | Build-time share images and the sitemap | `site/scripts/phase5-build.mjs` |
 | SQLite helpers | Connect, migrate, upsert, scratch copy, promote after QA | `pipelines/lib/db.py` |
 | RSS items | Shared headline, link, and date parse for claims and contracts | `pipelines/lib/rss.py` |
 | Club names | Resolve a club label to one club id from the alias list; log names that do not resolve | `pipelines/lib/clubs.py` |

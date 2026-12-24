@@ -4,6 +4,7 @@ import TeamLogo from "../../../components/TeamLogo.astro";
 import { getGameDetail, listGames, type BoxscorePlayer, type BoxscoreSide } from "../../../lib/exports";
 import { displayName, formatDay, formatSeason } from "../../../lib/format";
 import { COMPETITION_NAMES, shortTeamName } from "../../../lib/view";
+import { absoluteUrl } from "../../../lib/seo";
 
 export function getStaticPaths() {
   return listGames().map((g) => ({
@@ -19,7 +20,45 @@ const compName = COMPETITION_NAMES[comp] ?? comp;
 const homeName = game ? shortTeamName(game.home_team_id, game.home) : "—";
 const awayName = game ? shortTeamName(game.away_team_id, game.away) : "—";
 const date = formatDay(game?.utc_date);
-const title = game ? `${homeName} vs ${awayName}` : "Game";
+const title = game
+  ? `${homeName} vs ${awayName}, ${compName} ${formatSeason(season)}${date ? `, ${date}` : ""}`
+  : "Game";
+const gameUrl = absoluteUrl(`/game/${season}/${gamecode}/`);
+const gameLd = game
+  ? [
+      {
+        "@context": "https://schema.org",
+        "@type": "SportsEvent",
+        name: `${homeName} vs ${awayName}`,
+        url: gameUrl,
+        sport: "Basketball",
+        ...(game.utc_date ? { startDate: game.utc_date } : {}),
+        eventStatus: game.played ? "https://schema.org/EventCompleted" : "https://schema.org/EventScheduled",
+        homeTeam: {
+          "@type": "SportsTeam",
+          name: homeName,
+          ...(game.home_team_id ? { url: absoluteUrl(`/team/${game.home_team_id}/`) } : {}),
+        },
+        awayTeam: {
+          "@type": "SportsTeam",
+          name: awayName,
+          ...(game.away_team_id ? { url: absoluteUrl(`/team/${game.away_team_id}/`) } : {}),
+        },
+        ...(game.played && game.home_score != null && game.away_score != null
+          ? { description: `${homeName} ${game.home_score}, ${awayName} ${game.away_score}` }
+          : {}),
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "League", item: absoluteUrl("/league/") },
+          { "@type": "ListItem", position: 2, name: `${compName} ${formatSeason(season)}`, item: absoluteUrl(`/competition/${comp}/${season}/`) },
+          { "@type": "ListItem", position: 3, name: "Game", item: gameUrl },
+        ],
+      },
+    ]
+  : undefined;
 
 function fmt(n: number | null | undefined): string {
   if (n == null) return "—";
@@ -56,6 +95,7 @@ const sides: Array<{ key: "home" | "away"; label: string; side: BoxscoreSide | u
 <Base
   title={title}
   description={`${compName} ${formatSeason(season)}: ${homeName} vs ${awayName}${date ? ` · ${date}` : ""}.`}
+  jsonLd={gameLd}
 >
   {!game ? (
     <p class="empty">Game not found in exports.</p>

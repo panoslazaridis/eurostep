@@ -23,7 +23,7 @@ const popular = [...players].filter((player) => player.value > 0).sort((a, b) =>
 const index = [...teams, ...players];
 ---
 
-<Base title="Search" description="Search EuroLeague and EuroCup players and clubs.">
+<Base title="Search EuroLeague and EuroCup players and clubs" description="Search EuroLeague and EuroCup players and clubs by name.">
   <h1>Search</h1>
   <form class="search" action="/search/" method="get" role="search">
     <label for="search-q">Player or club</label>

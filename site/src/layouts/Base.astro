@@ -12,19 +12,26 @@ import "@fontsource/inter/latin-ext-600.css";
 import "../styles/global.css";
 import Wordmark from "../components/Wordmark.astro";
 import FreshnessBar from "../components/FreshnessBar.astro";
+import JsonLd from "../components/JsonLd.astro";
+import { absoluteUrl, canonicalPath, documentTitle } from "../lib/seo";
 
 interface Props {
   title: string;
   description?: string;
   noindex?: boolean;
+  image?: string;
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
 }
 const {
   title,
   description = "EuroLeague and EuroCup rosters, values and moves.",
   noindex = false,
+  image = "/og-image.png",
+  jsonLd,
 } = Astro.props;
-const pageTitle = title === "Basket Index" || title === "Home" ? "Basket Index" : `${title} · Basket Index`;
-const ogTitle = title === "Home" ? "Basket Index" : title;
+const pageTitle = documentTitle(title);
+const canonical = absoluteUrl(canonicalPath(Astro.url.pathname));
+const imageUrl = image.startsWith("http") ? image : absoluteUrl(image);
 
 const NAV = [
   { href: "/market/values/", label: "Players", icon: "players" },
@@ -52,16 +59,19 @@ const navActive = (href: string) => {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#0D1224" />
-    <meta property="og:title" content={ogTitle} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={ogTitle} />
+    <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content="/og-image.png" />
+    <meta name="twitter:image" content={imageUrl} />
+    {jsonLd && <JsonLd data={jsonLd} />}
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

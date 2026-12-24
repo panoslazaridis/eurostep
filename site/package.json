@@ -5,10 +5,10 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && node --experimental-strip-types scripts/phase5-build.mjs && pagefind --site dist",
     "preview": "astro preview",
     "typecheck": "astro check",
-    "test": "node --experimental-strip-types --test tests/shared-calculations.test.mjs"
+    "test": "node --experimental-strip-types --test tests/shared-calculations.test.mjs tests/seo.test.mjs"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.2.5",

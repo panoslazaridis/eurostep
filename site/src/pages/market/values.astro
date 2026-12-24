@@ -10,7 +10,7 @@ const clubs = [...new Map(players.filter((player) => player.team_id && player.te
 const positions = [...new Set(players.map((player) => player.position).filter((position): position is string => Boolean(position)))].sort();
 ---
 
-<Base title="Players" description="Every valued EuroLeague and EuroCup player, with filters for league, club, position, and age.">
+<Base title="EuroLeague and EuroCup player values" description="Every valued EuroLeague and EuroCup player, with filters for league, club, position, and age.">
   <h1>Players</h1>
   <p class="lede">Every player with a stored estimate. Values are estimates. <a href="/methodology/">How the estimate works</a>.</p>
 

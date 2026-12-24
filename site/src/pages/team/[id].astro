@@ -5,6 +5,7 @@ import MovementRow from "../../components/MovementRow.astro";
 import { getAvailability, getPlayer, getTeam, getTeamIndex, getTeamSeasonGames, getTeamsByValue } from "../../lib/exports";
 import { displayName, formatBand, formatDay } from "../../lib/format";
 import { age, gameHref, pickCurrentTeamSeason, rosterTotalBand, shortTeamName } from "../../lib/view";
+import { absoluteUrl } from "../../lib/seo";
 
 export function getStaticPaths() {
   return getTeamIndex().map((team) => ({ params: { id: team.id } }));
@@ -58,7 +59,28 @@ const seasonId = pickCurrentTeamSeason(team.season_ids);
 const games = seasonId ? getTeamSeasonGames(team.id, seasonId) : [];
 ---
 
-<Base title={team.name} description={`${team.name} roster value, moves, and games.`}>
+<Base
+  title={`${team.name} roster value, moves and games`}
+  description={band ? `${team.name}: estimated roster value ${band}${rank > 0 ? `, rank ${rank}` : ""}, moves and games.` : `${team.name}: roster, moves and games.`}
+  image={`/share/clubs/${team.id}.png`}
+  jsonLd={[
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsTeam",
+      name: team.name,
+      sport: "Basketball",
+      url: absoluteUrl(`/team/${team.id}/`),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Clubs", item: absoluteUrl("/teams/") },
+        { "@type": "ListItem", position: 2, name: team.name, item: absoluteUrl(`/team/${team.id}/`) },
+      ],
+    },
+  ]}
+>
   <article data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/teams/">Clubs</a>

@@ -29,9 +29,52 @@
  "name": "HUNTER, SHANE",
  "nba_person_id": null,
  "position": "Forward",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 75.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 9.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 25.5,
+    "pts": 21.9,
+    "reb": 18.2,
+    "stl": 3.6,
+    "tov": 7.3
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 9.9,
+    "pir": 7.0,
+    "pts": 6.0,
+    "reb": 5.0,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Maccabi Rapyd Tel Aviv",
+   "team_id": "TEL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 7.0,
+    "pts": 6.0,
+    "reb": 5.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
+  }
+ ],
+ "team": "Maccabi Rapyd Tel Aviv",
+ "team_id": "TEL",
  "valuation": null,
  "valuation_history": []
 }

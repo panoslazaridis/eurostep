@@ -9,6 +9,24 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-24",
+   "fee_eur": null,
+   "from": "Real Madrid",
+   "from_team_id": "MAD",
+   "low_confidence": false,
+   "player": "SHULGA, MAKSYM",
+   "player_id": "015102",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-18",
    "fee_eur": null,
    "from": "REAL MADRID",
@@ -90,10 +108,53 @@
     "stl": 1.0,
     "tov": 1.0
    }
+  },
+  {
+   "competition": "U",
+   "fg2_pct": 0.0,
+   "fg3_pct": 25.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 22.3,
+   "per36": {
+    "ast": 6.5,
+    "blk": 1.6,
+    "pir": 4.8,
+    "pts": 4.8,
+    "reb": 1.6,
+    "stl": 1.6,
+    "tov": 3.2
+   },
+   "per_game": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "minutes": 22.3,
+    "pir": 3.0,
+    "pts": 3.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 2.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "La Laguna Tenerife",
+   "team_id": "TNF",
+   "totals": {
+    "ast": 4.0,
+    "blk": 1.0,
+    "pir": 3.0,
+    "pts": 3.0,
+    "reb": 1.0,
+    "stl": 1.0,
+    "tov": 2.0
+   }
   }
  ],
- "team": "Real Madrid",
- "team_id": "MAD",
+ "team": "La Laguna Tenerife",
+ "team_id": "TNF",
  "valuation": {
   "date": "2026-12-21",
   "factors": {

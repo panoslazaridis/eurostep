@@ -490,30 +490,30 @@
   },
   {
    "competition": "E",
-   "fg2_pct": 50.0,
-   "fg3_pct": 60.0,
-   "games": 1,
+   "fg2_pct": 60.0,
+   "fg3_pct": 70.0,
+   "games": 2,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 12.0,
+   "minutes": 26.6,
    "per36": {
-    "ast": 6.0,
+    "ast": 4.1,
     "blk": 0.0,
-    "pir": 23.9,
-    "pts": 32.9,
-    "reb": 6.0,
-    "stl": 0.0,
-    "tov": 6.0
+    "pir": 32.5,
+    "pts": 36.6,
+    "reb": 2.7,
+    "stl": 1.4,
+    "tov": 2.7
    },
    "per_game": {
-    "ast": 2.0,
+    "ast": 1.5,
     "blk": 0.0,
-    "minutes": 12.0,
-    "pir": 8.0,
-    "pts": 11.0,
-    "reb": 2.0,
-    "stl": 0.0,
-    "tov": 2.0
+    "minutes": 13.3,
+    "pir": 12.0,
+    "pts": 13.5,
+    "reb": 1.0,
+    "stl": 0.5,
+    "tov": 1.0
    },
    "provenance": "official",
    "season_id": "E2026",
@@ -522,12 +522,12 @@
    "team": "Paris Basketball",
    "team_id": "PRS",
    "totals": {
-    "ast": 2.0,
+    "ast": 3.0,
     "blk": 0.0,
-    "pir": 8.0,
-    "pts": 11.0,
+    "pir": 24.0,
+    "pts": 27.0,
     "reb": 2.0,
-    "stl": 0.0,
+    "stl": 1.0,
     "tov": 2.0
    }
   }

@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 56.4,
-   "fg3_pct": 33.3,
-   "ft_pct": 70.0,
-   "games": 10,
-   "games_started": 6,
+   "fg2_pct": 57.6,
+   "fg3_pct": 31.9,
+   "ft_pct": 75.0,
+   "games": 11,
+   "games_started": 7,
    "label": "2026-27",
-   "minutes": 263.8,
+   "minutes": 292.2,
    "per36": {
-    "ast": 3.0,
+    "ast": 2.8,
     "blk": 0.0,
-    "pir": 20.9,
-    "pts": 18.4,
-    "reb": 5.5,
-    "stl": 1.4,
-    "tov": 1.9
+    "pir": 21.7,
+    "pts": 19.3,
+    "reb": 5.1,
+    "stl": 1.7,
+    "tov": 2.0
    },
    "per_game": {
-    "ast": 2.2,
+    "ast": 2.1,
     "blk": 0.0,
-    "minutes": 26.4,
-    "pir": 15.3,
-    "pts": 13.5,
-    "reb": 4.0,
-    "stl": 1.0,
-    "tov": 1.4
+    "minutes": 26.6,
+    "pir": 16.0,
+    "pts": 14.3,
+    "reb": 3.7,
+    "stl": 1.3,
+    "tov": 1.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,13 +65,13 @@
    "team": "ratiopharm ulm",
    "team_id": "ULM",
    "totals": {
-    "ast": 22.0,
+    "ast": 23.0,
     "blk": 0.0,
-    "pir": 153.0,
-    "pts": 135.0,
-    "reb": 40.0,
-    "stl": 10.0,
-    "tov": 14.0
+    "pir": 176.0,
+    "pts": 157.0,
+    "reb": 41.0,
+    "stl": 14.0,
+    "tov": 16.0
    }
   }
  ],

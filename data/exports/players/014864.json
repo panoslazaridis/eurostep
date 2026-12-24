@@ -13,30 +13,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 100.0,
-   "fg3_pct": 41.2,
+   "fg2_pct": 68.4,
+   "fg3_pct": 40.7,
    "ft_pct": 91.7,
-   "games": 10,
-   "games_started": 4,
+   "games": 11,
+   "games_started": 5,
    "label": "2026-27",
-   "minutes": 172.4,
+   "minutes": 191.6,
    "per36": {
-    "ast": 3.1,
+    "ast": 3.0,
     "blk": 0.2,
-    "pir": 18.8,
-    "pts": 20.9,
-    "reb": 4.2,
-    "stl": 0.8,
+    "pir": 15.8,
+    "pts": 19.4,
+    "reb": 3.9,
+    "stl": 0.9,
     "tov": 1.9
    },
    "per_game": {
     "ast": 1.5,
     "blk": 0.1,
-    "minutes": 17.2,
-    "pir": 9.0,
-    "pts": 10.0,
-    "reb": 2.0,
-    "stl": 0.4,
+    "minutes": 17.4,
+    "pir": 7.6,
+    "pts": 9.4,
+    "reb": 1.9,
+    "stl": 0.5,
     "tov": 0.9
    },
    "provenance": "official",
@@ -46,13 +46,13 @@
    "team": "La Laguna Tenerife",
    "team_id": "TNF",
    "totals": {
-    "ast": 15.0,
+    "ast": 16.0,
     "blk": 1.0,
-    "pir": 90.0,
-    "pts": 100.0,
-    "reb": 20.0,
-    "stl": 4.0,
-    "tov": 9.0
+    "pir": 84.0,
+    "pts": 103.0,
+    "reb": 21.0,
+    "stl": 5.0,
+    "tov": 10.0
    }
   }
  ],

@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 53.8,
-   "fg3_pct": 37.9,
+   "fg2_pct": 53.6,
+   "fg3_pct": 37.1,
    "ft_pct": 85.7,
-   "games": 10,
+   "games": 11,
    "games_started": 0,
    "label": "2026-27",
-   "minutes": 194.8,
+   "minutes": 212.7,
    "per36": {
-    "ast": 4.4,
+    "ast": 4.6,
     "blk": 0.2,
-    "pir": 21.2,
-    "pts": 24.6,
-    "reb": 2.8,
-    "stl": 1.3,
-    "tov": 3.7
+    "pir": 21.3,
+    "pts": 23.4,
+    "reb": 2.9,
+    "stl": 1.5,
+    "tov": 3.4
    },
    "per_game": {
-    "ast": 2.4,
+    "ast": 2.5,
     "blk": 0.1,
-    "minutes": 19.5,
+    "minutes": 19.3,
     "pir": 11.5,
-    "pts": 13.3,
+    "pts": 12.5,
     "reb": 1.5,
-    "stl": 0.7,
-    "tov": 2.0
+    "stl": 0.8,
+    "tov": 1.8
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -65,12 +65,12 @@
    "team": "Le Mans Sarthe Basket",
    "team_id": "LEM",
    "totals": {
-    "ast": 24.0,
+    "ast": 27.0,
     "blk": 1.0,
-    "pir": 115.0,
-    "pts": 133.0,
-    "reb": 15.0,
-    "stl": 7.0,
+    "pir": 126.0,
+    "pts": 138.0,
+    "reb": 17.0,
+    "stl": 9.0,
     "tov": 20.0
    }
   }

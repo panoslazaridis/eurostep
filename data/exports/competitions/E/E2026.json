@@ -6095,18 +6095,18 @@
    },
    {
     "games": 18,
-    "player": "SHORTS, TJ",
-    "player_id": "012608",
-    "team": "Valencia Basket",
-    "team_id": "PAM",
-    "value": 5.7
-   },
-   {
-    "games": 17,
     "player": "JONES, CHRIS",
     "player_id": "010568",
     "team": "Crvena Zvezda Meridianbet Belgrade",
     "team_id": "RED",
+    "value": 5.7
+   },
+   {
+    "games": 19,
+    "player": "SHORTS, TJ",
+    "player_id": "012608",
+    "team": "Valencia Basket",
+    "team_id": "PAM",
     "value": 5.5
    },
    {
@@ -6118,14 +6118,6 @@
     "value": 5.2
    },
    {
-    "games": 15,
-    "player": "PAYNE, CAMERON",
-    "player_id": "014213",
-    "team": "Anadolu Efes Istanbul",
-    "team_id": "IST",
-    "value": 5.0
-   },
-   {
     "games": 18,
     "player": "CARR, MARCUS",
     "player_id": "012707",
@@ -6134,9 +6126,9 @@
     "value": 4.8
    },
    {
-    "games": 18,
-    "player": "STRAZEL, MATTHEW",
-    "player_id": "008099",
+    "games": 16,
+    "player": "PAYNE, CAMERON",
+    "player_id": "014213",
     "team": "Anadolu Efes Istanbul",
     "team_id": "IST",
     "value": 4.8
@@ -6148,6 +6140,14 @@
     "team": "Real Madrid",
     "team_id": "MAD",
     "value": 4.8
+   },
+   {
+    "games": 19,
+    "player": "STRAZEL, MATTHEW",
+    "player_id": "008099",
+    "team": "Anadolu Efes Istanbul",
+    "team_id": "IST",
+    "value": 4.7
    },
    {
     "games": 18,
@@ -6209,6 +6209,14 @@
    },
    {
     "games": 19,
+    "player": "WRIGHT, MOSES",
+    "player_id": "012878",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 19.6
+   },
+   {
+    "games": 19,
     "player": "JONES, CARLIK",
     "player_id": "013369",
     "team": "Partizan Mozzart Bet Belgrade",
@@ -6216,41 +6224,33 @@
     "value": 19.3
    },
    {
-    "games": 18,
-    "player": "WRIGHT, MOSES",
-    "player_id": "012878",
-    "team": "Armani Olimpia Milan",
-    "team_id": "MIL",
-    "value": 19.2
-   },
-   {
-    "games": 18,
-    "player": "SHORTS, TJ",
-    "player_id": "012608",
-    "team": "Valencia Basket",
-    "team_id": "PAM",
-    "value": 19.2
-   },
-   {
-    "games": 15,
+    "games": 16,
     "player": "HIFI, NADIR",
     "player_id": "012640",
     "team": "Paris Basketball",
     "team_id": "PRS",
+    "value": 19.1
+   },
+   {
+    "games": 19,
+    "player": "SHORTS, TJ",
+    "player_id": "012608",
+    "team": "Valencia Basket",
+    "team_id": "PAM",
     "value": 19.0
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "VALANCIUNAS, JONAS",
     "player_id": "000898",
     "team": "Zalgiris Kaunas",
     "team_id": "ZAL",
-    "value": 18.7
+    "value": 18.9
    }
   ],
   "pts": [
    {
-    "games": 15,
+    "games": 16,
     "player": "HIFI, NADIR",
     "player_id": "012640",
     "team": "Paris Basketball",
@@ -6282,12 +6282,12 @@
     "value": 17.2
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "SHORTS, TJ",
     "player_id": "012608",
     "team": "Valencia Basket",
     "team_id": "PAM",
-    "value": 16.6
+    "value": 16.5
    },
    {
     "games": 19,
@@ -6298,20 +6298,20 @@
     "value": 16.3
    },
    {
+    "games": 19,
+    "player": "EDWARDS, CARSEN",
+    "player_id": "011987",
+    "team": "Zalgiris Kaunas",
+    "team_id": "ZAL",
+    "value": 16.1
+   },
+   {
     "games": 17,
     "player": "WASHINGTON, DUANE",
     "player_id": "013370",
     "team": "FC Bayern Munich",
     "team_id": "MUN",
     "value": 15.9
-   },
-   {
-    "games": 18,
-    "player": "EDWARDS, CARSEN",
-    "player_id": "011987",
-    "team": "Zalgiris Kaunas",
-    "team_id": "ZAL",
-    "value": 15.8
    },
    {
     "games": 16,
@@ -6332,12 +6332,12 @@
   ],
   "reb": [
    {
-    "games": 18,
+    "games": 19,
     "player": "VALANCIUNAS, JONAS",
     "player_id": "000898",
     "team": "Zalgiris Kaunas",
     "team_id": "ZAL",
-    "value": 8.5
+    "value": 8.3
    },
    {
     "games": 19,
@@ -6364,7 +6364,7 @@
     "value": 7.2
    },
    {
-    "games": 7,
+    "games": 8,
     "player": "KAMENJAS, KENAN",
     "player_id": "008325",
     "team": "Kosner Baskonia Vitoria-Gasteiz",
@@ -6380,15 +6380,7 @@
     "value": 6.8
    },
    {
-    "games": 12,
-    "player": "FARIED, KENNETH",
-    "player_id": "011284",
-    "team": "Kosner Baskonia Vitoria-Gasteiz",
-    "team_id": "BAS",
-    "value": 6.8
-   },
-   {
-    "games": 18,
+    "games": 19,
     "player": "SAKO, NEAL",
     "player_id": "010545",
     "team": "Valencia Basket",
@@ -6396,12 +6388,12 @@
     "value": 6.7
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "SARIC, DARIO",
     "player_id": "003112",
     "team": "Anadolu Efes Istanbul",
     "team_id": "IST",
-    "value": 6.6
+    "value": 6.5
    },
    {
     "games": 17,
@@ -6409,6 +6401,14 @@
     "player_id": "013278",
     "team": "FC Bayern Munich",
     "team_id": "MUN",
+    "value": 6.4
+   },
+   {
+    "games": 13,
+    "player": "FARIED, KENNETH",
+    "player_id": "011284",
+    "team": "Kosner Baskonia Vitoria-Gasteiz",
+    "team_id": "BAS",
     "value": 6.4
    }
   ]

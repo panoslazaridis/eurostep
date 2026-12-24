@@ -13,28 +13,29 @@
  "seasons": [
   {
    "competition": "U",
-   "fg3_pct": 50.0,
-   "games": 2,
+   "fg2_pct": 0.0,
+   "fg3_pct": 25.0,
+   "games": 3,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 9.1,
+   "minutes": 16.6,
    "per36": {
-    "ast": 3.9,
-    "blk": 0.0,
-    "pir": 7.9,
-    "pts": 11.8,
-    "reb": 0.0,
-    "stl": 7.9,
+    "ast": 2.2,
+    "blk": 2.2,
+    "pir": 6.5,
+    "pts": 6.5,
+    "reb": 4.3,
+    "stl": 4.3,
     "tov": 0.0
    },
    "per_game": {
-    "ast": 0.5,
-    "blk": 0.0,
-    "minutes": 4.6,
+    "ast": 0.3,
+    "blk": 0.3,
+    "minutes": 5.5,
     "pir": 1.0,
-    "pts": 1.5,
-    "reb": 0.0,
-    "stl": 1.0,
+    "pts": 1.0,
+    "reb": 0.7,
+    "stl": 0.7,
     "tov": 0.0
    },
    "provenance": "official",
@@ -45,10 +46,10 @@
    "team_id": "LEM",
    "totals": {
     "ast": 1.0,
-    "blk": 0.0,
-    "pir": 2.0,
+    "blk": 1.0,
+    "pir": 3.0,
     "pts": 3.0,
-    "reb": 0.0,
+    "reb": 2.0,
     "stl": 2.0,
     "tov": 0.0
    }

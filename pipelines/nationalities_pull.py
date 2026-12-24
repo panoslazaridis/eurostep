@@ -97,16 +97,14 @@ def main() -> None:
     conn = db.connect()
     db.migrate(conn)
     players = conn.execute(
-        """SELECT DISTINCT p.player_id, p.full_name, p.birth_date
+        """SELECT p.player_id, p.full_name, p.birth_date
            FROM players p
            WHERE p.birth_date IS NOT NULL
-             AND (
-               EXISTS (
-                 SELECT 1 FROM roster_snapshots rs
-                 WHERE rs.player_id = p.player_id
-                   AND rs.season_id IN ('E2026', 'U2026')
-               )
-               OR p.player_id = '003469'
+             AND (p.nationalities IS NULL OR p.nationalities = '' OR p.nationalities = '[]')
+             AND NOT EXISTS (
+               SELECT 1 FROM roster_snapshots rs
+               WHERE rs.player_id = p.player_id
+                 AND rs.season_id IN ('E2026', 'U2026')
              )
            ORDER BY p.player_id"""
     ).fetchall()

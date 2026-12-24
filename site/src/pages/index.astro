@@ -1,133 +1,99 @@
 ---
 import Base from "../layouts/Base.astro";
-import MovementRow from "../components/MovementRow.astro";
-import PlayerCard from "../components/PlayerCard.astro";
-import TeamLogo from "../components/TeamLogo.astro";
-import { getMovements, getRecentGames, getMarket } from "../lib/exports";
-import { gameHref, shortTeamName } from "../lib/view";
+import ClubValueBar from "../components/ClubValueBar.astro";
+import GameStrip from "../components/GameStrip.astro";
+import LandingSearch from "../components/LandingSearch.astro";
+import MoveBoard from "../components/MoveBoard.astro";
+import ValueBoard from "../components/ValueBoard.astro";
+import { formatBand } from "../lib/format";
+import { clubsByValue, landingGames, marketBoard, movesThatMatter } from "../lib/landing";
 
-const movements = getMovements().slice(0, 12);
-const games = getRecentGames();
-const market = getMarket();
-const topValues = market.values.slice(0, 5);
+const clubs = clubsByValue(8);
+const leader = clubs[0];
+const maxClub = leader?.roster_value_eur ?? 0;
+const players = marketBoard().valuable;
+const moves = movesThatMatter(5);
+const games = landingGames();
 ---
 
-<Base title="Home">
-  {games.length > 0 && (
-    <section class="strip-section">
-      <p class="eyebrow">Around the leagues</p>
-      <div class="strip">
-        {games.map((g) => (
-          <a href={gameHref(g)} class="card game tabular">
-            <span class="matchup">
-              <span class="side">
-                <TeamLogo name={g.home ?? "?"} id={g.home_team_id ?? "?"} size={22} />
-                <span class="team">{shortTeamName(g.home_team_id, g.home)}</span>
-              </span>
-              <span class="score">{g.played ? g.home_score : "—"}</span>
-            </span>
-            <span class="matchup">
-              <span class="side">
-                <TeamLogo name={g.away ?? "?"} id={g.away_team_id ?? "?"} size={22} />
-                <span class="team">{shortTeamName(g.away_team_id, g.away)}</span>
-              </span>
-              <span class="score">{g.played ? g.away_score : "—"}</span>
-            </span>
-            <span class="when">
-              {g.played ? "Final" : (g.utc_date ?? "").slice(0, 10)}
-            </span>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
-
-  <section>
-    <p class="eyebrow">The Market · latest movements detected</p>
-    {movements.length === 0 ? (
-      <p class="empty card">No movements detected yet. The market sleeps; the tracker doesn't.</p>
-    ) : (
-      <div class="stack">
-        {movements.map((m) => <MovementRow movement={m} />)}
-      </div>
+<Base title="Home" description="EuroLeague and EuroCup clubs and players, ranked by estimated value.">
+  <article class="home">
+    <h1>Where each club stands</h1>
+    {leader && (
+      <p class="leader tabular">
+        <span>{leader.name}</span>
+        <span>{formatBand({ date: "", value_eur: leader.roster_value_eur, low: leader.roster_value_low, high: leader.roster_value_high, model_version: "" })}</span>
+      </p>
     )}
-    <a href="/market/" class="btn-primary more">Full market feed</a>
-  </section>
+    <p class="lede">Club totals add estimated player values. <a href="/methodology/">How the estimate works</a>.</p>
 
-  {topValues.length > 0 && (
     <section>
-      <p class="eyebrow">Heat Check · highest estimated values</p>
-      <div class="stack">
-        {topValues.map((p) => <PlayerCard player={p} />)}
+      <div class="section-head">
+        <h2>Clubs by value</h2>
+        <a href="/teams/">All clubs</a>
       </div>
-      <a href="/market/values/" class="btn-primary more">All values</a>
+      {clubs.map((club, index) => (
+        <ClubValueBar
+          id={club.id}
+          name={club.name}
+          low={club.roster_value_low}
+          high={club.roster_value_high}
+          value={club.roster_value_eur}
+          max={maxClub}
+          rank={index + 1}
+        />
+      ))}
     </section>
-  )}
+
+    <section>
+      <div class="section-head">
+        <h2>Players by value</h2>
+        <a href="/market/values/">All players</a>
+      </div>
+      <ValueBoard players={players} />
+    </section>
+
+    <LandingSearch />
+
+    <section>
+      <div class="section-head">
+        <h2>Key Moves</h2>
+        <a href="/market/">All transfers</a>
+      </div>
+      {moves.map((move) => <MoveBoard move={move} />)}
+    </section>
+
+    <GameStrip today={games.today} results={games.results} />
+  </article>
 </Base>
 
 <style>
-  section {
-    margin-bottom: 40px;
-  }
-  .eyebrow {
-    margin-bottom: 12px;
-  }
-  .stack {
+  .home { max-width: 1120px; }
+  h1 { font-size: clamp(32px, 6vw, 52px); margin: 4px 0 8px; }
+  .leader {
     display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .strip {
-    display: flex;
-    gap: 10px;
-    overflow-x: auto;
-    padding-bottom: 6px;
-  }
-  .game {
-    flex: none;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: 10px 14px;
-    min-width: 168px;
-  }
-  .matchup {
-    display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 12px;
-  }
-  .side {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    min-width: 0;
-  }
-  .team {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--text-secondary);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 9.5rem;
-  }
-  .score {
+    flex-wrap: wrap;
+    gap: 4px 12px;
     font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 18px;
-    flex: none;
+    font-size: 28px;
+    margin: 0;
   }
-  .when {
-    font-size: 11px;
-    color: var(--text-muted);
+  .leader span:last-child { color: var(--accent); white-space: nowrap; }
+  .lede { color: var(--text-secondary); }
+  .lede a, .section-head a { color: var(--accent); }
+  section { margin-top: 28px; }
+  h2 { font-size: 28px; margin: 0; }
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
   }
-  .more {
-    margin-top: 16px;
-  }
-  .empty {
-    padding: 20px;
-    color: var(--text-muted);
-    font-size: 14px;
+  .section-head a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
   }
 </style>

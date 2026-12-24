@@ -1,238 +1,195 @@
 ---
 import Base from "../../layouts/Base.astro";
 import TeamLogo from "../../components/TeamLogo.astro";
-import PlayerCard from "../../components/PlayerCard.astro";
 import MovementRow from "../../components/MovementRow.astro";
-import FixtureCard from "../../components/FixtureCard.astro";
-import { getAvailability, getTeam, getTeamIndex, getTeamSeasonGames, getTeamStanding, type PlayerIndexEntry } from "../../lib/exports";
-import { formatBand } from "../../lib/format";
-import { COMPETITION_NAMES, pickCurrentTeamSeason, rosterTotalBand } from "../../lib/view";
+import { getAvailability, getPlayer, getTeam, getTeamIndex, getTeamSeasonGames, getTeamsByValue } from "../../lib/exports";
+import { displayName, formatBand, formatDay } from "../../lib/format";
+import { age, gameHref, pickCurrentTeamSeason, rosterTotalBand, shortTeamName } from "../../lib/view";
 
 export function getStaticPaths() {
-  return getTeamIndex().map((t) => ({ params: { id: t.id } }));
+  return getTeamIndex().map((team) => ({ params: { id: team.id } }));
 }
 
 const team = getTeam(Astro.params.id);
+const ranked = getTeamsByValue();
+const rank = ranked.findIndex((row) => row.id === team.id) + 1;
+const rankedTeam = ranked.find((row) => row.id === team.id);
 
 const availByPlayer = new Map(
   getAvailability()
-    .filter((a) => a.player_id)
-    .map((a) => [a.player_id, a.status]),
+    .filter((row) => row.player_id)
+    .map((row) => [row.player_id, row.status]),
 );
 
-const rosterEntries: Array<PlayerIndexEntry & { availabilityStatus: string | null }> =
-  team.roster.map((p) => {
-    const embedded =
-      p.availability && p.availability.status !== "available"
-        ? p.availability.status
-        : null;
+const roster = team.roster
+  .map((player) => {
+    const fullBirth = player.birth_date ?? getPlayer(player.id).birth_date;
+    const status =
+      player.availability && player.availability.status !== "available"
+        ? player.availability.status
+        : availByPlayer.get(player.id) ?? null;
     return {
-      id: p.id,
-      name: p.name,
-      team_id: team.id,
-      team: null,
-      position: p.position,
-      country: p.country,
-      valuation: p.valuation,
-      availabilityStatus: embedded ?? availByPlayer.get(p.id) ?? null,
+      id: player.id,
+      name: displayName(player.name),
+      position: player.position,
+      age: age(fullBirth),
+      availability: status,
+      valuation: player.valuation,
     };
-  });
+  })
+  .sort((a, b) => (b.valuation?.value_eur ?? -1) - (a.valuation?.value_eur ?? -1));
 
-const POSITION_ORDER = ["Guard", "Forward", "Center", "Unknown"] as const;
-function positionBucket(pos: string | null): (typeof POSITION_ORDER)[number] {
-  if (!pos) return "Unknown";
-  const p = pos.toLowerCase();
-  if (p.includes("guard")) return "Guard";
-  if (p.includes("forward")) return "Forward";
-  if (p.includes("center")) return "Center";
-  return "Unknown";
-}
-
-const byPosition = POSITION_ORDER.map((label) => ({
-  label,
-  players: rosterEntries.filter((p) => positionBucket(p.position) === label),
-})).filter((g) => g.players.length > 0);
-
-const totalValue = team.roster.reduce((sum, p) => sum + (p.valuation?.value_eur ?? 0), 0);
-const rosterBand = rosterTotalBand(totalValue);
-const totalBand = rosterBand
+const totalValue = rankedTeam?.roster_value_eur ?? team.roster.reduce((sum, player) => sum + (player.valuation?.value_eur ?? 0), 0);
+const band = rankedTeam
   ? formatBand({
       date: "",
-      value_eur: totalValue,
-      low: rosterBand.low,
-      high: rosterBand.high,
+      value_eur: rankedTeam.roster_value_eur,
+      low: rankedTeam.roster_value_low,
+      high: rankedTeam.roster_value_high,
       model_version: "",
     })
-  : null;
+  : rosterTotalBand(totalValue)
+    ? formatBand({ date: "", value_eur: totalValue, low: rosterTotalBand(totalValue)!.low, high: rosterTotalBand(totalValue)!.high, model_version: "" })
+    : null;
 
-const currentSeasonId = pickCurrentTeamSeason(team.season_ids);
-const standing = currentSeasonId ? getTeamStanding(team.id, currentSeasonId) : null;
-const seasonGames = currentSeasonId ? getTeamSeasonGames(team.id, currentSeasonId) : [];
-const last3 = (team.recent_games?.length
-  ? team.recent_games
-  : seasonGames.filter((g) => g.played).slice(-3).reverse()
-).slice(0, 3);
-const next3 = (team.upcoming_games?.length
-  ? team.upcoming_games
-  : seasonGames.filter((g) => !g.played).slice(0, 3)
-).slice(0, 3);
-const compName = currentSeasonId
-  ? COMPETITION_NAMES[currentSeasonId.charAt(0)] ?? currentSeasonId
-  : null;
+const movesIn = team.movements.filter((movement) => movement.to_team_id === team.id);
+const movesOut = team.movements.filter((movement) => movement.from_team_id === team.id);
+const seasonId = pickCurrentTeamSeason(team.season_ids);
+const games = seasonId ? getTeamSeasonGames(team.id, seasonId) : [];
 ---
 
-<Base title={team.name} description={`${team.name} — depth chart, roster values, ins & outs.`}>
+<Base title={team.name} description={`${team.name} roster value, moves, and games.`}>
   <article data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="/teams/">Teams</a>
+      <a href="/teams/">Clubs</a>
       <span aria-hidden="true">/</span>
       <span>{team.name}</span>
     </nav>
-    <p class="eyebrow">Depth chart</p>
-    <header class="card head">
-      <TeamLogo name={team.name} id={team.id} logoUrl={team.logo_url} size={64} />
-      <div class="who">
+    <header class="head">
+      <TeamLogo name={team.name} id={team.id} logoUrl={team.logo_url} size={56} />
+      <div>
         <h1>{team.name}</h1>
-        <div class="meta-row">
-          {standing && currentSeasonId && (
-            <span class="chip tabular">
-              {compName} {standing.wins}–{standing.losses}
-              {standing.position ? ` · #${standing.position}` : ""}
-            </span>
-          )}
-          {totalBand && (
-            <p class="total">
-              Estimated roster value <span class="chip chip-gold tabular">{totalBand}</span>
-            </p>
-          )}
-        </div>
+        <p class="total tabular">
+          {band && <span class="value">{band}</span>}
+          {rank > 0 && <span>Rank {rank} by roster value</span>}
+        </p>
       </div>
     </header>
 
-    {(last3.length > 0 || next3.length > 0) && (
-      <section class="schedule">
-        {last3.length > 0 && (
-          <div>
-            <p class="eyebrow">Last 3</p>
-            <div class="stack">
-              {last3.map((g) => (
-                <FixtureCard game={g} variant="team" played={true} />
-              ))}
-            </div>
-          </div>
-        )}
-        {next3.length > 0 && (
-          <div>
-            <p class="eyebrow">Next 3</p>
-            <div class="stack">
-              {next3.map((g) => (
-                <FixtureCard game={g} variant="team" played={false} />
-              ))}
-            </div>
-          </div>
-        )}
-      </section>
-    )}
-
     <section>
-      <p class="eyebrow">
-        Roster
-        {team.roster_source === "latest_season_stats" && (
-          <span class="note">from most recent season played</span>
-        )}
-      </p>
-      {byPosition.length === 0 ? (
-        <p class="empty card">No roster on record yet.</p>
-      ) : (
-        byPosition.map((group) => (
-          <div class="pos-group">
-            <h2 class="pos-label">{group.label}</h2>
-            <div class="stack">
-              {group.players.map((p) => (
-                <PlayerCard player={p} availabilityStatus={p.availabilityStatus} />
-              ))}
-            </div>
-          </div>
-        ))
-      )}
+      <div class="section-head">
+        <h2>Roster</h2>
+        <label>
+          Sort
+          <select id="roster-sort">
+            <option value="value">Value</option>
+            <option value="age">Age</option>
+            <option value="position">Position</option>
+            <option value="availability">Availability</option>
+          </select>
+        </label>
+      </div>
+      {team.roster_source === "latest_season_stats" && <p class="note">Roster from the most recent season played.</p>}
+      <ol class="roster" id="roster">
+        {roster.map((player) => (
+          <li
+            data-value={player.valuation?.value_eur ?? ""}
+            data-age={player.age ?? ""}
+            data-position={player.position ?? ""}
+            data-availability={player.availability ?? ""}
+          >
+            <a href={`/player/${player.id}/`}>
+              <span class="who">
+                <span class="name">{player.name}</span>
+                <span class="meta">{[player.position, player.age !== null ? `${player.age} yrs` : null, player.availability].filter(Boolean).join(" · ")}</span>
+              </span>
+              <span class="value tabular">{player.valuation ? formatBand(player.valuation) : "No estimate"}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
     </section>
 
-    {team.movements.length > 0 && (
-      <section>
-        <p class="eyebrow">Ins &amp; outs</p>
-        <div class="stack">
-          {team.movements.map((m) => <MovementRow movement={m} />)}
-        </div>
-      </section>
-    )}
+    <section class="moves">
+      <div>
+        <h2>Moves in</h2>
+        {movesIn.length === 0 ? <p class="note">No arrivals stored.</p> : movesIn.map((movement) => <MovementRow movement={movement} />)}
+      </div>
+      <div>
+        <h2>Moves out</h2>
+        {movesOut.length === 0 ? <p class="note">No departures stored.</p> : movesOut.map((movement) => <MovementRow movement={movement} />)}
+      </div>
+    </section>
+
+    <section>
+      <h2>Games</h2>
+      {games.length === 0 ? (
+        <p class="note">No games stored for this season.</p>
+      ) : (
+        <ul class="games">
+          {games.map((game) => {
+            const home = game.home_team_id === team.id;
+            const opponentId = home ? game.away_team_id : game.home_team_id;
+            const opponent = home ? game.away : game.home;
+            const score = game.played && game.home_score != null && game.away_score != null
+              ? `${game.home_score}–${game.away_score}`
+              : "Upcoming";
+            return (
+              <li>
+                <a href={gameHref(game)}>
+                  <span>{home ? "Home" : "Away"} · {shortTeamName(opponentId, opponent)}</span>
+                  <span class="tabular">{score}</span>
+                  <span class="note">{formatDay(game.utc_date)}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
   </article>
 </Base>
 
+<script>
+  const select = document.getElementById("roster-sort") as HTMLSelectElement | null;
+  const roster = document.getElementById("roster");
+  select?.addEventListener("change", () => {
+    if (!roster) return;
+    const rows = [...roster.querySelectorAll<HTMLElement>("li")];
+    const key = select.value;
+    rows.sort((a, b) => {
+      if (key === "age") return (Number(b.dataset.age) || -1) - (Number(a.dataset.age) || -1);
+      if (key === "position") return (a.dataset.position ?? "").localeCompare(b.dataset.position ?? "");
+      if (key === "availability") return (a.dataset.availability ?? "").localeCompare(b.dataset.availability ?? "");
+      return (Number(b.dataset.value) || -1) - (Number(a.dataset.value) || -1);
+    });
+    rows.forEach((row) => roster.appendChild(row));
+  });
+</script>
+
 <style>
-  section {
-    margin-bottom: 32px;
-  }
-  .eyebrow {
-    margin-bottom: 12px;
-  }
-  .note {
-    text-transform: none;
-    letter-spacing: 0;
-    font-weight: 400;
-    color: var(--text-disabled);
-    margin-left: 8px;
-  }
-  .head {
+  .head { display: flex; gap: 14px; align-items: center; margin-bottom: 24px; }
+  h1 { font-size: clamp(30px, 5vw, 42px); margin: 0 0 6px; }
+  h2 { font-size: 24px; margin: 0 0 8px; }
+  .total { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 0; color: var(--text-secondary); }
+  .value { color: var(--accent); font-weight: 700; }
+  section { margin: 28px 0; }
+  .section-head { display: flex; justify-content: space-between; gap: 12px; align-items: end; }
+  select { min-height: 44px; background: var(--surface-solid); color: var(--text-primary); border: 1px solid var(--border-subtle); }
+  .roster, .games { list-style: none; margin: 0; padding: 0; }
+  .roster a, .games a {
     display: flex;
+    justify-content: space-between;
+    gap: 12px;
     align-items: center;
-    gap: 18px;
-    padding: 20px;
-    margin-bottom: 28px;
+    min-height: 52px;
+    border-top: 1px solid var(--border-subtle);
   }
-  h1 {
-    font-size: 34px;
-    margin-bottom: 8px;
-  }
-  .meta-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-  }
-  .total {
-    font-size: 13px;
-    color: var(--text-muted);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0;
-  }
-  .schedule {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-  }
-  .stack {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .pos-group {
-    margin-bottom: 20px;
-  }
-  .pos-label {
-    font-size: 18px;
-    margin: 0 0 10px;
-    color: var(--text-secondary);
-  }
-  .empty {
-    padding: 20px;
-    color: var(--text-muted);
-    font-size: 14px;
-  }
-  @media (max-width: 720px) {
-    .schedule {
-      grid-template-columns: 1fr;
-    }
+  .who { display: flex; flex-direction: column; min-width: 0; }
+  .name { font-weight: 600; }
+  .meta, .note { color: var(--text-secondary); font-size: 13px; }
+  .moves { display: grid; gap: 24px; }
+  @media (min-width: 800px) {
+    .moves { grid-template-columns: 1fr 1fr; }
   }
 </style>

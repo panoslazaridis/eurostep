@@ -27,15 +27,23 @@ const pageTitle = title === "Basket Index" || title === "Home" ? "Basket Index" 
 const ogTitle = title === "Home" ? "Basket Index" : title;
 
 const NAV = [
-  { href: "/league/", label: "League", icon: "▦" },
-  { href: "/historical/", label: "Historical", icon: "☰" },
-  { href: "/market/", label: "Market", icon: "⇄" },
-  { href: "/teams/", label: "Teams", icon: "▣" },
-  { href: "/search/", label: "Search", icon: "⌕" },
+  { href: "/market/values/", label: "Players", icon: "players" },
+  { href: "/teams/", label: "Clubs", icon: "clubs" },
+  { href: "/market/", label: "Transfers", icon: "transfers" },
+  { href: "/league/", label: "Games", icon: "games" },
 ];
 const current = Astro.url.pathname;
-const navActive = (href: string) =>
-  href === "/" ? current === "/" : current === href || current.startsWith(href);
+const navActive = (href: string) => {
+  if (href === "/market/values/") return current.startsWith("/market/values") || current.startsWith("/player/");
+  if (href === "/teams/") return current.startsWith("/teams") || current.startsWith("/team/");
+  if (href === "/market/") {
+    return current === "/market/" || current.startsWith("/market/rumours") || current.startsWith("/market/movements");
+  }
+  if (href === "/league/") {
+    return current.startsWith("/league") || current.startsWith("/historical") || current.startsWith("/competition/") || current.startsWith("/game/");
+  }
+  return current === href || current.startsWith(href);
+};
 ---
 
 <!doctype html>
@@ -110,8 +118,8 @@ const navActive = (href: string) =>
     <footer>
       <FreshnessBar />
       <p>
-        Values are estimated, movements are detected automatically —
-        <a href="/methodology/">how this works</a>.
+        Values are estimates. Movements are detected from roster changes.
+        <a href="/methodology/">How the estimate works</a>.
       </p>
       <p class="disclaimer">
         Not affiliated with Euroleague Basketball or the NBA.
@@ -125,10 +133,29 @@ const navActive = (href: string) =>
           class:list={{ active: navActive(item.href) }}
           aria-current={navActive(item.href) ? "page" : undefined}
         >
-          <span class="icon" aria-hidden="true">{item.icon}</span>
+          <span class="icon" aria-hidden="true">
+            {item.icon === "players" && (
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19c1.2-3.2 3.4-4.8 6.5-4.8S17.3 15.8 18.5 19"/></svg>
+            )}
+            {item.icon === "clubs" && (
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3.5 19 7v5.2c0 4.2-2.8 7.2-7 8.3-4.2-1.1-7-4.1-7-8.3V7z"/></svg>
+            )}
+            {item.icon === "transfers" && (
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h13l-3-3"/><path d="M20 16H7l3 3"/></svg>
+            )}
+            {item.icon === "games" && (
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 5v15"/></svg>
+            )}
+          </span>
           {item.label}
         </a>
       ))}
+      <a href="/search/" class:list={{ active: current.startsWith("/search") }} aria-current={current.startsWith("/search") ? "page" : undefined}>
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        </span>
+        Search
+      </a>
     </nav>
   </body>
 </html>
@@ -177,7 +204,7 @@ const navActive = (href: string) =>
   }
   .header-search input {
     width: 148px;
-    min-height: 34px;
+    min-height: 44px;
     padding: 0 12px;
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-sm);
@@ -190,7 +217,6 @@ const navActive = (href: string) =>
     color: var(--text-disabled);
   }
   .header-search input:focus {
-    outline: none;
     border-color: var(--border-accent);
   }
   .sr-only {
@@ -217,7 +243,7 @@ const navActive = (href: string) =>
     padding: 24px var(--gutter) 110px;
     border-top: 1px solid var(--border-subtle);
     font-size: 12px;
-    color: var(--text-muted);
+    color: var(--text-secondary);
   }
   footer p {
     margin: 4px 0;
@@ -227,7 +253,7 @@ const navActive = (href: string) =>
     text-decoration: underline;
   }
   .disclaimer {
-    color: var(--text-disabled);
+    color: var(--text-secondary);
   }
 
   .tab-bar {
@@ -259,7 +285,8 @@ const navActive = (href: string) =>
       font-size: 11px;
       font-weight: 500;
       color: var(--text-muted);
-      min-width: 64px;
+      flex: 1;
+      min-width: 0;
       min-height: 44px;
       justify-content: center;
     }

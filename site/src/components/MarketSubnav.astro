@@ -3,49 +3,39 @@ interface Props {
   active: "movements" | "rumours" | "values";
 }
 const { active } = Astro.props;
-
 const tabs = [
-  { id: "movements" as const, href: "/market/", label: "Movements" },
+  { id: "movements" as const, href: "/market/", label: "Moves" },
   { id: "rumours" as const, href: "/market/rumours/", label: "Rumours" },
-  { id: "values" as const, href: "/market/values/", label: "Values" },
 ];
 ---
 
-<nav class="market-subnav" aria-label="Market sections">
-  {tabs.map((t) => (
-    <a
-      href={t.href}
-      class:list={{ active: active === t.id }}
-      aria-current={active === t.id ? "page" : undefined}
-    >
-      {t.label}
-    </a>
-  ))}
-</nav>
+{active !== "values" && (
+  <nav class="market-subnav" aria-label="Transfer sections">
+    {tabs.map((tab) => (
+      <a href={tab.href} class:list={{ active: active === tab.id }} aria-current={active === tab.id ? "page" : undefined}>
+        {tab.label}
+      </a>
+    ))}
+  </nav>
+)}
 
 <style>
   .market-subnav {
     display: flex;
-    flex-wrap: wrap;
     gap: 8px;
-    margin: 0 0 24px;
+    margin: 0 0 20px;
   }
   .market-subnav a {
-    padding: 8px 14px;
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-sm);
-    background: var(--surface-solid);
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 14px;
+    border-bottom: 2px solid transparent;
     color: var(--text-secondary);
-    font-size: 13px;
     font-weight: 600;
-    letter-spacing: 0.02em;
-  }
-  .market-subnav a:hover {
-    border-color: var(--border-strong);
-    color: var(--text-primary);
   }
   .market-subnav a.active {
-    border-color: var(--border-accent);
     color: var(--accent);
+    border-bottom-color: var(--accent);
   }
 </style>

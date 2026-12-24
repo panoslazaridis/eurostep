@@ -1,9 +1,7 @@
 ---
 import type { Valuation } from "../lib/exports";
 
-/** Line chart of valuation history. Chart.js loads lazily (only when the
-    canvas scrolls into view) — no framework island. Model-version changes
-    render as point annotations. */
+/** Straight-line chart of valuation history, with a visible point on every date. */
 interface Props {
   history: Valuation[];
 }
@@ -18,14 +16,14 @@ const points = history.map((v) => ({
 }));
 ---
 
-{points.length > 1 && (
+{points.length >= 3 && (
   <div class="trend">
     <canvas data-points={JSON.stringify(points)} height="180"></canvas>
   </div>
 )}
 
 <script>
-  import { formatChartAxis, formatChartBand } from "../lib/format";
+  import { formatChartBand, formatDay } from "../lib/format";
 
   const canvases = document.querySelectorAll<HTMLCanvasElement>(".trend canvas");
 
@@ -33,27 +31,25 @@ const points = history.map((v) => ({
     const { Chart } = await import("chart.js/auto");
     const styles = getComputedStyle(document.documentElement);
     const gold = styles.getPropertyValue("--accent").trim();
-    const muted = styles.getPropertyValue("--text-muted").trim();
+    const muted = styles.getPropertyValue("--text-secondary").trim();
     const grid = styles.getPropertyValue("--chart-grid").trim();
     const points = JSON.parse(canvas.dataset.points!) as Array<{
       x: string; y: number; low: number; high: number; version: string;
     }>;
-    const versionChanges = points.filter((p, i) => i > 0 && p.version !== points[i - 1].version);
+    const values = [...new Set(points.map((point) => point.y))].sort((a, b) => a - b);
 
     new Chart(canvas, {
       type: "line",
       data: {
-        labels: points.map((p) => p.x),
+        labels: points.map((point) => formatDay(point.x)),
         datasets: [
           {
-            data: points.map((p) => p.y),
+            data: points.map((point) => point.y),
             borderColor: gold,
             backgroundColor: styles.getPropertyValue("--chart-fill").trim(),
-            fill: true,
-            tension: 0.3,
-            pointRadius: points.map((p) =>
-              versionChanges.includes(p) ? 4 : 0,
-            ),
+            fill: false,
+            tension: 0,
+            pointRadius: 4,
             pointBackgroundColor: gold,
           },
         ],
@@ -64,19 +60,37 @@ const points = history.map((v) => ({
           tooltip: {
             callbacks: {
               label: (ctx) => {
-                const p = points[ctx.dataIndex];
-                const note = versionChanges.includes(p) ? ` · model ${p.version}` : "";
-                return `${formatChartBand(p.low, p.high)}${note}`;
+                const point = points[ctx.dataIndex];
+                return `${formatChartBand(point.low, point.high)} · model ${point.version}`;
               },
             },
           },
         },
         scales: {
-          x: { ticks: { color: muted, maxTicksLimit: 6 }, grid: { color: grid } },
-          y: {
+          x: {
             ticks: {
               color: muted,
-              callback: (v) => formatChartAxis(v as number),
+              autoSkip: true,
+              maxTicksLimit: 6,
+              callback(value) {
+                const label = this.getLabelForValue(Number(value));
+                return label;
+              },
+            },
+            grid: { color: grid },
+          },
+          y: {
+            afterBuildTicks(axis) {
+              axis.ticks = values.map((value) => ({ value }));
+            },
+            ticks: {
+              color: muted,
+              callback: (value) => {
+                const amount = Number(value);
+                return amount >= 1_000_000
+                  ? `€${(amount / 1_000_000).toFixed(2).replace(/\.?0+$/, "")}M`
+                  : `€${Math.round(amount / 1000)}k`;
+              },
             },
             grid: { color: grid },
           },
@@ -93,11 +107,9 @@ const points = history.map((v) => ({
       }
     }
   });
-  canvases.forEach((c) => observer.observe(c));
+  canvases.forEach((canvas) => observer.observe(canvas));
 </script>
 
 <style>
-  .trend {
-    padding: 8px 0;
-  }
+  .trend { padding: 8px 0; }
 </style>

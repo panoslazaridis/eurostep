@@ -33,7 +33,7 @@ export function marketBoard(): { valuable: LandingPlayer[]; risers: LandingPlaye
     change_90d_date: player.change_90d_date ?? null,
   });
   return {
-    valuable: market.values.slice(0, 5).map(row),
+    valuable: market.values.slice(0, 8).map(row),
     risers: market.risers.slice(0, 5).map(row),
     fallers: market.fallers.slice(0, 5).map(row),
   };

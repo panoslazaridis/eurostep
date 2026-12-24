@@ -5,9 +5,10 @@ import StatTable from "../../components/StatTable.astro";
 import MovementRow from "../../components/MovementRow.astro";
 import ValueTrend from "../../components/ValueTrend.astro";
 import ProvenanceChip from "../../components/ProvenanceChip.astro";
-import { getMarket, getPlayer, getPlayerIndex, getTeam } from "../../lib/exports";
+import { getPlayer, getPlayerIndex, getTeam, getTeamsByValue } from "../../lib/exports";
 import { displayName, formatBand, formatDay } from "../../lib/format";
-import { age, trend90, valuationBasis, valuePercentile } from "../../lib/view";
+import { age, drivingSentence, trend90, valueRankSentence } from "../../lib/view";
+import { COMPETITION_NAMES } from "../../lib/view";
 
 export function getStaticPaths() {
   return getPlayerIndex().map((p) => ({ params: { id: p.id } }));
@@ -30,35 +31,55 @@ const facts = [
 const euroSeasons = player.seasons.filter((s) => s.source === "euroleague");
 const nbaSeasons = player.seasons.filter((s) => s.source === "nba");
 
-/** Light value context — only when peer samples are large enough. */
-let valueContext: string | null = null;
-if (player.valuation) {
-  const v = player.valuation.value_eur;
-  if (player.team_id) {
-    try {
-      const team = getTeam(player.team_id);
-      const peers = team.roster
-        .map((r) => r.valuation?.value_eur)
-        .filter((n): n is number => typeof n === "number");
-      const pct = valuePercentile(v, peers);
-      if (pct !== null) {
-        valueContext = `${pct}th percentile vs teammates`;
-      }
-    } catch {
-      /* team export missing */
-    }
-  }
-  if (!valueContext && player.position) {
-    const peers = getMarket()
-      .values.filter((e) => e.position === player.position && e.valuation)
-      .map((e) => e.valuation!.value_eur);
-    const pct = valuePercentile(v, peers);
-    if (pct !== null) {
-      valueContext = `${pct}th percentile vs ${player.position.toLowerCase()}s in market list`;
-    }
+let clubValues: number[] = [];
+if (player.team_id) {
+  try {
+    clubValues = getTeam(player.team_id).roster
+      .map((row) => row.valuation?.value_eur)
+      .filter((value): value is number => typeof value === "number");
+  } catch {
+    clubValues = [];
   }
 }
-const basis = valuationBasis(player.valuation);
+const teamsByValue = getTeamsByValue();
+const teamMeta = player.team_id ? teamsByValue.find((team) => team.id === player.team_id) : null;
+const league = teamMeta?.competitions.includes("E") ? "E" : teamMeta?.competitions.includes("U") ? "U" : null;
+const positionKey = (player.position ?? "").toLowerCase();
+const leaguePositionValues = getPlayerIndex()
+  .filter((row) => {
+    if (!row.valuation || !row.team_id || !league) return false;
+    const meta = teamsByValue.find((team) => team.id === row.team_id);
+    const rowLeague = meta?.competitions.includes("E") ? "E" : meta?.competitions.includes("U") ? "U" : null;
+    const pos = (row.position ?? "").toLowerCase();
+    const samePosition = positionKey.includes("guard")
+      ? pos.includes("guard")
+      : positionKey.includes("forward")
+        ? pos.includes("forward")
+        : positionKey.includes("center") || positionKey.includes("centre")
+          ? pos.includes("center") || pos.includes("centre")
+          : false;
+    return rowLeague === league && samePosition;
+  })
+  .map((row) => row.valuation!.value_eur);
+
+const rankSentence = player.valuation
+  ? valueRankSentence({
+      valueEur: player.valuation.value_eur,
+      clubName: player.team,
+      clubValues,
+      position: player.position,
+      leagueName: league ? COMPETITION_NAMES[league] : null,
+      leaguePositionValues,
+    })
+  : null;
+const drive = drivingSentence(player.valuation);
+
+const similar = player.valuation
+  ? getPlayerIndex()
+      .filter((row) => row.id !== player.id && row.valuation && row.position && player.position && row.position === player.position)
+      .sort((a, b) => Math.abs(a.valuation!.value_eur - player.valuation!.value_eur) - Math.abs(b.valuation!.value_eur - player.valuation!.value_eur))
+      .slice(0, 5)
+  : [];
 
 const claimOutlets = [
   ...new Set((player.claims ?? []).map((c) => c.source_outlet).filter(Boolean)),
@@ -71,273 +92,205 @@ const claimsSourceNote =
       : `Sources: ${claimOutlets.join(", ")}`;
 ---
 
-<Base title={name} description={`${name} — scouting report: career stats, movements, estimated value.`}>
-  <article data-pagefind-body>
+<Base title={name} description={`${name} — estimated value, stats, and transfers.`}>
+  <article class="player" data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb">
       {player.team_id ? (
-        <a href={`/team/${player.team_id}/`}>{player.team ?? "Team"}</a>
+        <a href={`/team/${player.team_id}/`}>{player.team ?? "Club"}</a>
       ) : (
-        <a href="/search/">Search</a>
+        <a href="/market/values/">Players</a>
       )}
       <span aria-hidden="true">/</span>
       <span>{name}</span>
     </nav>
-    <p class="eyebrow">Scouting report</p>
-    <header class="card head">
+
+    <header class="head">
       <InitialsTile name={name} id={player.id} size={64} />
-      <div class="who">
+      <div>
         <h1>{name}</h1>
-        <p class="facts" data-pagefind-meta="team">
-          {player.team && <a href={`/team/${player.team_id}/`} class="chip">{player.team}</a>}
-          {facts.map((f) => <span>{f}</span>)}
+        <p class="facts">
+          {player.team && player.team_id && <a href={`/team/${player.team_id}/`}>{player.team}</a>}
+          {facts.map((fact) => <span>{fact}</span>)}
         </p>
       </div>
-      {band && (
-        <div class="value">
-          <span class="chip chip-gold tabular band">{band}</span>
-          {change !== null && change.pct !== 0 && (
-            <span
-              class:list={["trend", "tabular", change.pct > 0 ? "up" : "down"]}
-              title={`vs ${formatDay(change.comparedTo)}`}
-            >
-              {change.pct > 0 ? "▲" : "▼"} {Math.abs(change.pct)}%
-              <span class="value-note"> vs {formatDay(change.comparedTo)}</span>
-            </span>
-          )}
-          {valueContext && <span class="value-context">{valueContext}</span>}
-          <span class="value-note">
-            estimated value · model {player.valuation!.model_version}
-            <ProvenanceChip kind="model" />
-          </span>
-          {basis && <span class="value-basis">{basis}</span>}
-        </div>
-      )}
     </header>
+
+    {band && (
+      <section class="value-block">
+        <p class="band tabular">{band}</p>
+        {change !== null && change.pct !== 0 && (
+          <p class:list={["trend", "tabular", change.pct > 0 ? "up" : "down"]}>
+            {change.pct > 0 ? "▲" : "▼"} {Math.abs(change.pct)}% vs {formatDay(change.comparedTo)}
+          </p>
+        )}
+        {rankSentence && <p class="rank">{rankSentence}</p>}
+        {drive && <p class="drive">{drive} <a href="/methodology/">How the estimate works</a>.</p>}
+        <p class="note">Estimated value · model {player.valuation!.model_version} <ProvenanceChip kind="model" /></p>
+      </section>
+    )}
 
     {(player.availability || player.contract) && (
       <section class="meta-row">
         {player.availability && player.availability.status !== "available" && (
-          <div class="card pad meta">
-            <p class="eyebrow">Availability</p>
-            <p class="status">
-              Listed as <strong>{player.availability.status}</strong>
-              {player.availability.round ? ` · round ${player.availability.round}` : ""}
-            </p>
-            <p class="src">
-              Status only — no medical detail stored.
-              <a href={player.availability.source_url} rel="noopener noreferrer" target="_blank">
-                Source
-              </a>
-            </p>
+          <div>
+            <h2>Availability</h2>
+            <p>Listed as <strong>{player.availability.status}</strong>{player.availability.round ? ` · round ${player.availability.round}` : ""}</p>
+            <p class="note">Status only. No medical detail stored. <a href={player.availability.source_url} rel="noopener noreferrer" target="_blank">Source</a></p>
           </div>
         )}
         {player.contract && (
-          <div class="card pad meta">
-            <p class="eyebrow">Contract</p>
-            <p class="status">
-              Through <strong>{player.contract.contract_end_year}</strong>
-            </p>
-            <p class="src">
-              End year only — salaries are not shown.
-              <a href={player.contract.source_url} rel="noopener noreferrer" target="_blank">
-                Source
-              </a>
-            </p>
+          <div>
+            <h2>Contract</h2>
+            <p>Through <strong>{player.contract.contract_end_year}</strong></p>
+            <p class="note">End year only. Salaries are not shown. <a href={player.contract.source_url} rel="noopener noreferrer" target="_blank">Source</a></p>
           </div>
         )}
-      </section>
-    )}
-
-    {player.valuation_history.length > 1 && (
-      <section>
-        <p class="eyebrow">Value trend</p>
-        <div class="card pad">
-          <ValueTrend history={player.valuation_history} />
-        </div>
       </section>
     )}
 
     <section>
-      <p class="eyebrow">Europe <ProvenanceChip kind="official" /></p>
-      <div class="card pad">
-        {euroSeasons.length === 0 ? (
-          <p class="empty">No recorded EuroLeague or EuroCup minutes yet.</p>
-        ) : (
-          <StatTable seasons={euroSeasons} />
-        )}
-      </div>
+      <h2>Value history</h2>
+      {player.valuation_history.length >= 3 ? (
+        <ValueTrend history={player.valuation_history} />
+      ) : player.valuation_history.length > 0 ? (
+        <ul class="figures">
+          {player.valuation_history.map((point) => (
+            <li>
+              <span>{formatDay(point.date)}</span>
+              <span class="tabular">{formatBand(point)}</span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="note">No value history stored.</p>
+      )}
+    </section>
+
+    <section>
+      <h2>Season stats <ProvenanceChip kind="official" /></h2>
+      {euroSeasons.length === 0 ? (
+        <p class="note">No recorded EuroLeague or EuroCup minutes yet.</p>
+      ) : (
+        <StatTable seasons={euroSeasons} />
+      )}
     </section>
 
     {nbaSeasons.length > 0 && (
       <section>
-        <p class="eyebrow">NBA career</p>
-        <div class="card pad">
-          <p class="nba-note">
-            Linked via Wikidata. Career minutes come from the NBA stats pull.
-          </p>
-          <StatTable seasons={nbaSeasons} />
-        </div>
+        <h2>NBA career</h2>
+        <p class="note">Linked via Wikidata. Career minutes come from the NBA stats pull.</p>
+        <StatTable seasons={nbaSeasons} />
       </section>
     )}
 
     {player.movements.length > 0 && (
       <section>
-        <p class="eyebrow">Movement history <ProvenanceChip kind="derived" /></p>
+        <h2>Moves <ProvenanceChip kind="derived" /></h2>
         <div class="stack">
-          {player.movements.map((m) => <MovementRow movement={m} showPlayer={false} />)}
+          {player.movements.map((movement) => <MovementRow movement={movement} showPlayer={false} />)}
         </div>
       </section>
     )}
 
     {(player.claims?.length ?? 0) > 0 && (
       <section>
-        <p class="eyebrow">Linked with · attributed claims</p>
-        {claimsSourceNote && <p class="claims-note">{claimsSourceNote}</p>}
+        <h2>Rumours</h2>
+        {claimsSourceNote && <p class="note">{claimsSourceNote}</p>}
         <div class="stack">
-          {player.claims!.map((c) => (
-            <a class="card claim" href={c.source_url} rel="noopener noreferrer" target="_blank">
-              <span class="claim-type">{c.claim_type}</span>
-              <span class="claim-sum">{c.summary}</span>
-              <span class="claim-src">{c.source_outlet}{c.published_at ? ` · ${formatDay(c.published_at)}` : ""}</span>
+          {player.claims!.map((claim) => (
+            <a class="claim" href={claim.source_url} rel="noopener noreferrer" target="_blank">
+              <span class="claim-type">{claim.claim_type}</span>
+              <span>{claim.summary}</span>
+              <span class="note">{claim.source_outlet}{claim.published_at ? ` · ${formatDay(claim.published_at)}` : ""}</span>
             </a>
           ))}
         </div>
+      </section>
+    )}
+
+    {similar.length > 0 && (
+      <section>
+        <h2>Similar players</h2>
+        <ul class="similar">
+          {similar.map((row) => (
+            <li>
+              <a href={`/player/${row.id}/`}>
+                <span>{displayName(row.name)}</span>
+                <span class="note">{[row.team, row.position].filter(Boolean).join(" · ")}</span>
+                <span class="tabular value">{formatBand(row.valuation)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
     )}
   </article>
 </Base>
 
 <style>
-  section {
-    margin-bottom: 32px;
+  .head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 20px;
   }
-  .crumbs {
+  h1 { font-size: clamp(32px, 6vw, 44px); margin: 0 0 6px; }
+  h2 { font-size: 24px; margin: 0 0 10px; }
+  .facts {
+    display: flex;
     flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
   }
-  .meta-row {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 12px;
-  }
-  .meta .status {
-    font-size: 16px;
-    margin: 4px 0 8px;
-  }
-  .meta .src {
-    font-size: 12px;
-    color: var(--text-muted);
-  }
-  .meta .src a {
+  .facts a { color: var(--accent); }
+  section { margin: 28px 0; }
+  .value-block { margin-top: 8px; }
+  .band {
+    margin: 0;
     color: var(--accent);
-    margin-left: 6px;
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 700;
   }
+  .trend { margin: 4px 0; font-weight: 600; }
+  .trend.up { color: var(--color-positive); }
+  .trend.down { color: var(--color-negative); }
+  .rank, .drive { margin: 6px 0; }
+  .drive a, .note a { color: var(--accent); }
+  .note { color: var(--text-secondary); font-size: 13px; }
+  .figures, .similar { list-style: none; margin: 0; padding: 0; }
+  .figures li, .similar a {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+    align-items: center;
+    border-top: 1px solid var(--border-subtle);
+  }
+  .similar a { flex-wrap: wrap; }
+  .value { color: var(--accent); font-weight: 600; margin-left: auto; }
+  .stack { display: flex; flex-direction: column; gap: 10px; }
   .claim {
     display: flex;
     flex-direction: column;
     gap: 4px;
-    padding: 14px 16px;
-  }
-  .claim:hover {
-    border-color: var(--accent);
+    padding: 12px 0;
+    border-top: 1px solid var(--border-subtle);
+    min-height: 44px;
   }
   .claim-type {
     font-size: 11px;
     text-transform: uppercase;
     letter-spacing: var(--ls-overline);
-    color: var(--text-muted);
-  }
-  .claim-sum {
-    font-size: 14px;
-    color: var(--text-primary);
-  }
-  .claim-src {
-    font-size: 12px;
-    color: var(--text-muted);
-  }
-  .eyebrow {
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .head {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    padding: 20px;
-    margin-bottom: 32px;
-    flex-wrap: wrap;
-  }
-  .who {
-    flex: 1;
-    min-width: 200px;
-  }
-  h1 {
-    font-size: 34px;
-    margin-bottom: 6px;
-  }
-  .facts {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    font-size: 13px;
-    color: var(--text-muted);
-  }
-  .value {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 4px;
-  }
-  .band {
-    font-size: 16px;
-    padding: 6px 14px;
-  }
-  .trend {
-    font-size: 13px;
-    font-weight: 600;
-  }
-  .trend.up {
-    color: var(--color-positive);
-  }
-  .trend.down {
-    color: var(--color-negative);
-  }
-  .value-note {
-    font-size: 11px;
-    color: var(--text-muted);
-    display: flex;
-    gap: 6px;
-    align-items: center;
-  }
-  .value-context,
-  .value-basis {
-    font-size: 11px;
-    color: var(--text-muted);
-    text-align: right;
-    max-width: 220px;
-  }
-  .claims-note {
-    font-size: 13px;
     color: var(--text-secondary);
-    margin: -4px 0 12px;
   }
-  .nba-note {
-    font-size: 12px;
-    color: var(--text-muted);
-    margin: 0 0 12px;
+  .meta-row {
+    display: grid;
+    gap: 16px;
   }
-  .pad {
-    padding: 16px;
-  }
-  .stack {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .empty {
-    color: var(--text-muted);
-    font-size: 14px;
+  @media (min-width: 800px) {
+    .meta-row { grid-template-columns: 1fr 1fr; }
   }
 </style>

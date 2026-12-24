@@ -20,10 +20,6 @@ const homeName = game ? shortTeamName(game.home_team_id, game.home) : "—";
 const awayName = game ? shortTeamName(game.away_team_id, game.away) : "—";
 const date = formatDay(game?.utc_date);
 const title = game ? `${homeName} vs ${awayName}` : "Game";
-const scoreLine =
-  game?.played && game.home_score != null && game.away_score != null
-    ? `${game.home_score}–${game.away_score}`
-    : "Upcoming";
 
 function fmt(n: number | null | undefined): string {
   if (n == null) return "—";
@@ -96,7 +92,7 @@ const sides: Array<{ key: "home" | "away"; label: string; side: BoxscoreSide | u
         </div>
 
         <div class="mid">
-          <span class="vs">{game.played ? scoreLine : "vs"}</span>
+          <span class="vs">{game.played ? "Final" : "vs"}</span>
           {!game.played && <span class="chip">Upcoming</span>}
         </div>
 
@@ -325,7 +321,8 @@ const sides: Array<{ key: "home" | "away"; label: string; side: BoxscoreSide | u
     text-align: left;
     position: sticky;
     left: 0;
-    background: var(--bg-app);
+    background: var(--surface-solid);
+    z-index: 1;
     min-width: 160px;
   }
   td.player a:hover {

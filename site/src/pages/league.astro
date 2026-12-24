@@ -4,10 +4,20 @@ import FixtureCard from "../components/FixtureCard.astro";
 import StandingsGroups from "../components/StandingsGroups.astro";
 import { getAvailability, getCompetitionSeason, getTeamNameIndex, listCompetitionSeasonIds, type Game } from "../lib/exports";
 import { displayName } from "../lib/format";
-import { COMPETITION_NAMES, shortTeamName } from "../lib/view";
+import { COMPETITION_NAMES } from "../lib/view";
 
-const availability = getAvailability().slice(0, 24);
+const availability = getAvailability();
 const names = getTeamNameIndex();
+const availabilityByClub = [...new Set(availability.map((row) => row.team_id ?? row.team ?? "unknown"))]
+  .map((key) => ({
+    key,
+    name: availability.find((row) => (row.team_id ?? row.team ?? "unknown") === key)?.team ?? "Club not listed",
+    rows: availability.filter((row) => (row.team_id ?? row.team ?? "unknown") === key),
+  }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+const pastSeasons = (["E", "U"] as const).flatMap((comp) =>
+  listCompetitionSeasonIds(comp).slice(1).map((seasonId) => ({ comp, seasonId })),
+);
 
 const boards = (["E", "U"] as const).map((comp) => {
   const seasonId = listCompetitionSeasonIds(comp)[0];
@@ -22,32 +32,29 @@ function splitGames(games: Game[] = []) {
 }
 ---
 
-<Base title="League" description="Current EuroLeague and EuroCup standings and fixtures.">
+<Base title="Games" description="Current EuroLeague and EuroCup standings, results, and fixtures.">
   <p class="eyebrow">This season</p>
   <div class="title-row head">
-    <h1>League</h1>
-    <a class="chip chip-gold" href="/ffp/">FFP ›</a>
+    <h1>Games</h1>
+    <a class="chip chip-gold" href="/ffp/">FFP</a>
   </div>
   <p class="lede">
-    Live standings and fixtures. Past seasons live under
-    <a href="/historical/">Historical</a>. For league-wide Financial Fair Play
-    thresholds (not per-club budgets), see
-    <a href="/ffp/">FFP</a>.
+    Standings, results, and fixtures. Results update daily.
+    Past seasons are in the selector. The full archive stays at
+    <a href="/historical/">Historical</a>.
   </p>
-
-  {availability.length > 0 && (
-    <section>
-      <p class="eyebrow">Availability · status only (no medical detail)</p>
-      <div class="avail card pad">
-        {availability.map((a) => (
-          <a href={`/player/${a.player_id}/`} class="avail-row">
-            <span class:list={["chip", a.status]}>{a.status}</span>
-            <span>{displayName(a.player ?? a.player_id)}</span>
-            <span class="muted">{a.team ? shortTeamName(a.team_id, a.team, names) : ""}</span>
-          </a>
+  {pastSeasons.length > 0 && (
+    <label class="season-pick">
+      Past season
+      <select id="season-select">
+        <option value="">This season</option>
+        {pastSeasons.map((season) => (
+          <option value={`/competition/${season.comp}/${season.seasonId}/`}>
+            {COMPETITION_NAMES[season.comp]} {season.seasonId.slice(1)}
+          </option>
         ))}
-      </div>
-    </section>
+      </select>
+    </label>
   )}
 
   {boards.map(({ comp, seasonId, data }) => {
@@ -100,7 +107,32 @@ function splitGames(games: Game[] = []) {
       </section>
     );
   })}
+
+  {availabilityByClub.length > 0 && (
+    <section>
+      <h2>Availability</h2>
+      <p class="lede">Status only. No medical detail stored.</p>
+      {availabilityByClub.map((club) => (
+        <div class="avail-club">
+          <h3>{club.name}</h3>
+          {club.rows.map((row) => (
+            <a href={`/player/${row.player_id}/`} class="avail-row">
+              <span>{displayName(row.player ?? row.player_id)}</span>
+              <span>{row.status}</span>
+            </a>
+          ))}
+        </div>
+      ))}
+    </section>
+  )}
 </Base>
+
+<script>
+  const select = document.getElementById("season-select") as HTMLSelectElement | null;
+  select?.addEventListener("change", () => {
+    if (select.value) location.href = select.value;
+  });
+</script>
 
 <style>
   h1 {
@@ -185,9 +217,30 @@ function splitGames(games: Game[] = []) {
   .avail-row:hover {
     color: var(--accent);
   }
-  .avail-row .muted {
-    color: var(--text-muted);
-    text-align: right;
+  .season-pick {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 20rem;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+  .season-pick select {
+    min-height: 44px;
+    background: var(--surface-solid);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
+  }
+  .avail-club { margin-bottom: 16px; }
+  .avail-club h3 { font-size: 18px; margin: 0 0 4px; }
+  .avail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+    align-items: center;
+    border-top: 1px solid var(--border-subtle);
   }
   .chip.out {
     border-color: var(--color-negative);

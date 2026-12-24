@@ -1,91 +1,196 @@
 ---
 import Base from "../../layouts/Base.astro";
-import MarketSubnav from "../../components/MarketSubnav.astro";
-import PlayerCard from "../../components/PlayerCard.astro";
-import { getMarket } from "../../lib/exports";
-import { displayName, formatDay } from "../../lib/format";
+import { directoryPlayers } from "../../lib/directory";
+import { formatBand, formatDay } from "../../lib/format";
+import { COMPETITION_NAMES } from "../../lib/view";
 
-const market = getMarket();
+const players = directoryPlayers();
+const clubs = [...new Map(players.filter((player) => player.team_id && player.team).map((player) => [player.team_id!, player.team!])).entries()]
+  .sort((a, b) => a[1].localeCompare(b[1]));
+const positions = [...new Set(players.map((player) => player.position).filter((position): position is string => Boolean(position)))].sort();
 ---
 
-<Base title="Values" description="Estimated market values, risers, and fallers.">
-  <p class="eyebrow">The Market</p>
-  <h1>Values</h1>
-  <MarketSubnav active="values" />
+<Base title="Players" description="Every valued EuroLeague and EuroCup player, with filters for league, club, position, and age.">
+  <h1>Players</h1>
+  <p class="lede">Every player with a stored estimate. Values are estimates. <a href="/methodology/">How the estimate works</a>.</p>
 
-  {(market.risers.length > 0 || market.fallers.length > 0) && (
-    <section class="values">
-      <p class="eyebrow">Heat Check · 90-day movers</p>
-      <div class="movers">
-        {market.risers.slice(0, 5).map((p) => (
-          <a href={`/player/${p.id}/`} class="card mover">
-            <span class="delta up tabular">▲ {p.change_90d_pct}%{p.change_90d_date ? ` vs ${formatDay(p.change_90d_date)}` : ""}</span>
-            <span>{displayName(p.name)}</span>
-          </a>
-        ))}
-        {market.fallers.slice(0, 5).map((p) => (
-          <a href={`/player/${p.id}/`} class="card mover">
-            <span class="delta down tabular">▼ {Math.abs(p.change_90d_pct ?? 0)}%{p.change_90d_date ? ` vs ${formatDay(p.change_90d_date)}` : ""}</span>
-            <span>{displayName(p.name)}</span>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
+  <form class="filters" method="get" action="/market/values/" id="player-filters">
+    <label>
+      League
+      <select name="league">
+        <option value="">All leagues</option>
+        <option value="E">{COMPETITION_NAMES.E}</option>
+        <option value="U">{COMPETITION_NAMES.U}</option>
+      </select>
+    </label>
+    <label>
+      Club
+      <select name="club">
+        <option value="">All clubs</option>
+        {clubs.map(([id, name]) => <option value={id}>{name}</option>)}
+      </select>
+    </label>
+    <label>
+      Position
+      <select name="position">
+        <option value="">All positions</option>
+        {positions.map((position) => <option value={position}>{position}</option>)}
+      </select>
+    </label>
+    <label>
+      Age
+      <select name="age">
+        <option value="">All ages</option>
+        <option value="u23">Under 23</option>
+        <option value="23-29">23–29</option>
+        <option value="30">30 and over</option>
+        <option value="unknown">Age not stored</option>
+      </select>
+    </label>
+    <label>
+      Sort
+      <select name="sort">
+        <option value="value">Value</option>
+        <option value="change">Change</option>
+        <option value="age">Age</option>
+      </select>
+    </label>
+    <button type="submit">Apply</button>
+  </form>
 
-  {market.values.length > 0 ? (
-    <section class="values">
-      <p class="eyebrow">Top estimated values</p>
-      <div class="stack">
-        {market.values.slice(0, 25).map((p) => <PlayerCard player={p} />)}
-      </div>
-    </section>
-  ) : (
-    <p class="empty card">No estimated values in this export yet.</p>
-  )}
+  <p class="count" id="player-count">{players.length} players</p>
+  <ol class="board" id="player-board">
+    {players.map((player, index) => (
+      <li
+        data-league={player.league}
+        data-club={player.team_id ?? ""}
+        data-position={player.position ?? ""}
+        data-age={player.age ?? ""}
+        data-value={player.value_eur}
+        data-change={player.change_90d_pct ?? ""}
+      >
+        <a href={`/player/${player.id}/`}>
+          <span class="rank tabular">{index + 1}</span>
+          <span class="who">
+            <span class="name">{player.name}</span>
+            <span class="meta">{[player.team, player.position, player.age !== null ? `${player.age} yrs` : null].filter(Boolean).join(" · ")}</span>
+          </span>
+          <span class="side">
+            <span class="value tabular">{formatBand({ date: "", value_eur: player.value_eur, low: player.low, high: player.high, model_version: "" })}</span>
+            {player.change_90d_pct !== null && (
+              <span class:list={["change", "tabular", player.change_90d_pct > 0 ? "up" : "down"]}>
+                {player.change_90d_pct > 0 ? "▲" : "▼"} {Math.abs(player.change_90d_pct)}%{player.change_90d_date ? ` vs ${formatDay(player.change_90d_date)}` : ""}
+              </span>
+            )}
+          </span>
+        </a>
+      </li>
+    ))}
+  </ol>
 </Base>
 
+<script>
+  const form = document.getElementById("player-filters") as HTMLFormElement | null;
+  const board = document.getElementById("player-board");
+  const count = document.getElementById("player-count");
+  if (form && board && count) {
+    const params = new URLSearchParams(location.search);
+    for (const name of ["league", "club", "position", "age", "sort"]) {
+      const field = form.elements.namedItem(name) as HTMLSelectElement | null;
+      if (field && params.get(name)) field.value = params.get(name)!;
+    }
+
+    const apply = () => {
+      const data = new FormData(form);
+      const league = String(data.get("league") ?? "");
+      const club = String(data.get("club") ?? "");
+      const position = String(data.get("position") ?? "");
+      const age = String(data.get("age") ?? "");
+      const sort = String(data.get("sort") ?? "value");
+      const rows = [...board.querySelectorAll<HTMLElement>("li")];
+      const visible = rows.filter((row) => {
+        const years = row.dataset.age ? Number(row.dataset.age) : null;
+        const ageOk =
+          !age ||
+          (age === "unknown" && years === null) ||
+          (age === "u23" && years !== null && years < 23) ||
+          (age === "23-29" && years !== null && years >= 23 && years <= 29) ||
+          (age === "30" && years !== null && years >= 30);
+        return (!league || row.dataset.league === league) && (!club || row.dataset.club === club) && (!position || row.dataset.position === position) && ageOk;
+      });
+      visible.sort((a, b) => {
+        if (sort === "age") return (Number(b.dataset.age) || -1) - (Number(a.dataset.age) || -1);
+        if (sort === "change") {
+          const changeA = a.dataset.change === "" ? Number.NEGATIVE_INFINITY : Number(a.dataset.change);
+          const changeB = b.dataset.change === "" ? Number.NEGATIVE_INFINITY : Number(b.dataset.change);
+          return changeB - changeA;
+        }
+        return Number(b.dataset.value) - Number(a.dataset.value);
+      });
+      for (const row of rows) row.hidden = true;
+      visible.forEach((row, index) => {
+        row.hidden = false;
+        const rank = row.querySelector(".rank");
+        if (rank) rank.textContent = String(index + 1);
+        board.appendChild(row);
+      });
+      count.textContent = `${visible.length} players`;
+      const next = new URLSearchParams();
+      for (const [key, value] of data.entries()) {
+        if (String(value)) next.set(key, String(value));
+      }
+      const query = next.toString();
+      history.replaceState(null, "", query ? `${location.pathname}?${query}` : location.pathname);
+    };
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      apply();
+    });
+    form.addEventListener("change", apply);
+    apply();
+  }
+</script>
+
 <style>
-  h1 {
-    font-size: 40px;
-    margin-bottom: 12px;
-  }
-  .eyebrow {
-    margin-bottom: 12px;
-  }
-  .stack {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .values {
-    margin-bottom: 40px;
-  }
-  .movers {
+  h1 { font-size: 40px; margin: 0 0 8px; }
+  .lede { color: var(--text-secondary); }
+  .lede a { color: var(--accent); }
+  .filters {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     gap: 10px;
+    margin: 16px 0;
   }
-  .mover {
-    display: flex;
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--text-secondary); }
+  select, button {
+    min-height: 44px;
+    padding: 0 10px;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    background: var(--surface-solid);
+    color: var(--text-primary);
+    font: inherit;
+  }
+  button { color: var(--accent); border-color: var(--border-accent); }
+  .count { color: var(--text-secondary); font-size: 13px; }
+  .board { list-style: none; margin: 0; padding: 0; }
+  li + li, li { border-top: 1px solid var(--border-subtle); }
+  a {
+    display: grid;
+    grid-template-columns: 2rem 1fr auto;
+    gap: 10px;
     align-items: center;
-    gap: 10px;
-    padding: 10px 14px;
-    font-size: 14px;
+    min-height: 52px;
+    padding: 6px 0;
   }
-  .delta {
-    font-weight: 600;
-    flex: none;
-  }
-  .delta.up {
-    color: var(--color-positive);
-  }
-  .delta.down {
-    color: var(--color-negative);
-  }
-  .empty {
-    padding: 20px;
-    color: var(--text-muted);
-    font-size: 14px;
-  }
+  .rank { color: var(--text-secondary); font-size: 13px; }
+  .who { min-width: 0; display: flex; flex-direction: column; }
+  .name { font-weight: 600; }
+  .meta { color: var(--text-secondary); font-size: 12px; }
+  .side { display: flex; flex-direction: column; align-items: flex-end; }
+  .value { color: var(--accent); font-weight: 600; white-space: nowrap; }
+  .change { font-size: 12px; }
+  .up { color: var(--color-positive); }
+  .down { color: var(--color-negative); }
 </style>

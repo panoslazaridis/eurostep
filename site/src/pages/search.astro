@@ -1,47 +1,148 @@
 ---
 import Base from "../layouts/Base.astro";
+import { getPlayerIndex, getTeamIndex } from "../lib/exports";
+import { displayName, formatBand } from "../lib/format";
 
-const initialQ = Astro.url.searchParams.get("q")?.trim() ?? "";
+const players = getPlayerIndex().map((player) => ({
+  href: `/player/${player.id}/`,
+  label: displayName(player.name),
+  meta: [player.team, player.position, formatBand(player.valuation)].filter(Boolean).join(" · "),
+  hay: `${displayName(player.name)} ${player.name} ${player.team ?? ""}`,
+  value: player.valuation?.value_eur ?? 0,
+  kind: "player",
+}));
+const teams = getTeamIndex().map((team) => ({
+  href: `/team/${team.id}/`,
+  label: team.name,
+  meta: "Club",
+  hay: `${team.name} ${team.short_code ?? ""}`,
+  value: 0,
+  kind: "club",
+}));
+const popular = [...players].filter((player) => player.value > 0).sort((a, b) => b.value - a.value).slice(0, 8);
+const index = [...teams, ...players];
 ---
 
-<Base title="Search" description="Search players and teams.">
-  <p class="eyebrow">Search</p>
-  <h1>Players &amp; teams</h1>
-  <div id="search" data-initial-q={initialQ}></div>
+<Base title="Search" description="Search EuroLeague and EuroCup players and clubs.">
+  <h1>Search</h1>
+  <form class="search" action="/search/" method="get" role="search">
+    <label for="search-q">Player or club</label>
+    <input id="search-q" type="search" name="q" autocomplete="off" />
+    <button type="submit">Search</button>
+  </form>
+  <p id="search-status" class="note">Popular players</p>
+  <ul id="search-results">
+    {popular.map((player) => (
+      <li>
+        <a href={player.href}>
+          <span>{player.label}</span>
+          <span class="note">{player.meta}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p id="search-empty" class="note" hidden>No player or club matched. Try a club name, or a shorter part of the name.</p>
 </Base>
 
-<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
-<script src="/pagefind/pagefind-ui.js" is:inline></script>
-<script is:inline>
-  window.addEventListener("DOMContentLoaded", () => {
-    const root = document.querySelector("#search");
-    const initialQ = root?.getAttribute("data-initial-q") || "";
-    // @ts-ignore — provided by pagefind-ui.js at runtime
-    const ui = new PagefindUI({
-      element: "#search",
-      showImages: false,
-      autofocus: true,
-    });
-    if (initialQ) {
-      ui.triggerSearch(initialQ);
+<script is:inline define:vars={{ index }}>
+  const input = document.getElementById("search-q");
+  const results = document.getElementById("search-results");
+  const status = document.getElementById("search-status");
+  const empty = document.getElementById("search-empty");
+  const params = new URLSearchParams(location.search);
+  if (input && params.get("q")) input.value = params.get("q");
+
+  function foldLocal(text) {
+    return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  }
+  function withinOne(a, b) {
+    if (a === b) return true;
+    if (Math.abs(a.length - b.length) > 1) return false;
+    let i = 0, j = 0, edits = 0;
+    while (i < a.length && j < b.length) {
+      if (a[i] === b[j]) { i++; j++; continue; }
+      edits++;
+      if (edits > 1) return false;
+      if (a.length > b.length) i++;
+      else if (b.length > a.length) j++;
+      else { i++; j++; }
+    }
+    return edits + (a.length - i) + (b.length - j) <= 1;
+  }
+  function matches(haystack, query) {
+    const hay = foldLocal(haystack);
+    const tokens = foldLocal(query).split(/\s+/).filter(Boolean);
+    if (!tokens.length) return false;
+    const words = hay.split(/[^a-z0-9]+/).filter(Boolean);
+    return tokens.every((token) => hay.includes(token) || (token.length >= 4 && words.some((word) => word.length >= 4 && withinOne(word, token))));
+  }
+
+  function render() {
+    if (!input || !results || !status || !empty) return;
+    const query = input.value.trim();
+    const url = query ? `/search/?q=${encodeURIComponent(query)}` : "/search/";
+    history.replaceState(null, "", url);
+    if (!query) return;
+    const hits = index.filter((item) => matches(item.hay, query)).slice(0, 20);
+    results.replaceChildren();
+    for (const hit of hits) {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = hit.href;
+      const label = document.createElement("span");
+      label.textContent = hit.label;
+      const meta = document.createElement("span");
+      meta.className = "note";
+      meta.textContent = hit.meta;
+      a.append(label, meta);
+      li.appendChild(a);
+      results.appendChild(li);
+    }
+    status.textContent = hits.length ? `${hits.length} matches` : "No matches";
+    empty.hidden = hits.length > 0;
+    results.hidden = hits.length === 0;
+  }
+
+  input?.addEventListener("input", render);
+  input?.addEventListener("keydown", (event) => {
+    const links = [...(results?.querySelectorAll("a") ?? [])];
+    const active = document.activeElement;
+    const indexNow = links.indexOf(active);
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      (links[Math.min(links.length - 1, indexNow + 1)] ?? links[0])?.focus();
+    }
+    if (event.key === "ArrowUp") {
+      event.preventDefault();
+      if (indexNow <= 0) input.focus();
+      else links[indexNow - 1]?.focus();
     }
   });
+  render();
 </script>
 
 <style>
-  h1 {
-    font-size: 40px;
-    margin-bottom: 20px;
+  h1 { font-size: 40px; margin: 0 0 12px; }
+  .search { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+  label { width: 100%; color: var(--text-secondary); font-size: 13px; }
+  input, button {
+    min-height: 44px;
+    border: 1px solid var(--border-subtle);
+    background: var(--surface-solid);
+    color: var(--text-primary);
+    font: inherit;
+    padding: 0 12px;
   }
-  /* Map Pagefind UI onto brand tokens */
-  #search {
-    --pagefind-ui-primary: var(--accent);
-    --pagefind-ui-text: var(--text-primary);
-    --pagefind-ui-background: var(--surface-solid);
-    --pagefind-ui-border: var(--border-subtle);
-    --pagefind-ui-tag: var(--surface-raised);
-    --pagefind-ui-border-width: 1px;
-    --pagefind-ui-border-radius: var(--radius-sm);
-    --pagefind-ui-font: var(--font-body);
+  input { flex: 1; min-width: 12rem; }
+  button { color: var(--accent); border-color: var(--border-accent); }
+  ul { list-style: none; margin: 12px 0 0; padding: 0; }
+  a {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    align-items: center;
+    border-top: 1px solid var(--border-subtle);
   }
+  .note { color: var(--text-secondary); font-size: 13px; }
 </style>

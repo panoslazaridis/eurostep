@@ -4,7 +4,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { displayName, formatBand, formatDay, formatSeason } from "../src/lib/format.ts";
-import { trend90 } from "../src/lib/view.ts";
+import { matchesQuery } from "../src/lib/find.ts";
+import { drivingSentence, trend90, valueRankSentence } from "../src/lib/view.ts";
 
 test("displayName reorders a normal feed name", () => {
   assert.equal(displayName("PARRA, JOEL"), "Joel Parra");
@@ -49,6 +50,37 @@ test("trend90 returns null when history is shorter than two points", () => {
   assert.equal(
     trend90([{ date: "2026-12-21", value_eur: 100, low: 80, high: 120, model_version: "1.1" }]),
     null,
+  );
+});
+
+test("search folds accents and allows one typo on a longer name", () => {
+  assert.equal(matchesQuery("Jonas Valančiūnas Zalgiris", "Valanciunas"), true);
+  assert.equal(matchesQuery("Jonas Valančiūnas", "Valanciuna"), true);
+  assert.equal(matchesQuery("Sasha Vezenkov", "madrid"), false);
+});
+
+test("value rank sentence uses the club rank and does not invent a percentile", () => {
+  assert.equal(
+    valueRankSentence({
+      valueEur: 500,
+      clubName: "Olympiacos",
+      clubValues: [500, 400, 300, 200],
+      position: "Forward",
+      leagueName: "EuroLeague",
+      leaguePositionValues: [500, 400, 300, 200],
+    }),
+    "Most valuable at Olympiacos",
+  );
+  assert.equal(
+    drivingSentence({
+      date: "2026-12-21",
+      value_eur: 100,
+      low: 80,
+      high: 120,
+      model_version: "1.1",
+      factors: { age_factor: 1, blended_production: 2 },
+    }),
+    "This estimate is based on production, age.",
   );
 });
 

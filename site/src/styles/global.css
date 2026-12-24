@@ -32,6 +32,19 @@ a {
   text-decoration: none;
 }
 
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input:focus,
+select:focus,
+button:focus,
+a:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 /* Uppercase eyebrow section labels, e.g. "THE MARKET" */
 .eyebrow {
   font-family: var(--font-body);

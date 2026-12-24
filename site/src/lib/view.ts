@@ -63,6 +63,53 @@ export function valuePercentile(
   return Math.round((rank / (sorted.length - 1)) * 100);
 }
 
+export function ordinal(n: number): string {
+  const mod100 = n % 100;
+  if (mod100 >= 11 && mod100 <= 13) return `${n}th`;
+  if (n % 10 === 1) return `${n}st`;
+  if (n % 10 === 2) return `${n}nd`;
+  if (n % 10 === 3) return `${n}rd`;
+  return `${n}th`;
+}
+
+function positionBucket(position: string | null): string | null {
+  if (!position) return null;
+  const value = position.toLowerCase();
+  if (value.includes("guard")) return "guard";
+  if (value.includes("forward")) return "forward";
+  if (value.includes("center") || value.includes("centre")) return "centre";
+  return null;
+}
+
+/** Readable value rank. Club rank wins when the player is on a valued roster. */
+export function valueRankSentence(input: {
+  valueEur: number;
+  clubName: string | null;
+  clubValues: number[];
+  position: string | null;
+  leagueName: string | null;
+  leaguePositionValues: number[];
+}): string | null {
+  if (input.clubName && input.clubValues.length >= 4) {
+    const rank = 1 + input.clubValues.filter((value) => value > input.valueEur).length;
+    if (rank === 1) return `Most valuable at ${input.clubName}`;
+    return `${ordinal(rank)} most valuable at ${input.clubName}`;
+  }
+  const bucket = positionBucket(input.position);
+  if (bucket && input.leagueName && input.leaguePositionValues.length >= 4) {
+    const rank = 1 + input.leaguePositionValues.filter((value) => value > input.valueEur).length;
+    return `${ordinal(rank)} most valuable ${bucket} in the ${input.leagueName}`;
+  }
+  return null;
+}
+
+/** One sentence from stored model factors. Null when the export has no such factors. */
+export function drivingSentence(valuation: Valuation | null): string | null {
+  const basis = valuationBasis(valuation);
+  if (!basis) return null;
+  return `This estimate is ${basis}.`;
+}
+
 /** Short "based on …" line from exported model factors/inputs when present. */
 export function valuationBasis(v: Valuation | null): string | null {
   if (!v) return null;

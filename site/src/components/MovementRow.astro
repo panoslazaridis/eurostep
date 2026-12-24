@@ -22,16 +22,16 @@ const lowConfidenceTitle =
   "Low confidence: roster snapshots were too far apart to match this change cleanly. Treat as uncertain until confirmed.";
 ---
 
-<div class:list={["card", "move", { muted: m.low_confidence }]}>
+<div class:list={["move", { muted: m.low_confidence }]}>
   <span class="date tabular">{formatDay(m.date)}</span>
   <span class="what">
     {showPlayer && m.player && (
       <a href={`/player/${m.player_id}/`} class="player">{displayName(m.player)}</a>
     )}
     <span class="route">
-      <span class="club">{m.from ?? "—"}</span>
+      <span class="club">{m.from ?? "Club not listed"}</span>
       <span class="arrow" aria-hidden="true">→</span>
-      <span class="club">{m.to ?? "—"}</span>
+      <span class="club">{m.to ?? "Club not listed"}</span>
     </span>
     {(fee || contract) && (
       <span class="terms">{[fee, contract].filter(Boolean).join(" · ")}</span>
@@ -53,7 +53,9 @@ const lowConfidenceTitle =
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 12px 16px;
+    padding: 12px 0;
+    border-top: 1px solid var(--border-subtle);
+    min-height: 52px;
   }
   .date {
     font-size: 12px;

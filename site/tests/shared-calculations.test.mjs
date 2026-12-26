@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { displayName, formatBand, formatDay, formatSeason } from "../src/lib/format.ts";
-import { matchesQuery } from "../src/lib/find.ts";
+import { findRows } from "../src/lib/find.ts";
 import { drivingSentence, trend90, valueRankSentence } from "../src/lib/view.ts";
 
 test("displayName reorders a normal feed name", () => {
@@ -53,10 +53,28 @@ test("trend90 returns null when history is shorter than two points", () => {
   );
 });
 
-test("search folds accents and allows one typo on a longer name", () => {
-  assert.equal(matchesQuery("Jonas Valančiūnas Zalgiris", "Valanciunas"), true);
-  assert.equal(matchesQuery("Jonas Valančiūnas", "Valanciuna"), true);
-  assert.equal(matchesQuery("Sasha Vezenkov", "madrid"), false);
+test("search folds accents both ways, allows one typo, and matches club codes", () => {
+  const rows = [
+    ["/team/ZAL/", "Zalgiris Kaunas", "Club", "ZAL"],
+    ["/player/1/", "Jonas Valančiūnas", "Zalgiris Kaunas · Center"],
+    ["/player/2/", "Sasha Vezenkov", "Olympiacos Piraeus · Forward"],
+  ];
+  const names = (query) => findRows(rows, query).map((row) => row[1]);
+  assert.deepEqual(names("Valanciunas"), ["Jonas Valančiūnas"]);
+  assert.deepEqual(names("Žalgiris"), ["Zalgiris Kaunas", "Jonas Valančiūnas"]);
+  assert.deepEqual(names("Vezenkof"), ["Sasha Vezenkov"]);
+  assert.deepEqual(names("vezenkov, sasha"), ["Sasha Vezenkov"]);
+  assert.deepEqual(names("zal"), ["Zalgiris Kaunas", "Jonas Valančiūnas"]);
+  assert.deepEqual(names("madrid"), []);
+  assert.deepEqual(names(" "), []);
+});
+
+test("search lists an exact match before a typo match", () => {
+  const rows = [
+    ["/player/1/", "Tom Davies", "Club A"],
+    ["/player/2/", "Ed Davis", "Club B"],
+  ];
+  assert.deepEqual(findRows(rows, "davis").map((row) => row[1]), ["Ed Davis", "Tom Davies"]);
 });
 
 test("value rank sentence uses the club rank and does not invent a percentile", () => {

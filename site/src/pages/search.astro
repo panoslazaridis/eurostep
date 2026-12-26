@@ -1,26 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
-import { getPlayerIndex, getTeamIndex } from "../lib/exports";
-import { displayName, formatBand } from "../lib/format";
+import { playerRows } from "../lib/search-index";
 
-const players = getPlayerIndex().map((player) => ({
-  href: `/player/${player.id}/`,
-  label: displayName(player.name),
-  meta: [player.team, player.position, formatBand(player.valuation)].filter(Boolean).join(" · "),
-  hay: `${displayName(player.name)} ${player.name} ${player.team ?? ""}`,
-  value: player.valuation?.value_eur ?? 0,
-  kind: "player",
-}));
-const teams = getTeamIndex().map((team) => ({
-  href: `/team/${team.id}/`,
-  label: team.name,
-  meta: "Club",
-  hay: `${team.name} ${team.short_code ?? ""}`,
-  value: 0,
-  kind: "club",
-}));
-const popular = [...players].filter((player) => player.value > 0).sort((a, b) => b.value - a.value).slice(0, 8);
-const index = [...teams, ...players];
+const popular = playerRows().slice(0, 8);
 ---
 
 <Base title="Search EuroLeague and EuroCup players and clubs" description="Search EuroLeague and EuroCup players and clubs by name.">
@@ -30,95 +12,64 @@ const index = [...teams, ...players];
     <input id="search-q" type="search" name="q" autocomplete="off" />
     <button type="submit">Search</button>
   </form>
-  <p id="search-status" class="note">Popular players</p>
-  <ul id="search-results">
-    {popular.map((player) => (
-      <li>
-        <a href={player.href}>
-          <span>{player.label}</span>
-          <span class="note">{player.meta}</span>
-        </a>
-      </li>
+  <p id="search-status" class="note" role="status">Popular players</p>
+  <ul id="search-results" class="search-hits">
+    {popular.map(([href, label, meta]) => (
+      <li><a href={href}><span>{label}</span><small>{meta}</small></a></li>
     ))}
   </ul>
   <p id="search-empty" class="note" hidden>No player or club matched. Try a club name, or a shorter part of the name.</p>
 </Base>
 
-<script is:inline define:vars={{ index }}>
-  const input = document.getElementById("search-q");
+<script>
+  import { findRows } from "../lib/find";
+  import { drawHits, loadSearchIndex, moveWithArrows } from "../lib/search-client";
+
+  const input = document.getElementById("search-q") as HTMLInputElement | null;
   const results = document.getElementById("search-results");
   const status = document.getElementById("search-status");
   const empty = document.getElementById("search-empty");
-  const params = new URLSearchParams(location.search);
-  if (input && params.get("q")) input.value = params.get("q");
 
-  function foldLocal(text) {
-    return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  }
-  function withinOne(a, b) {
-    if (a === b) return true;
-    if (Math.abs(a.length - b.length) > 1) return false;
-    let i = 0, j = 0, edits = 0;
-    while (i < a.length && j < b.length) {
-      if (a[i] === b[j]) { i++; j++; continue; }
-      edits++;
-      if (edits > 1) return false;
-      if (a.length > b.length) i++;
-      else if (b.length > a.length) j++;
-      else { i++; j++; }
-    }
-    return edits + (a.length - i) + (b.length - j) <= 1;
-  }
-  function matches(haystack, query) {
-    const hay = foldLocal(haystack);
-    const tokens = foldLocal(query).split(/\s+/).filter(Boolean);
-    if (!tokens.length) return false;
-    const words = hay.split(/[^a-z0-9]+/).filter(Boolean);
-    return tokens.every((token) => hay.includes(token) || (token.length >= 4 && words.some((word) => word.length >= 4 && withinOne(word, token))));
-  }
+  if (input && results && status && empty) {
+    const popular = [...results.children];
+    const popularLabel = status.textContent;
+    const limit = 20;
 
-  function render() {
-    if (!input || !results || !status || !empty) return;
-    const query = input.value.trim();
-    const url = query ? `/search/?q=${encodeURIComponent(query)}` : "/search/";
-    history.replaceState(null, "", url);
-    if (!query) return;
-    const hits = index.filter((item) => matches(item.hay, query)).slice(0, 20);
-    results.replaceChildren();
-    for (const hit of hits) {
-      const li = document.createElement("li");
-      const a = document.createElement("a");
-      a.href = hit.href;
-      const label = document.createElement("span");
-      label.textContent = hit.label;
-      const meta = document.createElement("span");
-      meta.className = "note";
-      meta.textContent = hit.meta;
-      a.append(label, meta);
-      li.appendChild(a);
-      results.appendChild(li);
-    }
-    status.textContent = hits.length ? `${hits.length} matches` : "No matches";
-    empty.hidden = hits.length > 0;
-    results.hidden = hits.length === 0;
-  }
+    const render = async () => {
+      const query = input.value.trim();
+      history.replaceState(null, "", query ? `/search/?q=${encodeURIComponent(query)}` : "/search/");
+      if (!query) {
+        results.replaceChildren(...popular);
+        results.hidden = false;
+        status.textContent = popularLabel;
+        empty.hidden = true;
+        return;
+      }
+      try {
+        const rows = await loadSearchIndex();
+        if (query !== input.value.trim()) return;
+        const hits = findRows(rows, query);
+        drawHits(results, hits.slice(0, limit));
+        results.hidden = hits.length === 0;
+        empty.hidden = hits.length > 0;
+        status.textContent =
+          hits.length === 0 ? "No matches"
+          : hits.length === 1 ? "1 match"
+          : hits.length > limit ? `First ${limit} of ${hits.length} matches`
+          : `${hits.length} matches`;
+      } catch {
+        status.textContent = "Search did not load. Check your connection and try again.";
+      }
+    };
 
-  input?.addEventListener("input", render);
-  input?.addEventListener("keydown", (event) => {
-    const links = [...(results?.querySelectorAll("a") ?? [])];
-    const active = document.activeElement;
-    const indexNow = links.indexOf(active);
-    if (event.key === "ArrowDown") {
-      event.preventDefault();
-      (links[Math.min(links.length - 1, indexNow + 1)] ?? links[0])?.focus();
+    const asked = new URLSearchParams(location.search).get("q");
+    if (asked) {
+      input.value = asked;
+      void render();
     }
-    if (event.key === "ArrowUp") {
-      event.preventDefault();
-      if (indexNow <= 0) input.focus();
-      else links[indexNow - 1]?.focus();
-    }
-  });
-  render();
+    input.addEventListener("input", render);
+    moveWithArrows(input, results);
+  }
 </script>
 
 <style>
@@ -135,14 +86,6 @@ const index = [...teams, ...players];
   }
   input { flex: 1; min-width: 12rem; }
   button { color: var(--accent); border-color: var(--border-accent); }
-  ul { list-style: none; margin: 12px 0 0; padding: 0; }
-  a {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    min-height: 48px;
-    align-items: center;
-    border-top: 1px solid var(--border-subtle);
-  }
+  .search-hits { margin-top: 12px; }
   .note { color: var(--text-secondary); font-size: 13px; }
 </style>

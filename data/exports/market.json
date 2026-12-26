@@ -3,8 +3,26 @@
  "risers": [],
  "trending": [
   {
+   "claim_type": "departure",
+   "confidence": 40.0,
+   "outlet_count": 1,
+   "player": "SANTOS, MARCIO",
+   "player_id": "013289",
+   "published_at": "2026-12-26",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/marcio-santos-suffers-left-calf-injury-at-baskonia/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/marcio-santos-suffers-left-calf-injury-at-baskonia/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Marcio Santos suffers left calf injury at Baskonia"
+  },
+  {
    "claim_type": "talks",
-   "confidence": 42.82628188547788,
+   "confidence": 40.7575648918758,
    "outlet_count": 1,
    "player": "LOYD, JORDAN",
    "player_id": "009754",
@@ -57,24 +75,6 @@
    "summary": "Real Madrid announce injury diagnosis for Facundo Campazzo"
   },
   {
-   "claim_type": "talks",
-   "confidence": 45.286183213195336,
-   "outlet_count": 1,
-   "player": "SATORANSKY, TOMAS",
-   "player_id": "002939",
-   "published_at": "2026-12-23",
-   "source_outlet": "BasketNews",
-   "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzlYQlI0YU1ta1VuempBZVhXNXVZRDJqWmlkLV94ak82TWZlSVluazl0bU56NTdIWW1SN0lJRWFfQ2owOGFzaEU4aDEtYUpXbzRGNkpBLUE0NFVoeGIwTmRDTXljaDdTYW1BOTF3c1hfLTF6cG81TkhReUFyeHprRVZ1TFB5SmdBNFJtaDUzNU1vMmpDbFVv?oc=5",
-   "sources": [
-    {
-     "source_outlet": "BasketNews",
-     "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzlYQlI0YU1ta1VuempBZVhXNXVZRDJqWmlkLV94ak82TWZlSVluazl0bU56NTdIWW1SN0lJRWFfQ2owOGFzaEU4aDEtYUpXbzRGNkpBLUE0NFVoeGIwTmRDTXljaDdTYW1BOTF3c1hfLTF6cG81TkhReUFyeHprRVZ1TFB5SmdBNFJtaDUzNU1vMmpDbFVv?oc=5"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Tomas Satoransky reportedly nearing exit from Hapoel"
-  },
-  {
    "claim_type": "interest",
    "confidence": 44.0,
    "outlet_count": 1,
@@ -91,6 +91,24 @@
    ],
    "status": "rumour",
    "summary": "Real Madrid guard Nick Smith Jr. emerges as transfer target ahead of deadline"
+  },
+  {
+   "claim_type": "talks",
+   "confidence": 43.09864106234889,
+   "outlet_count": 1,
+   "player": "SATORANSKY, TOMAS",
+   "player_id": "002939",
+   "published_at": "2026-12-23",
+   "source_outlet": "BasketNews",
+   "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzlYQlI0YU1ta1VuempBZVhXNXVZRDJqWmlkLV94ak82TWZlSVluazl0bU56NTdIWW1SN0lJRWFfQ2owOGFzaEU4aDEtYUpXbzRGNkpBLUE0NFVoeGIwTmRDTXljaDdTYW1BOTF3c1hfLTF6cG81TkhReUFyeHprRVZ1TFB5SmdBNFJtaDUzNU1vMmpDbFVv?oc=5",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzlYQlI0YU1ta1VuempBZVhXNXVZRDJqWmlkLV94ak82TWZlSVluazl0bU56NTdIWW1SN0lJRWFfQ2owOGFzaEU4aDEtYUpXbzRGNkpBLUE0NFVoeGIwTmRDTXljaDdTYW1BOTF3c1hfLTF6cG81TkhReUFyeHprRVZ1TFB5SmdBNFJtaDUzNU1vMmpDbFVv?oc=5"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Tomas Satoransky reportedly nearing exit from Hapoel"
   },
   {
    "claim_type": "interest",
@@ -703,17 +721,13 @@
   {
    "claim_type": "signing",
    "confidence": 53.0,
-   "outlet_count": 3,
+   "outlet_count": 2,
    "player": "HIFI, NADIR",
    "player_id": "012640",
    "published_at": "2026-12-17",
    "source_outlet": "Eurohoops",
    "source_url": "https://www.eurohoops.net/en/euroleague/2051375/david-kahn-on-nadir-hifis-long-term-deal-when-he-is-no-longer-under-contract-we-hope-to-sign-him-to-a-new-one/",
    "sources": [
-    {
-     "source_outlet": "BasketNews",
-     "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJ3THQtdXFiRzF5QmVueEN0OUNWMDBjWEJZWTUxVW9KNkxIMWJXMEY0UGVRbmRJRTdsOHl3c21FWVB5dk56MzVjVi1QQkwwX2ljY242NXBEUjlJTTNpYURldHZQUkpCMjIxUHFTbm5oTjU0WGN3cC15VU5WQmFzbTA1QmJ5TElzdVVqenVzTzl1aW1wVVlmZlQxU0ZUSlNHZ2VuSkVydUI?oc=5"
-    },
     {
      "source_outlet": "BasketNews",
      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWJHUVhnMGc5Sng5WGlZNlpmajN1c1J0UmJURElGZDhkMFFhUGpiVjRUa1pEVVRUeXZrMU9Ha0xxUU9qM1AzWnRjQ19KSEJvb0tDQ21YZGRVMjN2TTVmMzZ5UmdHV19vSTZRMko0dWN0Z1lrbU8zbE1keVExNVJGREYzLTMzMExmZWdrMUVLM0VINDFnOGRfal9vRElYQ1BiRjdNOHJzMUJOQkM4VTVUTw?oc=5"
@@ -811,17 +825,13 @@
   {
    "claim_type": "interest",
    "confidence": 37.92680413486702,
-   "outlet_count": 3,
+   "outlet_count": 2,
    "player": "HIFI, NADIR",
    "player_id": "012640",
    "published_at": "2026-12-17",
    "source_outlet": "BasketNews",
    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWJHUVhnMGc5Sng5WGlZNlpmajN1c1J0UmJURElGZDhkMFFhUGpiVjRUa1pEVVRUeXZrMU9Ha0xxUU9qM1AzWnRjQ19KSEJvb0tDQ21YZGRVMjN2TTVmMzZ5UmdHV19vSTZRMko0dWN0Z1lrbU8zbE1keVExNVJGREYzLTMzMExmZWdrMUVLM0VINDFnOGRfal9vRElYQ1BiRjdNOHJzMUJOQkM4VTVUTw?oc=5",
    "sources": [
-    {
-     "source_outlet": "BasketNews",
-     "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJ3THQtdXFiRzF5QmVueEN0OUNWMDBjWEJZWTUxVW9KNkxIMWJXMEY0UGVRbmRJRTdsOHl3c21FWVB5dk56MzVjVi1QQkwwX2ljY242NXBEUjlJTTNpYURldHZQUkpCMjIxUHFTbm5oTjU0WGN3cC15VU5WQmFzbTA1QmJ5TElzdVVqenVzTzl1aW1wVVlmZlQxU0ZUSlNHZ2VuSkVydUI?oc=5"
-    },
     {
      "source_outlet": "BasketNews",
      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWJHUVhnMGc5Sng5WGlZNlpmajN1c1J0UmJURElGZDhkMFFhUGpiVjRUa1pEVVRUeXZrMU9Ha0xxUU9qM1AzWnRjQ19KSEJvb0tDQ21YZGRVMjN2TTVmMzZ5UmdHV19vSTZRMko0dWN0Z1lrbU8zbE1keVExNVJGREYzLTMzMExmZWdrMUVLM0VINDFnOGRfal9vRElYQ1BiRjdNOHJzMUJOQkM4VTVUTw?oc=5"
@@ -953,8 +963,26 @@
    "summary": "Crvena Zvezda address Jared Butler transfer talks and Chris Jones future"
   },
   {
+   "claim_type": "interest",
+   "confidence": 26.250731392244415,
+   "outlet_count": 1,
+   "player": "MCKISSIC, SHAQUIELLE",
+   "player_id": "007853",
+   "published_at": "2026-12-15",
+   "source_outlet": "Basketballsphere",
+   "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MODJDal9iTUFsNFZKbWNsRWdTUFd1YjVveXIzSjd6aFBIWDBqSlZobGdVODhJb05YLS1rUHcyX21MdmNWcHZRSkVvMTkyTDBraktFa1BNSjVKSmVMTk5Fc3l5UVFDVmhXQXFlUHZCb2RFUlltV2NYaVFkWEFscFk?oc=5",
+   "sources": [
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MODJDal9iTUFsNFZKbWNsRWdTUFd1YjVveXIzSjd6aFBIWDBqSlZobGdVODhJb05YLS1rUHcyX21MdmNWcHZRSkVvMTkyTDBraktFa1BNSjVKSmVMTk5Fc3l5UVFDVmhXQXFlUHZCb2RFUlltV2NYaVFkWEFscFk?oc=5"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Olympiacos bring Shaquielle McKissic back on 1+1-year deal"
+  },
+  {
    "claim_type": "talks",
-   "confidence": 27.427807219600695,
+   "confidence": 26.10291118860366,
    "outlet_count": 11,
    "player": "BUTLER, JARED",
    "player_id": "014163",
@@ -1009,24 +1037,6 @@
    ],
    "status": "rumour",
    "summary": "Crvena Zvezda confirms Jared Butler talks, dismisses Chris Jones exit"
-  },
-  {
-   "claim_type": "interest",
-   "confidence": 26.250731392244415,
-   "outlet_count": 1,
-   "player": "MCKISSIC, SHAQUIELLE",
-   "player_id": "007853",
-   "published_at": "2026-12-15",
-   "source_outlet": "Basketballsphere",
-   "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MODJDal9iTUFsNFZKbWNsRWdTUFd1YjVveXIzSjd6aFBIWDBqSlZobGdVODhJb05YLS1rUHcyX21MdmNWcHZRSkVvMTkyTDBraktFa1BNSjVKSmVMTk5Fc3l5UVFDVmhXQXFlUHZCb2RFUlltV2NYaVFkWEFscFk?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Basketballsphere",
-     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MODJDal9iTUFsNFZKbWNsRWdTUFd1YjVveXIzSjd6aFBIWDBqSlZobGdVODhJb05YLS1rUHcyX21MdmNWcHZRSkVvMTkyTDBraktFa1BNSjVKSmVMTk5Fc3l5UVFDVmhXQXFlUHZCb2RFUlltV2NYaVFkWEFscFk?oc=5"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Olympiacos bring Shaquielle McKissic back on 1+1-year deal"
   },
   {
    "claim_type": "signing",
@@ -1086,7 +1096,7 @@
   },
   {
    "claim_type": "talks",
-   "confidence": 24.362717109363416,
+   "confidence": 23.18587978715006,
    "outlet_count": 6,
    "player": "JONES, CHRIS",
    "player_id": "010568",
@@ -1146,7 +1156,7 @@
   },
   {
    "claim_type": "interest",
-   "confidence": 22.622523030123173,
+   "confidence": 21.529745516639345,
    "outlet_count": 11,
    "player": "BUTLER, JARED",
    "player_id": "014163",
@@ -1204,7 +1214,7 @@
   },
   {
    "claim_type": "departure",
-   "confidence": 22.08179027347625,
+   "confidence": 21.015132773064387,
    "outlet_count": 6,
    "player": "JONES, CHRIS",
    "player_id": "010568",
@@ -1456,7 +1466,7 @@
   },
   {
    "claim_type": "denial",
-   "confidence": 16.004538234192058,
+   "confidence": 15.231441463653722,
    "outlet_count": 2,
    "player": "DORSEY, TYLER",
    "player_id": "009849",
@@ -1475,32 +1485,6 @@
    ],
    "status": "rumour",
    "summary": "Olympiacos denies talks about negotiations with PAOK for Tyler Dorsey"
-  },
-  {
-   "claim_type": "interest",
-   "confidence": 36.09475566433607,
-   "outlet_count": 3,
-   "player": "HIFI, NADIR",
-   "player_id": "012640",
-   "published_at": "2026-12-04",
-   "source_outlet": "BasketNews",
-   "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJ3THQtdXFiRzF5QmVueEN0OUNWMDBjWEJZWTUxVW9KNkxIMWJXMEY0UGVRbmRJRTdsOHl3c21FWVB5dk56MzVjVi1QQkwwX2ljY242NXBEUjlJTTNpYURldHZQUkpCMjIxUHFTbm5oTjU0WGN3cC15VU5WQmFzbTA1QmJ5TElzdVVqenVzTzl1aW1wVVlmZlQxU0ZUSlNHZ2VuSkVydUI?oc=5",
-   "sources": [
-    {
-     "source_outlet": "BasketNews",
-     "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJ3THQtdXFiRzF5QmVueEN0OUNWMDBjWEJZWTUxVW9KNkxIMWJXMEY0UGVRbmRJRTdsOHl3c21FWVB5dk56MzVjVi1QQkwwX2ljY242NXBEUjlJTTNpYURldHZQUkpCMjIxUHFTbm5oTjU0WGN3cC15VU5WQmFzbTA1QmJ5TElzdVVqenVzTzl1aW1wVVlmZlQxU0ZUSlNHZ2VuSkVydUI?oc=5"
-    },
-    {
-     "source_outlet": "BasketNews",
-     "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWJHUVhnMGc5Sng5WGlZNlpmajN1c1J0UmJURElGZDhkMFFhUGpiVjRUa1pEVVRUeXZrMU9Ha0xxUU9qM1AzWnRjQ19KSEJvb0tDQ21YZGRVMjN2TTVmMzZ5UmdHV19vSTZRMko0dWN0Z1lrbU8zbE1keVExNVJGREYzLTMzMExmZWdrMUVLM0VINDFnOGRfal9vRElYQ1BiRjdNOHJzMUJOQkM4VTVUTw?oc=5"
-    },
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://www.eurohoops.net/en/euroleague/2051375/david-kahn-on-nadir-hifis-long-term-deal-when-he-is-no-longer-under-contract-we-hope-to-sign-him-to-a-new-one/"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Nadir Hifi contract: Why Paris has the best deal in the EuroLeague"
   }
  ],
  "values": [

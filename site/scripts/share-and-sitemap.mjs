@@ -5,31 +5,14 @@
 import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import sharp from "sharp";
 import { getPlayer, getPlayerIndex, getTeamIndex, getTeamsByValue } from "../src/lib/exports.ts";
 import { displayName, formatBand, formatDay } from "../src/lib/format.ts";
 import { SITE_URL } from "../src/lib/seo.ts";
 import { trend90 } from "../src/lib/view.ts";
+import { BODY_FONT, DISPLAY_FONT, STRONG_FONT, loadSharpWithFonts } from "./share-fonts.mjs";
 
 const SITE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(SITE, "dist");
-const FONT_FILES = [
-  "inter-latin-600-normal.woff",
-  "inter-latin-ext-600-normal.woff",
-  "inter-greek-600-normal.woff",
-  "inter-cyrillic-600-normal.woff",
-];
-
-function fontCss() {
-  return FONT_FILES.map((file, index) => {
-    const data = readFileSync(join(SITE, "node_modules/@fontsource/inter/files", file)).toString("base64");
-    return `@font-face { font-family: "Share${index}"; src: url("data:font/woff;base64,${data}"); }`;
-  }).join("\n");
-}
-
-const FONTS = fontCss();
-const FONT_STACK = "Share0, Share1, Share2, Share3";
-
 function escapeXml(value) {
   return value
     .replaceAll("&", "&amp;")
@@ -55,45 +38,55 @@ function wrap(text, maxChars) {
   return lines.slice(0, 3);
 }
 
+const NO_CHANGE = { text: "No 90-day change stored", fill: "#A9B0C3", direction: 0 };
+
 function changeLabel(history) {
   const change = trend90(history ?? []);
-  if (!change) return { text: "No 90-day change stored", fill: "#A9B0C3" };
-  const arrow = change.pct > 0 ? "▲" : change.pct < 0 ? "▼" : "";
-  const sign = change.pct > 0 ? "+" : "";
-  const fill = change.pct > 0 ? "#22D37C" : change.pct < 0 ? "#FF4D5E" : "#A9B0C3";
+  if (!change) return NO_CHANGE;
+  const direction = Math.sign(change.pct);
   return {
-    text: `${arrow} ${sign}${change.pct}% vs ${formatDay(change.comparedTo)}`.trim(),
-    fill,
+    text: `${direction > 0 ? "+" : ""}${change.pct}% vs ${formatDay(change.comparedTo)}`,
+    fill: direction > 0 ? "#22D37C" : direction < 0 ? "#FF4D5E" : "#A9B0C3",
+    direction,
   };
 }
 
+/** The brand fonts have no arrow glyphs, so the arrow is a shape. */
+function arrow({ direction, fill }) {
+  if (direction === 0) return "";
+  const points = direction > 0 ? "72,560 96,560 84,538" : "72,538 96,538 84,560";
+  return `<polygon points="${points}" fill="${fill}"/>`;
+}
+
 function cardSvg({ name, club, value, change }) {
-  const nameLines = wrap(name, 22);
-  const nameSize = nameLines.length > 2 ? 52 : 64;
-  const nameStart = 210;
+  const nameLines = wrap(name, 28);
+  const nameSize = nameLines.length > 2 ? 72 : 88;
+  const nameStart = 216;
   const nameBlock = nameLines
     .map((line, index) => {
-      const y = nameStart + index * (nameSize + 8);
-      return `<text x="72" y="${y}" font-family="${FONT_STACK}" font-size="${nameSize}" font-weight="600" fill="#F4F6FC">${escapeXml(line)}</text>`;
+      const y = nameStart + index * (nameSize + 4);
+      return `<text x="72" y="${y}" font-family="${DISPLAY_FONT}" font-size="${nameSize}" font-weight="700" fill="#F4F6FC">${escapeXml(line.toUpperCase())}</text>`;
     })
     .join("\n");
-  const clubY = nameStart + nameLines.length * (nameSize + 8) + 28;
+  const clubY = nameStart + nameLines.length * (nameSize + 4) - 16;
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
-  <defs><style>${FONTS}</style></defs>
   <rect width="1200" height="630" fill="#0D1224"/>
   <rect x="0" y="0" width="12" height="630" fill="#F2B33D"/>
-  <text x="72" y="92" font-family="${FONT_STACK}" font-size="28" font-weight="600" fill="#F2B33D">BASKET INDEX</text>
+  <text x="72" y="96" font-family="${DISPLAY_FONT}" font-size="36" font-weight="700" fill="#F2B33D">BASKET INDEX</text>
   ${nameBlock}
-  <text x="72" y="${clubY}" font-family="${FONT_STACK}" font-size="34" fill="#C7CEE3">${escapeXml(club)}</text>
-  <text x="72" y="500" font-family="${FONT_STACK}" font-size="56" font-weight="600" fill="#F2B33D">${escapeXml(value)}</text>
-  <text x="72" y="560" font-family="${FONT_STACK}" font-size="30" fill="${change.fill}">${escapeXml(change.text)}</text>
+  <text x="72" y="${clubY}" font-family="${BODY_FONT}" font-size="34" fill="#C7CEE3">${escapeXml(club)}</text>
+  <text x="72" y="500" font-family="${STRONG_FONT}" font-size="56" fill="#F2B33D">${escapeXml(value)}</text>
+  ${arrow(change)}
+  <text x="${change.direction === 0 ? 72 : 108}" y="560" font-family="${BODY_FONT}" font-size="30" fill="${change.fill}">${escapeXml(change.text)}</text>
 </svg>`;
 }
 
+const sharp = await loadSharpWithFonts(SITE);
+
 async function writePng(path, svg) {
   mkdirSync(dirname(path), { recursive: true });
-  await sharp(Buffer.from(svg)).png().toFile(path);
+  await sharp(Buffer.from(svg)).png({ palette: true, colours: 64, effort: 4 }).toFile(path);
 }
 
 async function mapPool(items, limit, fn) {
@@ -150,14 +143,13 @@ async function writeShareImages() {
       name: team.name,
       club: leagueLabel(rankedTeam?.competitions),
       value: band ?? "No estimate is stored",
-      change: { text: "No 90-day change stored", fill: "#A9B0C3" },
+      change: NO_CHANGE,
     });
     await writePng(join(DIST, "share", "clubs", `${team.id}.png`), svg);
   });
 
   const ms = Date.now() - started;
   console.log(`share images: ${players.length} players, ${teams.length} clubs, ${ms} ms`);
-  return ms;
 }
 
 function htmlFiles(dir, found = []) {
@@ -165,7 +157,7 @@ function htmlFiles(dir, found = []) {
     const path = join(dir, entry);
     const stat = statSync(path);
     if (stat.isDirectory()) {
-      if (entry === "pagefind" || entry === "_astro" || entry === "share") continue;
+      if (entry === "_astro" || entry === "share") continue;
       htmlFiles(path, found);
     } else if (entry.endsWith(".html")) {
       found.push(path);
@@ -228,12 +220,7 @@ function writeSitemap() {
 
   console.log(`sitemap: ${urls.length} indexable URLs`);
   console.log(`noindex pages: ${noindex}, of which player pages: ${thinPlayers}`);
-  return { urls: urls.length, noindex, thinPlayers };
 }
 
-const imageMs = await writeShareImages();
-const sitemap = writeSitemap();
-writeFileSync(
-  join(DIST, "phase5-build.json"),
-  `${JSON.stringify({ imageMs, ...sitemap }, null, 2)}\n`,
-);
+await writeShareImages();
+writeSitemap();

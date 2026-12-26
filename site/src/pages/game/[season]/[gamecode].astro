@@ -33,7 +33,8 @@ const gameLd = game
         url: gameUrl,
         sport: "Basketball",
         ...(game.utc_date ? { startDate: game.utc_date } : {}),
-        eventStatus: game.played ? "https://schema.org/EventCompleted" : "https://schema.org/EventScheduled",
+        // schema.org has no status for a finished event, so played games leave it out.
+        ...(game.played ? {} : { eventStatus: "https://schema.org/EventScheduled" }),
         homeTeam: {
           "@type": "SportsTeam",
           name: homeName,

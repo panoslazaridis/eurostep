@@ -1,5 +1,5 @@
 /** Build-time readers for data/exports/*.json — the site's only data source. */
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..", "..", "..");
@@ -287,8 +287,18 @@ interface GameDetail extends Game {
   };
 }
 
+const parsed = new Map<string, { mtimeMs: number; data: unknown }>();
+
+/** Parsed once per file version, so a long-lived `astro dev` still sees new exports.
+ * Callers share the result: copy before sorting or changing it. */
 function read<T>(...parts: string[]): T {
-  return JSON.parse(readFileSync(join(EXPORTS, ...parts), "utf-8")) as T;
+  const path = join(EXPORTS, ...parts);
+  const { mtimeMs } = statSync(path);
+  const cached = parsed.get(path);
+  if (cached?.mtimeMs === mtimeMs) return cached.data as T;
+  const data = JSON.parse(readFileSync(path, "utf-8")) as T;
+  parsed.set(path, { mtimeMs, data });
+  return data;
 }
 
 export const getPlayerIndex = () => read<PlayerIndexEntry[]>("index", "players.json");
@@ -429,7 +439,6 @@ export function getFreshness(): Freshness {
   };
 }
 
-/** Fresh read each call — exports can change under a long-lived `astro dev`. */
 export function getTeamNameIndex(): Map<string, TeamIndexEntry> {
   return new Map(getTeamIndex().map((t) => [t.id, t]));
 }

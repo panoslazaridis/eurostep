@@ -86,7 +86,7 @@ const sharp = await loadSharpWithFonts(SITE);
 
 async function writePng(path, svg) {
   mkdirSync(dirname(path), { recursive: true });
-  await sharp(Buffer.from(svg)).png({ palette: true, colours: 64, effort: 4 }).toFile(path);
+  await sharp(Buffer.from(svg)).png().toFile(path);
 }
 
 async function mapPool(items, limit, fn) {

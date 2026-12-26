@@ -3,7 +3,7 @@ import { getPlayer, getPlayerIndex, getTeamsByValue } from "./exports.ts";
 import { displayName } from "./format.ts";
 import { age, trend90 } from "./view.ts";
 
-export type DirectoryPlayer = {
+type DirectoryPlayer = {
   id: string;
   name: string;
   team: string | null;

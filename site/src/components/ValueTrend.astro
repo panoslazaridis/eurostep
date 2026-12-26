@@ -23,7 +23,7 @@ const points = history.map((v) => ({
 )}
 
 <script>
-  import { formatChartBand, formatDay } from "../lib/format";
+  import { formatChartBand, formatDay, formatEuro } from "../lib/format";
 
   const canvases = document.querySelectorAll<HTMLCanvasElement>(".trend canvas");
 
@@ -85,12 +85,7 @@ const points = history.map((v) => ({
             },
             ticks: {
               color: muted,
-              callback: (value) => {
-                const amount = Number(value);
-                return amount >= 1_000_000
-                  ? `€${(amount / 1_000_000).toFixed(2).replace(/\.?0+$/, "")}M`
-                  : `€${Math.round(amount / 1000)}k`;
-              },
+              callback: (value) => formatEuro(Number(value)),
             },
             grid: { color: grid },
           },

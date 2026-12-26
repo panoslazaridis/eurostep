@@ -484,20 +484,6 @@ export function listGames(): Array<{ season_id: string; gamecode: number }> {
   return out;
 }
 
-export function getTeamStanding(
-  teamId: string,
-  seasonId: string,
-): CompetitionSeason["standings"][number] | null {
-  const comp = seasonId.charAt(0);
-  if (comp !== "E" && comp !== "U" && comp !== "N") return null;
-  try {
-    const data = getCompetitionSeason(comp, seasonId);
-    return data.standings.find((s) => s.team_id === teamId) ?? null;
-  } catch {
-    return null;
-  }
-}
-
 /** Games for a team in a season, chronological. */
 export function getTeamSeasonGames(teamId: string, seasonId: string): Game[] {
   const comp = seasonId.charAt(0);

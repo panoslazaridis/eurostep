@@ -13,8 +13,8 @@ export function formatBand(v: Valuation | null): string | null {
   return `€${moneyParts(v.low, unit)}–${moneyParts(v.high, unit)}`;
 }
 
-/** FFP page amounts. Kept separate from formatBand: two decimals, trailing zeros stripped. */
-export function formatFfpAmount(n: number): string {
+/** One exact amount, for FFP figures and the chart axis: up to two decimals, trailing zeros stripped. */
+export function formatEuro(n: number): string {
   return n >= 1_000_000
     ? `€${(n / 1_000_000).toFixed(2).replace(/\.?0+$/, "")}M`
     : `€${Math.round(n / 1000)}k`;
@@ -25,11 +25,6 @@ export function formatChartBand(low: number, high: number): string {
   const fmt = (n: number) =>
     n >= 1e6 ? `€${(n / 1e6).toFixed(1)}M` : `€${Math.round(n / 1e3)}k`;
   return `${fmt(low)}–${fmt(high)}`;
-}
-
-/** Chart axis tick. Always one decimal, millions only. */
-export function formatChartAxis(value: number): string {
-  return `€${(value / 1e6).toFixed(1)}M`;
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

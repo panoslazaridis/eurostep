@@ -6,13 +6,13 @@ import LandingSearch from "../components/LandingSearch.astro";
 import MoveBoard from "../components/MoveBoard.astro";
 import ValueBoard from "../components/ValueBoard.astro";
 import { formatBand } from "../lib/format";
-import { clubsByValue, landingGames, marketBoard, movesThatMatter } from "../lib/landing";
+import { clubsByValue, landingGames, marketBoard, keyMoves } from "../lib/landing";
 
 const clubs = clubsByValue(8);
 const leader = clubs[0];
 const maxClub = leader?.roster_value_eur ?? 0;
 const players = marketBoard().valuable;
-const moves = movesThatMatter(5);
+const moves = keyMoves(5);
 const games = landingGames();
 ---
 

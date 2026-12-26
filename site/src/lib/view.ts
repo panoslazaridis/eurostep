@@ -48,22 +48,7 @@ export function age(birthDate: string | null): number | null {
   return beforeBirthday ? years - 1 : years;
 }
 
-/** Rank among peers with known values. Returns null when the sample is too
- * thin to state honestly (need ≥4 peers including self). */
-export function valuePercentile(
-  valueEur: number,
-  peerValues: number[],
-): number | null {
-  if (peerValues.length < 4) return null;
-  const sorted = [...peerValues].sort((a, b) => a - b);
-  const below = sorted.filter((v) => v < valueEur).length;
-  const equal = sorted.filter((v) => v === valueEur).length;
-  // Mid-rank for ties so equal teammates don't all claim "100th".
-  const rank = below + (equal - 1) / 2;
-  return Math.round((rank / (sorted.length - 1)) * 100);
-}
-
-export function ordinal(n: number): string {
+function ordinal(n: number): string {
   const mod100 = n % 100;
   if (mod100 >= 11 && mod100 <= 13) return `${n}th`;
   if (n % 10 === 1) return `${n}st`;
@@ -111,7 +96,7 @@ export function drivingSentence(valuation: Valuation | null): string | null {
 }
 
 /** Short "based on …" line from exported model factors/inputs when present. */
-export function valuationBasis(v: Valuation | null): string | null {
+function valuationBasis(v: Valuation | null): string | null {
   if (!v) return null;
   const factors = v.factors ?? {};
   const inputs = (v.inputs ?? {}) as Record<string, unknown>;

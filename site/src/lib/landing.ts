@@ -1,4 +1,4 @@
-/** Shared landing-preview data. Both preview routes read this. */
+/** Rows for the home page boards. */
 import {
   getMarket,
   getMovements,
@@ -39,7 +39,7 @@ export function marketBoard(): { valuable: LandingPlayer[]; risers: LandingPlaye
   };
 }
 
-export function movesThatMatter(limit = 5): Array<Movement & { value_eur: number | null; band: { low: number; high: number; value_eur: number; date: string; model_version: string } | null }> {
+export function keyMoves(limit = 5): Array<Movement & { value_eur: number | null; band: { low: number; high: number; value_eur: number; date: string; model_version: string } | null }> {
   const values = new Map(getPlayerIndex().map((player) => [player.id, player.valuation]));
   const seen = new Set<string>();
   const ranked = [...getMovements()].sort((a, b) => {
@@ -58,14 +58,6 @@ export function movesThatMatter(limit = 5): Array<Movement & { value_eur: number
     if (picked.length === limit) break;
   }
   return picked;
-}
-
-export function latestMoves(limit = 5) {
-  const values = new Map(getPlayerIndex().map((player) => [player.id, player.valuation]));
-  return getMovements().slice(0, limit).map((move) => ({
-    ...move,
-    band: values.get(move.player_id) ?? null,
-  }));
 }
 
 export function clubsByValue(limit = 5) {

@@ -1,10 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import { getFfp } from "../lib/exports";
-import { formatFfpAmount } from "../lib/format";
+import { formatEuro } from "../lib/format";
 
 const ffp = getFfp();
-const fmt = formatFfpAmount;
+const fmt = formatEuro;
 ---
 
 <Base

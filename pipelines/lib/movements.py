@@ -28,6 +28,32 @@ def _resolved(row: dict, index: dict[str, str]) -> dict:
     return out
 
 
+def _drop_twins(rows: list[dict]) -> list[dict]:
+    """Keep one row per player, type, and clubs inside the window: the earliest
+    date, with any detail the other row had and this one lacks."""
+    kept: list[dict] = []
+    for row in sorted(rows, key=lambda r: (r["player_id"], r["date_detected"], r["movement_type"])):
+        twin = next(
+            (
+                other
+                for other in kept
+                if other["player_id"] == row["player_id"]
+                and other["movement_type"] == row["movement_type"]
+                and other.get("from_team_id") == row.get("from_team_id")
+                and other.get("to_team_id") == row.get("to_team_id")
+                and _close(other["date_detected"], row["date_detected"])
+            ),
+            None,
+        )
+        if twin is None:
+            kept.append(dict(row))
+            continue
+        for key, value in row.items():
+            if twin.get(key) is None and value is not None:
+                twin[key] = value
+    return kept
+
+
 def merge_movements(rows: list[dict], index: dict[str, str]) -> list[dict]:
     prepared = []
     for row in rows:
@@ -46,26 +72,7 @@ def merge_movements(rows: list[dict], index: dict[str, str]) -> list[dict]:
             continue
         prepared.append(item)
 
-    prepared.sort(key=lambda row: (row["player_id"], row["date_detected"], row["movement_type"]))
-    merged: list[dict] = []
-    for row in prepared:
-        twin = next(
-            (
-                kept
-                for kept in merged
-                if kept["player_id"] == row["player_id"]
-                and kept["movement_type"] == row["movement_type"]
-                and kept.get("from_team_id") == row.get("from_team_id")
-                and kept.get("to_team_id") == row.get("to_team_id")
-                and _close(kept["date_detected"], row["date_detected"])
-            ),
-            None,
-        )
-        if twin is None:
-            merged.append(row)
-            continue
-        if row["date_detected"] < twin["date_detected"]:
-            twin["date_detected"] = row["date_detected"]
+    merged = _drop_twins(prepared)
 
     used: set[int] = set()
     paired: list[dict] = []
@@ -105,5 +112,7 @@ def merge_movements(rows: list[dict], index: dict[str, str]) -> list[dict]:
 
     kept = [row for i, row in enumerate(merged) if i not in used]
     kept.extend(paired)
+    # The feed repeats a departure and arrival that are already stored as one transfer.
+    kept = _drop_twins(kept)
     kept.sort(key=lambda row: (row["date_detected"], row["player_id"], row["movement_type"]))
     return kept

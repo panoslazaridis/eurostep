@@ -3,6 +3,22 @@
  "birth_date": "2004-01-04",
  "claims": [
   {
+   "claim_type": "departure",
+   "confidence": 40.0,
+   "published_at": "2026-12-27",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/victor-wembanyama-doubtful-against-atlanta-with-left-ankle-sprain/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/victor-wembanyama-doubtful-against-atlanta-with-left-ankle-sprain/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Victor Wembanyama doubtful against Atlanta with left ankle sprain",
+   "trending": true
+  },
+  {
    "claim_type": "signing",
    "confidence": 43.0938343849715,
    "published_at": "2026-12-14",

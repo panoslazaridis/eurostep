@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "1992-01-24",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "departure",
+   "confidence": 40.0,
+   "published_at": "2026-12-27",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/pinar-karsiyaka-part-ways-with-yakuba-ouattara/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/pinar-karsiyaka-part-ways-with-yakuba-ouattara/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Pinar Karsiyaka part ways with Yakuba Ouattara",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "France",
  "height_cm": 192,

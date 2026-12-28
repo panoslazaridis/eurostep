@@ -164,11 +164,11 @@
  "team": "Partizan Mozzart Bet Belgrade",
  "team_id": "PAR",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 16.75,
-   "blended_production": 16.006,
+   "best_euro_signal": 17.384,
+   "blended_production": 16.323,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -178,17 +178,17 @@
     "E2024"
    ]
   },
-  "high": 4187753,
+  "high": 4321287,
   "inputs": {
-   "age": 28,
+   "age": 29,
    "nba_career_minutes": 0.0,
    "position": "Guard",
    "seasons": [
     {
      "competition": "E",
-     "minutes": 512.7,
-     "minutes_share": 0.712,
-     "pir_per36": 23.52,
+     "minutes": 546.8,
+     "minutes_share": 0.719,
+     "pir_per36": 24.16,
      "season_id": "E2026"
     },
     {
@@ -207,10 +207,10 @@
     }
    ]
   },
-  "low": 2910134,
+  "low": 3002928,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 3548944
+  "value_eur": 3662108
  },
  "valuation_history": [
   {
@@ -233,6 +233,13 @@
    "low": 2910134,
    "model_version": "1.1",
    "value_eur": 3548944
+  },
+  {
+   "date": "2026-12-28",
+   "high": 4321287,
+   "low": 3002928,
+   "model_version": "1.1",
+   "value_eur": 3662108
   }
  ]
 }

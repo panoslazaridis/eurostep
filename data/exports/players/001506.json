@@ -75,11 +75,11 @@
  "team": "Baglietto Derthona Tortona",
  "team_id": "TRT",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.72,
-   "best_euro_signal": 3.088,
-   "blended_production": 3.088,
+   "best_euro_signal": 3.058,
+   "blended_production": 3.058,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -87,7 +87,7 @@
     "U2026"
    ]
   },
-  "high": 172292,
+  "high": 169609,
   "inputs": {
    "age": 35,
    "nba_career_minutes": 0.0,
@@ -102,10 +102,10 @@
     }
    ]
   },
-  "low": 119729,
+  "low": 117864,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 146011
+  "value_eur": 143737
  },
  "valuation_history": [
   {
@@ -121,6 +121,13 @@
    "low": 119729,
    "model_version": "1.1",
    "value_eur": 146011
+  },
+  {
+   "date": "2026-12-28",
+   "high": 169609,
+   "low": 117864,
+   "model_version": "1.1",
+   "value_eur": 143737
   }
  ]
 }

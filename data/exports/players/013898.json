@@ -59,7 +59,7 @@
  "team": "Cosea JL Bourg-en-Bresse",
  "team_id": "BOU",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
    "best_euro_signal": 4.334,
@@ -108,6 +108,13 @@
   },
   {
    "date": "2026-12-21",
+   "high": 585709,
+   "low": 407018,
+   "model_version": "1.1",
+   "value_eur": 496364
+  },
+  {
+   "date": "2026-12-28",
    "high": 585709,
    "low": 407018,
    "model_version": "1.1",

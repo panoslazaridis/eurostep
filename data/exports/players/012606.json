@@ -191,7 +191,7 @@
  "team": "Dubai Basketball",
  "team_id": "DUB",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
    "best_euro_signal": 14.139,
@@ -256,6 +256,13 @@
   },
   {
    "date": "2026-12-21",
+   "high": 1784869,
+   "low": 1240332,
+   "model_version": "1.1",
+   "value_eur": 1512601
+  },
+  {
+   "date": "2026-12-28",
    "high": 1784869,
    "low": 1240332,
    "model_version": "1.1",

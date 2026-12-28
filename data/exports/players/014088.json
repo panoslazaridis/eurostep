@@ -122,11 +122,11 @@
  "team": "Napoli Basketball",
  "team_id": "NAP",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 9.34,
-   "blended_production": 7.816,
+   "best_euro_signal": 9.041,
+   "blended_production": 7.629,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -135,7 +135,7 @@
     "E2025"
    ]
   },
-  "high": 1287762,
+  "high": 1238833,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -143,9 +143,9 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 289.4,
-     "minutes_share": 0.724,
-     "pir_per36": 20.4,
+     "minutes": 312.4,
+     "minutes_share": 0.71,
+     "pir_per36": 19.59,
      "season_id": "U2026"
     },
     {
@@ -157,10 +157,10 @@
     }
    ]
   },
-  "low": 894885,
+  "low": 860884,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1091324
+  "value_eur": 1049859
  },
  "valuation_history": [
   {
@@ -183,6 +183,13 @@
    "low": 894885,
    "model_version": "1.1",
    "value_eur": 1091324
+  },
+  {
+   "date": "2026-12-28",
+   "high": 1238833,
+   "low": 860884,
+   "model_version": "1.1",
+   "value_eur": 1049859
   }
  ]
 }

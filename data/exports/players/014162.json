@@ -59,11 +59,11 @@
  "team": "FC Bayern Munich",
  "team_id": "MUN",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.9,
-   "best_euro_signal": 8.418,
-   "blended_production": 8.418,
+   "best_euro_signal": 8.394,
+   "blended_production": 8.394,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -71,7 +71,7 @@
     "E2025"
    ]
   },
-  "high": 1265385,
+  "high": 1259634,
   "inputs": {
    "age": 33,
    "nba_career_minutes": 0.0,
@@ -86,10 +86,10 @@
     }
    ]
   },
-  "low": 879336,
+  "low": 875339,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1072361
+  "value_eur": 1067487
  },
  "valuation_history": [
   {
@@ -112,6 +112,13 @@
    "low": 879336,
    "model_version": "1.1",
    "value_eur": 1072361
+  },
+  {
+   "date": "2026-12-28",
+   "high": 1259634,
+   "low": 875339,
+   "model_version": "1.1",
+   "value_eur": 1067487
   }
  ]
 }

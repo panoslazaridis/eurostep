@@ -103,11 +103,11 @@
  "team": "Umana Reyer Venice",
  "team_id": "VNC",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.98,
-   "best_euro_signal": 3.558,
-   "blended_production": 3.038,
+   "best_euro_signal": 3.485,
+   "blended_production": 2.98,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -116,7 +116,7 @@
     "U2025"
    ]
   },
-  "high": 283889,
+  "high": 275386,
   "inputs": {
    "age": 30,
    "nba_career_minutes": 0.0,
@@ -124,9 +124,9 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 94.0,
-     "minutes_share": 0.294,
-     "pir_per36": 18.77,
+     "minutes": 122.5,
+     "minutes_share": 0.34,
+     "pir_per36": 15.58,
      "season_id": "U2026"
     },
     {
@@ -138,10 +138,10 @@
     }
    ]
   },
-  "low": 197278,
+  "low": 191369,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 240584
+  "value_eur": 233378
  },
  "valuation_history": [
   {
@@ -164,6 +164,13 @@
    "low": 197278,
    "model_version": "1.1",
    "value_eur": 240584
+  },
+  {
+   "date": "2026-12-28",
+   "high": 275386,
+   "low": 191369,
+   "model_version": "1.1",
+   "value_eur": 233378
   }
  ]
 }

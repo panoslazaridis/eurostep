@@ -191,11 +191,11 @@
  "team": "Panionios Cosmorama Travel Athens",
  "team_id": "NIO",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.9,
-   "best_euro_signal": 6.122,
-   "blended_production": 5.316,
+   "best_euro_signal": 6.073,
+   "blended_production": 5.286,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -204,7 +204,7 @@
     "U2024"
    ]
   },
-  "high": 606541,
+  "high": 601027,
   "inputs": {
    "age": 33,
    "nba_career_minutes": 0.0,
@@ -226,10 +226,10 @@
     }
    ]
   },
-  "low": 421494,
+  "low": 417662,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 514018
+  "value_eur": 509345
  },
  "valuation_history": [
   {
@@ -252,6 +252,13 @@
    "low": 421494,
    "model_version": "1.1",
    "value_eur": 514018
+  },
+  {
+   "date": "2026-12-28",
+   "high": 601027,
+   "low": 417662,
+   "model_version": "1.1",
+   "value_eur": 509345
   }
  ]
 }

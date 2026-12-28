@@ -103,12 +103,12 @@
  "team": "Olympiacos Piraeus",
  "team_id": "OLY",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.72,
-   "best_euro_signal": 6.002,
-   "blended_production": 5.824,
-   "nba_adapter": 1.206,
+   "best_euro_signal": 6.1,
+   "blended_production": 6.056,
+   "nba_adapter": 1.212,
    "nba_career_minutes": 22000.0,
    "scarcity": 1.0,
    "seasons_used": [
@@ -116,7 +116,7 @@
     "E2025"
    ]
   },
-  "high": 662938,
+  "high": 711495,
   "inputs": {
    "age": 35,
    "nba_career_minutes": 22000.0,
@@ -124,9 +124,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 357.8,
-     "minutes_share": 0.526,
-     "pir_per36": 10.87,
+     "minutes": 377.8,
+     "minutes_share": 0.525,
+     "pir_per36": 11.63,
      "season_id": "E2026"
     },
     {
@@ -138,10 +138,10 @@
     }
    ]
   },
-  "low": 460685,
+  "low": 494428,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 561812
+  "value_eur": 602962
  },
  "valuation_history": [
   {
@@ -164,6 +164,13 @@
    "low": 460685,
    "model_version": "1.1",
    "value_eur": 561812
+  },
+  {
+   "date": "2026-12-28",
+   "high": 711495,
+   "low": 494428,
+   "model_version": "1.1",
+   "value_eur": 602962
   }
  ]
 }

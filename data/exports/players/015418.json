@@ -78,11 +78,11 @@
  "team": "London Lions",
  "team_id": "LLI",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.99,
-   "best_euro_signal": 3.313,
-   "blended_production": 3.313,
+   "best_euro_signal": 2.926,
+   "blended_production": 2.926,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 331484,
+  "high": 271748,
   "inputs": {
    "age": 25,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 39.3,
-     "minutes_share": 0.491,
-     "pir_per36": -0.92,
+     "minutes": 41.2,
+     "minutes_share": 0.343,
+     "pir_per36": -5.24,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 230353,
+  "low": 188841,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 280919
+  "value_eur": 230295
  },
  "valuation_history": [
   {
@@ -117,6 +117,13 @@
    "low": 230353,
    "model_version": "1.1",
    "value_eur": 280919
+  },
+  {
+   "date": "2026-12-28",
+   "high": 271748,
+   "low": 188841,
+   "model_version": "1.1",
+   "value_eur": 230295
   }
  ]
 }

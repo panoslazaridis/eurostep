@@ -166,11 +166,11 @@
  "team": "Anadolu Efes Istanbul",
  "team_id": "IST",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 4.94,
-   "blended_production": 4.94,
+   "best_euro_signal": 5.358,
+   "blended_production": 5.358,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -178,7 +178,7 @@
     "E2026"
    ]
   },
-  "high": 618183,
+  "high": 703859,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -186,17 +186,17 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 237.2,
-     "minutes_share": 0.349,
-     "pir_per36": 13.97,
+     "minutes": 255.8,
+     "minutes_share": 0.355,
+     "pir_per36": 15.2,
      "season_id": "E2026"
     }
    ]
   },
-  "low": 429584,
+  "low": 489122,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 523884
+  "value_eur": 596491
  },
  "valuation_history": [
   {
@@ -212,6 +212,13 @@
    "low": 429584,
    "model_version": "1.1",
    "value_eur": 523884
+  },
+  {
+   "date": "2026-12-28",
+   "high": 703859,
+   "low": 489122,
+   "model_version": "1.1",
+   "value_eur": 596491
   }
  ]
 }

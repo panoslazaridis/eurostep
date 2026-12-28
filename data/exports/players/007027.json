@@ -277,11 +277,11 @@
  "team": "Real Madrid",
  "team_id": "MAD",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.99,
-   "best_euro_signal": 19.98,
-   "blended_production": 16.72,
+   "best_euro_signal": 19.856,
+   "blended_production": 16.659,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -291,7 +291,7 @@
     "E2024"
    ]
   },
-  "high": 4419218,
+  "high": 4393082,
   "inputs": {
    "age": 25,
    "nba_career_minutes": 0.0,
@@ -299,9 +299,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 343.8,
-     "minutes_share": 0.573,
-     "pir_per36": 34.87,
+     "minutes": 366.1,
+     "minutes_share": 0.572,
+     "pir_per36": 34.71,
      "season_id": "E2026"
     },
     {
@@ -320,10 +320,10 @@
     }
    ]
   },
-  "low": 3070982,
+  "low": 3052819,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 3745100
+  "value_eur": 3722951
  },
  "valuation_history": [
   {
@@ -346,6 +346,13 @@
    "low": 3070982,
    "model_version": "1.1",
    "value_eur": 3745100
+  },
+  {
+   "date": "2026-12-28",
+   "high": 4393082,
+   "low": 3052819,
+   "model_version": "1.1",
+   "value_eur": 3722951
   }
  ]
 }

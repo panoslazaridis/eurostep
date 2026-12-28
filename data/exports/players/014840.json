@@ -78,11 +78,11 @@
  "team": "U-BT Cluj-Napoca",
  "team_id": "CLU",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 3.546,
-   "blended_production": 3.546,
+   "best_euro_signal": 3.514,
+   "blended_production": 3.514,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -90,7 +90,7 @@
     "U2026"
    ]
   },
-  "high": 363665,
+  "high": 358443,
   "inputs": {
    "age": 28,
    "nba_career_minutes": 0.0,
@@ -105,10 +105,10 @@
     }
    ]
   },
-  "low": 252716,
+  "low": 249088,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 308191
+  "value_eur": 303766
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 252716,
    "model_version": "1.1",
    "value_eur": 308191
+  },
+  {
+   "date": "2026-12-28",
+   "high": 358443,
+   "low": 249088,
+   "model_version": "1.1",
+   "value_eur": 303766
   }
  ]
 }

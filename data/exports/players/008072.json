@@ -317,7 +317,7 @@
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.98,
    "best_euro_signal": 5.529,
@@ -374,6 +374,13 @@
   },
   {
    "date": "2026-12-21",
+   "high": 810204,
+   "low": 563023,
+   "model_version": "1.1",
+   "value_eur": 686614
+  },
+  {
+   "date": "2026-12-28",
    "high": 810204,
    "low": 563023,
    "model_version": "1.1",

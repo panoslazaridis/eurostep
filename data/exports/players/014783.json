@@ -78,11 +78,11 @@
  "team": "Armani Olimpia Milan",
  "team_id": "MIL",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.98,
-   "best_euro_signal": 3.659,
-   "blended_production": 3.659,
+   "best_euro_signal": 4.018,
+   "blended_production": 4.018,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -90,7 +90,7 @@
     "E2026"
    ]
   },
-  "high": 382296,
+  "high": 444068,
   "inputs": {
    "age": 30,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 235.1,
-     "minutes_share": 0.346,
-     "pir_per36": 8.88,
+     "minutes": 260.2,
+     "minutes_share": 0.361,
+     "pir_per36": 10.38,
      "season_id": "E2026"
     }
    ]
   },
-  "low": 265663,
+  "low": 308589,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 323980
+  "value_eur": 376329
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 265663,
    "model_version": "1.1",
    "value_eur": 323980
+  },
+  {
+   "date": "2026-12-28",
+   "high": 444068,
+   "low": 308589,
+   "model_version": "1.1",
+   "value_eur": 376329
   }
  ]
 }

@@ -56,11 +56,11 @@
  "team": "Recoletas Salud San Pablo Burgos",
  "team_id": "BGS",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.935,
-   "best_euro_signal": 3.382,
-   "blended_production": 3.382,
+   "best_euro_signal": 3.328,
+   "blended_production": 3.328,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -68,7 +68,7 @@
     "U2026"
    ]
   },
-  "high": 312751,
+  "high": 304686,
   "inputs": {
    "age": 20,
    "nba_career_minutes": 0.0,
@@ -83,10 +83,10 @@
     }
    ]
   },
-  "low": 217336,
+  "low": 211731,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 265044
+  "value_eur": 258209
  },
  "valuation_history": [
   {
@@ -102,6 +102,13 @@
    "low": 217336,
    "model_version": "1.1",
    "value_eur": 265044
+  },
+  {
+   "date": "2026-12-28",
+   "high": 304686,
+   "low": 211731,
+   "model_version": "1.1",
+   "value_eur": 258209
   }
  ]
 }

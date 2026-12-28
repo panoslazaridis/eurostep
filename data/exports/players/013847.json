@@ -59,7 +59,7 @@
  "team": "Kids&Us Manresa",
  "team_id": "MAN",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.9,
    "best_euro_signal": 5.948,
@@ -108,6 +108,13 @@
   },
   {
    "date": "2026-12-21",
+   "high": 702773,
+   "low": 488368,
+   "model_version": "1.1",
+   "value_eur": 595571
+  },
+  {
+   "date": "2026-12-28",
    "high": 702773,
    "low": 488368,
    "model_version": "1.1",

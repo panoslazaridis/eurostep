@@ -59,11 +59,11 @@
  "team": "Aris Thessaloniki",
  "team_id": "ARI",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.9,
-   "best_euro_signal": 2.932,
-   "blended_production": 2.932,
+   "best_euro_signal": 2.904,
+   "blended_production": 2.904,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -71,7 +71,7 @@
     "U2025"
    ]
   },
-  "high": 234075,
+  "high": 230485,
   "inputs": {
    "age": 33,
    "nba_career_minutes": 0.0,
@@ -86,10 +86,10 @@
     }
    ]
   },
-  "low": 162662,
+  "low": 160168,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 198369
+  "value_eur": 195327
  },
  "valuation_history": [
   {
@@ -112,6 +112,13 @@
    "low": 162662,
    "model_version": "1.1",
    "value_eur": 198369
+  },
+  {
+   "date": "2026-12-28",
+   "high": 230485,
+   "low": 160168,
+   "model_version": "1.1",
+   "value_eur": 195327
   }
  ]
 }

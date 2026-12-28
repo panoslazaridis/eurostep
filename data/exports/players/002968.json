@@ -474,11 +474,11 @@
  "team": "Fenerbahce Tarfin Istanbul",
  "team_id": "ULK",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.72,
-   "best_euro_signal": 5.721,
-   "blended_production": 4.492,
+   "best_euro_signal": 5.615,
+   "blended_production": 4.435,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.08,
@@ -488,7 +488,7 @@
     "E2024"
    ]
   },
-  "high": 366649,
+  "high": 359184,
   "inputs": {
    "age": 35,
    "nba_career_minutes": 0.0,
@@ -517,10 +517,10 @@
     }
    ]
   },
-  "low": 254790,
+  "low": 249603,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 310720
+  "value_eur": 304394
  },
  "valuation_history": [
   {
@@ -543,6 +543,13 @@
    "low": 254790,
    "model_version": "1.1",
    "value_eur": 310720
+  },
+  {
+   "date": "2026-12-28",
+   "high": 359184,
+   "low": 249603,
+   "model_version": "1.1",
+   "value_eur": 304394
   }
  ]
 }

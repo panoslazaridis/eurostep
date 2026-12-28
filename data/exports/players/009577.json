@@ -209,11 +209,11 @@
  "team": "PAOK Thessaloniki",
  "team_id": "PAO",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.965,
-   "best_euro_signal": 2.987,
-   "blended_production": 2.987,
+   "best_euro_signal": 2.941,
+   "blended_production": 2.941,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -221,7 +221,7 @@
     "U2026"
    ]
   },
-  "high": 269572,
+  "high": 263066,
   "inputs": {
    "age": 23,
    "nba_career_minutes": 0.0,
@@ -236,10 +236,10 @@
     }
    ]
   },
-  "low": 187329,
+  "low": 182809,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 228451
+  "value_eur": 222938
  },
  "valuation_history": [
   {
@@ -255,6 +255,13 @@
    "low": 187329,
    "model_version": "1.1",
    "value_eur": 228451
+  },
+  {
+   "date": "2026-12-28",
+   "high": 263066,
+   "low": 182809,
+   "model_version": "1.1",
+   "value_eur": 222938
   }
  ]
 }

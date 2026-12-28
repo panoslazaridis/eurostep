@@ -96,11 +96,11 @@
  "team": "Balkan Botevgrad",
  "team_id": "BLK",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 0.93,
-   "best_euro_signal": 3.683,
-   "blended_production": 3.683,
+   "best_euro_signal": 4.542,
+   "blended_production": 4.542,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -108,7 +108,7 @@
     "U2026"
    ]
   },
-  "high": 355266,
+  "high": 496921,
   "inputs": {
    "age": 32,
    "nba_career_minutes": 0.0,
@@ -116,17 +116,17 @@
    "seasons": [
     {
      "competition": "U",
-     "minutes": 26.6,
-     "minutes_share": 0.665,
-     "pir_per36": 5.42,
+     "minutes": 55.2,
+     "minutes_share": 0.69,
+     "pir_per36": 22.83,
      "season_id": "U2026"
     }
    ]
   },
-  "low": 246879,
+  "low": 345318,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 301073
+  "value_eur": 421120
  },
  "valuation_history": [
   {
@@ -135,6 +135,13 @@
    "low": 246879,
    "model_version": "1.1",
    "value_eur": 301073
+  },
+  {
+   "date": "2026-12-28",
+   "high": 496921,
+   "low": 345318,
+   "model_version": "1.1",
+   "value_eur": 421120
   }
  ]
 }

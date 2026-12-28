@@ -228,11 +228,11 @@
  "team": null,
  "team_id": "MUN;TEL",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 6.256,
-   "blended_production": 5.905,
+   "best_euro_signal": 7.273,
+   "blended_production": 6.398,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 1.0,
@@ -242,7 +242,7 @@
     "E2024"
    ]
   },
-  "high": 849270,
+  "high": 965526,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -250,9 +250,9 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 192.5,
-     "minutes_share": 0.437,
-     "pir_per36": 14.96,
+     "minutes": 215.2,
+     "minutes_share": 0.448,
+     "pir_per36": 17.9,
      "season_id": "E2026"
     },
     {
@@ -271,10 +271,10 @@
     }
    ]
   },
-  "low": 590171,
+  "low": 670959,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 719721
+  "value_eur": 818243
  },
  "valuation_history": [
   {
@@ -297,6 +297,13 @@
    "low": 590171,
    "model_version": "1.1",
    "value_eur": 719721
+  },
+  {
+   "date": "2026-12-28",
+   "high": 965526,
+   "low": 670959,
+   "model_version": "1.1",
+   "value_eur": 818243
   }
  ]
 }

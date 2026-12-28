@@ -78,11 +78,11 @@
  "team": "Kosner Baskonia Vitoria-Gasteiz",
  "team_id": "BAS",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
-   "best_euro_signal": 10.5,
-   "blended_production": 10.5,
+   "best_euro_signal": 10.519,
+   "blended_production": 10.519,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -90,7 +90,7 @@
     "E2026"
    ]
   },
-  "high": 2065359,
+  "high": 2071264,
   "inputs": {
    "age": 29,
    "nba_career_minutes": 0.0,
@@ -98,17 +98,17 @@
    "seasons": [
     {
      "competition": "E",
-     "minutes": 305.1,
-     "minutes_share": 0.509,
-     "pir_per36": 20.65,
+     "minutes": 325.1,
+     "minutes_share": 0.508,
+     "pir_per36": 20.71,
      "season_id": "E2026"
     }
    ]
   },
-  "low": 1435250,
+  "low": 1439353,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 1750305
+  "value_eur": 1755309
  },
  "valuation_history": [
   {
@@ -124,6 +124,13 @@
    "low": 1435250,
    "model_version": "1.1",
    "value_eur": 1750305
+  },
+  {
+   "date": "2026-12-28",
+   "high": 2071264,
+   "low": 1439353,
+   "model_version": "1.1",
+   "value_eur": 1755309
   }
  ]
 }

@@ -191,11 +191,11 @@
  "team": "Valencia Basket",
  "team_id": "PAM",
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "factors": {
    "age_factor": 1.0,
    "best_euro_signal": 9.859,
-   "blended_production": 6.721,
+   "blended_production": 6.702,
    "nba_adapter": 1.0,
    "nba_career_minutes": 0.0,
    "scarcity": 0.98,
@@ -205,7 +205,7 @@
     "U2024"
    ]
   },
-  "high": 1011564,
+  "high": 1007060,
   "inputs": {
    "age": 28,
    "nba_career_minutes": 0.0,
@@ -234,10 +234,10 @@
     }
    ]
   },
-  "low": 702951,
+  "low": 699821,
   "model_version": "1.1",
   "provenance": "model",
-  "value_eur": 857258
+  "value_eur": 853441
  },
  "valuation_history": [
   {
@@ -260,6 +260,13 @@
    "low": 702951,
    "model_version": "1.1",
    "value_eur": 857258
+  },
+  {
+   "date": "2026-12-28",
+   "high": 1007060,
+   "low": 699821,
+   "model_version": "1.1",
+   "value_eur": 853441
   }
  ]
 }

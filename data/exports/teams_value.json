@@ -7,9 +7,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
   "name": "Olympiacos Piraeus",
   "roster_size": 18,
-  "roster_value_eur": 22457644,
-  "roster_value_high": 25826290,
-  "roster_value_low": 19088997,
+  "roster_value_eur": 22405865,
+  "roster_value_high": 25766744,
+  "roster_value_low": 19044985,
   "short_code": "Olympiacos",
   "valued_players": 16
  },
@@ -21,9 +21,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
   "name": "Panathinaikos AKTOR Athens",
   "roster_size": 17,
-  "roster_value_eur": 21554332,
-  "roster_value_high": 24787481,
-  "roster_value_low": 18321182,
+  "roster_value_eur": 21520725,
+  "roster_value_high": 24748833,
+  "roster_value_low": 18292616,
   "short_code": "Panathinaikos",
   "valued_players": 16
  },
@@ -35,9 +35,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
   "name": "Hapoel IBI Tel Aviv",
   "roster_size": 16,
-  "roster_value_eur": 19704092,
-  "roster_value_high": 22659705,
-  "roster_value_low": 16748478,
+  "roster_value_eur": 19807375,
+  "roster_value_high": 22778481,
+  "roster_value_low": 16836268,
   "short_code": "Hapoel TLV",
   "valued_players": 16
  },
@@ -49,9 +49,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
   "name": "Dubai Basketball",
   "roster_size": 16,
-  "roster_value_eur": 19272191,
-  "roster_value_high": 22163019,
-  "roster_value_low": 16381362,
+  "roster_value_eur": 19175745,
+  "roster_value_high": 22052106,
+  "roster_value_low": 16299383,
   "short_code": "Dubai",
   "valued_players": 16
  },
@@ -63,9 +63,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
   "name": "FC Barcelona",
   "roster_size": 20,
-  "roster_value_eur": 18510507,
-  "roster_value_high": 21287083,
-  "roster_value_low": 15733930,
+  "roster_value_eur": 18466757,
+  "roster_value_high": 21236770,
+  "roster_value_low": 15696743,
   "short_code": "FC Barcelona",
   "valued_players": 18
  },
@@ -77,24 +77,10 @@
   "logo_url": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png",
   "name": "Real Madrid",
   "roster_size": 23,
-  "roster_value_eur": 18016760,
-  "roster_value_high": 20719274,
-  "roster_value_low": 15314246,
+  "roster_value_eur": 17874874,
+  "roster_value_high": 20556105,
+  "roster_value_low": 15193642,
   "short_code": "Real Madrid",
-  "valued_players": 17
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "RED",
-  "logo_url": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
-  "name": "Crvena Zvezda Meridianbet Belgrade",
-  "roster_size": 19,
-  "roster_value_eur": 17373717,
-  "roster_value_high": 19979774,
-  "roster_value_low": 14767659,
-  "short_code": "Crvena Zvezda",
   "valued_players": 17
  },
  {
@@ -105,11 +91,25 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
   "name": "Anadolu Efes Istanbul",
   "roster_size": 17,
-  "roster_value_eur": 17170023,
-  "roster_value_high": 19745526,
-  "roster_value_low": 14594519,
+  "roster_value_eur": 17233960,
+  "roster_value_high": 19819054,
+  "roster_value_low": 14648866,
   "short_code": "Anadolu Efes",
   "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "RED",
+  "logo_url": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
+  "name": "Crvena Zvezda Meridianbet Belgrade",
+  "roster_size": 19,
+  "roster_value_eur": 17230551,
+  "roster_value_high": 19815133,
+  "roster_value_low": 14645968,
+  "short_code": "Crvena Zvezda",
+  "valued_players": 17
  },
  {
   "competitions": [
@@ -119,9 +119,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
   "name": "Zalgiris Kaunas",
   "roster_size": 16,
-  "roster_value_eur": 17108492,
-  "roster_value_high": 19674765,
-  "roster_value_low": 14542218,
+  "roster_value_eur": 17030426,
+  "roster_value_high": 19584989,
+  "roster_value_low": 14475862,
   "short_code": "Zalgiris",
   "valued_players": 16
  },
@@ -133,67 +133,11 @@
   "logo_url": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
   "name": "Partizan Mozzart Bet Belgrade",
   "roster_size": 17,
-  "roster_value_eur": 16165613,
-  "roster_value_high": 18590454,
-  "roster_value_low": 13740771,
+  "roster_value_eur": 16058533,
+  "roster_value_high": 18467312,
+  "roster_value_low": 13649753,
   "short_code": "Partizan",
   "valued_players": 16
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "BES",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-  "name": "Besiktas Fuzul Istanbul",
-  "roster_size": 17,
-  "roster_value_eur": 15600639,
-  "roster_value_high": 17940734,
-  "roster_value_low": 13260543,
-  "short_code": "Besiktas",
-  "valued_players": 16
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "BAS",
-  "logo_url": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
-  "name": "Kosner Baskonia Vitoria-Gasteiz",
-  "roster_size": 17,
-  "roster_value_eur": 14809543,
-  "roster_value_high": 17030974,
-  "roster_value_low": 12588111,
-  "short_code": "Baskonia",
-  "valued_players": 15
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "ULK",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png",
-  "name": "Fenerbahce Tarfin Istanbul",
-  "roster_size": 15,
-  "roster_value_eur": 14773952,
-  "roster_value_high": 16990044,
-  "roster_value_low": 12557859,
-  "short_code": "Fenerbahce",
-  "valued_players": 15
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "MIL",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
-  "name": "Armani Olimpia Milan",
-  "roster_size": 16,
-  "roster_value_eur": 14679914,
-  "roster_value_high": 16881901,
-  "roster_value_low": 12477926,
-  "short_code": "Milan",
-  "valued_players": 15
  },
  {
   "competitions": [
@@ -203,25 +147,67 @@
   "logo_url": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
   "name": "Maccabi Rapyd Tel Aviv",
   "roster_size": 17,
-  "roster_value_eur": 14562440,
-  "roster_value_high": 16746805,
-  "roster_value_low": 12378074,
+  "roster_value_eur": 15197476,
+  "roster_value_high": 17477097,
+  "roster_value_low": 12917854,
   "short_code": "Maccabi",
+  "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "ULK",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png",
+  "name": "Fenerbahce Tarfin Istanbul",
+  "roster_size": 15,
+  "roster_value_eur": 14849125,
+  "roster_value_high": 17076493,
+  "roster_value_low": 12621756,
+  "short_code": "Fenerbahce",
   "valued_players": 15
  },
  {
   "competitions": [
    "E"
   ],
-  "id": "PAM",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png",
-  "name": "Valencia Basket",
-  "roster_size": 15,
-  "roster_value_eur": 14288350,
-  "roster_value_high": 16431602,
-  "roster_value_low": 12145097,
-  "short_code": "Valencia",
-  "valued_players": 14
+  "id": "BES",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
+  "name": "Besiktas Fuzul Istanbul",
+  "roster_size": 17,
+  "roster_value_eur": 14845531,
+  "roster_value_high": 17072360,
+  "roster_value_low": 12618701,
+  "short_code": "Besiktas",
+  "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "MIL",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
+  "name": "Armani Olimpia Milan",
+  "roster_size": 16,
+  "roster_value_eur": 14811984,
+  "roster_value_high": 17033781,
+  "roster_value_low": 12590186,
+  "short_code": "Milan",
+  "valued_players": 15
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "BAS",
+  "logo_url": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
+  "name": "Kosner Baskonia Vitoria-Gasteiz",
+  "roster_size": 17,
+  "roster_value_eur": 14737656,
+  "roster_value_high": 16948304,
+  "roster_value_low": 12527007,
+  "short_code": "Baskonia",
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -231,11 +217,25 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
   "name": "Virtus Bologna",
   "roster_size": 17,
-  "roster_value_eur": 14275256,
-  "roster_value_high": 16416544,
-  "roster_value_low": 12133967,
+  "roster_value_eur": 14500981,
+  "roster_value_high": 16676128,
+  "roster_value_low": 12325833,
   "short_code": "Virtus Bologna",
   "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "PAM",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png",
+  "name": "Valencia Basket",
+  "roster_size": 15,
+  "roster_value_eur": 14328908,
+  "roster_value_high": 16478244,
+  "roster_value_low": 12179571,
+  "short_code": "Valencia",
+  "valued_players": 14
  },
  {
   "competitions": [
@@ -245,9 +245,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
   "name": "Paris Basketball",
   "roster_size": 16,
-  "roster_value_eur": 13419417,
-  "roster_value_high": 15432329,
-  "roster_value_low": 11406504,
+  "roster_value_eur": 13410990,
+  "roster_value_high": 15422638,
+  "roster_value_low": 11399341,
   "short_code": "Paris",
   "valued_players": 16
  },
@@ -259,9 +259,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
   "name": "FC Bayern Munich",
   "roster_size": 19,
-  "roster_value_eur": 13281425,
-  "roster_value_high": 15273638,
-  "roster_value_low": 11289211,
+  "roster_value_eur": 13148717,
+  "roster_value_high": 15121024,
+  "roster_value_low": 11176409,
   "short_code": "Bayern Munich",
   "valued_players": 15
  },
@@ -273,9 +273,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
   "name": "LDLC ASVEL Villeurbanne",
   "roster_size": 17,
-  "roster_value_eur": 11849483,
-  "roster_value_high": 13626905,
-  "roster_value_low": 10072060,
+  "roster_value_eur": 11782933,
+  "roster_value_high": 13550372,
+  "roster_value_low": 10015493,
   "short_code": "LDLC ASVEL",
   "valued_players": 17
  },
@@ -287,9 +287,9 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHGF4tl/056002af-8da9-4134-b3b6-8d3ac5e8945b.png",
   "name": "Aris Thessaloniki",
   "roster_size": 17,
-  "roster_value_eur": 10798135,
-  "roster_value_high": 12417855,
-  "roster_value_low": 9178414,
+  "roster_value_eur": 11296187,
+  "roster_value_high": 12990615,
+  "roster_value_low": 9601758,
   "short_code": "Aris",
   "valued_players": 17
  },
@@ -301,11 +301,11 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvp/6d6e8da8-550f-4d1f-8a06-4611227e0c31.png",
   "name": "Hapoel Midtown Jerusalem",
   "roster_size": 16,
-  "roster_value_eur": 10350557,
-  "roster_value_high": 11903140,
-  "roster_value_low": 8797973,
+  "roster_value_eur": 10842494,
+  "roster_value_high": 12468868,
+  "roster_value_low": 9216119,
   "short_code": "Hapoel JLM",
-  "valued_players": 14
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -315,9 +315,9 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/72e5c4e0-abe1-43ce-bfb7-dcb025bb4adc.png",
   "name": "Tofas Bursa",
   "roster_size": 17,
-  "roster_value_eur": 8767023,
-  "roster_value_high": 10082076,
-  "roster_value_low": 7451969,
+  "roster_value_eur": 8924222,
+  "roster_value_high": 10262855,
+  "roster_value_low": 7585588,
   "short_code": "Tofas Bursa",
   "valued_players": 16
  },
@@ -329,9 +329,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/1d3274d8-da86-4d21-9e97-6810ab88babe.png",
   "name": "Bahcesehir College Istanbul",
   "roster_size": 15,
-  "roster_value_eur": 8316872,
-  "roster_value_high": 9564402,
-  "roster_value_low": 7069341,
+  "roster_value_eur": 8486987,
+  "roster_value_high": 9760035,
+  "roster_value_low": 7213938,
   "short_code": "Bahcesehir",
   "valued_players": 13
  },
@@ -343,9 +343,9 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/0506e7c4-ec4b-460a-bc59-b033ad9e336c.png",
   "name": "PAOK Thessaloniki",
   "roster_size": 18,
-  "roster_value_eur": 8253232,
-  "roster_value_high": 9491216,
-  "roster_value_low": 7015247,
+  "roster_value_eur": 8233845,
+  "roster_value_high": 9468921,
+  "roster_value_low": 6998768,
   "short_code": "PAOK",
   "valued_players": 16
  },
@@ -357,25 +357,11 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/06792bed-0383-4de2-80b9-95ecca3fd973.png",
   "name": "Kids&Us Manresa",
   "roster_size": 21,
-  "roster_value_eur": 7860742,
-  "roster_value_high": 9039853,
-  "roster_value_low": 6681630,
+  "roster_value_eur": 8163370,
+  "roster_value_high": 9387875,
+  "roster_value_low": 6938864,
   "short_code": "K&U Manresa",
-  "valued_players": 19
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "NAP",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/c2de1d20-72f4-4453-95de-b4534db6d57f.png",
-  "name": "Napoli Basketball",
-  "roster_size": 13,
-  "roster_value_eur": 7836547,
-  "roster_value_high": 9012029,
-  "roster_value_low": 6661064,
-  "short_code": "Napoli",
-  "valued_players": 13
+  "valued_players": 20
  },
  {
   "competitions": [
@@ -385,11 +371,25 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCcz1CG/e4ce6137-6d3f-4072-9480-c0b9a9cd617d.png",
   "name": "Dolomiti Energia Trento",
   "roster_size": 20,
-  "roster_value_eur": 7628388,
-  "roster_value_high": 8772646,
-  "roster_value_low": 6484129,
+  "roster_value_eur": 8107833,
+  "roster_value_high": 9324007,
+  "roster_value_low": 6891658,
   "short_code": "Trento",
   "valued_players": 17
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "NAP",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/c2de1d20-72f4-4453-95de-b4534db6d57f.png",
+  "name": "Napoli Basketball",
+  "roster_size": 13,
+  "roster_value_eur": 7967785,
+  "roster_value_high": 9162952,
+  "roster_value_low": 6772617,
+  "short_code": "Napoli",
+  "valued_players": 13
  },
  {
   "competitions": [
@@ -399,10 +399,24 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/f1547a87-c0bf-41ab-bf7e-a0001649430d.png",
   "name": "Maxima Roma",
   "roster_size": 15,
-  "roster_value_eur": 7569306,
-  "roster_value_high": 8704701,
-  "roster_value_low": 6433910,
+  "roster_value_eur": 7632380,
+  "roster_value_high": 8777237,
+  "roster_value_low": 6487523,
   "short_code": "Maxima Roma",
+  "valued_players": 15
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "ULM",
+  "logo_url": "https://media-cdn.cortextech.io/5750bc8b-dd63-48e4-8586-10d4e5e2b4e2.png",
+  "name": "ratiopharm ulm",
+  "roster_size": 18,
+  "roster_value_eur": 7518206,
+  "roster_value_high": 8645936,
+  "roster_value_low": 6390475,
+  "short_code": "Ulm",
   "valued_players": 15
  },
  {
@@ -413,9 +427,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/47161285-94b3-4266-9d23-b722e8600945.png",
   "name": "Buducnost VOLI Podgorica",
   "roster_size": 14,
-  "roster_value_eur": 7370661,
-  "roster_value_high": 8476260,
-  "roster_value_low": 6265061,
+  "roster_value_eur": 7503434,
+  "roster_value_high": 8628949,
+  "roster_value_low": 6377918,
   "short_code": "Buducnost VOLI",
   "valued_players": 13
  },
@@ -423,43 +437,15 @@
   "competitions": [
    "U"
   ],
-  "id": "ULM",
-  "logo_url": "https://media-cdn.cortextech.io/5750bc8b-dd63-48e4-8586-10d4e5e2b4e2.png",
-  "name": "ratiopharm ulm",
-  "roster_size": 18,
-  "roster_value_eur": 7313265,
-  "roster_value_high": 8410254,
-  "roster_value_low": 6216275,
-  "short_code": "Ulm",
-  "valued_players": 15
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "VNC",
-  "logo_url": "https://media-cdn.incrowdsports.com/104f5074-9f23-47da-a21f-f2078db8244c.png",
-  "name": "Umana Reyer Venice",
-  "roster_size": 15,
-  "roster_value_eur": 6970494,
-  "roster_value_high": 8016068,
-  "roster_value_low": 5924919,
-  "short_code": "Reyer Venice",
-  "valued_players": 13
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "LLI",
-  "logo_url": "https://media-cdn.cortextech.io/102de468-9e41-4b8e-b44d-23bebb9e916f.png",
-  "name": "London Lions",
+  "id": "NIN",
+  "logo_url": "https://media-cdn.cortextech.io/75ae96be-69f9-4e48-b5bd-b1056842db57.png",
+  "name": "NINERS Chemnitz",
   "roster_size": 14,
-  "roster_value_eur": 6965422,
-  "roster_value_high": 8010235,
-  "roster_value_low": 5920608,
-  "short_code": "London",
-  "valued_players": 14
+  "roster_value_eur": 7256874,
+  "roster_value_high": 8345405,
+  "roster_value_low": 6168342,
+  "short_code": "Chemnitz",
+  "valued_players": 12
  },
  {
   "competitions": [
@@ -469,10 +455,66 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS1/1e9e0379-db30-4234-89b0-19576709c285.png",
   "name": "Roma Basketball",
   "roster_size": 15,
-  "roster_value_eur": 6964710,
-  "roster_value_high": 8009416,
-  "roster_value_low": 5920003,
+  "roster_value_eur": 7191117,
+  "roster_value_high": 8269784,
+  "roster_value_low": 6112449,
   "short_code": "Roma",
+  "valued_players": 14
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "LLI",
+  "logo_url": "https://media-cdn.cortextech.io/102de468-9e41-4b8e-b44d-23bebb9e916f.png",
+  "name": "London Lions",
+  "roster_size": 14,
+  "roster_value_eur": 7086442,
+  "roster_value_high": 8149408,
+  "roster_value_low": 6023475,
+  "short_code": "London",
+  "valued_players": 14
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "VNC",
+  "logo_url": "https://media-cdn.incrowdsports.com/104f5074-9f23-47da-a21f-f2078db8244c.png",
+  "name": "Umana Reyer Venice",
+  "roster_size": 15,
+  "roster_value_eur": 7045992,
+  "roster_value_high": 8102890,
+  "roster_value_low": 5989093,
+  "short_code": "Reyer Venice",
+  "valued_players": 13
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "BGS",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/40c97670-177e-4c74-9f5f-76b528a0da86.png",
+  "name": "Recoletas Salud San Pablo Burgos",
+  "roster_size": 19,
+  "roster_value_eur": 6878107,
+  "roster_value_high": 7909823,
+  "roster_value_low": 5846390,
+  "short_code": "Burgos",
+  "valued_players": 17
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "TRT",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONv/4976fa46-8eb4-471c-b6dd-4704866c5769.png",
+  "name": "Baglietto Derthona Tortona",
+  "roster_size": 14,
+  "roster_value_eur": 6876525,
+  "roster_value_high": 7908003,
+  "roster_value_low": 5845046,
+  "short_code": "Derthona",
   "valued_players": 14
  },
  {
@@ -483,25 +525,11 @@
   "logo_url": "https://media-cdn.incrowdsports.com/73b33d13-570e-4e49-a9cb-fe806831eaa7.png",
   "name": "Cedevita Olimpija Ljubljana",
   "roster_size": 22,
-  "roster_value_eur": 6874406,
-  "roster_value_high": 7905566,
-  "roster_value_low": 5843245,
+  "roster_value_eur": 6862994,
+  "roster_value_high": 7892443,
+  "roster_value_low": 5833544,
   "short_code": "Cedevita Olimp",
   "valued_players": 15
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "BGS",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/40c97670-177e-4c74-9f5f-76b528a0da86.png",
-  "name": "Recoletas Salud San Pablo Burgos",
-  "roster_size": 19,
-  "roster_value_eur": 6796166,
-  "roster_value_high": 7815590,
-  "roster_value_low": 5776741,
-  "short_code": "Burgos",
-  "valued_players": 17
  },
  {
   "competitions": [
@@ -511,52 +539,10 @@
   "logo_url": "https://media-cdn.incrowdsports.com/ae3e2844-0615-41bb-a788-a4f0d54b8d5e.png",
   "name": "U-BT Cluj-Napoca",
   "roster_size": 16,
-  "roster_value_eur": 6792593,
-  "roster_value_high": 7811481,
-  "roster_value_low": 5773704,
+  "roster_value_eur": 6831688,
+  "roster_value_high": 7856441,
+  "roster_value_low": 5806934,
   "short_code": "U-BT Cluj",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "TRT",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONv/4976fa46-8eb4-471c-b6dd-4704866c5769.png",
-  "name": "Baglietto Derthona Tortona",
-  "roster_size": 14,
-  "roster_value_eur": 6705017,
-  "roster_value_high": 7710769,
-  "roster_value_low": 5699264,
-  "short_code": "Derthona",
-  "valued_players": 14
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "NIN",
-  "logo_url": "https://media-cdn.cortextech.io/75ae96be-69f9-4e48-b5bd-b1056842db57.png",
-  "name": "NINERS Chemnitz",
-  "roster_size": 14,
-  "roster_value_eur": 6588842,
-  "roster_value_high": 7577168,
-  "roster_value_low": 5600515,
-  "short_code": "Chemnitz",
-  "valued_players": 12
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "FRA",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/6afb32b8-e6dc-4f79-b14a-2d99fdb34cde.png",
-  "name": "Skyliners Frankfurt",
-  "roster_size": 19,
-  "roster_value_eur": 6563328,
-  "roster_value_high": 7547827,
-  "roster_value_low": 5578828,
-  "short_code": "Skyliners",
   "valued_players": 14
  },
  {
@@ -567,9 +553,9 @@
   "logo_url": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
   "name": "Slask Wroclaw",
   "roster_size": 15,
-  "roster_value_eur": 6555342,
-  "roster_value_high": 7538643,
-  "roster_value_low": 5572040,
+  "roster_value_eur": 6687961,
+  "roster_value_high": 7691155,
+  "roster_value_low": 5684766,
   "short_code": "Slask",
   "valued_players": 13
  },
@@ -577,15 +563,15 @@
   "competitions": [
    "U"
   ],
-  "id": "RIG",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/0ab8fe2a-5972-48c5-bdff-f5159ca0abe7.png",
-  "name": "Riga Zelli",
-  "roster_size": 16,
-  "roster_value_eur": 6472191,
-  "roster_value_high": 7443019,
-  "roster_value_low": 5501362,
-  "short_code": "Riga Zelli",
-  "valued_players": 15
+  "id": "FRA",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/6afb32b8-e6dc-4f79-b14a-2d99fdb34cde.png",
+  "name": "Skyliners Frankfurt",
+  "roster_size": 19,
+  "roster_value_eur": 6676224,
+  "roster_value_high": 7677657,
+  "roster_value_low": 5674790,
+  "short_code": "Skyliners",
+  "valued_players": 14
  },
  {
   "competitions": [
@@ -595,9 +581,9 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/de14cdb9-c0f7-485f-84ac-f305ace44723.png",
   "name": "Rostock Seawolves",
   "roster_size": 15,
-  "roster_value_eur": 6373426,
-  "roster_value_high": 7329439,
-  "roster_value_low": 5417412,
+  "roster_value_eur": 6515457,
+  "roster_value_high": 7492775,
+  "roster_value_low": 5538138,
   "short_code": " Rostock",
   "valued_players": 14
  },
@@ -609,25 +595,11 @@
   "logo_url": "https://media-cdn.cortextech.io/ed0df5cd-c9e4-4387-bcd4-3606270cd255.png",
   "name": "Neptunas Klaipeda",
   "roster_size": 14,
-  "roster_value_eur": 6345915,
-  "roster_value_high": 7297802,
-  "roster_value_low": 5394027,
+  "roster_value_eur": 6505810,
+  "roster_value_high": 7481681,
+  "roster_value_low": 5529938,
   "short_code": "Neptunas",
   "valued_players": 12
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "BOU",
-  "logo_url": "https://media-cdn.incrowdsports.com/d4225e1b-7c1b-4382-98d4-ca8511c64441.png",
-  "name": "Cosea JL Bourg-en-Bresse",
-  "roster_size": 15,
-  "roster_value_eur": 6019209,
-  "roster_value_high": 6922090,
-  "roster_value_low": 5116327,
-  "short_code": "Cosea JL Bourg",
-  "valued_players": 14
  },
  {
   "competitions": [
@@ -637,25 +609,39 @@
   "logo_url": "https://media-cdn.incrowdsports.com/4ba35608-54ca-4800-a59c-f2571e6f8e13.png",
   "name": "Turk Telekom Ankara",
   "roster_size": 16,
-  "roster_value_eur": 5987857,
-  "roster_value_high": 6886035,
-  "roster_value_low": 5089678,
+  "roster_value_eur": 6391093,
+  "roster_value_high": 7349756,
+  "roster_value_low": 5432429,
   "short_code": "Turk Telekom",
-  "valued_players": 11
+  "valued_players": 12
  },
  {
   "competitions": [
    "U"
   ],
-  "id": "LEM",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/b8ec3298-5030-4865-8469-722a21b471c3.png",
-  "name": "Le Mans Sarthe Basket",
+  "id": "RIG",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/0ab8fe2a-5972-48c5-bdff-f5159ca0abe7.png",
+  "name": "Riga Zelli",
+  "roster_size": 16,
+  "roster_value_eur": 6378667,
+  "roster_value_high": 7335467,
+  "roster_value_low": 5421866,
+  "short_code": "Riga Zelli",
+  "valued_players": 15
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "BOU",
+  "logo_url": "https://media-cdn.incrowdsports.com/d4225e1b-7c1b-4382-98d4-ca8511c64441.png",
+  "name": "Cosea JL Bourg-en-Bresse",
   "roster_size": 15,
-  "roster_value_eur": 5963793,
-  "roster_value_high": 6858361,
-  "roster_value_low": 5069224,
-  "short_code": "Le Mans Sarthe",
-  "valued_players": 14
+  "roster_value_eur": 6245942,
+  "roster_value_high": 7182833,
+  "roster_value_low": 5309050,
+  "short_code": "Cosea JL Bourg",
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -665,25 +651,11 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/55a49aa3-e91f-45cc-88d0-670896ce5825.png",
   "name": "Siauliai Basketball",
   "roster_size": 13,
-  "roster_value_eur": 5874430,
-  "roster_value_high": 6755594,
-  "roster_value_low": 4993265,
+  "roster_value_eur": 6234432,
+  "roster_value_high": 7169596,
+  "roster_value_low": 5299267,
   "short_code": "Siauliai ",
   "valued_players": 13
- },
- {
-  "competitions": [
-   "U"
-  ],
-  "id": "TNF",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/59bf7582-6c0b-4e14-bce6-1380aad90f34.png",
-  "name": "La Laguna Tenerife",
-  "roster_size": 17,
-  "roster_value_eur": 5784115,
-  "roster_value_high": 6651732,
-  "roster_value_low": 4916497,
-  "short_code": "LL Tenerife",
-  "valued_players": 16
  },
  {
   "competitions": [
@@ -693,10 +665,24 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/ba6e2d99-3ea9-4730-a0ce-830cccca4657.png",
   "name": "Balkan Botevgrad",
   "roster_size": 14,
-  "roster_value_eur": 5519396,
-  "roster_value_high": 6347305,
-  "roster_value_low": 4691486,
+  "roster_value_eur": 6066140,
+  "roster_value_high": 6976060,
+  "roster_value_low": 5156219,
   "short_code": "Balkan",
+  "valued_players": 14
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "LEM",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/b8ec3298-5030-4865-8469-722a21b471c3.png",
+  "name": "Le Mans Sarthe Basket",
+  "roster_size": 15,
+  "roster_value_eur": 6058861,
+  "roster_value_high": 6967690,
+  "roster_value_low": 5150031,
+  "short_code": "Le Mans Sarthe",
   "valued_players": 14
  },
  {
@@ -707,11 +693,25 @@
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOJl/0024f0d4-55d9-4ed0-be41-68c0e90c41d5.png",
   "name": "BOSNA BH Telecom Sarajevo",
   "roster_size": 13,
-  "roster_value_eur": 5429121,
-  "roster_value_high": 6243489,
-  "roster_value_low": 4614752,
+  "roster_value_eur": 5883458,
+  "roster_value_high": 6765976,
+  "roster_value_low": 5000939,
   "short_code": "BOSNA",
-  "valued_players": 12
+  "valued_players": 13
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "TNF",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/59bf7582-6c0b-4e14-bce6-1380aad90f34.png",
+  "name": "La Laguna Tenerife",
+  "roster_size": 17,
+  "roster_value_eur": 5803776,
+  "roster_value_high": 6674342,
+  "roster_value_low": 4933209,
+  "short_code": "LL Tenerife",
+  "valued_players": 16
  },
  {
   "competitions": [
@@ -721,9 +721,9 @@
   "logo_url": "https://media-cdn.cortextech.io/ffcb6e37-31f4-48f6-91c2-a8c9a6f791a9.png",
   "name": "Lietkabelis Panevezys",
   "roster_size": 13,
-  "roster_value_eur": 4249096,
-  "roster_value_high": 4886460,
-  "roster_value_low": 3611731,
+  "roster_value_eur": 4660893,
+  "roster_value_high": 5360026,
+  "roster_value_low": 3961759,
   "short_code": "Lietkabelis",
   "valued_players": 11
  }

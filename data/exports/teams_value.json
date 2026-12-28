@@ -31,6 +31,20 @@
   "competitions": [
    "E"
   ],
+  "id": "HTA",
+  "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
+  "name": "Hapoel IBI Tel Aviv",
+  "roster_size": 16,
+  "roster_value_eur": 19704092,
+  "roster_value_high": 22659705,
+  "roster_value_low": 16748478,
+  "short_code": "Hapoel TLV",
+  "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
   "id": "DUB",
   "logo_url": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
   "name": "Dubai Basketball",
@@ -40,20 +54,6 @@
   "roster_value_low": 16381362,
   "short_code": "Dubai",
   "valued_players": 16
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "HTA",
-  "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
-  "name": "Hapoel IBI Tel Aviv",
-  "roster_size": 15,
-  "roster_value_eur": 18593176,
-  "roster_value_high": 21382152,
-  "roster_value_low": 15804199,
-  "short_code": "Hapoel TLV",
-  "valued_players": 15
  },
  {
   "competitions": [
@@ -258,12 +258,12 @@
   "id": "MUN",
   "logo_url": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
   "name": "FC Bayern Munich",
-  "roster_size": 18,
-  "roster_value_eur": 12916803,
-  "roster_value_high": 14854323,
-  "roster_value_low": 10979282,
+  "roster_size": 19,
+  "roster_value_eur": 13281425,
+  "roster_value_high": 15273638,
+  "roster_value_low": 11289211,
   "short_code": "Bayern Munich",
-  "valued_players": 14
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -356,7 +356,7 @@
   "id": "MAN",
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/06792bed-0383-4de2-80b9-95ecca3fd973.png",
   "name": "Kids&Us Manresa",
-  "roster_size": 20,
+  "roster_size": 21,
   "roster_value_eur": 7860742,
   "roster_value_high": 9039853,
   "roster_value_low": 6681630,
@@ -636,7 +636,7 @@
   "id": "TTK",
   "logo_url": "https://media-cdn.incrowdsports.com/4ba35608-54ca-4800-a59c-f2571e6f8e13.png",
   "name": "Turk Telekom Ankara",
-  "roster_size": 15,
+  "roster_size": 16,
   "roster_value_eur": 5987857,
   "roster_value_high": 6886035,
   "roster_value_low": 5089678,

@@ -4,6 +4,24 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-28",
+   "fee_eur": null,
+   "from": "FALCON BASKET",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "MOLLER, AUGUST",
+   "player_id": "015580",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Kids&Us Manresa",
+   "to_team_id": "MAN",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-21",
    "fee_eur": null,
    "from": "CBA ACADEMY",
@@ -1291,6 +1309,15 @@
    "id": "015574",
    "name": "VINCENT, RYAN",
    "position": "Center",
+   "valuation": null
+  },
+  {
+   "availability": null,
+   "birth_date": "2010-01-29",
+   "country": "Denmark",
+   "id": "015580",
+   "name": "MOLLER, AUGUST",
+   "position": "Forward",
    "valuation": null
   }
  ],

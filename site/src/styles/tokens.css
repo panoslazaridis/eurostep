@@ -34,8 +34,8 @@
   --color-info: #38c6e0;
 
   /* ---- Fonts ---- */
-  --font-display: "Barlow Condensed", "Oswald", "Arial Narrow", sans-serif;
-  --font-body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Barlow Condensed", "Barlow Condensed Fallback", "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Inter", "Inter Fallback", -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 :root {

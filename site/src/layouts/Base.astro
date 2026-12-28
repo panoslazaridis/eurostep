@@ -1,14 +1,7 @@
 ---
-import "@fontsource/barlow-condensed/500.css";
-import "@fontsource/barlow-condensed/600.css";
-import "@fontsource/barlow-condensed/700.css";
-import "@fontsource/barlow-condensed/latin-ext-600.css";
-import "@fontsource/barlow-condensed/latin-ext-700.css";
-import "@fontsource/inter/400.css";
-import "@fontsource/inter/500.css";
-import "@fontsource/inter/600.css";
-import "@fontsource/inter/latin-ext-400.css";
-import "@fontsource/inter/latin-ext-600.css";
+import bodyFont from "@fontsource/inter/files/inter-latin-400-normal.woff2?url";
+import displayFont from "@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2?url";
+import "../styles/fonts.css";
 import "../styles/global.css";
 import Wordmark from "../components/Wordmark.astro";
 import FreshnessBar from "../components/FreshnessBar.astro";
@@ -73,6 +66,7 @@ const navActive = (href: string) => {
     <meta name="twitter:image" content={imageUrl} />
     {jsonLd && <JsonLd data={jsonLd} />}
     <meta name="generator" content={Astro.generator} />
+    {[displayFont, bodyFont].map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

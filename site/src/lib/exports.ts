@@ -144,7 +144,7 @@ interface Player {
   claims?: Claim[];
 }
 
-export interface PlayerIndexEntry {
+interface PlayerIndexEntry {
   id: string;
   name: string;
   team_id: string | null;

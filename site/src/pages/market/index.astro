@@ -39,7 +39,7 @@ const groups = [...new Set(movements.map((movement) => movement.date.slice(0, 10
     <p class="note">No moves stored yet.</p>
   ) : (
     <>
-      <button type="button" class="filter-open" id="filter-open">Filters</button>
+      <button type="button" class="filter-open" id="filter-open" aria-expanded="false" aria-controls="filter-sheet">Filters</button>
       <div class="sheet" id="filter-sheet">
         <div class="filters" id="filters" data-as-of={asOf ?? ""}>
           <select data-filter="type" aria-label="Movement type">
@@ -157,7 +157,11 @@ const groups = [...new Set(movements.map((movement) => movement.date.slice(0, 10
 
   readUrl();
   apply();
-  if (sheet && window.matchMedia("(max-width: 720px)").matches) sheet.hidden = true;
+  const showSheet = (shown: boolean) => {
+    sheet?.classList.toggle("open", shown);
+    open?.setAttribute("aria-expanded", String(shown));
+    (shown ? sheet?.querySelector("select") : open)?.focus();
+  };
   document.querySelectorAll<HTMLSelectElement>("#filters select").forEach((select) => {
     select.addEventListener("change", () => {
       const key = select.dataset.filter as "type" | "comp" | "team" | "since";
@@ -167,20 +171,18 @@ const groups = [...new Set(movements.map((movement) => movement.date.slice(0, 10
       apply();
     });
   });
-  open?.addEventListener("click", () => {
-    if (sheet) sheet.hidden = false;
-  });
-  close?.addEventListener("click", () => {
-    if (sheet) sheet.hidden = true;
-  });
+  open?.addEventListener("click", () => showSheet(true));
+  close?.addEventListener("click", () => showSheet(false));
 </script>
 
 <style>
   h1 { font-size: 40px; margin: 0 0 8px; }
   h2 { font-size: 22px; margin: 18px 0 6px; }
   .note { color: var(--text-secondary); font-size: 13px; }
-  .filter-open, .filters button, .pager button {
+  /* Page buttons are drawn by script, so scoped styles need :global to reach them. */
+  .filter-open, .filters button, .pager :global(button) {
     min-height: 44px;
+    min-width: 44px;
     padding: 0 14px;
     border: 1px solid var(--border-accent);
     background: transparent;
@@ -201,11 +203,12 @@ const groups = [...new Set(movements.map((movement) => movement.date.slice(0, 10
     padding: 0 10px;
   }
   .pager { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-  .pager button[aria-current="page"] { background: var(--glass-gold); }
+  .pager :global(button[aria-current="page"]) { background: var(--glass-gold); }
   @media (max-width: 720px) {
-    .sheet[hidden] { display: none; }
+    .sheet { display: none; }
     .filter-open { display: inline-flex; align-items: center; }
-    .sheet:not([hidden]) {
+    .sheet.open {
+      display: block;
       position: fixed;
       inset: auto 0 0 0;
       z-index: 20;
@@ -216,6 +219,5 @@ const groups = [...new Set(movements.map((movement) => movement.date.slice(0, 10
   }
   @media (min-width: 721px) {
     .filter-open, #filter-close { display: none; }
-    .sheet[hidden] { display: block; }
   }
 </style>

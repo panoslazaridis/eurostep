@@ -11,7 +11,10 @@ interface Props {
 }
 const { name, id, size = 40, logoUrl = null } = Astro.props;
 const fromIndex = id ? getTeamNameIndex().get(id)?.logo_url : null;
-const src = logoUrl || fromIndex || null;
+const full = logoUrl || fromIndex || null;
+// Crests are stored as large files. The league image hosts resize on request.
+const resizable = Boolean(full && /^https:\/\/media-cdn\.(incrowdsports|cortextech)\./.test(full) && !full.includes("?"));
+const src = resizable ? `${full}?width=${size * 3}&format=webp` : full;
 ---
 
 {

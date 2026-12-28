@@ -1,0 +1,41 @@
+/* Latin and extended Latin cover every name in the exports. */
+@import "@fontsource/barlow-condensed/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource/barlow-condensed/latin-ext-600.css";
+@import "@fontsource/barlow-condensed/latin-ext-700.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-ext-400.css";
+@import "@fontsource/inter/latin-ext-600.css";
+
+/* System fonts scaled to the brand fonts' average letter width over the player
+   and club names, so text keeps its place when the web fonts arrive. */
+@font-face {
+  font-family: "Inter Fallback";
+  font-weight: 400;
+  src: local("Arial"), local("Roboto");
+  size-adjust: 105.52%;
+  ascent-override: 91.8%;
+  descent-override: 22.86%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-weight: 600;
+  src: local("Arial Bold"), local("Roboto Bold");
+  size-adjust: 101.19%;
+  ascent-override: 95.74%;
+  descent-override: 23.84%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Barlow Condensed Fallback";
+  font-weight: 600 700;
+  src: local("Arial Bold"), local("Roboto Bold");
+  size-adjust: 68.19%;
+  ascent-override: 146.64%;
+  descent-override: 29.33%;
+  line-gap-override: 0%;
+}

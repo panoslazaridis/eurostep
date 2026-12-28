@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "2002-11-18",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "interest",
+   "confidence": 36.0,
+   "published_at": "2026-12-28",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/asvel-interested-in-crvena-zvezdas-patrick-baldwin-jr/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/asvel-interested-in-crvena-zvezdas-patrick-baldwin-jr/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "ASVEL interested in Crvena Zvezda's Patrick Baldwin Jr.",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "United States of America",
  "height_cm": 208,

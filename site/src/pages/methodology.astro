@@ -23,7 +23,9 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
         are <em>detected</em> from EuroLeague/EuroCup people-feed stints (start/end dates,
         including short stays) plus successive roster snapshot diffs. Nobody reviews them
         editorially. A detected movement means a club's official roster changed between
-        snapshots — nothing more. Same-club spellings are dropped. Events for the same
+        snapshots — nothing more. The page labels that row Detected. A move taken from a
+        news article is labelled Reported, and a club or league announcement is labelled
+        Official. Same-club spellings are dropped. Events for the same
         player and clubs within 2 days are merged, and a departure followed by an arrival
         elsewhere becomes one transfer. Large gaps between snapshots are flagged low confidence.
       </li>
@@ -85,14 +87,17 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
       Calibration uses publicly reported EuroLeague salary <em>ranges</em> where available.
       Values are shown as <strong>bands, never exact numbers</strong>. Every valuation
       stores the model version that produced it; when the model changes, history is never
-      rewritten and trend charts annotate the change.
+      rewritten. A value change is shown only against an earlier estimate from the same
+      model version, dated at least 90 days earlier, and the page prints that earlier date.
+      The chart tooltip shows the model version of each point.
     </p>
 
     <h2>Update schedule</h2>
     <p>
-      Results, stats and rosters refresh daily when the pipeline run changes data.
-      Values refresh weekly. Injury status tracks the Eurohoops relay of the round report.
-      Contract end-years and claims update when their pipelines ingest something new.
+      Results, stats and rosters refresh twice a day when the pipeline run changes data.
+      Injuries, contract end years and rumours refresh daily. Values refresh weekly.
+      NBA identity links refresh weekly. Injury status tracks the Eurohoops relay of the
+      round report.
       The footer shows each layer's last data-change date (from pipeline health) — a quiet
       day does not bump those dates. If a pull fails, the site keeps serving the last good
       data — stale beats wrong.
@@ -116,7 +121,7 @@ import ProvenanceChip from "../components/ProvenanceChip.astro";
         badge. Unresolved names and unattributed shells are dropped.
       </li>
       <li>
-        <strong>FFP</strong> — league-wide thresholds only. Per-club budgets are skipped.
+        <strong>FFP</strong> — league-wide thresholds only, labelled reported. Per-club budgets are skipped.
       </li>
     </ul>
 

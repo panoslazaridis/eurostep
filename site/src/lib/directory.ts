@@ -1,7 +1,7 @@
 /** Valued-player rows for the Players directory. Ages and changes come from stored player files. */
 import { getPlayer, getPlayerIndex, getTeamsByValue } from "./exports.ts";
 import { displayName } from "./format.ts";
-import { age, trend90 } from "./view.ts";
+import { age, clubsForTeamId, trend90 } from "./view.ts";
 
 type DirectoryPlayer = {
   id: string;
@@ -33,10 +33,10 @@ export function directoryPlayers(): DirectoryPlayer[] {
       return {
         id: player.id,
         name: displayName(player.name),
-        team: player.team,
+        team: clubsForTeamId(player.team_id).map((club) => club.name).join(" · ") || player.team,
         team_id: player.team_id,
         position: player.position,
-        league: ((player.team_id && leagues.get(player.team_id)) || "") as DirectoryPlayer["league"],
+        league: (clubsForTeamId(player.team_id).map((club) => leagues.get(club.id)).find(Boolean) || "") as DirectoryPlayer["league"],
         age: age(full.birth_date),
         value_eur: player.valuation!.value_eur,
         low: player.valuation!.low,

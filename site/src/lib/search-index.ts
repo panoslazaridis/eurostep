@@ -2,6 +2,7 @@
 import { getPlayerIndex, getTeamIndex } from "./exports.ts";
 import type { SearchRow } from "./find.ts";
 import { displayName, formatBand } from "./format.ts";
+import { clubsForTeamId } from "./view.ts";
 
 export function playerRows(): SearchRow[] {
   return [...getPlayerIndex()]
@@ -9,7 +10,7 @@ export function playerRows(): SearchRow[] {
     .map((player) => [
       `/player/${player.id}/`,
       displayName(player.name),
-      [player.team, player.position, formatBand(player.valuation)].filter(Boolean).join(" · "),
+      [clubsForTeamId(player.team_id).map((club) => club.name).join(" · ") || player.team, player.position, formatBand(player.valuation)].filter(Boolean).join(" · "),
     ]);
 }
 

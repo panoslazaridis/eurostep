@@ -129,6 +129,19 @@ function valuationBasis(v: Valuation | null): string | null {
   return `based on ${parts.join(", ")}`;
 }
 
+/** Clubs named by a stored team id. A mid-season move is stored as "IST;ZAL". */
+export function clubsForTeamId(
+  teamId: string | null | undefined,
+  nameById?: Map<string, TeamIndexEntry>,
+): Array<{ id: string; name: string }> {
+  if (!teamId) return [];
+  const map = nameById ?? getTeamNameIndex();
+  return teamId.split(";").flatMap((id) => {
+    const name = map.get(id)?.name;
+    return name ? [{ id, name }] : [];
+  });
+}
+
 /** Prefer export short_code when present; otherwise full name. */
 export function shortTeamName(
   teamId: string | null | undefined,

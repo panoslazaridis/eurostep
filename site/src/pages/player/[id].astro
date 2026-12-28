@@ -7,7 +7,7 @@ import ValueTrend from "../../components/ValueTrend.astro";
 import ProvenanceChip from "../../components/ProvenanceChip.astro";
 import { getPlayer, getPlayerIndex, getTeam, getTeamsByValue } from "../../lib/exports";
 import { displayName, formatBand, formatDay } from "../../lib/format";
-import { age, drivingSentence, trend90, valueRankSentence } from "../../lib/view";
+import { age, clubsForTeamId, drivingSentence, trend90, valueRankSentence } from "../../lib/view";
 import { COMPETITION_NAMES } from "../../lib/view";
 import { absoluteUrl, playerIsThin, playerPageTitle } from "../../lib/seo";
 
@@ -86,6 +86,8 @@ const similar = player.valuation
       .slice(0, 5)
   : [];
 
+const currentClubs = clubsForTeamId(player.team_id);
+const clubLabel = currentClubs.map((club) => club.name).join(" · ") || player.team;
 const claimOutlets = [
   ...new Set((player.claims ?? []).map((c) => c.source_outlet).filter(Boolean)),
 ];
@@ -98,8 +100,8 @@ const claimsSourceNote =
 ---
 
 <Base
-  title={playerPageTitle(name, player.team, sharedName)}
-  description={band ? `${name}${player.team ? ` at ${player.team}` : ""}: estimated value ${band}, stats and transfers.` : `${name}${player.team ? ` at ${player.team}` : ""}: stats and transfers. No estimate is stored.`}
+  title={playerPageTitle(name, clubLabel, sharedName)}
+  description={band ? `${name}${clubLabel ? ` at ${clubLabel}` : ""}: estimated value ${band}, stats and transfers.` : `${name}${clubLabel ? ` at ${clubLabel}` : ""}: stats and transfers. No estimate is stored.`}
   noindex={playerIsThin(player)}
   image={`/share/players/${player.id}.png`}
   jsonLd={[
@@ -108,13 +110,13 @@ const claimsSourceNote =
       "@type": "Person",
       name,
       url: absoluteUrl(`/player/${player.id}/`),
-      ...(player.team ? { memberOf: { "@type": "SportsTeam", name: player.team } } : {}),
+        ...(clubLabel ? { memberOf: { "@type": "SportsTeam", name: clubLabel } } : {}),
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        ...(player.team_id ? [{ "@type": "ListItem", position: 1, name: player.team ?? "Club", item: absoluteUrl(`/team/${player.team_id}/`) }] : [{ "@type": "ListItem", position: 1, name: "Players", item: absoluteUrl("/market/values/") }]),
+        ...(currentClubs.length === 1 ? [{ "@type": "ListItem", position: 1, name: currentClubs[0]!.name, item: absoluteUrl(`/team/${currentClubs[0]!.id}/`) }] : [{ "@type": "ListItem", position: 1, name: "Players", item: absoluteUrl("/market/values/") }]),
         { "@type": "ListItem", position: 2, name, item: absoluteUrl(`/player/${player.id}/`) },
       ],
     },
@@ -122,8 +124,13 @@ const claimsSourceNote =
 >
   <article class="player">
     <nav class="crumbs" aria-label="Breadcrumb">
-      {player.team_id ? (
-        <a href={`/team/${player.team_id}/`}>{player.team ?? "Club"}</a>
+      {currentClubs.length > 0 ? (
+        currentClubs.map((club, index) => (
+          <>
+            {index > 0 && <span aria-hidden="true">·</span>}
+            <a href={`/team/${club.id}/`}>{club.name}</a>
+          </>
+        ))
       ) : (
         <a href="/market/values/">Players</a>
       )}
@@ -136,7 +143,7 @@ const claimsSourceNote =
       <div>
         <h1>{name}</h1>
         <p class="facts">
-          {player.team && player.team_id && <a href={`/team/${player.team_id}/`}>{player.team}</a>}
+          {currentClubs.map((club) => <a href={`/team/${club.id}/`}>{club.name}</a>)}
           {facts.map((fact) => <span>{fact}</span>)}
         </p>
       </div>

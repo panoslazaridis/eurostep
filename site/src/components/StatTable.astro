@@ -1,6 +1,6 @@
 ---
 import { type SeasonStats } from "../lib/exports";
-import { COMPETITION_NAMES } from "../lib/view";
+import { clubsForTeamId, COMPETITION_NAMES } from "../lib/view";
 
 /** Career stats: EL/EC and NBA seasons interleaved chronologically,
     source-labelled. Per-game figures. */
@@ -34,8 +34,13 @@ const pg = (s: SeasonStats, k: string) => s.per_game[k]?.toFixed(1) ?? "—";
         <tr>
           <td class="left">{s.label}</td>
           <td class="left team">
-            {s.team_id && s.source === "euroleague" ? (
-              <a href={`/team/${s.team_id}/`}>{s.team}</a>
+            {s.source === "euroleague" && clubsForTeamId(s.team_id).length > 0 ? (
+              clubsForTeamId(s.team_id).map((club, index) => (
+                <>
+                  {index > 0 && " · "}
+                  <a href={`/team/${club.id}/`}>{club.name}</a>
+                </>
+              ))
             ) : (
               s.team ?? "—"
             )}

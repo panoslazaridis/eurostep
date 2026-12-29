@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "1998-06-19",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 50.0,
+   "published_at": "2026-12-29",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/omer-yurtseven-reportedly-signs-with-paok-through-2029/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/omer-yurtseven-reportedly-signs-with-paok-through-2029/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Omer Yurtseven reportedly signs with PAOK through 2029",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "Turkiye",
  "height_cm": 213,

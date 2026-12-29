@@ -4,6 +4,42 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-28",
+   "fee_eur": null,
+   "from": "Maccabi Rapyd Tel Aviv",
+   "from_team_id": "TEL",
+   "low_confidence": false,
+   "player": "THEIS, DANIEL",
+   "player_id": "004132",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-28",
+   "fee_eur": null,
+   "from": "Maccabi Rapyd Tel Aviv",
+   "from_team_id": "TEL",
+   "low_confidence": false,
+   "player": "EBO, AMIT",
+   "player_id": "006020",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
    "date": "2026-11-16",
    "fee_eur": null,
    "from": "BAYERN MUNICH",
@@ -243,72 +279,6 @@
   }
  ],
  "roster": [
-  {
-   "availability": null,
-   "birth_date": "1992-04-04",
-   "country": "Germany",
-   "id": "004132",
-   "name": "THEIS, DANIEL",
-   "position": "Center",
-   "valuation": {
-    "date": "2026-12-28",
-    "factors": {
-     "age_factor": 0.86,
-     "best_euro_signal": 11.34,
-     "blended_production": 9.506,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 1.08,
-     "seasons_used": [
-      "E2026",
-      "E2025",
-      "E2024"
-     ]
-    },
-    "high": 1616503,
-    "inputs": {
-     "age": 34,
-     "nba_career_minutes": 0.0,
-     "position": "Center",
-     "seasons": [
-      {
-       "competition": "E",
-       "minutes": 233.4,
-       "minutes_share": 0.449,
-       "pir_per36": 17.89,
-       "season_id": "E2026"
-      },
-      {
-       "competition": "E",
-       "minutes": 779.9,
-       "minutes_share": 0.513,
-       "pir_per36": 21.33,
-       "season_id": "E2025"
-      },
-      {
-       "competition": "E",
-       "minutes": 342.1,
-       "minutes_share": 0.57,
-       "pir_per36": 19.89,
-       "season_id": "E2024"
-      }
-     ]
-    },
-    "low": 1123332,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 1369918
-   }
-  },
-  {
-   "availability": null,
-   "birth_date": "1999-10-06",
-   "country": "Israel",
-   "id": "006020",
-   "name": "EBO, AMIT",
-   "position": "Guard",
-   "valuation": null
-  },
   {
    "availability": null,
    "birth_date": "1999-03-30",

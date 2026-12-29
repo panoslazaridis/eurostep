@@ -4,6 +4,42 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-29",
+   "fee_eur": null,
+   "from": "GOZTEPE BASKETBOL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HUNTER, TYRESE",
+   "player_id": "015647",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-28",
+   "fee_eur": null,
+   "from": "GOZTEPE BASKETBOL",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "HUNTER, TYRESE",
+   "player_id": "015647",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "BOSNA BH Telecom Sarajevo",
+   "to_team_id": "BOS",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-22",
    "fee_eur": null,
    "from": "BOSNA BH Telecom Sarajevo",
@@ -927,6 +963,15 @@
     "provenance": "model",
     "value_eur": 414846
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2003-08-11",
+   "country": "United States of America",
+   "id": "015647",
+   "name": "HUNTER, TYRESE",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

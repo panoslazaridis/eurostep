@@ -7,11 +7,11 @@
   "logo_url": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
   "name": "Olympiacos Piraeus",
   "roster_size": 18,
-  "roster_value_eur": 22405865,
-  "roster_value_high": 25766744,
-  "roster_value_low": 19044985,
+  "roster_value_eur": 23726944,
+  "roster_value_high": 27285985,
+  "roster_value_low": 20167902,
   "short_code": "Olympiacos",
-  "valued_players": 16
+  "valued_players": 17
  },
  {
   "competitions": [
@@ -31,20 +31,6 @@
   "competitions": [
    "E"
   ],
-  "id": "HTA",
-  "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
-  "name": "Hapoel IBI Tel Aviv",
-  "roster_size": 16,
-  "roster_value_eur": 19807375,
-  "roster_value_high": 22778481,
-  "roster_value_low": 16836268,
-  "short_code": "Hapoel TLV",
-  "valued_players": 16
- },
- {
-  "competitions": [
-   "E"
-  ],
   "id": "DUB",
   "logo_url": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
   "name": "Dubai Basketball",
@@ -54,6 +40,20 @@
   "roster_value_low": 16299383,
   "short_code": "Dubai",
   "valued_players": 16
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "HTA",
+  "logo_url": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
+  "name": "Hapoel IBI Tel Aviv",
+  "roster_size": 15,
+  "roster_value_eur": 19030139,
+  "roster_value_high": 21884659,
+  "roster_value_low": 16175618,
+  "short_code": "Hapoel TLV",
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -81,34 +81,6 @@
   "roster_value_high": 20556105,
   "roster_value_low": 15193642,
   "short_code": "Real Madrid",
-  "valued_players": 17
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "IST",
-  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
-  "name": "Anadolu Efes Istanbul",
-  "roster_size": 17,
-  "roster_value_eur": 17233960,
-  "roster_value_high": 19819054,
-  "roster_value_low": 14648866,
-  "short_code": "Anadolu Efes",
-  "valued_players": 16
- },
- {
-  "competitions": [
-   "E"
-  ],
-  "id": "RED",
-  "logo_url": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
-  "name": "Crvena Zvezda Meridianbet Belgrade",
-  "roster_size": 19,
-  "roster_value_eur": 17230551,
-  "roster_value_high": 19815133,
-  "roster_value_low": 14645968,
-  "short_code": "Crvena Zvezda",
   "valued_players": 17
  },
  {
@@ -143,15 +115,29 @@
   "competitions": [
    "E"
   ],
-  "id": "TEL",
-  "logo_url": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
-  "name": "Maccabi Rapyd Tel Aviv",
+  "id": "IST",
+  "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
+  "name": "Anadolu Efes Istanbul",
+  "roster_size": 16,
+  "roster_value_eur": 15912881,
+  "roster_value_high": 18299813,
+  "roster_value_low": 13525948,
+  "short_code": "Anadolu Efes",
+  "valued_players": 15
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "RED",
+  "logo_url": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
+  "name": "Crvena Zvezda Meridianbet Belgrade",
   "roster_size": 17,
-  "roster_value_eur": 15197476,
-  "roster_value_high": 17477097,
-  "roster_value_low": 12917854,
-  "short_code": "Maccabi",
-  "valued_players": 16
+  "roster_value_eur": 15641763,
+  "roster_value_high": 17988027,
+  "roster_value_low": 13295498,
+  "short_code": "Crvena Zvezda",
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -241,15 +227,15 @@
   "competitions": [
    "E"
   ],
-  "id": "PRS",
-  "logo_url": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
-  "name": "Paris Basketball",
-  "roster_size": 16,
-  "roster_value_eur": 13410990,
-  "roster_value_high": 15422638,
-  "roster_value_low": 11399341,
-  "short_code": "Paris",
-  "valued_players": 16
+  "id": "TEL",
+  "logo_url": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
+  "name": "Maccabi Rapyd Tel Aviv",
+  "roster_size": 15,
+  "roster_value_eur": 13827558,
+  "roster_value_high": 15901691,
+  "roster_value_low": 11753424,
+  "short_code": "Maccabi",
+  "valued_players": 15
  },
  {
   "competitions": [
@@ -263,6 +249,20 @@
   "roster_value_high": 15121024,
   "roster_value_low": 11176409,
   "short_code": "Bayern Munich",
+  "valued_players": 15
+ },
+ {
+  "competitions": [
+   "E"
+  ],
+  "id": "PRS",
+  "logo_url": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
+  "name": "Paris Basketball",
+  "roster_size": 15,
+  "roster_value_eur": 12573180,
+  "roster_value_high": 14459156,
+  "roster_value_low": 10687203,
+  "short_code": "Paris",
   "valued_players": 15
  },
  {
@@ -549,20 +549,6 @@
   "competitions": [
    "U"
   ],
-  "id": "WRO",
-  "logo_url": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
-  "name": "Slask Wroclaw",
-  "roster_size": 15,
-  "roster_value_eur": 6687961,
-  "roster_value_high": 7691155,
-  "roster_value_low": 5684766,
-  "short_code": "Slask",
-  "valued_players": 13
- },
- {
-  "competitions": [
-   "U"
-  ],
   "id": "FRA",
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/6afb32b8-e6dc-4f79-b14a-2d99fdb34cde.png",
   "name": "Skyliners Frankfurt",
@@ -599,6 +585,20 @@
   "roster_value_high": 7481681,
   "roster_value_low": 5529938,
   "short_code": "Neptunas",
+  "valued_players": 12
+ },
+ {
+  "competitions": [
+   "U"
+  ],
+  "id": "WRO",
+  "logo_url": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
+  "name": "Slask Wroclaw",
+  "roster_size": 15,
+  "roster_value_eur": 6493769,
+  "roster_value_high": 7467834,
+  "roster_value_low": 5519703,
+  "short_code": "Slask",
   "valued_players": 12
  },
  {
@@ -692,7 +692,7 @@
   "id": "BOS",
   "logo_url": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOJl/0024f0d4-55d9-4ed0-be41-68c0e90c41d5.png",
   "name": "BOSNA BH Telecom Sarajevo",
-  "roster_size": 13,
+  "roster_size": 14,
   "roster_value_eur": 5883458,
   "roster_value_high": 6765976,
   "roster_value_low": 5000939,

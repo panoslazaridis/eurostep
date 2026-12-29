@@ -6,7 +6,26 @@
  "country": "Israel",
  "height_cm": 180,
  "id": "006020",
- "movements": [],
+ "movements": [
+  {
+   "contract_years": null,
+   "date": "2026-12-28",
+   "fee_eur": null,
+   "from": "Maccabi Rapyd Tel Aviv",
+   "from_team_id": "TEL",
+   "low_confidence": false,
+   "player": "EBO, AMIT",
+   "player_id": "006020",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "E2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  }
+ ],
  "name": "EBO, AMIT",
  "nba_person_id": null,
  "position": "Guard",

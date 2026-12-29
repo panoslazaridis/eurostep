@@ -4,6 +4,42 @@
  "movements": [
   {
    "contract_years": null,
+   "date": "2026-12-29",
+   "fee_eur": null,
+   "from": "SLASK WROCLAW",
+   "from_team_id": null,
+   "low_confidence": false,
+   "player": "POBUTA, PATRYK",
+   "player_id": "015639",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": "Slask Wroclaw",
+   "to_team_id": "WRO",
+   "type": "arrival"
+  },
+  {
+   "contract_years": null,
+   "date": "2026-12-28",
+   "fee_eur": null,
+   "from": "Slask Wroclaw",
+   "from_team_id": "WRO",
+   "low_confidence": false,
+   "player": "CZERNIEWICZ, BLAZEJ",
+   "player_id": "014032",
+   "provenance": "derived",
+   "salary_eur": null,
+   "season_id": "U2026",
+   "source_url": null,
+   "status": "confirmed_roster",
+   "to": null,
+   "to_team_id": null,
+   "type": "departure"
+  },
+  {
+   "contract_years": null,
    "date": "2026-12-17",
    "fee_eur": null,
    "from": "HESTIA MENORCA",
@@ -791,55 +827,6 @@
   },
   {
    "availability": null,
-   "birth_date": "2002-12-15",
-   "country": "Poland",
-   "id": "014032",
-   "name": "CZERNIEWICZ, BLAZEJ",
-   "position": "Guard",
-   "valuation": {
-    "date": "2026-12-28",
-    "factors": {
-     "age_factor": 0.98,
-     "best_euro_signal": 2.898,
-     "blended_production": 2.657,
-     "nba_adapter": 1.0,
-     "nba_career_minutes": 0.0,
-     "scarcity": 1.0,
-     "seasons_used": [
-      "U2026",
-      "U2025"
-     ]
-    },
-    "high": 229146,
-    "inputs": {
-     "age": 24,
-     "nba_career_minutes": 0.0,
-     "position": "Guard",
-     "seasons": [
-      {
-       "competition": "U",
-       "minutes": 34.4,
-       "minutes_share": 0.215,
-       "pir_per36": -4.19,
-       "season_id": "U2026"
-      },
-      {
-       "competition": "U",
-       "minutes": 167.7,
-       "minutes_share": 0.262,
-       "pir_per36": 8.16,
-       "season_id": "U2025"
-      }
-     ]
-    },
-    "low": 159237,
-    "model_version": "1.1",
-    "provenance": "model",
-    "value_eur": 194192
-   }
-  },
-  {
-   "availability": null,
    "birth_date": "1992-11-22",
    "country": "United States of America",
    "id": "015041",
@@ -1019,6 +1006,15 @@
     "provenance": "model",
     "value_eur": 813918
    }
+  },
+  {
+   "availability": null,
+   "birth_date": "2008-06-22",
+   "country": "Poland",
+   "id": "015639",
+   "name": "POBUTA, PATRYK",
+   "position": "Guard",
+   "valuation": null
   }
  ],
  "roster_source": "roster_feed",

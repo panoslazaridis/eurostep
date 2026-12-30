@@ -258,6 +258,22 @@
  "name": "Dubai Basketball",
  "recent_games": [
   {
+   "away": "Dubai Basketball",
+   "away_score": 102,
+   "away_team_id": "DUB",
+   "game_id": "E2026_195",
+   "gamecode": 195,
+   "home": "Real Madrid",
+   "home_score": 88,
+   "home_team_id": "MAD",
+   "id": "E2026_195",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T20:00:00Z"
+  },
+  {
    "away": "Panathinaikos AKTOR Athens",
    "away_score": 70,
    "away_team_id": "PAN",
@@ -368,22 +384,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-19T17:15:00Z"
-  },
-  {
-   "away": "Anadolu Efes Istanbul",
-   "away_score": 75,
-   "away_team_id": "IST",
-   "game_id": "E2026_111",
-   "gamecode": 111,
-   "home": "Dubai Basketball",
-   "home_score": 80,
-   "home_team_id": "DUB",
-   "id": "E2026_111",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T16:00:00Z"
   }
  ],
  "roster": [
@@ -1220,22 +1220,6 @@
  "short_code": "Dubai",
  "upcoming_games": [
   {
-   "away": "Dubai Basketball",
-   "away_score": null,
-   "away_team_id": "DUB",
-   "game_id": "E2026_195",
-   "gamecode": 195,
-   "home": "Real Madrid",
-   "home_score": null,
-   "home_team_id": "MAD",
-   "id": "E2026_195",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-29T20:00:00Z"
-  },
-  {
    "away": "FC Bayern Munich",
    "away_score": null,
    "away_team_id": "MUN",
@@ -1346,6 +1330,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-04T16:00:00Z"
+  },
+  {
+   "away": "Dubai Basketball",
+   "away_score": null,
+   "away_team_id": "DUB",
+   "game_id": "E2026_273",
+   "gamecode": 273,
+   "home": "Besiktas Fuzul Istanbul",
+   "home_score": null,
+   "home_team_id": "BES",
+   "id": "E2026_273",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-11T17:00:00Z"
   }
  ]
 }

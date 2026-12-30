@@ -186,6 +186,22 @@
  "name": "London Lions",
  "recent_games": [
   {
+   "away": "London Lions",
+   "away_score": 69,
+   "away_team_id": "LLI",
+   "game_id": "U2026_183",
+   "gamecode": 183,
+   "home": "Turk Telekom Ankara",
+   "home_score": 92,
+   "home_team_id": "TTK",
+   "id": "U2026_183",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T16:30:00Z"
+  },
+  {
    "away": "U-BT Cluj-Napoca",
    "away_score": 79,
    "away_team_id": "CLU",
@@ -296,22 +312,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T19:30:00Z"
-  },
-  {
-   "away": "London Lions",
-   "away_score": 89,
-   "away_team_id": "LLI",
-   "game_id": "U2026_54",
-   "gamecode": 54,
-   "home": "U-BT Cluj-Napoca",
-   "home_score": 72,
-   "home_team_id": "CLU",
-   "id": "U2026_54",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T16:00:00Z"
   }
  ],
  "roster": [
@@ -979,22 +979,6 @@
  ],
  "short_code": "London",
  "upcoming_games": [
-  {
-   "away": "London Lions",
-   "away_score": null,
-   "away_team_id": "LLI",
-   "game_id": "U2026_183",
-   "gamecode": 183,
-   "home": "Turk Telekom Ankara",
-   "home_score": null,
-   "home_team_id": "TTK",
-   "id": "U2026_183",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T16:30:00Z"
-  },
   {
    "away": "Maxima Roma",
    "away_score": null,

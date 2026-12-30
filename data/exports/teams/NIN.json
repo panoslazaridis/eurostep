@@ -277,6 +277,22 @@
  "recent_games": [
   {
    "away": "NINERS Chemnitz",
+   "away_score": 82,
+   "away_team_id": "NIN",
+   "game_id": "U2026_188",
+   "gamecode": 188,
+   "home": "Cosea JL Bourg-en-Bresse",
+   "home_score": 89,
+   "home_team_id": "BOU",
+   "id": "U2026_188",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T18:30:00Z"
+  },
+  {
+   "away": "NINERS Chemnitz",
    "away_score": 90,
    "away_team_id": "NIN",
    "game_id": "U2026_169",
@@ -386,22 +402,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T18:00:00Z"
-  },
-  {
-   "away": "Slask Wroclaw",
-   "away_score": 67,
-   "away_team_id": "WRO",
-   "game_id": "U2026_57",
-   "gamecode": 57,
-   "home": "NINERS Chemnitz",
-   "home_score": 95,
-   "home_team_id": "NIN",
-   "id": "U2026_57",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T17:00:00Z"
   }
  ],
  "roster": [
@@ -947,22 +947,6 @@
  ],
  "short_code": "Chemnitz",
  "upcoming_games": [
-  {
-   "away": "NINERS Chemnitz",
-   "away_score": null,
-   "away_team_id": "NIN",
-   "game_id": "U2026_188",
-   "gamecode": 188,
-   "home": "Cosea JL Bourg-en-Bresse",
-   "home_score": null,
-   "home_team_id": "BOU",
-   "id": "U2026_188",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T18:30:00Z"
-  },
   {
    "away": "Buducnost VOLI Podgorica",
    "away_score": null,

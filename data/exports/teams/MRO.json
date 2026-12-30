@@ -240,6 +240,22 @@
  "name": "Maxima Roma",
  "recent_games": [
   {
+   "away": "Siauliai Basketball",
+   "away_score": 87,
+   "away_team_id": "SIA",
+   "game_id": "U2026_182",
+   "gamecode": 182,
+   "home": "Maxima Roma",
+   "home_score": 124,
+   "home_team_id": "MRO",
+   "id": "U2026_182",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
    "away": "Maxima Roma",
    "away_score": 79,
    "away_team_id": "MRO",
@@ -350,22 +366,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T16:30:00Z"
-  },
-  {
-   "away": "Umana Reyer Venice",
-   "away_score": 79,
-   "away_team_id": "VNC",
-   "game_id": "U2026_56",
-   "gamecode": 56,
-   "home": "Maxima Roma",
-   "home_score": 90,
-   "home_team_id": "MRO",
-   "id": "U2026_56",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T18:30:00Z"
   }
  ],
  "roster": [
@@ -1047,22 +1047,6 @@
  ],
  "short_code": "Maxima Roma",
  "upcoming_games": [
-  {
-   "away": "Siauliai Basketball",
-   "away_score": null,
-   "away_team_id": "SIA",
-   "game_id": "U2026_182",
-   "gamecode": 182,
-   "home": "Maxima Roma",
-   "home_score": null,
-   "home_team_id": "MRO",
-   "id": "U2026_182",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T19:30:00Z"
-  },
   {
    "away": "Maxima Roma",
    "away_score": null,

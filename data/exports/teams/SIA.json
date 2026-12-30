@@ -150,6 +150,22 @@
  "name": "Siauliai Basketball",
  "recent_games": [
   {
+   "away": "Siauliai Basketball",
+   "away_score": 87,
+   "away_team_id": "SIA",
+   "game_id": "U2026_182",
+   "gamecode": 182,
+   "home": "Maxima Roma",
+   "home_score": 124,
+   "home_team_id": "MRO",
+   "id": "U2026_182",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
    "away": "Turk Telekom Ankara",
    "away_score": 84,
    "away_team_id": "TTK",
@@ -260,22 +276,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T16:30:00Z"
-  },
-  {
-   "away": "Siauliai Basketball",
-   "away_score": 94,
-   "away_team_id": "SIA",
-   "game_id": "U2026_55",
-   "gamecode": 55,
-   "home": "Turk Telekom Ankara",
-   "home_score": 84,
-   "home_team_id": "TTK",
-   "id": "U2026_55",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-20T16:30:00Z"
   }
  ],
  "roster": [
@@ -835,22 +835,6 @@
  ],
  "short_code": "Siauliai ",
  "upcoming_games": [
-  {
-   "away": "Siauliai Basketball",
-   "away_score": null,
-   "away_team_id": "SIA",
-   "game_id": "U2026_182",
-   "gamecode": 182,
-   "home": "Maxima Roma",
-   "home_score": null,
-   "home_team_id": "MRO",
-   "id": "U2026_182",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T19:30:00Z"
-  },
   {
    "away": "Umana Reyer Venice",
    "away_score": null,

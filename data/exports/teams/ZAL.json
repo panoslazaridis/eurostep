@@ -150,6 +150,22 @@
  "name": "Zalgiris Kaunas",
  "recent_games": [
   {
+   "away": "Zalgiris Kaunas",
+   "away_score": 76,
+   "away_team_id": "ZAL",
+   "game_id": "E2026_194",
+   "gamecode": 194,
+   "home": "Partizan Mozzart Bet Belgrade",
+   "home_score": 88,
+   "home_team_id": "PAR",
+   "id": "E2026_194",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T19:45:00Z"
+  },
+  {
    "away": "Valencia Basket",
    "away_score": 96,
    "away_team_id": "PAM",
@@ -260,22 +276,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-19T18:00:00Z"
-  },
-  {
-   "away": "FC Bayern Munich",
-   "away_score": 114,
-   "away_team_id": "MUN",
-   "game_id": "E2026_112",
-   "gamecode": 112,
-   "home": "Zalgiris Kaunas",
-   "home_score": 117,
-   "home_team_id": "ZAL",
-   "id": "E2026_112",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T18:00:00Z"
   }
  ],
  "roster": [
@@ -1175,22 +1175,6 @@
  "short_code": "Zalgiris",
  "upcoming_games": [
   {
-   "away": "Zalgiris Kaunas",
-   "away_score": null,
-   "away_team_id": "ZAL",
-   "game_id": "E2026_194",
-   "gamecode": 194,
-   "home": "Partizan Mozzart Bet Belgrade",
-   "home_score": null,
-   "home_team_id": "PAR",
-   "id": "E2026_194",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-29T19:45:00Z"
-  },
-  {
    "away": "Paris Basketball",
    "away_score": null,
    "away_team_id": "PRS",
@@ -1301,6 +1285,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-04T18:00:00Z"
+  },
+  {
+   "away": "Real Madrid",
+   "away_score": null,
+   "away_team_id": "MAD",
+   "game_id": "E2026_278",
+   "gamecode": 278,
+   "home": "Zalgiris Kaunas",
+   "home_score": null,
+   "home_team_id": "ZAL",
+   "id": "E2026_278",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-12T18:00:00Z"
   }
  ]
 }

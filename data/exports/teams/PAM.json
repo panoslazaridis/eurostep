@@ -187,6 +187,22 @@
  "recent_games": [
   {
    "away": "Valencia Basket",
+   "away_score": 105,
+   "away_team_id": "PAM",
+   "game_id": "E2026_192",
+   "gamecode": 192,
+   "home": "Kosner Baskonia Vitoria-Gasteiz",
+   "home_score": 93,
+   "home_team_id": "BAS",
+   "id": "E2026_192",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
+   "away": "Valencia Basket",
    "away_score": 96,
    "away_team_id": "PAM",
    "game_id": "E2026_188",
@@ -296,22 +312,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-19T20:00:00Z"
-  },
-  {
-   "away": "Valencia Basket",
-   "away_score": 76,
-   "away_team_id": "PAM",
-   "game_id": "E2026_118",
-   "gamecode": 118,
-   "home": "Partizan Mozzart Bet Belgrade",
-   "home_score": 64,
-   "home_team_id": "PAR",
-   "id": "E2026_118",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T19:45:00Z"
   }
  ],
  "roster": [
@@ -1052,22 +1052,6 @@
  "short_code": "Valencia",
  "upcoming_games": [
   {
-   "away": "Valencia Basket",
-   "away_score": null,
-   "away_team_id": "PAM",
-   "game_id": "E2026_192",
-   "gamecode": 192,
-   "home": "Kosner Baskonia Vitoria-Gasteiz",
-   "home_score": null,
-   "home_team_id": "BAS",
-   "id": "E2026_192",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-29T19:30:00Z"
-  },
-  {
    "away": "Partizan Mozzart Bet Belgrade",
    "away_score": null,
    "away_team_id": "PAR",
@@ -1178,6 +1162,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-05T19:45:00Z"
+  },
+  {
+   "away": "Paris Basketball",
+   "away_score": null,
+   "away_team_id": "PRS",
+   "game_id": "E2026_276",
+   "gamecode": 276,
+   "home": "Valencia Basket",
+   "home_score": null,
+   "home_team_id": "PAM",
+   "id": "E2026_276",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-11T19:30:00Z"
   }
  ]
 }

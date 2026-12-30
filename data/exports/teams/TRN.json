@@ -150,6 +150,22 @@
  "name": "Dolomiti Energia Trento",
  "recent_games": [
   {
+   "away": "Dolomiti Energia Trento",
+   "away_score": 80,
+   "away_team_id": "TRN",
+   "game_id": "U2026_187",
+   "gamecode": 187,
+   "home": "Buducnost VOLI Podgorica",
+   "home_score": 99,
+   "home_team_id": "BUD",
+   "id": "U2026_187",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T18:00:00Z"
+  },
+  {
    "away": "Cosea JL Bourg-en-Bresse",
    "away_score": 87,
    "away_team_id": "BOU",
@@ -260,22 +276,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-27T19:00:00Z"
-  },
-  {
-   "away": "Dolomiti Energia Trento",
-   "away_score": 79,
-   "away_team_id": "TRN",
-   "game_id": "U2026_58",
-   "gamecode": 58,
-   "home": "Cosea JL Bourg-en-Bresse",
-   "home_score": 90,
-   "home_team_id": "BOU",
-   "id": "U2026_58",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T17:30:00Z"
   }
  ],
  "roster": [
@@ -1091,22 +1091,6 @@
  ],
  "short_code": "Trento",
  "upcoming_games": [
-  {
-   "away": "Dolomiti Energia Trento",
-   "away_score": null,
-   "away_team_id": "TRN",
-   "game_id": "U2026_187",
-   "gamecode": 187,
-   "home": "Buducnost VOLI Podgorica",
-   "home_score": null,
-   "home_team_id": "BUD",
-   "id": "U2026_187",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T18:00:00Z"
-  },
   {
    "away": "Napoli Basketball",
    "away_score": null,

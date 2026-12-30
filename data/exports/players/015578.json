@@ -29,9 +29,53 @@
  "name": "BLACKMON, JALEN",
  "nba_person_id": null,
  "position": "Guard",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "U",
+   "fg2_pct": 50.0,
+   "fg3_pct": 42.9,
+   "games": 1,
+   "games_started": 1,
+   "label": "2026-27",
+   "minutes": 19.9,
+   "per36": {
+    "ast": 10.9,
+    "blk": 0.0,
+    "pir": 21.8,
+    "pts": 23.6,
+    "reb": 0.0,
+    "stl": 1.8,
+    "tov": 1.8
+   },
+   "per_game": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "minutes": 19.9,
+    "pir": 12.0,
+    "pts": 13.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 1.0
+   },
+   "provenance": "official",
+   "season_id": "U2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
+   "totals": {
+    "ast": 6.0,
+    "blk": 0.0,
+    "pir": 12.0,
+    "pts": 13.0,
+    "reb": 0.0,
+    "stl": 1.0,
+    "tov": 1.0
+   }
+  }
+ ],
+ "team": "Turk Telekom Ankara",
+ "team_id": "TTK",
  "valuation": null,
  "valuation_history": []
 }

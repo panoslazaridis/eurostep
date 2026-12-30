@@ -150,6 +150,22 @@
  "name": "Maccabi Rapyd Tel Aviv",
  "recent_games": [
   {
+   "away": "Maccabi Rapyd Tel Aviv",
+   "away_score": 89,
+   "away_team_id": "TEL",
+   "game_id": "E2026_191",
+   "gamecode": 191,
+   "home": "Hapoel IBI Tel Aviv",
+   "home_score": 91,
+   "home_team_id": "HTA",
+   "id": "E2026_191",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T19:00:00Z"
+  },
+  {
    "away": "Anadolu Efes Istanbul",
    "away_score": 94,
    "away_team_id": "IST",
@@ -260,22 +276,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-19T17:15:00Z"
-  },
-  {
-   "away": "Olympiacos Piraeus",
-   "away_score": 97,
-   "away_team_id": "OLY",
-   "game_id": "E2026_113",
-   "gamecode": 113,
-   "home": "Maccabi Rapyd Tel Aviv",
-   "home_score": 95,
-   "home_team_id": "TEL",
-   "id": "E2026_113",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T17:00:00Z"
   }
  ],
  "roster": [
@@ -1095,22 +1095,6 @@
  "short_code": "Maccabi",
  "upcoming_games": [
   {
-   "away": "Maccabi Rapyd Tel Aviv",
-   "away_score": null,
-   "away_team_id": "TEL",
-   "game_id": "E2026_191",
-   "gamecode": 191,
-   "home": "Hapoel IBI Tel Aviv",
-   "home_score": null,
-   "home_team_id": "HTA",
-   "id": "E2026_191",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-29T19:00:00Z"
-  },
-  {
    "away": "Panathinaikos AKTOR Athens",
    "away_score": null,
    "away_team_id": "PAN",
@@ -1221,6 +1205,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-04T17:30:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": null,
+   "away_team_id": "BAR",
+   "game_id": "E2026_275",
+   "gamecode": 275,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": null,
+   "home_team_id": "TEL",
+   "id": "E2026_275",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-11T19:05:00Z"
   }
  ]
 }

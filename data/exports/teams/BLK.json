@@ -331,6 +331,22 @@
  "recent_games": [
   {
    "away": "Balkan Botevgrad",
+   "away_score": 69,
+   "away_team_id": "BLK",
+   "game_id": "U2026_192",
+   "gamecode": 192,
+   "home": "Kids&Us Manresa",
+   "home_score": 77,
+   "home_team_id": "MAN",
+   "id": "U2026_192",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
+   "away": "Balkan Botevgrad",
    "away_score": 90,
    "away_team_id": "BLK",
    "game_id": "U2026_173",
@@ -440,22 +456,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-27T17:00:00Z"
-  },
-  {
-   "away": "Lietkabelis Panevezys",
-   "away_score": 64,
-   "away_team_id": "LKB",
-   "game_id": "U2026_61",
-   "gamecode": 61,
-   "home": "Balkan Botevgrad",
-   "home_score": 57,
-   "home_team_id": "BLK",
-   "id": "U2026_61",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-20T16:00:00Z"
   }
  ],
  "roster": [
@@ -1040,22 +1040,6 @@
  ],
  "short_code": "Balkan",
  "upcoming_games": [
-  {
-   "away": "Balkan Botevgrad",
-   "away_score": null,
-   "away_team_id": "BLK",
-   "game_id": "U2026_192",
-   "gamecode": 192,
-   "home": "Kids&Us Manresa",
-   "home_score": null,
-   "home_team_id": "MAN",
-   "id": "U2026_192",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T19:30:00Z"
-  },
   {
    "away": "BOSNA BH Telecom Sarajevo",
    "away_score": null,

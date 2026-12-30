@@ -330,6 +330,22 @@
  "name": "Kids&Us Manresa",
  "recent_games": [
   {
+   "away": "Balkan Botevgrad",
+   "away_score": 69,
+   "away_team_id": "BLK",
+   "game_id": "U2026_192",
+   "gamecode": 192,
+   "home": "Kids&Us Manresa",
+   "home_score": 77,
+   "home_team_id": "MAN",
+   "id": "U2026_192",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-29T19:30:00Z"
+  },
+  {
    "away": "Kids&Us Manresa",
    "away_score": 68,
    "away_team_id": "MAN",
@@ -440,22 +456,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-27T17:00:00Z"
-  },
-  {
-   "away": "Roma Basketball",
-   "away_score": 88,
-   "away_team_id": "BCR",
-   "game_id": "U2026_62",
-   "gamecode": 62,
-   "home": "Kids&Us Manresa",
-   "home_score": 108,
-   "home_team_id": "MAN",
-   "id": "U2026_62",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-20T18:30:00Z"
   }
  ],
  "roster": [
@@ -1360,22 +1360,6 @@
  ],
  "short_code": "K&U Manresa",
  "upcoming_games": [
-  {
-   "away": "Balkan Botevgrad",
-   "away_score": null,
-   "away_team_id": "BLK",
-   "game_id": "U2026_192",
-   "gamecode": 192,
-   "home": "Kids&Us Manresa",
-   "home_score": null,
-   "home_team_id": "MAN",
-   "id": "U2026_192",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-29T19:30:00Z"
-  },
   {
    "away": "Lietkabelis Panevezys",
    "away_score": null,

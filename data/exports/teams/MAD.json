@@ -204,6 +204,22 @@
  "name": "Real Madrid",
  "recent_games": [
   {
+   "away": "Dubai Basketball",
+   "away_score": 102,
+   "away_team_id": "DUB",
+   "game_id": "E2026_195",
+   "gamecode": 195,
+   "home": "Real Madrid",
+   "home_score": 88,
+   "home_team_id": "MAD",
+   "id": "E2026_195",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-29T20:00:00Z"
+  },
+  {
    "away": "Real Madrid",
    "away_score": 105,
    "away_team_id": "MAD",
@@ -314,22 +330,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-20T19:15:00Z"
-  },
-  {
-   "away": "Real Madrid",
-   "away_score": 79,
-   "away_team_id": "MAD",
-   "game_id": "E2026_120",
-   "gamecode": 120,
-   "home": "Besiktas Fuzul Istanbul",
-   "home_score": 83,
-   "home_team_id": "BES",
-   "id": "E2026_120",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-18T17:00:00Z"
   }
  ],
  "roster": [
@@ -1302,22 +1302,6 @@
  "short_code": "Real Madrid",
  "upcoming_games": [
   {
-   "away": "Dubai Basketball",
-   "away_score": null,
-   "away_team_id": "DUB",
-   "game_id": "E2026_195",
-   "gamecode": 195,
-   "home": "Real Madrid",
-   "home_score": null,
-   "home_team_id": "MAD",
-   "id": "E2026_195",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-29T20:00:00Z"
-  },
-  {
    "away": "Olympiacos Piraeus",
    "away_score": null,
    "away_team_id": "OLY",
@@ -1428,6 +1412,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-04T19:45:00Z"
+  },
+  {
+   "away": "Real Madrid",
+   "away_score": null,
+   "away_team_id": "MAD",
+   "game_id": "E2026_278",
+   "gamecode": 278,
+   "home": "Zalgiris Kaunas",
+   "home_score": null,
+   "home_team_id": "ZAL",
+   "id": "E2026_278",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-12T18:00:00Z"
   }
  ]
 }

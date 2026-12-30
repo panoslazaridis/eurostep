@@ -13,31 +13,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 41.5,
-   "fg3_pct": 25.6,
-   "ft_pct": 60.0,
-   "games": 11,
+   "fg2_pct": 40.7,
+   "fg3_pct": 31.9,
+   "ft_pct": 56.5,
+   "games": 12,
    "games_started": 3,
    "label": "2026-27",
-   "minutes": 250.7,
+   "minutes": 278.8,
    "per36": {
-    "ast": 3.7,
+    "ast": 3.9,
     "blk": 0.1,
-    "pir": 5.9,
-    "pts": 12.3,
+    "pir": 7.6,
+    "pts": 13.7,
     "reb": 3.0,
-    "stl": 0.3,
-    "tov": 2.9
+    "stl": 0.4,
+    "tov": 2.6
    },
    "per_game": {
-    "ast": 2.4,
+    "ast": 2.5,
     "blk": 0.1,
-    "minutes": 22.8,
-    "pir": 3.7,
-    "pts": 7.8,
+    "minutes": 23.2,
+    "pir": 4.9,
+    "pts": 8.8,
     "reb": 1.9,
     "stl": 0.2,
-    "tov": 1.8
+    "tov": 1.7
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -46,12 +46,12 @@
    "team": "Siauliai Basketball",
    "team_id": "SIA",
    "totals": {
-    "ast": 26.0,
+    "ast": 30.0,
     "blk": 1.0,
-    "pir": 41.0,
-    "pts": 86.0,
-    "reb": 21.0,
-    "stl": 2.0,
+    "pir": 59.0,
+    "pts": 106.0,
+    "reb": 23.0,
+    "stl": 3.0,
     "tov": 20.0
    }
   }

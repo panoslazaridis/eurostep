@@ -32,31 +32,31 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 70.3,
+   "fg2_pct": 71.8,
    "fg3_pct": 0.0,
    "ft_pct": 50.0,
-   "games": 10,
+   "games": 11,
    "games_started": 1,
    "label": "2026-27",
-   "minutes": 179.1,
+   "minutes": 194.0,
    "per36": {
-    "ast": 1.0,
-    "blk": 1.0,
-    "pir": 17.5,
-    "pts": 11.7,
-    "reb": 10.9,
-    "stl": 1.0,
-    "tov": 1.8
+    "ast": 0.9,
+    "blk": 1.1,
+    "pir": 17.1,
+    "pts": 11.5,
+    "reb": 10.8,
+    "stl": 1.1,
+    "tov": 2.2
    },
    "per_game": {
     "ast": 0.5,
     "blk": 0.5,
-    "minutes": 17.9,
-    "pir": 8.7,
-    "pts": 5.8,
-    "reb": 5.4,
+    "minutes": 17.6,
+    "pir": 8.4,
+    "pts": 5.6,
+    "reb": 5.3,
     "stl": 0.5,
-    "tov": 0.9
+    "tov": 1.1
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -66,12 +66,12 @@
    "team_id": "VNC",
    "totals": {
     "ast": 5.0,
-    "blk": 5.0,
-    "pir": 87.0,
-    "pts": 58.0,
-    "reb": 54.0,
-    "stl": 5.0,
-    "tov": 9.0
+    "blk": 6.0,
+    "pir": 92.0,
+    "pts": 62.0,
+    "reb": 58.0,
+    "stl": 6.0,
+    "tov": 12.0
    }
   }
  ],

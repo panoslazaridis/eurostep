@@ -3590,14 +3590,6 @@
  "leaders": {
   "ast": [
    {
-    "games": 10,
-    "player": "CALATHES, NICK",
-    "player_id": "001932",
-    "team": "PAOK Thessaloniki",
-    "team_id": "PAO",
-    "value": 6.6
-   },
-   {
     "games": 6,
     "player": "LIVINGSTON II, OTIS",
     "player_id": "014838",
@@ -3612,6 +3604,14 @@
     "team": "Dolomiti Energia Trento",
     "team_id": "TRN",
     "value": 6.5
+   },
+   {
+    "games": 11,
+    "player": "CALATHES, NICK",
+    "player_id": "001932",
+    "team": "PAOK Thessaloniki",
+    "team_id": "PAO",
+    "value": 6.3
    },
    {
     "games": 11,
@@ -3646,20 +3646,20 @@
     "value": 6.2
    },
    {
+    "games": 12,
+    "player": "FLEMING JR, PHLANDROUS",
+    "player_id": "014928",
+    "team": "NINERS Chemnitz",
+    "team_id": "NIN",
+    "value": 6.1
+   },
+   {
     "games": 5,
     "player": "CAMPBELL, TYGER",
     "player_id": "015262",
     "team": "Cosea JL Bourg-en-Bresse",
     "team_id": "BOU",
     "value": 5.8
-   },
-   {
-    "games": 11,
-    "player": "FLEMING JR, PHLANDROUS",
-    "player_id": "014928",
-    "team": "NINERS Chemnitz",
-    "team_id": "NIN",
-    "value": 5.7
    },
    {
     "games": 12,
@@ -3688,20 +3688,20 @@
     "value": 24.3
    },
    {
-    "games": 9,
-    "player": "MCCOY, JAVANTE",
-    "player_id": "015035",
-    "team": "Balkan Botevgrad",
-    "team_id": "BLK",
-    "value": 21.7
-   },
-   {
     "games": 8,
     "player": "JONES, BRYCE",
     "player_id": "012621",
     "team": "Tofas Bursa",
     "team_id": "BUR",
     "value": 21.4
+   },
+   {
+    "games": 10,
+    "player": "MCCOY, JAVANTE",
+    "player_id": "015035",
+    "team": "Balkan Botevgrad",
+    "team_id": "BLK",
+    "value": 20.4
    },
    {
     "games": 8,
@@ -3762,12 +3762,12 @@
     "value": 22.2
    },
    {
-    "games": 9,
+    "games": 10,
     "player": "MCCOY, JAVANTE",
     "player_id": "015035",
     "team": "Balkan Botevgrad",
     "team_id": "BLK",
-    "value": 21.7
+    "value": 21.2
    },
    {
     "games": 10,
@@ -3778,27 +3778,11 @@
     "value": 19.6
    },
    {
-    "games": 7,
-    "player": "ALLEN, TIMMY",
-    "player_id": "014858",
-    "team": "Kids&Us Manresa",
-    "team_id": "MAN",
-    "value": 19.4
-   },
-   {
-    "games": 8,
-    "player": "HENDERSON JR, CEDRIC",
-    "player_id": "015060",
-    "team": "Siauliai Basketball",
-    "team_id": "SIA",
-    "value": 19.2
-   },
-   {
-    "games": 11,
-    "player": "COPELAND, ZACH",
-    "player_id": "014893",
-    "team": "Rostock Seawolves",
-    "team_id": "RTK",
+    "games": 12,
+    "player": "TYREE, BREEIN",
+    "player_id": "014886",
+    "team": "PAOK Thessaloniki",
+    "team_id": "PAO",
     "value": 18.7
    },
    {
@@ -3810,6 +3794,14 @@
     "value": 18.6
    },
    {
+    "games": 8,
+    "player": "ALLEN, TIMMY",
+    "player_id": "014858",
+    "team": "Kids&Us Manresa",
+    "team_id": "MAN",
+    "value": 18.5
+   },
+   {
     "games": 11,
     "player": "MINTZ, JUDAH",
     "player_id": "015124",
@@ -3818,12 +3810,20 @@
     "value": 18.5
    },
    {
-    "games": 11,
-    "player": "TYREE, BREEIN",
-    "player_id": "014886",
-    "team": "PAOK Thessaloniki",
-    "team_id": "PAO",
-    "value": 18.4
+    "games": 9,
+    "player": "HENDERSON JR, CEDRIC",
+    "player_id": "015060",
+    "team": "Siauliai Basketball",
+    "team_id": "SIA",
+    "value": 18.3
+   },
+   {
+    "games": 12,
+    "player": "COPELAND, ZACH",
+    "player_id": "014893",
+    "team": "Rostock Seawolves",
+    "team_id": "RTK",
+    "value": 18.2
    },
    {
     "games": 10,
@@ -3844,12 +3844,12 @@
     "value": 8.6
    },
    {
-    "games": 11,
+    "games": 12,
     "player": "WILLIAMS, TREVION",
     "player_id": "012604",
     "team": "Bahcesehir College Istanbul",
     "team_id": "BAH",
-    "value": 8.3
+    "value": 8.2
    },
    {
     "games": 11,
@@ -3861,14 +3861,6 @@
    },
    {
     "games": 10,
-    "player": "TESSITORI,  AMEDEO",
-    "player_id": "003759",
-    "team": "Umana Reyer Venice",
-    "team_id": "VNC",
-    "value": 7.7
-   },
-   {
-    "games": 10,
     "player": "LOFTON JR, KENNY",
     "player_id": "014903",
     "team": "Hapoel Midtown Jerusalem",
@@ -3876,12 +3868,12 @@
     "value": 7.6
    },
    {
-    "games": 6,
-    "player": "KLASSEN, OWEN",
-    "player_id": "007478",
-    "team": "Rostock Seawolves",
-    "team_id": "RTK",
-    "value": 7.3
+    "games": 11,
+    "player": "TESSITORI,  AMEDEO",
+    "player_id": "003759",
+    "team": "Umana Reyer Venice",
+    "team_id": "VNC",
+    "value": 7.5
    },
    {
     "games": 10,
@@ -3892,20 +3884,28 @@
     "value": 7.0
    },
    {
-    "games": 11,
-    "player": "BILAN, MIRO",
-    "player_id": "003622",
-    "team": "Maxima Roma",
-    "team_id": "MRO",
-    "value": 6.9
-   },
-   {
-    "games": 8,
+    "games": 9,
     "player": "REID, EFTON",
     "player_id": "015063",
     "team": "Siauliai Basketball",
     "team_id": "SIA",
     "value": 6.9
+   },
+   {
+    "games": 12,
+    "player": "BILAN, MIRO",
+    "player_id": "003622",
+    "team": "Maxima Roma",
+    "team_id": "MRO",
+    "value": 6.6
+   },
+   {
+    "games": 7,
+    "player": "KLASSEN, OWEN",
+    "player_id": "007478",
+    "team": "Rostock Seawolves",
+    "team_id": "RTK",
+    "value": 6.6
    },
    {
     "games": 10,

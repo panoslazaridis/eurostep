@@ -225,30 +225,31 @@
   },
   {
    "competition": "U",
-   "fg2_pct": 0.0,
+   "fg2_pct": 50.0,
+   "fg3_pct": 0.0,
    "ft_pct": 50.0,
-   "games": 1,
-   "games_started": 0,
+   "games": 2,
+   "games_started": 1,
    "label": "2026-27",
-   "minutes": 10.8,
+   "minutes": 32.8,
    "per36": {
-    "ast": 3.3,
+    "ast": 4.4,
     "blk": 0.0,
-    "pir": 3.3,
-    "pts": 3.3,
-    "reb": 0.0,
+    "pir": 14.3,
+    "pts": 6.6,
+    "reb": 7.7,
     "stl": 3.3,
-    "tov": 0.0
+    "tov": 1.1
    },
    "per_game": {
-    "ast": 1.0,
+    "ast": 2.0,
     "blk": 0.0,
-    "minutes": 10.8,
-    "pir": 1.0,
-    "pts": 1.0,
-    "reb": 0.0,
-    "stl": 1.0,
-    "tov": 0.0
+    "minutes": 16.4,
+    "pir": 6.5,
+    "pts": 3.0,
+    "reb": 3.5,
+    "stl": 1.5,
+    "tov": 0.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -257,13 +258,13 @@
    "team": "Cosea JL Bourg-en-Bresse",
    "team_id": "BOU",
    "totals": {
-    "ast": 1.0,
+    "ast": 4.0,
     "blk": 0.0,
-    "pir": 1.0,
-    "pts": 1.0,
-    "reb": 0.0,
-    "stl": 1.0,
-    "tov": 0.0
+    "pir": 13.0,
+    "pts": 6.0,
+    "reb": 7.0,
+    "stl": 3.0,
+    "tov": 1.0
    }
   }
  ],

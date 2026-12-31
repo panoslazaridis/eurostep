@@ -4,14 +4,70 @@
  "claims": [
   {
    "claim_type": "signing",
+   "confidence": 58.0,
+   "published_at": "2026-12-31",
+   "source_outlet": "BasketNews",
+   "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/omer-yurtseven-reportedly-signs-with-paok-through-2029/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/paok-officially-signs-omer-yurtseven-through-2029/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Omer Yurtseven officially joins PAOK Thessaloniki",
+   "trending": true
+  },
+  {
+   "claim_type": "signing",
+   "confidence": 50.0,
+   "published_at": "2026-12-31",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/paok-officially-signs-omer-yurtseven-through-2029/",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/omer-yurtseven-reportedly-signs-with-paok-through-2029/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/paok-officially-signs-omer-yurtseven-through-2029/"
+    }
+   ],
+   "status": "reported",
+   "summary": "PAOK officially signs Omer Yurtseven through 2029",
+   "trending": true
+  },
+  {
+   "claim_type": "signing",
    "confidence": 50.0,
    "published_at": "2026-12-29",
    "source_outlet": "Sportando",
    "source_url": "https://sportando.basketball/en/omer-yurtseven-reportedly-signs-with-paok-through-2029/",
    "sources": [
     {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news"
+    },
+    {
      "source_outlet": "Sportando",
      "source_url": "https://sportando.basketball/en/omer-yurtseven-reportedly-signs-with-paok-through-2029/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/paok-officially-signs-omer-yurtseven-through-2029/"
     }
    ],
    "status": "reported",

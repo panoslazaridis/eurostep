@@ -258,6 +258,22 @@
  "name": "Recoletas Salud San Pablo Burgos",
  "recent_games": [
   {
+   "away": "Recoletas Salud San Pablo Burgos",
+   "away_score": 66,
+   "away_team_id": "BGS",
+   "game_id": "U2026_177",
+   "gamecode": 177,
+   "home": "Riga Zelli",
+   "home_score": 81,
+   "home_team_id": "RIG",
+   "id": "U2026_177",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T17:00:00Z"
+  },
+  {
    "away": "Baglietto Derthona Tortona",
    "away_score": 79,
    "away_team_id": "TRT",
@@ -368,22 +384,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T19:30:00Z"
-  },
-  {
-   "away": "Recoletas Salud San Pablo Burgos",
-   "away_score": 79,
-   "away_team_id": "BGS",
-   "game_id": "U2026_49",
-   "gamecode": 49,
-   "home": "Baglietto Derthona Tortona",
-   "home_score": 89,
-   "home_team_id": "TRT",
-   "id": "U2026_49",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T17:00:00Z"
   }
  ],
  "roster": [
@@ -1165,22 +1165,6 @@
  ],
  "short_code": "Burgos",
  "upcoming_games": [
-  {
-   "away": "Recoletas Salud San Pablo Burgos",
-   "away_score": null,
-   "away_team_id": "BGS",
-   "game_id": "U2026_177",
-   "gamecode": 177,
-   "home": "Riga Zelli",
-   "home_score": null,
-   "home_team_id": "RIG",
-   "id": "U2026_177",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T17:00:00Z"
-  },
   {
    "away": "Recoletas Salud San Pablo Burgos",
    "away_score": null,

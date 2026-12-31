@@ -2947,128 +2947,128 @@
   },
   {
    "away": "Recoletas Salud San Pablo Burgos",
-   "away_score": null,
+   "away_score": 66,
    "away_team_id": "BGS",
    "game_id": "U2026_177",
    "gamecode": 177,
    "home": "Riga Zelli",
-   "home_score": null,
+   "home_score": 81,
    "home_team_id": "RIG",
    "id": "U2026_177",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T17:00:00Z"
   },
   {
    "away": "Skyliners Frankfurt",
-   "away_score": null,
+   "away_score": 90,
    "away_team_id": "FRA",
    "game_id": "U2026_184",
    "gamecode": 184,
    "home": "U-BT Cluj-Napoca",
-   "home_score": null,
+   "home_score": 96,
    "home_team_id": "CLU",
    "id": "U2026_184",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T17:00:00Z"
   },
   {
    "away": "Slask Wroclaw",
-   "away_score": null,
+   "away_score": 66,
    "away_team_id": "WRO",
    "game_id": "U2026_185",
    "gamecode": 185,
    "home": "Tofas Bursa",
-   "home_score": null,
+   "home_score": 105,
    "home_team_id": "BUR",
    "id": "U2026_185",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T17:00:00Z"
   },
   {
    "away": "Aris Thessaloniki",
-   "away_score": null,
+   "away_score": 78,
    "away_team_id": "ARI",
    "game_id": "U2026_179",
    "gamecode": 179,
    "home": "Cedevita Olimpija Ljubljana",
-   "home_score": null,
+   "home_score": 85,
    "home_team_id": "LJU",
    "id": "U2026_179",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T17:30:00Z"
   },
   {
    "away": "Lietkabelis Panevezys",
-   "away_score": null,
+   "away_score": 90,
    "away_team_id": "LKB",
    "game_id": "U2026_189",
    "gamecode": 189,
    "home": "ratiopharm ulm",
-   "home_score": null,
+   "home_score": 101,
    "home_team_id": "ULM",
    "id": "U2026_189",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T18:00:00Z"
   },
   {
    "away": "Roma Basketball",
-   "away_score": null,
+   "away_score": 80,
    "away_team_id": "BCR",
    "game_id": "U2026_191",
    "gamecode": 191,
    "home": "BOSNA BH Telecom Sarajevo",
-   "home_score": null,
+   "home_score": 79,
    "home_team_id": "BOS",
    "id": "U2026_191",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T18:30:00Z"
   },
   {
    "away": "Le Mans Sarthe Basket",
-   "away_score": null,
+   "away_score": 83,
    "away_team_id": "LEM",
    "game_id": "U2026_178",
    "gamecode": 178,
    "home": "Hapoel Midtown Jerusalem",
-   "home_score": null,
+   "home_score": 93,
    "home_team_id": "JER",
    "id": "U2026_178",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T19:00:00Z"
   },
   {
    "away": "Neptunas Klaipeda",
-   "away_score": null,
+   "away_score": 73,
    "away_team_id": "KLA",
    "game_id": "U2026_186",
    "gamecode": 186,
    "home": "Napoli Basketball",
-   "home_score": null,
+   "home_score": 82,
    "home_team_id": "NAP",
    "id": "U2026_186",
    "phase": "Regular Season",
-   "played": false,
+   "played": true,
    "round": 12,
    "season_id": "U2026",
    "utc_date": "2026-12-30T19:00:00Z"
@@ -3590,6 +3590,14 @@
  "leaders": {
   "ast": [
    {
+    "games": 12,
+    "player": "SPISSU, MARCO",
+    "player_id": "004381",
+    "team": "Napoli Basketball",
+    "team_id": "NAP",
+    "value": 6.6
+   },
+   {
     "games": 6,
     "player": "LIVINGSTON II, OTIS",
     "player_id": "014838",
@@ -3604,6 +3612,14 @@
     "team": "Dolomiti Energia Trento",
     "team_id": "TRN",
     "value": 6.5
+   },
+   {
+    "games": 12,
+    "player": "FRIDRIKSSON, ELVAR",
+    "player_id": "014907",
+    "team": "Neptunas Klaipeda",
+    "team_id": "KLA",
+    "value": 6.4
    },
    {
     "games": 11,
@@ -3622,27 +3638,11 @@
     "value": 6.3
    },
    {
-    "games": 11,
-    "player": "FRIDRIKSSON, ELVAR",
-    "player_id": "014907",
-    "team": "Neptunas Klaipeda",
-    "team_id": "KLA",
-    "value": 6.3
-   },
-   {
     "games": 12,
     "player": "OZDEMIROGLU, DOGUS",
     "player_id": "006640",
     "team": "Turk Telekom Ankara",
     "team_id": "TTK",
-    "value": 6.2
-   },
-   {
-    "games": 11,
-    "player": "SPISSU, MARCO",
-    "player_id": "004381",
-    "team": "Napoli Basketball",
-    "team_id": "NAP",
     "value": 6.2
    },
    {
@@ -3704,12 +3704,12 @@
     "value": 20.4
    },
    {
-    "games": 8,
+    "games": 9,
     "player": "PLAVSIC, UROS",
     "player_id": "006240",
     "team": "U-BT Cluj-Napoca",
     "team_id": "CLU",
-    "value": 20.0
+    "value": 20.1
    },
    {
     "games": 10,
@@ -3720,12 +3720,12 @@
     "value": 19.7
    },
    {
-    "games": 11,
+    "games": 12,
     "player": "MINTZ, JUDAH",
     "player_id": "015124",
     "team": "Skyliners Frankfurt",
     "team_id": "FRA",
-    "value": 19.4
+    "value": 19.7
    },
    {
     "games": 8,
@@ -3736,20 +3736,20 @@
     "value": 19.1
    },
    {
-    "games": 11,
+    "games": 12,
     "player": "ROBINSON - EARL, JEREMIAH",
     "player_id": "014910",
     "team": "Aris Thessaloniki",
     "team_id": "ARI",
-    "value": 18.5
+    "value": 18.3
    },
    {
-    "games": 11,
-    "player": "DIMITRIJEVIC, NENO",
-    "player_id": "006085",
-    "team": "Aris Thessaloniki",
-    "team_id": "ARI",
-    "value": 18.4
+    "games": 6,
+    "player": "VITAL, CHRISTIAN",
+    "player_id": "015409",
+    "team": "Baglietto Derthona Tortona",
+    "team_id": "TRT",
+    "value": 18.0
    }
   ],
   "pts": [
@@ -3779,6 +3779,14 @@
    },
    {
     "games": 12,
+    "player": "MINTZ, JUDAH",
+    "player_id": "015124",
+    "team": "Skyliners Frankfurt",
+    "team_id": "FRA",
+    "value": 19.2
+   },
+   {
+    "games": 12,
     "player": "TYREE, BREEIN",
     "player_id": "014886",
     "team": "PAOK Thessaloniki",
@@ -3799,14 +3807,6 @@
     "player_id": "014858",
     "team": "Kids&Us Manresa",
     "team_id": "MAN",
-    "value": 18.5
-   },
-   {
-    "games": 11,
-    "player": "MINTZ, JUDAH",
-    "player_id": "015124",
-    "team": "Skyliners Frankfurt",
-    "team_id": "FRA",
     "value": 18.5
    },
    {
@@ -3836,7 +3836,7 @@
   ],
   "reb": [
    {
-    "games": 8,
+    "games": 9,
     "player": "PLAVSIC, UROS",
     "player_id": "006240",
     "team": "U-BT Cluj-Napoca",
@@ -3852,12 +3852,12 @@
     "value": 8.2
    },
    {
-    "games": 11,
+    "games": 12,
     "player": "ROBINSON - EARL, JEREMIAH",
     "player_id": "014910",
     "team": "Aris Thessaloniki",
     "team_id": "ARI",
-    "value": 7.8
+    "value": 8.2
    },
    {
     "games": 10,
@@ -3908,11 +3908,11 @@
     "value": 6.6
    },
    {
-    "games": 10,
-    "player": "PERRY, REGINALD",
-    "player_id": "015181",
-    "team": "BOSNA BH Telecom Sarajevo",
-    "team_id": "BOS",
+    "games": 12,
+    "player": "WAHL, TYLER",
+    "player_id": "013912",
+    "team": "Riga Zelli",
+    "team_id": "RIG",
     "value": 6.4
    }
   ]
@@ -3926,33 +3926,33 @@
  "season_id": "U2026",
  "standings": [
   {
-   "games": 11,
+   "games": 12,
    "group": "A",
    "losses": 0,
-   "points_against": 794,
-   "points_for": 966,
+   "points_against": 877,
+   "points_for": 1059,
    "position": 1,
    "team": "Hapoel Midtown Jerusalem",
    "team_id": "JER",
-   "wins": 11
+   "wins": 12
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "A",
-   "losses": 2,
-   "points_against": 904,
-   "points_for": 1002,
+   "losses": 3,
+   "points_against": 989,
+   "points_for": 1080,
    "position": 2,
    "team": "Aris Thessaloniki",
    "team_id": "ARI",
    "wins": 9
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "A",
-   "losses": 6,
-   "points_against": 897,
-   "points_for": 912,
+   "losses": 7,
+   "points_against": 990,
+   "points_for": 995,
    "position": 3,
    "team": "Le Mans Sarthe Basket",
    "team_id": "LEM",
@@ -3970,26 +3970,26 @@
    "wins": 5
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "A",
    "losses": 7,
-   "points_against": 825,
-   "points_for": 787,
+   "points_against": 903,
+   "points_for": 872,
    "position": 5,
    "team": "Cedevita Olimpija Ljubljana",
    "team_id": "LJU",
-   "wins": 4
+   "wins": 5
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "A",
    "losses": 7,
-   "points_against": 933,
-   "points_for": 833,
+   "points_against": 999,
+   "points_for": 914,
    "position": 6,
    "team": "Riga Zelli",
    "team_id": "RIG",
-   "wins": 4
+   "wins": 5
   },
   {
    "games": 12,
@@ -4003,11 +4003,11 @@
    "wins": 4
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "A",
-   "losses": 8,
-   "points_against": 925,
-   "points_for": 860,
+   "losses": 9,
+   "points_against": 1006,
+   "points_for": 926,
    "position": 8,
    "team": "Recoletas Salud San Pablo Burgos",
    "team_id": "BGS",
@@ -4058,25 +4058,36 @@
    "wins": 6
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "B",
    "losses": 7,
-   "points_against": 1033,
-   "points_for": 959,
+   "points_against": 1108,
+   "points_for": 1016,
    "position": 5,
-   "team": "Skyliners Frankfurt",
-   "team_id": "FRA",
+   "team": "U-BT Cluj-Napoca",
+   "team_id": "CLU",
+   "wins": 5
+  },
+  {
+   "games": 12,
+   "group": "B",
+   "losses": 8,
+   "points_against": 1010,
+   "points_for": 1000,
+   "position": 6,
+   "team": "Turk Telekom Ankara",
+   "team_id": "TTK",
    "wins": 4
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "B",
-   "losses": 7,
-   "points_against": 1018,
-   "points_for": 920,
-   "position": 6,
-   "team": "U-BT Cluj-Napoca",
-   "team_id": "CLU",
+   "losses": 8,
+   "points_against": 1129,
+   "points_for": 1049,
+   "position": 7,
+   "team": "Skyliners Frankfurt",
+   "team_id": "FRA",
    "wins": 4
   },
   {
@@ -4085,43 +4096,32 @@
    "losses": 8,
    "points_against": 1083,
    "points_for": 972,
-   "position": 7,
+   "position": 8,
    "team": "Siauliai Basketball",
    "team_id": "SIA",
    "wins": 4
   },
   {
    "games": 12,
-   "group": "B",
-   "losses": 8,
-   "points_against": 1010,
-   "points_for": 1000,
-   "position": 8,
-   "team": "Turk Telekom Ankara",
-   "team_id": "TTK",
-   "wins": 4
-  },
-  {
-   "games": 11,
    "group": "C",
    "losses": 2,
-   "points_against": 923,
-   "points_for": 998,
+   "points_against": 996,
+   "points_for": 1080,
    "position": 1,
    "team": "Napoli Basketball",
    "team_id": "NAP",
-   "wins": 9
+   "wins": 10
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "C",
    "losses": 3,
-   "points_against": 920,
-   "points_for": 982,
+   "points_against": 986,
+   "points_for": 1087,
    "position": 2,
    "team": "Tofas Bursa",
    "team_id": "BUR",
-   "wins": 8
+   "wins": 9
   },
   {
    "games": 12,
@@ -4168,22 +4168,22 @@
    "wins": 6
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "C",
-   "losses": 9,
-   "points_against": 997,
-   "points_for": 913,
+   "losses": 10,
+   "points_against": 1079,
+   "points_for": 986,
    "position": 7,
    "team": "Neptunas Klaipeda",
    "team_id": "KLA",
    "wins": 2
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "C",
-   "losses": 10,
-   "points_against": 979,
-   "points_for": 879,
+   "losses": 11,
+   "points_against": 1084,
+   "points_for": 945,
    "position": 8,
    "team": "Slask Wroclaw",
    "team_id": "WRO",
@@ -4215,52 +4215,52 @@
    "games": 12,
    "group": "D",
    "losses": 6,
+   "points_against": 1026,
+   "points_for": 1051,
+   "position": 3,
+   "team": "ratiopharm ulm",
+   "team_id": "ULM",
+   "wins": 6
+  },
+  {
+   "games": 12,
+   "group": "D",
+   "losses": 6,
    "points_against": 993,
    "points_for": 980,
-   "position": 3,
+   "position": 4,
    "team": "Kids&Us Manresa",
    "team_id": "MAN",
    "wins": 6
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "D",
    "losses": 6,
-   "points_against": 936,
-   "points_for": 950,
-   "position": 4,
-   "team": "ratiopharm ulm",
-   "team_id": "ULM",
-   "wins": 5
-  },
-  {
-   "games": 11,
-   "group": "D",
-   "losses": 6,
-   "points_against": 943,
-   "points_for": 921,
+   "points_against": 1022,
+   "points_for": 1001,
    "position": 5,
    "team": "Roma Basketball",
    "team_id": "BCR",
-   "wins": 5
+   "wins": 6
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "D",
-   "losses": 6,
-   "points_against": 927,
-   "points_for": 865,
+   "losses": 7,
+   "points_against": 1028,
+   "points_for": 955,
    "position": 6,
    "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "wins": 5
   },
   {
-   "games": 11,
+   "games": 12,
    "group": "D",
-   "losses": 7,
-   "points_against": 933,
-   "points_for": 900,
+   "losses": 8,
+   "points_against": 1013,
+   "points_for": 979,
    "position": 7,
    "team": "BOSNA BH Telecom Sarajevo",
    "team_id": "BOS",

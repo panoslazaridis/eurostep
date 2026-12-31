@@ -96,6 +96,22 @@
  "name": "Le Mans Sarthe Basket",
  "recent_games": [
   {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 83,
+   "away_team_id": "LEM",
+   "game_id": "U2026_178",
+   "gamecode": 178,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": 93,
+   "home_team_id": "JER",
+   "id": "U2026_178",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T19:00:00Z"
+  },
+  {
    "away": "Cedevita Olimpija Ljubljana",
    "away_score": 60,
    "away_team_id": "LJU",
@@ -206,22 +222,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T19:00:00Z"
-  },
-  {
-   "away": "Le Mans Sarthe Basket",
-   "away_score": 84,
-   "away_team_id": "LEM",
-   "game_id": "U2026_51",
-   "gamecode": 51,
-   "home": "Cedevita Olimpija Ljubljana",
-   "home_score": 66,
-   "home_team_id": "LJU",
-   "id": "U2026_51",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T16:30:00Z"
   }
  ],
  "roster": [
@@ -839,22 +839,6 @@
  ],
  "short_code": "Le Mans Sarthe",
  "upcoming_games": [
-  {
-   "away": "Le Mans Sarthe Basket",
-   "away_score": null,
-   "away_team_id": "LEM",
-   "game_id": "U2026_178",
-   "gamecode": 178,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": null,
-   "home_team_id": "JER",
-   "id": "U2026_178",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T19:00:00Z"
-  },
   {
    "away": "Riga Zelli",
    "away_score": null,

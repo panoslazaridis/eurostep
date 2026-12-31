@@ -204,6 +204,22 @@
  "name": "Crvena Zvezda Meridianbet Belgrade",
  "recent_games": [
   {
+   "away": "Crvena Zvezda Meridianbet Belgrade",
+   "away_score": 80,
+   "away_team_id": "RED",
+   "game_id": "E2026_200",
+   "gamecode": 200,
+   "home": "Paris Basketball",
+   "home_score": 73,
+   "home_team_id": "PRS",
+   "id": "E2026_200",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-30T19:45:00Z"
+  },
+  {
    "away": "Kosner Baskonia Vitoria-Gasteiz",
    "away_score": 73,
    "away_team_id": "BAS",
@@ -314,22 +330,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-20T19:30:00Z"
-  },
-  {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": 77,
-   "away_team_id": "RED",
-   "game_id": "E2026_115",
-   "gamecode": 115,
-   "home": "Armani Olimpia Milan",
-   "home_score": 91,
-   "home_team_id": "MIL",
-   "id": "E2026_115",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T19:30:00Z"
   }
  ],
  "roster": [
@@ -1151,22 +1151,6 @@
  "short_code": "Crvena Zvezda",
  "upcoming_games": [
   {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": null,
-   "away_team_id": "RED",
-   "game_id": "E2026_200",
-   "gamecode": 200,
-   "home": "Paris Basketball",
-   "home_score": null,
-   "home_team_id": "PRS",
-   "id": "E2026_200",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-30T19:45:00Z"
-  },
-  {
    "away": "LDLC ASVEL Villeurbanne",
    "away_score": null,
    "away_team_id": "ASV",
@@ -1277,6 +1261,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-05T19:30:00Z"
+  },
+  {
+   "away": "Partizan Mozzart Bet Belgrade",
+   "away_score": null,
+   "away_team_id": "PAR",
+   "game_id": "E2026_274",
+   "gamecode": 274,
+   "home": "Crvena Zvezda Meridianbet Belgrade",
+   "home_score": null,
+   "home_team_id": "RED",
+   "id": "E2026_274",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-11T19:00:00Z"
   }
  ]
 }

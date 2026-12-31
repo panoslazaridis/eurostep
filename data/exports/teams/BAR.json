@@ -259,6 +259,22 @@
  "recent_games": [
   {
    "away": "FC Barcelona",
+   "away_score": 75,
+   "away_team_id": "BAR",
+   "game_id": "E2026_197",
+   "gamecode": 197,
+   "home": "Anadolu Efes Istanbul",
+   "home_score": 101,
+   "home_team_id": "IST",
+   "id": "E2026_197",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-30T17:30:00Z"
+  },
+  {
+   "away": "FC Barcelona",
    "away_score": 93,
    "away_team_id": "BAR",
    "game_id": "E2026_183",
@@ -368,22 +384,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-20T19:30:00Z"
-  },
-  {
-   "away": "Paris Basketball",
-   "away_score": 89,
-   "away_team_id": "PRS",
-   "game_id": "E2026_116",
-   "gamecode": 116,
-   "home": "FC Barcelona",
-   "home_score": 86,
-   "home_team_id": "BAR",
-   "id": "E2026_116",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T19:30:00Z"
   }
  ],
  "roster": [
@@ -1294,22 +1294,6 @@
  "short_code": "FC Barcelona",
  "upcoming_games": [
   {
-   "away": "FC Barcelona",
-   "away_score": null,
-   "away_team_id": "BAR",
-   "game_id": "E2026_197",
-   "gamecode": 197,
-   "home": "Anadolu Efes Istanbul",
-   "home_score": null,
-   "home_team_id": "IST",
-   "id": "E2026_197",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-30T17:30:00Z"
-  },
-  {
    "away": "Besiktas Fuzul Istanbul",
    "away_score": null,
    "away_team_id": "BES",
@@ -1420,6 +1404,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-05T19:45:00Z"
+  },
+  {
+   "away": "FC Barcelona",
+   "away_score": null,
+   "away_team_id": "BAR",
+   "game_id": "E2026_275",
+   "gamecode": 275,
+   "home": "Maccabi Rapyd Tel Aviv",
+   "home_score": null,
+   "home_team_id": "TEL",
+   "id": "E2026_275",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-11T19:05:00Z"
   }
  ]
 }

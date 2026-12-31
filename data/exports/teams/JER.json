@@ -132,6 +132,22 @@
  "name": "Hapoel Midtown Jerusalem",
  "recent_games": [
   {
+   "away": "Le Mans Sarthe Basket",
+   "away_score": 83,
+   "away_team_id": "LEM",
+   "game_id": "U2026_178",
+   "gamecode": 178,
+   "home": "Hapoel Midtown Jerusalem",
+   "home_score": 93,
+   "home_team_id": "JER",
+   "id": "U2026_178",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T19:00:00Z"
+  },
+  {
    "away": "Hapoel Midtown Jerusalem",
    "away_score": 75,
    "away_team_id": "JER",
@@ -242,22 +258,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T19:00:00Z"
-  },
-  {
-   "away": "Riga Zelli",
-   "away_score": 64,
-   "away_team_id": "RIG",
-   "game_id": "U2026_52",
-   "gamecode": 52,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": 100,
-   "home_team_id": "JER",
-   "id": "U2026_52",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T18:00:00Z"
   }
  ],
  "roster": [
@@ -1000,22 +1000,6 @@
  ],
  "short_code": "Hapoel JLM",
  "upcoming_games": [
-  {
-   "away": "Le Mans Sarthe Basket",
-   "away_score": null,
-   "away_team_id": "LEM",
-   "game_id": "U2026_178",
-   "gamecode": 178,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": null,
-   "home_team_id": "JER",
-   "id": "U2026_178",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T19:00:00Z"
-  },
   {
    "away": "Hapoel Midtown Jerusalem",
    "away_score": null,

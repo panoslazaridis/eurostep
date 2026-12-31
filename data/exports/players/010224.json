@@ -32,30 +32,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 46.2,
+   "fg2_pct": 46.7,
    "ft_pct": 68.2,
-   "games": 10,
-   "games_started": 2,
+   "games": 11,
+   "games_started": 3,
    "label": "2026-27",
-   "minutes": 95.1,
+   "minutes": 112.0,
    "per36": {
-    "ast": 0.4,
-    "blk": 1.1,
-    "pir": 12.5,
-    "pts": 10.2,
-    "reb": 6.4,
-    "stl": 1.5,
-    "tov": 2.3
+    "ast": 0.6,
+    "blk": 1.0,
+    "pir": 12.2,
+    "pts": 9.3,
+    "reb": 6.7,
+    "stl": 1.3,
+    "tov": 1.9
    },
    "per_game": {
-    "ast": 0.1,
+    "ast": 0.2,
     "blk": 0.3,
-    "minutes": 9.5,
-    "pir": 3.3,
-    "pts": 2.7,
-    "reb": 1.7,
+    "minutes": 10.2,
+    "pir": 3.5,
+    "pts": 2.6,
+    "reb": 1.9,
     "stl": 0.4,
-    "tov": 0.6
+    "tov": 0.5
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -64,11 +64,11 @@
    "team": "Roma Basketball",
    "team_id": "BCR",
    "totals": {
-    "ast": 1.0,
+    "ast": 2.0,
     "blk": 3.0,
-    "pir": 33.0,
-    "pts": 27.0,
-    "reb": 17.0,
+    "pir": 38.0,
+    "pts": 29.0,
+    "reb": 21.0,
     "stl": 4.0,
     "tov": 6.0
    }

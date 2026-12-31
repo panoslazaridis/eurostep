@@ -222,6 +222,22 @@
  "name": "Lietkabelis Panevezys",
  "recent_games": [
   {
+   "away": "Lietkabelis Panevezys",
+   "away_score": 90,
+   "away_team_id": "LKB",
+   "game_id": "U2026_189",
+   "gamecode": 189,
+   "home": "ratiopharm ulm",
+   "home_score": 101,
+   "home_team_id": "ULM",
+   "id": "U2026_189",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T18:00:00Z"
+  },
+  {
    "away": "Balkan Botevgrad",
    "away_score": 90,
    "away_team_id": "BLK",
@@ -332,22 +348,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-27T17:00:00Z"
-  },
-  {
-   "away": "Lietkabelis Panevezys",
-   "away_score": 64,
-   "away_team_id": "LKB",
-   "game_id": "U2026_61",
-   "gamecode": 61,
-   "home": "Balkan Botevgrad",
-   "home_score": 57,
-   "home_team_id": "BLK",
-   "id": "U2026_61",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-20T16:00:00Z"
   }
  ],
  "roster": [
@@ -899,22 +899,6 @@
  ],
  "short_code": "Lietkabelis",
  "upcoming_games": [
-  {
-   "away": "Lietkabelis Panevezys",
-   "away_score": null,
-   "away_team_id": "LKB",
-   "game_id": "U2026_189",
-   "gamecode": 189,
-   "home": "ratiopharm ulm",
-   "home_score": null,
-   "home_team_id": "ULM",
-   "id": "U2026_189",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T18:00:00Z"
-  },
   {
    "away": "Lietkabelis Panevezys",
    "away_score": null,

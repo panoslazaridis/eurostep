@@ -294,6 +294,22 @@
  "name": "Roma Basketball",
  "recent_games": [
   {
+   "away": "Roma Basketball",
+   "away_score": 80,
+   "away_team_id": "BCR",
+   "game_id": "U2026_191",
+   "gamecode": 191,
+   "home": "BOSNA BH Telecom Sarajevo",
+   "home_score": 79,
+   "home_team_id": "BOS",
+   "id": "U2026_191",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T18:30:00Z"
+  },
+  {
    "away": "Kids&Us Manresa",
    "away_score": 68,
    "away_team_id": "MAN",
@@ -404,22 +420,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-27T19:00:00Z"
-  },
-  {
-   "away": "Roma Basketball",
-   "away_score": 88,
-   "away_team_id": "BCR",
-   "game_id": "U2026_62",
-   "gamecode": 62,
-   "home": "Kids&Us Manresa",
-   "home_score": 108,
-   "home_team_id": "MAN",
-   "id": "U2026_62",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-20T18:30:00Z"
   }
  ],
  "roster": [
@@ -1069,22 +1069,6 @@
  ],
  "short_code": "Roma",
  "upcoming_games": [
-  {
-   "away": "Roma Basketball",
-   "away_score": null,
-   "away_team_id": "BCR",
-   "game_id": "U2026_191",
-   "gamecode": 191,
-   "home": "BOSNA BH Telecom Sarajevo",
-   "home_score": null,
-   "home_team_id": "BOS",
-   "id": "U2026_191",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T18:30:00Z"
-  },
   {
    "away": "PAOK Thessaloniki",
    "away_score": null,

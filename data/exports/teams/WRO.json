@@ -312,6 +312,22 @@
  "name": "Slask Wroclaw",
  "recent_games": [
   {
+   "away": "Slask Wroclaw",
+   "away_score": 66,
+   "away_team_id": "WRO",
+   "game_id": "U2026_185",
+   "gamecode": 185,
+   "home": "Tofas Bursa",
+   "home_score": 105,
+   "home_team_id": "BUR",
+   "id": "U2026_185",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T17:00:00Z"
+  },
+  {
    "away": "NINERS Chemnitz",
    "away_score": 90,
    "away_team_id": "NIN",
@@ -422,22 +438,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T17:30:00Z"
-  },
-  {
-   "away": "Slask Wroclaw",
-   "away_score": 67,
-   "away_team_id": "WRO",
-   "game_id": "U2026_57",
-   "gamecode": 57,
-   "home": "NINERS Chemnitz",
-   "home_score": 95,
-   "home_team_id": "NIN",
-   "id": "U2026_57",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T17:00:00Z"
   }
  ],
  "roster": [
@@ -1027,22 +1027,6 @@
  ],
  "short_code": "Slask",
  "upcoming_games": [
-  {
-   "away": "Slask Wroclaw",
-   "away_score": null,
-   "away_team_id": "WRO",
-   "game_id": "U2026_185",
-   "gamecode": 185,
-   "home": "Tofas Bursa",
-   "home_score": null,
-   "home_team_id": "BUR",
-   "id": "U2026_185",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T17:00:00Z"
-  },
   {
    "away": "Slask Wroclaw",
    "away_score": null,

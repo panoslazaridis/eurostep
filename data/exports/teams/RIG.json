@@ -348,6 +348,22 @@
  "name": "Riga Zelli",
  "recent_games": [
   {
+   "away": "Recoletas Salud San Pablo Burgos",
+   "away_score": 66,
+   "away_team_id": "BGS",
+   "game_id": "U2026_177",
+   "gamecode": 177,
+   "home": "Riga Zelli",
+   "home_score": 81,
+   "home_team_id": "RIG",
+   "id": "U2026_177",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T17:00:00Z"
+  },
+  {
    "away": "Hapoel Midtown Jerusalem",
    "away_score": 75,
    "away_team_id": "JER",
@@ -458,22 +474,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T19:30:00Z"
-  },
-  {
-   "away": "Riga Zelli",
-   "away_score": 64,
-   "away_team_id": "RIG",
-   "game_id": "U2026_52",
-   "gamecode": 52,
-   "home": "Hapoel Midtown Jerusalem",
-   "home_score": 100,
-   "home_team_id": "JER",
-   "id": "U2026_52",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T18:00:00Z"
   }
  ],
  "roster": [
@@ -1124,22 +1124,6 @@
  ],
  "short_code": "Riga Zelli",
  "upcoming_games": [
-  {
-   "away": "Recoletas Salud San Pablo Burgos",
-   "away_score": null,
-   "away_team_id": "BGS",
-   "game_id": "U2026_177",
-   "gamecode": 177,
-   "home": "Riga Zelli",
-   "home_score": null,
-   "home_team_id": "RIG",
-   "id": "U2026_177",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T17:00:00Z"
-  },
   {
    "away": "Riga Zelli",
    "away_score": null,

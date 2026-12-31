@@ -186,6 +186,22 @@
  "name": "Napoli Basketball",
  "recent_games": [
   {
+   "away": "Neptunas Klaipeda",
+   "away_score": 73,
+   "away_team_id": "KLA",
+   "game_id": "U2026_186",
+   "gamecode": 186,
+   "home": "Napoli Basketball",
+   "home_score": 82,
+   "home_team_id": "NAP",
+   "id": "U2026_186",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T19:00:00Z"
+  },
+  {
    "away": "Napoli Basketball",
    "away_score": 87,
    "away_team_id": "NAP",
@@ -296,22 +312,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T17:00:00Z"
-  },
-  {
-   "away": "Tofas Bursa",
-   "away_score": 101,
-   "away_team_id": "BUR",
-   "game_id": "U2026_60",
-   "gamecode": 60,
-   "home": "Napoli Basketball",
-   "home_score": 105,
-   "home_team_id": "NAP",
-   "id": "U2026_60",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T18:00:00Z"
   }
  ],
  "roster": [
@@ -895,22 +895,6 @@
  ],
  "short_code": "Napoli",
  "upcoming_games": [
-  {
-   "away": "Neptunas Klaipeda",
-   "away_score": null,
-   "away_team_id": "KLA",
-   "game_id": "U2026_186",
-   "gamecode": 186,
-   "home": "Napoli Basketball",
-   "home_score": null,
-   "home_team_id": "NAP",
-   "id": "U2026_186",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T19:00:00Z"
-  },
   {
    "away": "Napoli Basketball",
    "away_score": null,

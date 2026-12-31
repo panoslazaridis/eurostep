@@ -32,30 +32,30 @@
  "seasons": [
   {
    "competition": "U",
-   "fg2_pct": 45.2,
+   "fg2_pct": 51.0,
    "ft_pct": 57.1,
-   "games": 11,
-   "games_started": 11,
+   "games": 12,
+   "games_started": 12,
    "label": "2026-27",
-   "minutes": 202.1,
+   "minutes": 226.8,
    "per36": {
-    "ast": 1.2,
-    "blk": 0.7,
-    "pir": 5.2,
-    "pts": 8.2,
-    "reb": 7.1,
-    "stl": 1.4,
-    "tov": 3.6
+    "ast": 1.4,
+    "blk": 0.6,
+    "pir": 7.0,
+    "pts": 9.2,
+    "reb": 7.3,
+    "stl": 1.6,
+    "tov": 3.7
    },
    "per_game": {
-    "ast": 0.6,
-    "blk": 0.4,
-    "minutes": 18.4,
-    "pir": 2.6,
-    "pts": 4.2,
-    "reb": 3.6,
-    "stl": 0.7,
-    "tov": 1.8
+    "ast": 0.8,
+    "blk": 0.3,
+    "minutes": 18.9,
+    "pir": 3.7,
+    "pts": 4.8,
+    "reb": 3.8,
+    "stl": 0.8,
+    "tov": 1.9
    },
    "provenance": "official",
    "season_id": "U2026",
@@ -64,13 +64,13 @@
    "team": "Lietkabelis Panevezys",
    "team_id": "LKB",
    "totals": {
-    "ast": 7.0,
+    "ast": 9.0,
     "blk": 4.0,
-    "pir": 29.0,
-    "pts": 46.0,
-    "reb": 40.0,
-    "stl": 8.0,
-    "tov": 20.0
+    "pir": 44.0,
+    "pts": 58.0,
+    "reb": 46.0,
+    "stl": 10.0,
+    "tov": 23.0
    }
   }
  ],

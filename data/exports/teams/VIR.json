@@ -204,6 +204,22 @@
  "name": "Virtus Bologna",
  "recent_games": [
   {
+   "away": "Armani Olimpia Milan",
+   "away_score": 100,
+   "away_team_id": "MIL",
+   "game_id": "E2026_199",
+   "gamecode": 199,
+   "home": "Virtus Bologna",
+   "home_score": 84,
+   "home_team_id": "VIR",
+   "id": "E2026_199",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-30T19:30:00Z"
+  },
+  {
    "away": "Real Madrid",
    "away_score": 105,
    "away_team_id": "MAD",
@@ -314,22 +330,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-19T20:00:00Z"
-  },
-  {
-   "away": "Panathinaikos AKTOR Athens",
-   "away_score": 79,
-   "away_team_id": "PAN",
-   "game_id": "E2026_119",
-   "gamecode": 119,
-   "home": "Virtus Bologna",
-   "home_score": 84,
-   "home_team_id": "VIR",
-   "id": "E2026_119",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T20:00:00Z"
   }
  ],
  "roster": [
@@ -1116,22 +1116,6 @@
  "short_code": "Virtus Bologna",
  "upcoming_games": [
   {
-   "away": "Armani Olimpia Milan",
-   "away_score": null,
-   "away_team_id": "MIL",
-   "game_id": "E2026_199",
-   "gamecode": 199,
-   "home": "Virtus Bologna",
-   "home_score": null,
-   "home_team_id": "VIR",
-   "id": "E2026_199",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-30T19:30:00Z"
-  },
-  {
    "away": "Virtus Bologna",
    "away_score": null,
    "away_team_id": "VIR",
@@ -1242,6 +1226,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-04T16:00:00Z"
+  },
+  {
+   "away": "FC Bayern Munich",
+   "away_score": null,
+   "away_team_id": "MUN",
+   "game_id": "E2026_277",
+   "gamecode": 277,
+   "home": "Virtus Bologna",
+   "home_score": null,
+   "home_team_id": "VIR",
+   "id": "E2026_277",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-11T19:30:00Z"
   }
  ]
 }

@@ -294,6 +294,22 @@
  "name": "U-BT Cluj-Napoca",
  "recent_games": [
   {
+   "away": "Skyliners Frankfurt",
+   "away_score": 90,
+   "away_team_id": "FRA",
+   "game_id": "U2026_184",
+   "gamecode": 184,
+   "home": "U-BT Cluj-Napoca",
+   "home_score": 96,
+   "home_team_id": "CLU",
+   "id": "U2026_184",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T17:00:00Z"
+  },
+  {
    "away": "U-BT Cluj-Napoca",
    "away_score": 79,
    "away_team_id": "CLU",
@@ -404,22 +420,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-27T18:30:00Z"
-  },
-  {
-   "away": "London Lions",
-   "away_score": 89,
-   "away_team_id": "LLI",
-   "game_id": "U2026_54",
-   "gamecode": 54,
-   "home": "U-BT Cluj-Napoca",
-   "home_score": 72,
-   "home_team_id": "CLU",
-   "id": "U2026_54",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-21T16:00:00Z"
   }
  ],
  "roster": [
@@ -1074,22 +1074,6 @@
  ],
  "short_code": "U-BT Cluj",
  "upcoming_games": [
-  {
-   "away": "Skyliners Frankfurt",
-   "away_score": null,
-   "away_team_id": "FRA",
-   "game_id": "U2026_184",
-   "gamecode": 184,
-   "home": "U-BT Cluj-Napoca",
-   "home_score": null,
-   "home_team_id": "CLU",
-   "id": "U2026_184",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T17:00:00Z"
-  },
   {
    "away": "La Laguna Tenerife",
    "away_score": null,

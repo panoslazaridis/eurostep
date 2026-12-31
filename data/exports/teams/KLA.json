@@ -204,6 +204,22 @@
  "name": "Neptunas Klaipeda",
  "recent_games": [
   {
+   "away": "Neptunas Klaipeda",
+   "away_score": 73,
+   "away_team_id": "KLA",
+   "game_id": "U2026_186",
+   "gamecode": 186,
+   "home": "Napoli Basketball",
+   "home_score": 82,
+   "home_team_id": "NAP",
+   "id": "U2026_186",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 12,
+   "season_id": "U2026",
+   "utc_date": "2026-12-30T19:00:00Z"
+  },
+  {
    "away": "Buducnost VOLI Podgorica",
    "away_score": 96,
    "away_team_id": "BUD",
@@ -314,22 +330,6 @@
    "round": 5,
    "season_id": "U2026",
    "utc_date": "2026-10-28T17:00:00Z"
-  },
-  {
-   "away": "Neptunas Klaipeda",
-   "away_score": 89,
-   "away_team_id": "KLA",
-   "game_id": "U2026_59",
-   "gamecode": 59,
-   "home": "Buducnost VOLI Podgorica",
-   "home_score": 104,
-   "home_team_id": "BUD",
-   "id": "U2026_59",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 4,
-   "season_id": "U2026",
-   "utc_date": "2026-10-20T17:00:00Z"
   }
  ],
  "roster": [
@@ -883,22 +883,6 @@
  ],
  "short_code": "Neptunas",
  "upcoming_games": [
-  {
-   "away": "Neptunas Klaipeda",
-   "away_score": null,
-   "away_team_id": "KLA",
-   "game_id": "U2026_186",
-   "gamecode": 186,
-   "home": "Napoli Basketball",
-   "home_score": null,
-   "home_team_id": "NAP",
-   "id": "U2026_186",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 12,
-   "season_id": "U2026",
-   "utc_date": "2026-12-30T19:00:00Z"
-  },
   {
    "away": "Tofas Bursa",
    "away_score": null,

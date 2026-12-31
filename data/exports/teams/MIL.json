@@ -168,6 +168,22 @@
  "name": "Armani Olimpia Milan",
  "recent_games": [
   {
+   "away": "Armani Olimpia Milan",
+   "away_score": 100,
+   "away_team_id": "MIL",
+   "game_id": "E2026_199",
+   "gamecode": 199,
+   "home": "Virtus Bologna",
+   "home_score": 84,
+   "home_team_id": "VIR",
+   "id": "E2026_199",
+   "phase": "Regular Season",
+   "played": true,
+   "round": 20,
+   "season_id": "E2026",
+   "utc_date": "2026-12-30T19:30:00Z"
+  },
+  {
    "away": "Paris Basketball",
    "away_score": 94,
    "away_team_id": "PRS",
@@ -278,22 +294,6 @@
    "round": 13,
    "season_id": "E2026",
    "utc_date": "2026-11-19T19:30:00Z"
-  },
-  {
-   "away": "Crvena Zvezda Meridianbet Belgrade",
-   "away_score": 77,
-   "away_team_id": "RED",
-   "game_id": "E2026_115",
-   "gamecode": 115,
-   "home": "Armani Olimpia Milan",
-   "home_score": 91,
-   "home_team_id": "MIL",
-   "id": "E2026_115",
-   "phase": "Regular Season",
-   "played": true,
-   "round": 12,
-   "season_id": "E2026",
-   "utc_date": "2026-11-17T19:30:00Z"
   }
  ],
  "roster": [
@@ -1153,22 +1153,6 @@
  "short_code": "Milan",
  "upcoming_games": [
   {
-   "away": "Armani Olimpia Milan",
-   "away_score": null,
-   "away_team_id": "MIL",
-   "game_id": "E2026_199",
-   "gamecode": 199,
-   "home": "Virtus Bologna",
-   "home_score": null,
-   "home_team_id": "VIR",
-   "id": "E2026_199",
-   "phase": "Regular Season",
-   "played": false,
-   "round": 20,
-   "season_id": "E2026",
-   "utc_date": "2026-12-30T19:30:00Z"
-  },
-  {
    "away": "Hapoel IBI Tel Aviv",
    "away_score": null,
    "away_team_id": "HTA",
@@ -1279,6 +1263,22 @@
    "round": 27,
    "season_id": "E2026",
    "utc_date": "2027-02-05T19:30:00Z"
+  },
+  {
+   "away": "Armani Olimpia Milan",
+   "away_score": null,
+   "away_team_id": "MIL",
+   "game_id": "E2026_279",
+   "gamecode": 279,
+   "home": "Fenerbahce Tarfin Istanbul",
+   "home_score": null,
+   "home_team_id": "ULK",
+   "id": "E2026_279",
+   "phase": "Regular Season",
+   "played": false,
+   "round": 28,
+   "season_id": "E2026",
+   "utc_date": "2027-02-12T17:45:00Z"
   }
  ]
 }

@@ -6102,12 +6102,12 @@
     "value": 5.8
    },
    {
-    "games": 18,
+    "games": 19,
     "player": "JONES, CHRIS",
     "player_id": "010568",
     "team": "Crvena Zvezda Meridianbet Belgrade",
     "team_id": "RED",
-    "value": 5.7
+    "value": 5.5
    },
    {
     "games": 16,
@@ -6118,14 +6118,6 @@
     "value": 5.2
    },
    {
-    "games": 18,
-    "player": "CARR, MARCUS",
-    "player_id": "012707",
-    "team": "Virtus Bologna",
-    "team_id": "VIR",
-    "value": 4.8
-   },
-   {
     "games": 17,
     "player": "MALEDON, THEO",
     "player_id": "007027",
@@ -6134,7 +6126,7 @@
     "value": 4.8
    },
    {
-    "games": 16,
+    "games": 17,
     "player": "PAYNE, CAMERON",
     "player_id": "014213",
     "team": "Anadolu Efes Istanbul",
@@ -6142,7 +6134,23 @@
     "value": 4.8
    },
    {
+    "games": 17,
+    "player": "HIFI, NADIR",
+    "player_id": "012640",
+    "team": "Paris Basketball",
+    "team_id": "PRS",
+    "value": 4.8
+   },
+   {
     "games": 19,
+    "player": "CARR, MARCUS",
+    "player_id": "012707",
+    "team": "Virtus Bologna",
+    "team_id": "VIR",
+    "value": 4.7
+   },
+   {
+    "games": 20,
     "player": "STRAZEL, MATTHEW",
     "player_id": "008099",
     "team": "Anadolu Efes Istanbul",
@@ -6150,30 +6158,22 @@
     "value": 4.7
    },
    {
-    "games": 18,
-    "player": "MILLER-MCINTYRE, CODI",
-    "player_id": "009048",
+    "games": 17,
+    "player": "FOURNIER, EVAN",
+    "player_id": "013380",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
-    "value": 4.6
-   },
-   {
-    "games": 16,
-    "player": "HIFI, NADIR",
-    "player_id": "012640",
-    "team": "Paris Basketball",
-    "team_id": "PRS",
-    "value": 4.6
+    "value": 4.5
    }
   ],
   "pir": [
    {
-    "games": 17,
+    "games": 18,
     "player": "VEZENKOV, SASHA",
     "player_id": "003469",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
-    "value": 22.9
+    "value": 23.4
    },
    {
     "games": 17,
@@ -6200,12 +6200,20 @@
     "value": 20.3
    },
    {
-    "games": 19,
+    "games": 20,
+    "player": "WRIGHT, MOSES",
+    "player_id": "012878",
+    "team": "Armani Olimpia Milan",
+    "team_id": "MIL",
+    "value": 20.0
+   },
+   {
+    "games": 20,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
     "team_id": "VIR",
-    "value": 20.3
+    "value": 20.0
    },
    {
     "games": 20,
@@ -6216,15 +6224,7 @@
     "value": 19.6
    },
    {
-    "games": 19,
-    "player": "WRIGHT, MOSES",
-    "player_id": "012878",
-    "team": "Armani Olimpia Milan",
-    "team_id": "MIL",
-    "value": 19.6
-   },
-   {
-    "games": 16,
+    "games": 17,
     "player": "HIFI, NADIR",
     "player_id": "012640",
     "team": "Paris Basketball",
@@ -6250,20 +6250,20 @@
   ],
   "pts": [
    {
-    "games": 16,
-    "player": "HIFI, NADIR",
-    "player_id": "012640",
-    "team": "Paris Basketball",
-    "team_id": "PRS",
-    "value": 19.8
-   },
-   {
-    "games": 17,
+    "games": 18,
     "player": "VEZENKOV, SASHA",
     "player_id": "003469",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
-    "value": 19.6
+    "value": 19.5
+   },
+   {
+    "games": 17,
+    "player": "HIFI, NADIR",
+    "player_id": "012640",
+    "team": "Paris Basketball",
+    "team_id": "PRS",
+    "value": 19.5
    },
    {
     "games": 17,
@@ -6307,19 +6307,11 @@
    },
    {
     "games": 17,
-    "player": "WASHINGTON, DUANE",
-    "player_id": "013370",
-    "team": "FC Bayern Munich",
-    "team_id": "MUN",
-    "value": 15.9
-   },
-   {
-    "games": 16,
     "player": "FOURNIER, EVAN",
     "player_id": "013380",
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
-    "value": 15.8
+    "value": 15.7
    },
    {
     "games": 6,
@@ -6328,6 +6320,14 @@
     "team": "Olympiacos Piraeus",
     "team_id": "OLY",
     "value": 15.5
+   },
+   {
+    "games": 20,
+    "player": "BRYANT, ELIJAH",
+    "player_id": "009846",
+    "team": "Hapoel IBI Tel Aviv",
+    "team_id": "HTA",
+    "value": 15.2
    }
   ],
   "reb": [
@@ -6364,12 +6364,12 @@
     "value": 7.0
    },
    {
-    "games": 19,
+    "games": 20,
     "player": "DIARRA, ALIOU",
     "player_id": "014108",
     "team": "Virtus Bologna",
     "team_id": "VIR",
-    "value": 6.8
+    "value": 7.0
    },
    {
     "games": 9,
@@ -6388,7 +6388,7 @@
     "value": 6.6
    },
    {
-    "games": 19,
+    "games": 20,
     "player": "SARIC, DARIO",
     "player_id": "003112",
     "team": "Anadolu Efes Istanbul",
@@ -6396,7 +6396,7 @@
     "value": 6.5
    },
    {
-    "games": 17,
+    "games": 18,
     "player": "WILEY, AUSTIN",
     "player_id": "013278",
     "team": "FC Bayern Munich",
@@ -6404,7 +6404,7 @@
     "value": 6.4
    },
    {
-    "games": 19,
+    "games": 20,
     "player": "DOKOSSI, ALLAN",
     "player_id": "014010",
     "team": "Paris Basketball",

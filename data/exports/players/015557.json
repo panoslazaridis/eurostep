@@ -29,9 +29,52 @@
  "name": "ONYEMA, ZE'RIK",
  "nba_person_id": null,
  "position": "Center",
- "seasons": [],
- "team": null,
- "team_id": null,
+ "seasons": [
+  {
+   "competition": "E",
+   "fg2_pct": 100.0,
+   "games": 1,
+   "games_started": 0,
+   "label": "2026-27",
+   "minutes": 5.9,
+   "per36": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 36.4,
+    "pts": 36.4,
+    "reb": 12.1,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "per_game": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "minutes": 5.9,
+    "pir": 6.0,
+    "pts": 6.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 0.0
+   },
+   "provenance": "official",
+   "season_id": "E2026",
+   "source": "euroleague",
+   "start_year": 2026,
+   "team": "Armani Olimpia Milan",
+   "team_id": "MIL",
+   "totals": {
+    "ast": 0.0,
+    "blk": 0.0,
+    "pir": 6.0,
+    "pts": 6.0,
+    "reb": 2.0,
+    "stl": 0.0,
+    "tov": 0.0
+   }
+  }
+ ],
+ "team": "Armani Olimpia Milan",
+ "team_id": "MIL",
  "valuation": null,
  "valuation_history": []
 }

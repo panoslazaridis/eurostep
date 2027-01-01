@@ -4,8 +4,108 @@
  "trending": [
   {
    "claim_type": "signing",
-   "confidence": 58.0,
+   "confidence": 50.0,
+   "outlet_count": 2,
+   "player": "BALDWIN, PATRICK",
+   "player_id": "014728",
+   "published_at": "2027-01-01",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/patrick-baldwin-jr-joins-asvel/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/asvel-interested-in-crvena-zvezdas-patrick-baldwin-jr/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/patrick-baldwin-jr-joins-asvel/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Patrick Baldwin Jr. joins ASVEL"
+  },
+  {
+   "claim_type": "interest",
+   "confidence": 44.0,
    "outlet_count": 3,
+   "player": "VUKCEVIC, TRISTAN",
+   "player_id": "009212",
+   "published_at": "2027-01-01",
+   "source_outlet": "BasketNews",
+   "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Tristan Vukcevic waived by the Washington Wizards following a blockbuster trade"
+  },
+  {
+   "claim_type": "interest",
+   "confidence": 36.0,
+   "outlet_count": 3,
+   "player": "VUKCEVIC, TRISTAN",
+   "player_id": "009212",
+   "published_at": "2027-01-01",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Wizards waive Anthony Gill and Tristan Vukcevic following Draymond Green trade"
+  },
+  {
+   "claim_type": "interest",
+   "confidence": 32.0,
+   "outlet_count": 3,
+   "player": "VUKCEVIC, TRISTAN",
+   "player_id": "009212",
+   "published_at": "2027-01-01",
+   "source_outlet": "Basketballsphere",
+   "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Washington Wizards waive Tristan Vukcevic: What's next for the Serbian big man?"
+  },
+  {
+   "claim_type": "signing",
+   "confidence": 58.0,
+   "outlet_count": 4,
    "player": "YURTSEVEN, OMER",
    "player_id": "005353",
    "published_at": "2026-12-31",
@@ -15,6 +115,10 @@
     {
      "source_outlet": "BasketNews",
      "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPendFSzVSaFpCMDRwd3l5a3VQSXRTV2Y4bzlTNG1NZzNyMUtMSkxwQ01ISnE1d0kyXy1Kc1F5SU1NTlJ4RkozVlNhczVhNWNYaThQcGYyTEc5SGhJTUZVTERvWVdUZlBmT0d1aTc3V2tOckVTcFgxUml4XzlFdXN2VExmR2s0TkpzZ2t6NTBXNWc?oc=5"
     },
     {
      "source_outlet": "Sportando",
@@ -31,7 +135,7 @@
   {
    "claim_type": "signing",
    "confidence": 50.0,
-   "outlet_count": 3,
+   "outlet_count": 4,
    "player": "YURTSEVEN, OMER",
    "player_id": "005353",
    "published_at": "2026-12-31",
@@ -41,6 +145,10 @@
     {
      "source_outlet": "BasketNews",
      "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPendFSzVSaFpCMDRwd3l5a3VQSXRTV2Y4bzlTNG1NZzNyMUtMSkxwQ01ISnE1d0kyXy1Kc1F5SU1NTlJ4RkozVlNhczVhNWNYaThQcGYyTEc5SGhJTUZVTERvWVdUZlBmT0d1aTc3V2tOckVTcFgxUml4XzlFdXN2VExmR2s0TkpzZ2t6NTBXNWc?oc=5"
     },
     {
      "source_outlet": "Sportando",
@@ -57,7 +165,7 @@
   {
    "claim_type": "signing",
    "confidence": 50.0,
-   "outlet_count": 3,
+   "outlet_count": 4,
    "player": "YURTSEVEN, OMER",
    "player_id": "005353",
    "published_at": "2026-12-29",
@@ -67,6 +175,10 @@
     {
      "source_outlet": "BasketNews",
      "source_url": "https://basketnews.com/news-262212-omer-yurtseven-officially-joins-paok-thessaloniki.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPendFSzVSaFpCMDRwd3l5a3VQSXRTV2Y4bzlTNG1NZzNyMUtMSkxwQ01ISnE1d0kyXy1Kc1F5SU1NTlJ4RkozVlNhczVhNWNYaThQcGYyTEc5SGhJTUZVTERvWVdUZlBmT0d1aTc3V2tOckVTcFgxUml4XzlFdXN2VExmR2s0TkpzZ2t6NTBXNWc?oc=5"
     },
     {
      "source_outlet": "Sportando",
@@ -82,7 +194,7 @@
   },
   {
    "claim_type": "talks",
-   "confidence": 45.286183213195336,
+   "confidence": 43.09864106234889,
    "outlet_count": 2,
    "player": "DORSEY, TYLER",
    "player_id": "009849",
@@ -104,7 +216,7 @@
   },
   {
    "claim_type": "talks",
-   "confidence": 38.04039389908408,
+   "confidence": 36.20285849237307,
    "outlet_count": 2,
    "player": "DORSEY, TYLER",
    "player_id": "009849",
@@ -157,7 +269,7 @@
   {
    "claim_type": "interest",
    "confidence": 36.0,
-   "outlet_count": 1,
+   "outlet_count": 2,
    "player": "BALDWIN, PATRICK",
    "player_id": "014728",
    "published_at": "2026-12-28",
@@ -167,6 +279,10 @@
     {
      "source_outlet": "Sportando",
      "source_url": "https://sportando.basketball/en/asvel-interested-in-crvena-zvezdas-patrick-baldwin-jr/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/patrick-baldwin-jr-joins-asvel/"
     }
    ],
    "status": "rumour",
@@ -276,7 +392,7 @@
   },
   {
    "claim_type": "signing",
-   "confidence": 43.47777386840481,
+   "confidence": 41.37758665425263,
    "outlet_count": 7,
    "player": "LOYD, JORDAN",
    "player_id": "009754",
@@ -538,7 +654,7 @@
   },
   {
    "claim_type": "talks",
-   "confidence": 31.81980515339464,
+   "confidence": 30.282754334228013,
    "outlet_count": 7,
    "player": "LOYD, JORDAN",
    "player_id": "009754",
@@ -910,7 +1026,7 @@
   },
   {
    "claim_type": "signing",
-   "confidence": 37.1457140031639,
+   "confidence": 33.64375219864472,
    "outlet_count": 12,
    "player": "BUTLER, JARED",
    "player_id": "014163",
@@ -1937,42 +2053,6 @@
    ],
    "status": "rumour",
    "summary": "Virtus Bologna, no official Panathinaikos offer for Aliou Diarra so far"
-  },
-  {
-   "claim_type": "signing",
-   "confidence": 27.845050924310314,
-   "outlet_count": 1,
-   "player": "HENDERSON, JAYLIN",
-   "player_id": "015567",
-   "published_at": "2026-12-10",
-   "source_outlet": "Eurohoops",
-   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Eurohoops",
-     "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEdQb1FNUmRoOFNxTlkteGNpa0JNNUxrUF9HWFpST1NuZjk4ZGJCVzhDYjUyUW0xRm95WEhvVWRBVGNYZVRqTXBfbzZlUkQ0OGZrLWFNRzh6NS1yUHNJalo2eER4dm9Ca291NXZNY2JQaVNzUXFaRUo1a05PNnB1V3RuaVZVOFk1ZHFRcE1fMVlaaDJYWU1iVVAwdjd2YVZoVFFJMUZlT2xEYVdf?oc=5"
-    }
-   ],
-   "status": "reported",
-   "summary": "Ilimane Diop signs with Cluj-Napoca, Jaylin Henderson to Trento"
-  },
-  {
-   "claim_type": "interest",
-   "confidence": 16.0,
-   "outlet_count": 1,
-   "player": "VEZENKOV, SASHA",
-   "player_id": "003469",
-   "published_at": "2026-12-10",
-   "source_outlet": "Basketballsphere",
-   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHM1RkJSOUQ4NUNIZnZGSllFU0hRTHNyUEtHdUtWOTNBV1R6aTZfSmFXNE1GZk5TbUNhQTBRMXFydVliZHR1LXJMOUVBQUdSQTdzYW5mZXdDQ2hiQy1veV92YktoQmY4aXRwZ010Z3U2WGwybGE4UjRhV0c3LXp6dm9PTkRFODNxZDVGbA?oc=5",
-   "sources": [
-    {
-     "source_outlet": "Basketballsphere",
-     "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHM1RkJSOUQ4NUNIZnZGSllFU0hRTHNyUEtHdUtWOTNBV1R6aTZfSmFXNE1GZk5TbUNhQTBRMXFydVliZHR1LXJMOUVBQUdSQTdzYW5mZXdDQ2hiQy1veV92YktoQmY4aXRwZ010Z3U2WGwybGE4UjRhV0c3LXp6dm9PTkRFODNxZDVGbA?oc=5"
-    }
-   ],
-   "status": "rumour",
-   "summary": "Ergin Ataman admits T.J. Shorts mistake, reveals how close Sasha Vezenkov was to joining Panathinaikos"
   }
  ],
  "values": [

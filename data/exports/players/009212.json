@@ -1,7 +1,80 @@
 {
  "availability": null,
  "birth_date": "2003-03-11",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "interest",
+   "confidence": 32.0,
+   "published_at": "2027-01-01",
+   "source_outlet": "Basketballsphere",
+   "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Washington Wizards waive Tristan Vukcevic: What's next for the Serbian big man?",
+   "trending": true
+  },
+  {
+   "claim_type": "interest",
+   "confidence": 44.0,
+   "published_at": "2027-01-01",
+   "source_outlet": "BasketNews",
+   "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Tristan Vukcevic waived by the Washington Wizards following a blockbuster trade",
+   "trending": true
+  },
+  {
+   "claim_type": "interest",
+   "confidence": 36.0,
+   "published_at": "2027-01-01",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262247-tristan-vukcevic-waived-by-the-washington-wizards-following-a-blockbuster-trade.html#utm_medium=rss&utm_content=news"
+    },
+    {
+     "source_outlet": "Basketballsphere",
+     "source_url": "https://basketballsphere.com/en/washington-wizards-tristan-vukcevic/"
+    },
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/wizards-waive-anthony-gill-and-tristan-vukcevic-following-draymond-green-trade/"
+    }
+   ],
+   "status": "rumour",
+   "summary": "Wizards waive Anthony Gill and Tristan Vukcevic following Draymond Green trade",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "Serbia",
  "height_cm": 213,

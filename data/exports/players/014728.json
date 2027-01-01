@@ -3,6 +3,22 @@
  "birth_date": "2002-11-18",
  "claims": [
   {
+   "claim_type": "signing",
+   "confidence": 50.0,
+   "published_at": "2027-01-01",
+   "source_outlet": "Sportando",
+   "source_url": "https://sportando.basketball/en/patrick-baldwin-jr-joins-asvel/",
+   "sources": [
+    {
+     "source_outlet": "Sportando",
+     "source_url": "https://sportando.basketball/en/patrick-baldwin-jr-joins-asvel/"
+    }
+   ],
+   "status": "reported",
+   "summary": "Patrick Baldwin Jr. joins ASVEL",
+   "trending": true
+  },
+  {
    "claim_type": "interest",
    "confidence": 36.0,
    "published_at": "2026-12-28",

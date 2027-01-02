@@ -1,7 +1,24 @@
 {
  "availability": null,
  "birth_date": "1999-02-28",
- "claims": [],
+ "claims": [
+  {
+   "claim_type": "signing",
+   "confidence": 58.0,
+   "published_at": "2027-01-02",
+   "source_outlet": "BasketNews",
+   "source_url": "https://basketnews.com/news-262276-lakers-nuggets-nikola-jokic-luka-doncic-potential-trade.html#utm_medium=rss&utm_content=news",
+   "sources": [
+    {
+     "source_outlet": "BasketNews",
+     "source_url": "https://basketnews.com/news-262276-lakers-nuggets-nikola-jokic-luka-doncic-potential-trade.html#utm_medium=rss&utm_content=news"
+    }
+   ],
+   "status": "reported",
+   "summary": "Lakers insider reveals what it would take for Nikola Jokic to join Luka Doncic",
+   "trending": true
+  }
+ ],
  "contract": null,
  "country": "Slovenia",
  "height_cm": 199,

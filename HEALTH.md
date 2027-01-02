@@ -5,8 +5,8 @@ update these — check the Actions tab for run status).
 
 | Pipeline | Last data change |
 |---|---|
-| euroleague | 2027-01-01 |
-| rosters | 2027-01-01 |
+| euroleague | 2027-01-02 |
+| rosters | 2027-01-02 |
 | nba | 2026-12-28 |
 | valuation | 2026-12-28 |
 | injuries | 2027-01-01 |
